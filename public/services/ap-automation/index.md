@@ -2,7 +2,7 @@
 title: "AI agent for accounts payable: bill entry and PO matching | lumic"
 description: "lumic's AP automation service: an AI agent reads each vendor bill from email, matches it to the PO and enters it once a person approves. Live in weeks, not quarters."
 canonical: https://get-lumic.com/services/ap-automation/
-last_updated: 2026-11-27
+last_updated: 2026-11-30
 ---
 
 # AI agent for accounts payable: bill entry and PO matching | lumic

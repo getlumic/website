@@ -2,7 +2,7 @@
 title: "AI consulting for small businesses, on site | lumic"
 description: "lumic's FDEs spend a day on site, map where AI fits your business and write the proposal. On-site work $1,500/day, credited toward phase one."
 canonical: https://get-lumic.com/ai-consulting/
-last_updated: 2026-11-27
+last_updated: 2026-11-30
 ---
 
 # AI consulting for small businesses, on site | lumic

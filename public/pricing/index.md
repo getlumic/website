@@ -2,7 +2,7 @@
 title: "Pricing: custom AI implementation and managed AI | lumic"
 description: "Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope. Starting points, not quotes."
 canonical: https://get-lumic.com/pricing/
-last_updated: 2026-11-27
+last_updated: 2026-11-30
 ---
 
 # Pricing: custom AI implementation and managed AI | lumic

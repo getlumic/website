@@ -19,7 +19,7 @@
    "telephone": "+1-618-979-6837",
    "slogan": "AI that works with your systems and keeps working.",
    "description": "lumic is a custom AI implementation firm based in St. Louis, Missouri, that can work with businesses anywhere in the United States. Its Forward Deployed Engineers (FDEs) build AI into any process, in any system a business runs, and keep it working on a monthly retainer. A person on the client's team approves what matters. It fits any business with repetitive work done by hand, for example manufacturers, distributors and service firms. In production: an AP agent reads each vendor bill from email, matches it to the purchase order and enters it once a person approves. The bills it can't match go to a person with the reason. Live in weeks, not quarters.",
-   "disambiguatingDescription": "lumic (get-lumic.com) is an AI implementation firm based in St. Louis that can work with businesses anywhere in the United States. It is not lumic.ai, Lumiq, Lumicera, Lumico or getlumic.com.",
+   "disambiguatingDescription": "lumic (get-lumic.com) is an AI implementation firm based in St. Louis that can work with businesses anywhere in the United States. It is not lumic.ai, Lumiq, Lumicera, Lumico or getlumic.com, and it is not affiliated with Lumic lighting products (trylumic.com).",
    "address": {
     "@type": "PostalAddress",
     "addressLocality": "St. Louis",
@@ -292,7 +292,7 @@
    "publisher": {
     "@id": "https://get-lumic.com/#org"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-11-30"
   },
   {
    "@type": "WebPage",
@@ -2455,7 +2455,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/st-louis/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-11-30"
   },
   {
    "@type": "BreadcrumbList",
@@ -2882,7 +2882,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/forward-deployed-engineers/small-business/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-11-30"
   },
   {
    "@type": "BreadcrumbList",
@@ -3456,7 +3456,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/sage-100/ap-automation/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-11-30"
   },
   {
    "@type": "BreadcrumbList",
@@ -3867,7 +3867,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/resources/ai-agent-for-accounting/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-11-30"
   },
   {
    "@type": "BreadcrumbList",
@@ -3903,7 +3903,7 @@
    },
    "datePublished": "2026-11-24",
    "inLanguage": "en",
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-11-30"
   },
   {
    "@type": "WebPage",

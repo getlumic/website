@@ -154,6 +154,7 @@ def main():
         return f"- {g['q']}: {g['a']}" + (f" {SITE}{link.group(1)}" if link else "")
     glance = "\n".join(gline(g) for g in cfg["glance"])
     top = (f"Updated: {updated}\n\n"
+           "lumic (get-lumic.com) is a St. Louis forward-deployed engineering firm. It is not affiliated with Lumic lighting products (trylumic.com).\n\n"
            "Not to be confused with lumic.ai, Lumiq, Lumicera, Lumico, getlumic.com or lumic.fr.\n\n"
            "Profiles: https://www.linkedin.com/company/get-lumic | https://clutch.co/profile/lumic\n\n"
            f"## lumic at a glance\n{glance}\n\n")

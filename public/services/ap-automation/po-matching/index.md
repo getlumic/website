@@ -2,7 +2,7 @@
 title: "AI invoice-to-PO matching for accounts payable | lumic"
 description: "An AI agent matches each vendor bill to its purchase order, flags price, quantity and duplicate-invoice issues, and a person approves before anything posts."
 canonical: https://get-lumic.com/services/ap-automation/po-matching/
-last_updated: 2026-11-27
+last_updated: 2026-11-30
 ---
 
 # AI invoice-to-PO matching for accounts payable | lumic

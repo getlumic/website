@@ -2,7 +2,7 @@
 title: "AI consultant in St. Louis: consulting and automation | lumic"
 description: "Looking for an AI consultant in St. Louis? lumic's FDEs come on site, build AI automation and workflow integration into the systems a business runs, and keep it working."
 canonical: https://get-lumic.com/st-louis/ai-consulting/
-last_updated: 2026-11-27
+last_updated: 2026-11-30
 ---
 
 # AI consultant in St. Louis: consulting and automation | lumic

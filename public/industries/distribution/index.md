@@ -2,7 +2,7 @@
 title: "Custom AI for distributors: orders, purchasing, cash | lumic"
 description: "Cash receipts keyed, collections drafted, and margin by customer, product and rep, live across companies. Each entry waits for a person's approval."
 canonical: https://get-lumic.com/industries/distribution/
-last_updated: 2026-11-27
+last_updated: 2026-11-30
 ---
 
 # Custom AI for distributors: orders, purchasing, cash | lumic

@@ -2,7 +2,7 @@
 title: "lumic | Custom AI implementation, St. Louis FDEs"
 description: "lumic builds custom AI agents, automations and dashboards into the systems a business already runs, then keeps them working on retainer. St. Louis FDEs."
 canonical: https://get-lumic.com/
-last_updated: 2026-11-27
+last_updated: 2026-11-30
 ---
 
 # lumic | Custom AI implementation, St. Louis FDEs
@@ -164,6 +164,8 @@ Managed AI from $250 to $5,000 a month, depending on scope.
 - [Managed AI](https://get-lumic.com/managed-ai/)
 - [How lumic works, in full](https://get-lumic.com/how-lumic-works/)
 - [What lumic builds](https://get-lumic.com/services/)
+- [AP automation inside one ERP, step by step](https://get-lumic.com/systems/sage-100/ap-automation/)
+- [What an AI agent for accounting does](https://get-lumic.com/resources/ai-agent-for-accounting/)
 - [One agent, step by step: AP automation](https://get-lumic.com/services/ap-automation/)
 - [Pricing](https://get-lumic.com/pricing/)
 

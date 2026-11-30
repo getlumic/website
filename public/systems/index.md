@@ -2,7 +2,7 @@
 title: "Systems lumic works with: any software you run | lumic"
 description: "ERP, accounting, CRM, email, spreadsheets, payroll and desktop apps: through an API where there is one, through the screen where there isn't."
 canonical: https://get-lumic.com/systems/
-last_updated: 2026-11-27
+last_updated: 2026-11-30
 ---
 
 # Systems lumic works with: any software you run | lumic

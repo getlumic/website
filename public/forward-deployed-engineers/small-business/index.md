@@ -2,7 +2,7 @@
 title: "Forward Deployed Engineers for small and mid-size businesses | lumic"
 description: "lumic's FDEs work on site, build custom AI, one process at a time inside the systems a business already runs, and stay to keep it working."
 canonical: https://get-lumic.com/forward-deployed-engineers/small-business/
-last_updated: 2026-11-27
+last_updated: 2026-11-30
 ---
 
 # Forward Deployed Engineers for small and mid-size businesses | lumic
@@ -58,7 +58,7 @@ One job at a time
 
 ## Pick the job that takes the most hours.
 
-Each agent does one back-office job end to end. lumic’s FDEs start beside the person who does it today, then build the agent around how the work is really done.
+Each agent does one back-office job end to end. lumic’s FDEs start beside the person who does it today, then build the agent around how the work is really done. New to this? Start with [what an AI agent for accounting does](https://get-lumic.com/resources/ai-agent-for-accounting/).
 
 ### AP automation
 
@@ -67,7 +67,7 @@ The agent reads each vendor bill from email, matches it to the purchase order, a
 - Vendor bills and PO matching
 - A person approves each entry
 
-[AP automation](https://get-lumic.com/services/ap-automation/)
+[AP automation](https://get-lumic.com/services/ap-automation/) [The same job inside one ERP](https://get-lumic.com/systems/sage-100/ap-automation/)
 
 ### Cash receipts and collections
 

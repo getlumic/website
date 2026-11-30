@@ -2,7 +2,7 @@
 title: "AI agents for accounting: what they do, how to start | lumic"
 description: "What an AI agent for accounting does: vendor bills, cash receipts, payroll entries and month-end, prepared in your systems for a person to approve."
 canonical: https://get-lumic.com/resources/ai-agent-for-accounting/
-last_updated: 2026-11-27
+last_updated: 2026-11-30
 ---
 
 # AI agents for accounting: what they do, how to start | lumic
@@ -13,7 +13,7 @@ Source: https://get-lumic.com/resources/ai-agent-for-accounting/ | Contact: hell
 
 # AI agents for accounting: what they do, and how to start.
 
-An AI agent for accounting does one job a clerk does today, such as entering vendor bills or preparing month-end entries, inside the accounting software or ERP you already run. It prepares the entry; a person approves it before anything posts.
+An AI agent for accounting does one job a clerk does today, such as [entering vendor bills](https://get-lumic.com/services/ap-automation/) or preparing month-end entries, inside the accounting software or ERP you already run. It prepares the entry; a person approves it before anything posts.
 
 [Book a call](https://cal.com/lumic/20-minute-call) The jobs that fit
 
