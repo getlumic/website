@@ -2,7 +2,7 @@
 title: "AI agents for accounting: what they do, how to start | lumic"
 description: "What an AI agent for accounting does: vendor bills, cash receipts, payroll entries and month-end, prepared in your systems for a person to approve."
 canonical: https://get-lumic.com/resources/ai-agent-for-accounting/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # AI agents for accounting: what they do, how to start | lumic

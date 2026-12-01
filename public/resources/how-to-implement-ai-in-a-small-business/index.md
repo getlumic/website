@@ -1,19 +1,21 @@
 ---
-title: "How to implement AI in a small business | lumic"
-description: "A practical method for putting AI to work in a small business: pick one job, map it, build inside your systems, keep a person on approval, and keep it working."
+title: "How to implement AI in a small business: 6 steps | lumic"
+description: "Six steps to implement AI in a small business: pick one job, watch it done by hand, build inside your systems, keep a person approving, keep it working."
 canonical: https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
-# How to implement AI in a small business | lumic
+# How to implement AI in a small business: 6 steps | lumic
 
-> A practical method for putting AI to work in a small business: pick one job, map it, build inside your systems, keep a person on approval, and keep it working.
+> Six steps to implement AI in a small business: pick one job, watch it done by hand, build inside your systems, keep a person approving, keep it working.
 
 Source: https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/ | Contact: hello@get-lumic.com or (618) 979-6837
 
 # How to implement AI in a small business, one job at a time.
 
 Most small businesses do not need an AI strategy deck. They need one job done well by AI, inside the systems they already run, with a person approving what matters. This is the method lumic’s Forward Deployed Engineers use.
+
+The short answer: pick the one job that takes the most hours by hand, watch it done, remove the steps it doesn’t need, build the AI inside the systems you already run, keep a person approving every entry, and keep it working after launch.
 
 [Book a call](https://cal.com/lumic/20-minute-call) The method
 

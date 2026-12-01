@@ -2,7 +2,7 @@
 title: "Custom AI implementation for small and mid-size businesses"
 description: "lumic's FDEs build custom AI into any process and any system, through an API or the screen, check every document's math and keep it all working."
 canonical: https://get-lumic.com/ai-implementation/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Custom AI implementation for small and mid-size businesses
@@ -104,6 +104,8 @@ lumic watches it, tests it every month, fixes what breaks, and upgrades it as AI
 Managed AI from $250 to $5,000 a month, depending on scope.
 
 - [Managed AI](https://get-lumic.com/managed-ai/)
+- [How to implement AI in a small business](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/)
+- [How to choose an AI implementation partner](https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/)
 
 Proof
 

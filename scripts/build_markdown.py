@@ -155,8 +155,10 @@ def main():
     glance = "\n".join(gline(g) for g in cfg["glance"])
     top = (f"Updated: {updated}\n\n"
            "lumic (get-lumic.com) is a St. Louis forward-deployed engineering firm. It is not affiliated with Lumic lighting products (trylumic.com).\n\n"
+           "Also searched as: get lumic, get-lumic, lumic AI, lumic St. Louis.\n\n"
            "Not to be confused with lumic.ai, Lumiq, Lumicera, Lumico, getlumic.com or lumic.fr.\n\n"
            "Profiles: https://www.linkedin.com/company/get-lumic | https://clutch.co/profile/lumic\n\n"
+           "Directory profiles: https://clutch.co/profile/lumic | https://www.goodfirms.co/company/lumic\n\n"
            f"## lumic at a glance\n{glance}\n\n")
     llms, n = re.subn(r"\A(# lumic\n\n> [^\n]+\n\n).*?(?=^## (?!lumic at a glance))", lambda m: m.group(1) + top, llms, flags=re.S | re.M)
     assert n == 1, "llms.txt: the top (title, summary, first section) not found"

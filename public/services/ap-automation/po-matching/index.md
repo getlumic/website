@@ -1,13 +1,13 @@
 ---
 title: "AI invoice-to-PO matching for accounts payable | lumic"
-description: "An AI agent matches each vendor bill to its purchase order, flags price, quantity and duplicate-invoice issues, and a person approves before anything posts."
+description: "An AI agent matches each vendor bill to its PO, flags price, quantity and duplicate-invoice issues, and a person approves before anything posts."
 canonical: https://get-lumic.com/services/ap-automation/po-matching/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # AI invoice-to-PO matching for accounts payable | lumic
 
-> An AI agent matches each vendor bill to its purchase order, flags price, quantity and duplicate-invoice issues, and a person approves before anything posts.
+> An AI agent matches each vendor bill to its PO, flags price, quantity and duplicate-invoice issues, and a person approves before anything posts.
 
 Source: https://get-lumic.com/services/ap-automation/po-matching/ | Contact: hello@get-lumic.com or (618) 979-6837
 
@@ -87,9 +87,9 @@ The practices on every agent: [Guardrails](https://get-lumic.com/guardrails/).
 
 ## PO matching, in plain answers.
 
-### Is this PO matching software?
+### Is this PO matching software with AI?
 
-No. It is a service, not a product to install. lumic’s FDEs build the agent around how the work is really done on your team, and lumic runs it from there.
+It is AI PO matching delivered as a service, not a software license. lumic builds an AI agent that matches each vendor bill to its purchase order inside the systems a team already runs, flags price, quantity and duplicate-invoice issues, and leaves the approval to a person.
 
 ### Which systems does it work with?
 

@@ -1,11 +1,11 @@
 ---
-title: "Forward Deployed Engineers for small and mid-size businesses | lumic"
+title: "FDEs for small and mid-size businesses | lumic"
 description: "lumic's FDEs work on site, build custom AI, one process at a time inside the systems a business already runs, and stay to keep it working."
 canonical: https://get-lumic.com/forward-deployed-engineers/small-business/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
-# Forward Deployed Engineers for small and mid-size businesses | lumic
+# FDEs for small and mid-size businesses | lumic
 
 > lumic's FDEs work on site, build custom AI, one process at a time inside the systems a business already runs, and stay to keep it working.
 
@@ -33,7 +33,7 @@ Once an agent is live, lumic runs it for a monthly fee. The team watches it, tes
 
 ## Not another hire. Not a software license.
 
-A smaller business needs the work done, not another tool to set up or another role to train. An FDE brings the build to you, inside the systems you already run, and stays to run it.
+A smaller business needs the work done, not another tool to set up or another role to train. An FDE brings the build to you, inside the systems you already run, and stays to run it. The method, step by step: [how to implement AI in a small business](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/).
 
 ### No new product to learn.
 

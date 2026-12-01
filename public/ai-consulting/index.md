@@ -2,7 +2,7 @@
 title: "AI consulting for small businesses, on site | lumic"
 description: "lumic's FDEs spend a day on site, map where AI fits your business and write the proposal. On-site work $1,500/day, credited toward phase one."
 canonical: https://get-lumic.com/ai-consulting/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # AI consulting for small businesses, on site | lumic
@@ -66,6 +66,8 @@ lumic’s FDEs come on site across Greater St. Louis, Missouri and Illinois, and
 
 - [AI consultant in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
 - [After the proposal: AI implementation](https://get-lumic.com/ai-implementation/)
+- [How to implement AI in a small business](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/)
+- [How to choose an AI implementation partner](https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/)
 
 ## AI consulting, in plain answers.
 

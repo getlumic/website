@@ -170,7 +170,7 @@
       "crumb": "Managed AI",
       "purpose": "managed AI services on a monthly retainer: what the retainer covers, why AI needs upkeep, pause or revoke any time, starting prices; what upkeep covers: night releases with rollback, a watchdog on every app, feedback and Updates in every dashboard, a ticketed support desk; on site across Greater St. Louis",
       "title": "Managed AI services: monitored and supported | lumic",
-      "description": "Night releases that roll back, a watchdog on every app, a ticketed support desk and monthly tests. Managed AI from $250 to $5,000 a month, depending on scope.",
+      "description": "Night releases that roll back, a watchdog on every app, a support desk and monthly tests. Managed AI from $250 to $5,000 a month, depending on scope.",
       "type": "WebPage",
       "films": [],
       "h1": "Managed AI services: lumic keeps it working.",
@@ -258,8 +258,8 @@
       "path": "/services/ap-automation/",
       "crumb": "AP automation",
       "purpose": "the AP agent: reads each vendor bill from email, matches it to the PO, a person approves; AP automation as a service, not a software license; proof and approvals; where it runs: a lumic computer, or packaged for your own AI",
-      "title": "AI agent for accounts payable: bill entry and PO matching | lumic",
-      "description": "lumic's AP automation service: an AI agent reads each vendor bill from email, matches it to the PO and enters it once a person approves. Live in weeks, not quarters.",
+      "title": "AI agent for accounts payable and PO matching | lumic",
+      "description": "An AI agent reads each vendor bill from email, matches it to the PO and enters it once a person approves. AP automation as a service, live in weeks.",
       "type": "WebPage",
       "films": [
         "overview-film"
@@ -285,6 +285,10 @@
         {
           "q": "Is lumic accounts payable automation software?",
           "a": "No. There is no license to buy and nothing to migrate. lumic builds the agent into the accounting software and PO system a team already runs, then runs it as a service for a monthly fee."
+        },
+        {
+          "q": "Does lumic's AP agent use machine learning?",
+          "a": "Yes. A machine-learning model reads each vendor bill, and the agent checks the math against the purchase order. A bill it can't match goes to a person, with the reason, and a person approves every entry before it posts."
         }
       ]
     },
@@ -292,9 +296,9 @@
       "id": "po-matching",
       "path": "/services/ap-automation/po-matching/",
       "crumb": "PO matching",
-      "purpose": "AI invoice-to-PO matching: how the agent matches a bill to the PO, the flags before anyone pays (price, quantity, a duplicate invoice number), not another software license, a person approves every bill",
+      "purpose": "AI invoice-to-PO matching: how the agent matches a bill to the PO, the flags before anyone pays (price, quantity, a duplicate invoice number), not another software license, a person approves every bill; AI PO matching with a machine-learning model, delivered as a service, not a software license",
       "title": "AI invoice-to-PO matching for accounts payable | lumic",
-      "description": "An AI agent matches each vendor bill to its purchase order, flags price, quantity and duplicate-invoice issues, and a person approves before anything posts.",
+      "description": "An AI agent matches each vendor bill to its PO, flags price, quantity and duplicate-invoice issues, and a person approves before anything posts.",
       "type": "WebPage",
       "films": [],
       "ancestors": [
@@ -310,8 +314,8 @@
       "h1": "AI invoice-to-PO matching, with a person approving every bill.",
       "faq": [
         {
-          "q": "Is this PO matching software?",
-          "a": "No. It is a service, not a product to install. lumic's FDEs build the agent around how the work is really done on your team, and lumic runs it from there."
+          "q": "Is this PO matching software with AI?",
+          "a": "It is AI PO matching delivered as a service, not a software license. lumic builds an AI agent that matches each vendor bill to its purchase order inside the systems a team already runs, flags price, quantity and duplicate-invoice issues, and leaves the approval to a person."
         },
         {
           "q": "Which systems does it work with?",
@@ -334,7 +338,7 @@
       },
       "purpose": "an AI agent for accounts receivable: cash receipts keyed from remittances, collections and dunning drafted from live aging; a person approves and sends",
       "title": "AR automation: cash application and collections | lumic",
-      "description": "An AI agent for accounts receivable: it reads remittances and ACH detail, applies cash in your ERP and drafts collections emails. A person approves and sends every one.",
+      "description": "An AI agent for accounts receivable reads remittances and ACH detail, applies cash in your ERP and drafts collections emails. A person approves each.",
       "type": "WebPage",
       "films": [],
       "faq": [
@@ -354,7 +358,7 @@
       },
       "purpose": "the payroll agent: builds the payroll journal entry from the provider's reports, checks every line, posted only on the controller's click",
       "title": "Payroll journal entry automation | lumic",
-      "description": "An agent builds the payroll journal entry from your payroll reports, with accruals and reversals, checks every line, and posts only on the controller's click.",
+      "description": "An agent builds the payroll journal entry from your payroll reports, with accruals and reversals, checks each line and posts on the controller's click.",
       "type": "WebPage",
       "films": []
     },
@@ -407,7 +411,7 @@
       },
       "purpose": "AI order entry and sales order automation: the order desk agent: reads purchase orders and customer emails, drafts the sales order and the reply; a person checks and sends each one; stock questions by email; where it runs: a lumic computer, or packaged for your own AI",
       "title": "AI order entry and sales order automation | lumic",
-      "description": "AI order entry: an agent reads each purchase order and customer email, drafts the sales order and the reply in your systems, and a person checks and sends each one.",
+      "description": "AI order entry: an agent reads each purchase order and customer email, drafts the sales order and the reply, and a person checks and sends each one.",
       "type": "WebPage",
       "films": [],
       "h1": "An order desk agent, with a person sending every reply.",
@@ -443,7 +447,7 @@
       "crumb": "How lumic works",
       "purpose": "the method: FDEs, the four steps (free consultation, on-site day and written proposal, build, managed AI), how each agent is built and run, approvals and access, leadership",
       "title": "How lumic works: FDEs, approvals and data security | lumic",
-      "description": "lumic's FDEs work on site, build one agent per job and keep it working. Each agent touches only its job, every action is logged, and the work is gated by the people who know it.",
+      "description": "lumic's FDEs work on site, build one agent per job and keep it working. Each agent touches only its job, every action is logged, and a person approves.",
       "type": "AboutPage",
       "films": []
     },
@@ -464,7 +468,7 @@
       "crumb": "Pricing",
       "purpose": "starting prices: free consultation, on-site day rate, managed AI as one monthly range by scope, a job installed on your own AI; starting points, not quotes",
       "title": "Pricing: custom AI implementation and managed AI | lumic",
-      "description": "Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope. Starting points, not quotes.",
+      "description": "Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope.",
       "type": "WebPage",
       "films": [],
       "h1": "Pricing, in plain numbers."
@@ -475,7 +479,7 @@
       "crumb": "Manufacturing",
       "purpose": "AI agents for a manufacturer's back office: AP against POs, job costing, purchasing; anonymized live proof",
       "title": "Custom AI for manufacturers: shop floor to books | lumic",
-      "description": "Custom AI for a manufacturer: production schedules, purchasing and POs, freight bills, vendor bills, job costing and month-end. A person approves each entry.",
+      "description": "Custom AI for manufacturers: production schedules, purchasing and POs, freight and vendor bills, job costing and month-end. A person approves each entry.",
       "type": "WebPage",
       "films": [],
       "h1": "Custom AI for manufacturers, from the floor to the books."
@@ -531,16 +535,25 @@
         "label": "St. Louis",
         "href": "/st-louis/"
       },
-      "purpose": "AI consultant in St. Louis: AI consulting, AI automation and workflow integration on site, the back-office jobs, how an engagement runs, starting prices",
-      "title": "AI consultant in St. Louis: consulting and automation | lumic",
-      "description": "Looking for an AI consultant in St. Louis? lumic's FDEs come on site, build AI automation and workflow integration into the systems a business runs, and keep it working.",
+      "purpose": "AI consultant and AI consulting company in St. Louis; AI consultant in St. Louis: AI consulting, AI automation and workflow integration on site, the back-office jobs, how an engagement runs, starting prices",
+      "title": "AI consultant in St. Louis: AI consulting firm | lumic",
+      "description": "AI consultant in St. Louis: lumic's FDEs come on site, build AI automation into the systems a business runs, and keep it working. Free consultation.",
       "type": "WebPage",
       "films": [],
-      "h1": "St. Louis AI consulting and automation",
+      "h1": "AI consultant in St. Louis: consulting and automation",
       "faq": [
         {
           "q": "Does lumic offer AI consulting in St. Louis?",
           "a": "Yes. lumic is based in St. Louis, and its FDEs come on site across Greater St. Louis, Missouri and Illinois. The work starts with a free consultation, then an on-site day beside the people who do the back-office jobs by hand."
+        },
+        {
+          "q": "Is lumic an AI consulting company or an AI development company?",
+          "a": "Both. lumic is based in St. Louis. Its FDEs start with an on-site day and a written proposal, then build the AI agents, automations and integrations inside the systems a business runs, and keep them working for a monthly fee."
+        },
+        {
+          "q": "How should a St. Louis business choose an AI consultant?",
+          "a": "Ask whether the consultant works on site, builds inside the systems the business already runs, keeps a person approving before anything posts, publishes prices, and stays to run what was built. The full checklist: How to choose an AI implementation partner.",
+          "html": "Ask whether the consultant works on site, builds inside the systems the business already runs, keeps a person approving before anything posts, publishes prices, and stays to run what was built. The full checklist: <a href=\"/resources/how-to-choose-an-ai-implementation-partner/\">How to choose an AI implementation partner</a>."
         },
         {
           "q": "What does an AI consultant in St. Louis do?",
@@ -637,7 +650,7 @@
         "href": "/forward-deployed-engineers/"
       },
       "purpose": "Forward Deployed Engineers (FDEs) for small and mid-size businesses: what an FDE is, why instead of a hire or a software license, one job at a time, proof, starting prices, approval",
-      "title": "Forward Deployed Engineers for small and mid-size businesses | lumic",
+      "title": "FDEs for small and mid-size businesses | lumic",
       "description": "lumic's FDEs work on site, build custom AI, one process at a time inside the systems a business already runs, and stay to keep it working.",
       "type": "WebPage",
       "films": [],
@@ -775,7 +788,7 @@
       "system": "sage-100",
       "purpose": "Sage 100 AR automation: an agent reads remittances and ACH detail, prepares the cash receipt in Sage 100 for a person to approve, and drafts collections emails from live aging for a person to send; access; approval",
       "title": "Sage 100 AR automation with an AI agent | lumic",
-      "description": "An agent reads remittances and ACH detail, prepares cash receipts in Sage 100 for approval and drafts collections emails from live aging. A person approves and sends.",
+      "description": "An agent reads remittances and ACH detail, prepares Sage 100 cash receipts for approval and drafts collections emails. A person approves and sends.",
       "type": "WebPage",
       "films": [],
       "h1": "Sage 100 AR automation, with a person approving every receipt.",
@@ -820,8 +833,8 @@
       "path": "/resources/how-to-implement-ai-in-a-small-business/",
       "crumb": "How to implement AI in a small business",
       "purpose": "a guide: how to implement AI in a small business, step by step: pick one job, map it, build inside the systems, put a person on approval, keep it working",
-      "title": "How to implement AI in a small business | lumic",
-      "description": "A practical method for putting AI to work in a small business: pick one job, map it, build inside your systems, keep a person on approval, and keep it working.",
+      "title": "How to implement AI in a small business: 6 steps | lumic",
+      "description": "Six steps to implement AI in a small business: pick one job, watch it done by hand, build inside your systems, keep a person approving, keep it working.",
       "type": "WebPage",
       "films": [],
       "h1": "How to implement AI in a small business, one job at a time."

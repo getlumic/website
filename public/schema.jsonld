@@ -10,7 +10,9 @@
    "name": "lumic",
    "alternateName": [
     "lumic AI",
-    "lumic St. Louis"
+    "lumic St. Louis",
+    "get lumic",
+    "get-lumic"
    ],
    "url": "https://get-lumic.com/",
    "logo": "https://get-lumic.com/apple-touch-icon.png",
@@ -120,7 +122,8 @@
    "sameAs": [
     "https://www.linkedin.com/company/get-lumic",
     "https://github.com/getlumic",
-    "https://clutch.co/profile/lumic"
+    "https://clutch.co/profile/lumic",
+    "https://www.goodfirms.co/company/lumic"
    ],
    "contactPoint": [
     {
@@ -283,8 +286,8 @@
    "@type": "WebPage",
    "@id": "https://get-lumic.com/#webpage",
    "url": "https://get-lumic.com/",
-   "name": "lumic | Custom AI implementation, St. Louis FDEs",
-   "description": "lumic builds custom AI agents, automations and dashboards into the systems a business already runs, then keeps them working on retainer. St. Louis FDEs.",
+   "name": "lumic | St. Louis AI company: custom AI and FDEs",
+   "description": "lumic (get-lumic.com) is a St. Louis AI company. Its FDEs build custom AI agents, automations and dashboards into the systems a business runs.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"
@@ -292,7 +295,7 @@
    "publisher": {
     "@id": "https://get-lumic.com/#org"
    },
-   "dateModified": "2026-11-30"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "WebPage",
@@ -310,7 +313,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/ai-implementation/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -426,7 +429,7 @@
    "@id": "https://get-lumic.com/managed-ai/#webpage",
    "url": "https://get-lumic.com/managed-ai/",
    "name": "Managed AI services: monitored and supported | lumic",
-   "description": "Night releases that roll back, a watchdog on every app, a ticketed support desk and monthly tests. Managed AI from $250 to $5,000 a month, depending on scope.",
+   "description": "Night releases that roll back, a watchdog on every app, a support desk and monthly tests. Managed AI from $250 to $5,000 a month, depending on scope.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"
@@ -437,7 +440,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/managed-ai/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -564,7 +567,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/ai-consulting/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -690,7 +693,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/ai-agent-skills/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -810,7 +813,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -931,8 +934,8 @@
    "@type": "WebPage",
    "@id": "https://get-lumic.com/services/ap-automation/#webpage",
    "url": "https://get-lumic.com/services/ap-automation/",
-   "name": "AI agent for accounts payable: bill entry and PO matching | lumic",
-   "description": "lumic's AP automation service: an AI agent reads each vendor bill from email, matches it to the PO and enters it once a person approves. Live in weeks, not quarters.",
+   "name": "AI agent for accounts payable and PO matching | lumic",
+   "description": "An AI agent reads each vendor bill from email, matches it to the PO and enters it once a person approves. AP automation as a service, live in weeks.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"
@@ -943,7 +946,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/ap-automation/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -1065,6 +1068,14 @@
       "@type": "Answer",
       "text": "No. There is no license to buy and nothing to migrate. lumic builds the agent into the accounting software and PO system a team already runs, then runs it as a service for a monthly fee."
      }
+    },
+    {
+     "@type": "Question",
+     "name": "Does lumic’s AP agent use machine learning?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. A machine-learning model reads each vendor bill, and the agent checks the math against the purchase order. A bill it can’t match goes to a person, with the reason, and a person approves every entry before it posts."
+     }
     }
    ]
   },
@@ -1073,7 +1084,7 @@
    "@id": "https://get-lumic.com/services/ap-automation/po-matching/#webpage",
    "url": "https://get-lumic.com/services/ap-automation/po-matching/",
    "name": "AI invoice-to-PO matching for accounts payable | lumic",
-   "description": "An AI agent matches each vendor bill to its purchase order, flags price, quantity and duplicate-invoice issues, and a person approves before anything posts.",
+   "description": "An AI agent matches each vendor bill to its PO, flags price, quantity and duplicate-invoice issues, and a person approves before anything posts.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"
@@ -1084,7 +1095,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/ap-automation/po-matching/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -1171,10 +1182,10 @@
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "Is this PO matching software?",
+     "name": "Is this PO matching software with AI?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. It is a service, not a product to install. lumic’s FDEs build the agent around how the work is really done on your team, and lumic runs it from there."
+      "text": "It is AI PO matching delivered as a service, not a software license. lumic builds an AI agent that matches each vendor bill to its purchase order inside the systems a team already runs, flags price, quantity and duplicate-invoice issues, and leaves the approval to a person."
      }
     },
     {
@@ -1200,7 +1211,7 @@
    "@id": "https://get-lumic.com/services/cash-receipts-and-collections/#webpage",
    "url": "https://get-lumic.com/services/cash-receipts-and-collections/",
    "name": "AR automation: cash application and collections | lumic",
-   "description": "An AI agent for accounts receivable: it reads remittances and ACH detail, applies cash in your ERP and drafts collections emails. A person approves and sends every one.",
+   "description": "An AI agent for accounts receivable reads remittances and ACH detail, applies cash in your ERP and drafts collections emails. A person approves each.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"
@@ -1211,7 +1222,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/cash-receipts-and-collections/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -1305,7 +1316,7 @@
    "@id": "https://get-lumic.com/services/payroll/#webpage",
    "url": "https://get-lumic.com/services/payroll/",
    "name": "Payroll journal entry automation | lumic",
-   "description": "An agent builds the payroll journal entry from your payroll reports, with accruals and reversals, checks every line, and posts only on the controller's click.",
+   "description": "An agent builds the payroll journal entry from your payroll reports, with accruals and reversals, checks each line and posts on the controller's click.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"
@@ -1316,7 +1327,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/payroll/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -1407,7 +1418,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/month-end-close/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -1498,7 +1509,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/dashboards-and-reporting/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -1600,7 +1611,7 @@
    "@id": "https://get-lumic.com/services/order-desk-and-customer-service/#webpage",
    "url": "https://get-lumic.com/services/order-desk-and-customer-service/",
    "name": "AI order entry and sales order automation | lumic",
-   "description": "AI order entry: an agent reads each purchase order and customer email, drafts the sales order and the reply in your systems, and a person checks and sends each one.",
+   "description": "AI order entry: an agent reads each purchase order and customer email, drafts the sales order and the reply, and a person checks and sends each one.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"
@@ -1611,7 +1622,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/order-desk-and-customer-service/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -1732,7 +1743,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/portfolio/#breadcrumb"
    },
-   "dateModified": "2026-11-27",
+   "dateModified": "2026-12-01",
    "mainEntity": {
     "@id": "https://get-lumic.com/portfolio/#items"
    }
@@ -1971,7 +1982,7 @@
    "@id": "https://get-lumic.com/how-lumic-works/#webpage",
    "url": "https://get-lumic.com/how-lumic-works/",
    "name": "How lumic works: FDEs, approvals and data security | lumic",
-   "description": "lumic's FDEs work on site, build one agent per job and keep it working. Each agent touches only its job, every action is logged, and the work is gated by the people who know it.",
+   "description": "lumic's FDEs work on site, build one agent per job and keep it working. Each agent touches only its job, every action is logged, and a person approves.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"
@@ -1982,7 +1993,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/how-lumic-works/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -2043,7 +2054,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/guardrails/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -2068,7 +2079,7 @@
    "@id": "https://get-lumic.com/pricing/#webpage",
    "url": "https://get-lumic.com/pricing/",
    "name": "Pricing: custom AI implementation and managed AI | lumic",
-   "description": "Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope. Starting points, not quotes.",
+   "description": "Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"
@@ -2079,7 +2090,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/pricing/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -2189,7 +2200,7 @@
    "@id": "https://get-lumic.com/industries/manufacturing/#webpage",
    "url": "https://get-lumic.com/industries/manufacturing/",
    "name": "Custom AI for manufacturers: shop floor to books | lumic",
-   "description": "Custom AI for a manufacturer: production schedules, purchasing and POs, freight bills, vendor bills, job costing and month-end. A person approves each entry.",
+   "description": "Custom AI for manufacturers: production schedules, purchasing and POs, freight and vendor bills, job costing and month-end. A person approves each entry.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"
@@ -2200,7 +2211,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/industries/manufacturing/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -2285,7 +2296,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/industries/distribution/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -2370,7 +2381,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/industries/service-firms/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -2455,7 +2466,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/st-louis/#breadcrumb"
    },
-   "dateModified": "2026-11-30"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -2501,8 +2512,8 @@
    "@type": "WebPage",
    "@id": "https://get-lumic.com/st-louis/ai-consulting/#webpage",
    "url": "https://get-lumic.com/st-louis/ai-consulting/",
-   "name": "AI consultant in St. Louis: consulting and automation | lumic",
-   "description": "Looking for an AI consultant in St. Louis? lumic's FDEs come on site, build AI automation and workflow integration into the systems a business runs, and keep it working.",
+   "name": "AI consultant in St. Louis: AI consulting firm | lumic",
+   "description": "AI consultant in St. Louis: lumic's FDEs come on site, build AI automation into the systems a business runs, and keep it working. Free consultation.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"
@@ -2513,7 +2524,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/st-louis/ai-consulting/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -2598,6 +2609,22 @@
     },
     {
      "@type": "Question",
+     "name": "Is lumic an AI consulting company or an AI development company?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Both. lumic is based in St. Louis. Its FDEs start with an on-site day and a written proposal, then build the AI agents, automations and integrations inside the systems a business runs, and keep them working for a monthly fee."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How should a St. Louis business choose an AI consultant?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ask whether the consultant works on site, builds inside the systems the business already runs, keeps a person approving before anything posts, publishes prices, and stays to run what was built. The full checklist: How to choose an AI implementation partner."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "What does an AI consultant in St. Louis do?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -2662,7 +2689,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/st-louis/metro-east/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -2751,7 +2778,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/forward-deployed-engineers/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -2870,7 +2897,7 @@
    "@type": "WebPage",
    "@id": "https://get-lumic.com/forward-deployed-engineers/small-business/#webpage",
    "url": "https://get-lumic.com/forward-deployed-engineers/small-business/",
-   "name": "Forward Deployed Engineers for small and mid-size businesses | lumic",
+   "name": "FDEs for small and mid-size businesses | lumic",
    "description": "lumic's FDEs work on site, build custom AI, one process at a time inside the systems a business already runs, and stay to keep it working.",
    "inLanguage": "en",
    "about": {
@@ -2882,7 +2909,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/forward-deployed-engineers/small-business/#breadcrumb"
    },
-   "dateModified": "2026-11-30"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -3003,7 +3030,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/faq/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -3133,7 +3160,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -3169,7 +3196,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/quickbooks/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -3274,7 +3301,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/netsuite/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -3365,7 +3392,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/sage-100/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -3456,7 +3483,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/sage-100/ap-automation/#breadcrumb"
    },
-   "dateModified": "2026-11-30"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -3556,7 +3583,7 @@
    "@id": "https://get-lumic.com/systems/sage-100/ar-automation/#webpage",
    "url": "https://get-lumic.com/systems/sage-100/ar-automation/",
    "name": "Sage 100 AR automation with an AI agent | lumic",
-   "description": "An agent reads remittances and ACH detail, prepares cash receipts in Sage 100 for approval and drafts collections emails from live aging. A person approves and sends.",
+   "description": "An agent reads remittances and ACH detail, prepares Sage 100 cash receipts for approval and drafts collections emails. A person approves and sends.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"
@@ -3567,7 +3594,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/sage-100/ar-automation/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -3686,7 +3713,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/sage-intacct/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -3777,7 +3804,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/resources/month-end-red-flags/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -3801,8 +3828,8 @@
    "@type": "WebPage",
    "@id": "https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/#webpage",
    "url": "https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/",
-   "name": "How to implement AI in a small business | lumic",
-   "description": "A practical method for putting AI to work in a small business: pick one job, map it, build inside your systems, keep a person on approval, and keep it working.",
+   "name": "How to implement AI in a small business: 6 steps | lumic",
+   "description": "Six steps to implement AI in a small business: pick one job, watch it done by hand, build inside your systems, keep a person approving, keep it working.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"
@@ -3813,7 +3840,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -3849,7 +3876,7 @@
    },
    "datePublished": "2026-11-24",
    "inLanguage": "en",
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "WebPage",
@@ -3867,7 +3894,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/resources/ai-agent-for-accounting/#breadcrumb"
    },
-   "dateModified": "2026-11-30"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -3903,7 +3930,7 @@
    },
    "datePublished": "2026-11-24",
    "inLanguage": "en",
-   "dateModified": "2026-11-30"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "WebPage",
@@ -3921,7 +3948,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/#breadcrumb"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   },
   {
    "@type": "BreadcrumbList",
@@ -3957,7 +3984,7 @@
    },
    "datePublished": "2026-11-25",
    "inLanguage": "en",
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-01"
   }
  ]
 }

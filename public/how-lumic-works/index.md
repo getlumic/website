@@ -1,13 +1,13 @@
 ---
 title: "How lumic works: FDEs, approvals and data security | lumic"
-description: "lumic's FDEs work on site, build one agent per job and keep it working. Each agent touches only its job, every action is logged, and the work is gated by the people who know it."
+description: "lumic's FDEs work on site, build one agent per job and keep it working. Each agent touches only its job, every action is logged, and a person approves."
 canonical: https://get-lumic.com/how-lumic-works/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # How lumic works: FDEs, approvals and data security | lumic
 
-> lumic's FDEs work on site, build one agent per job and keep it working. Each agent touches only its job, every action is logged, and the work is gated by the people who know it.
+> lumic's FDEs work on site, build one agent per job and keep it working. Each agent touches only its job, every action is logged, and a person approves.
 
 Source: https://get-lumic.com/how-lumic-works/ | Contact: hello@get-lumic.com or (618) 979-6837
 

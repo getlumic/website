@@ -1,13 +1,13 @@
 ---
 title: "AR automation: cash application and collections | lumic"
-description: "An AI agent for accounts receivable: it reads remittances and ACH detail, applies cash in your ERP and drafts collections emails. A person approves and sends every one."
+description: "An AI agent for accounts receivable reads remittances and ACH detail, applies cash in your ERP and drafts collections emails. A person approves each."
 canonical: https://get-lumic.com/services/cash-receipts-and-collections/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # AR automation: cash application and collections | lumic
 
-> An AI agent for accounts receivable: it reads remittances and ACH detail, applies cash in your ERP and drafts collections emails. A person approves and sends every one.
+> An AI agent for accounts receivable reads remittances and ACH detail, applies cash in your ERP and drafts collections emails. A person approves each.
 
 Source: https://get-lumic.com/services/cash-receipts-and-collections/ | Contact: hello@get-lumic.com or (618) 979-6837
 

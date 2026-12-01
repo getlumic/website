@@ -1,13 +1,13 @@
 ---
-title: "AI agent for accounts payable: bill entry and PO matching | lumic"
-description: "lumic's AP automation service: an AI agent reads each vendor bill from email, matches it to the PO and enters it once a person approves. Live in weeks, not quarters."
+title: "AI agent for accounts payable and PO matching | lumic"
+description: "An AI agent reads each vendor bill from email, matches it to the PO and enters it once a person approves. AP automation as a service, live in weeks."
 canonical: https://get-lumic.com/services/ap-automation/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
-# AI agent for accounts payable: bill entry and PO matching | lumic
+# AI agent for accounts payable and PO matching | lumic
 
-> lumic's AP automation service: an AI agent reads each vendor bill from email, matches it to the PO and enters it once a person approves. Live in weeks, not quarters.
+> An AI agent reads each vendor bill from email, matches it to the PO and enters it once a person approves. AP automation as a service, live in weeks.
 
 Source: https://get-lumic.com/services/ap-automation/ | Contact: hello@get-lumic.com or (618) 979-6837
 
@@ -33,7 +33,7 @@ It matches the bill to the purchase order and flags a price difference before an
 
 A person on your team checks the entry and approves it. It lands in your accounting software, ready to post, and nobody retypes it.
 
-## AP automation as a service, not a software license.
+## AP automation with machine learning, run as a service.
 
 lumic builds the AP agent inside the systems a team already runs. The agent reads each bill with a machine-learning model, then checks the math against the purchase order: [invoice-to-PO matching](https://get-lumic.com/services/ap-automation/po-matching/). lumic runs it and keeps it working for a monthly fee.
 
@@ -119,6 +119,10 @@ The accounting software or ERP, the email inbox and the system that holds the pu
 ### Is lumic accounts payable automation software?
 
 No. There is no license to buy and nothing to migrate. lumic builds the agent into the accounting software and PO system a team already runs, then runs it as a service for a monthly fee.
+
+### Does lumic’s AP agent use machine learning?
+
+Yes. A machine-learning model reads each vendor bill, and the agent checks the math against the purchase order. A bill it can’t match goes to a person, with the reason, and a person approves every entry before it posts.
 
 ### Free consultation.
 

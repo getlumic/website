@@ -1,19 +1,19 @@
 ---
-title: "AI consultant in St. Louis: consulting and automation | lumic"
-description: "Looking for an AI consultant in St. Louis? lumic's FDEs come on site, build AI automation and workflow integration into the systems a business runs, and keep it working."
+title: "AI consultant in St. Louis: AI consulting firm | lumic"
+description: "AI consultant in St. Louis: lumic's FDEs come on site, build AI automation into the systems a business runs, and keep it working. Free consultation."
 canonical: https://get-lumic.com/st-louis/ai-consulting/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
-# AI consultant in St. Louis: consulting and automation | lumic
+# AI consultant in St. Louis: AI consulting firm | lumic
 
-> Looking for an AI consultant in St. Louis? lumic's FDEs come on site, build AI automation and workflow integration into the systems a business runs, and keep it working.
+> AI consultant in St. Louis: lumic's FDEs come on site, build AI automation into the systems a business runs, and keep it working. Free consultation.
 
 Source: https://get-lumic.com/st-louis/ai-consulting/ | Contact: hello@get-lumic.com or (618) 979-6837
 
-# St. Louis AI consulting and automation
+# AI consultant in St. Louis: consulting and automation
 
-lumic is an AI consulting and automation firm based in St. Louis. Its Forward Deployed Engineers have finance backgrounds. They come on site, find the back-office work your team does by hand, build an AI agent for one job at a time inside the systems you already run, and keep it working. A person on your team approves every entry before it posts. For St. Louis AI or STL AI work on the back office, lumic sends Forward Deployed Engineers, not a slide deck.
+lumic is an AI consulting and automation company based in St. Louis. Its Forward Deployed Engineers have finance backgrounds. They come on site, find the back-office work your team does by hand, build an AI agent for one job at a time inside the systems you already run, and keep it working. A person on your team approves every entry before it posts. For St. Louis AI or STL AI work on the back office, lumic sends Forward Deployed Engineers, not a slide deck.
 
 [Book a call](https://cal.com/lumic/20-minute-call) Questions
 
@@ -86,7 +86,7 @@ The agent reads each purchase order and customer email, drafts the sales order a
 
 ## AI automation and workflow integration in St. Louis.
 
-lumic builds AI for [small and mid-size businesses](https://get-lumic.com/forward-deployed-engineers/small-business/) across the region, on site.
+lumic builds AI for [small and mid-size businesses](https://get-lumic.com/forward-deployed-engineers/small-business/) across the region, on site. New to AI? Start with [how to implement AI in a small business](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/).
 
 ### AI agents.
 
@@ -125,6 +125,14 @@ The method in full: [How lumic works](https://get-lumic.com/how-lumic-works/). T
 ### Does lumic offer AI consulting in St. Louis?
 
 Yes. lumic is based in St. Louis, and its FDEs come on site across Greater St. Louis, Missouri and Illinois. The work starts with a free consultation, then an on-site day beside the people who do the back-office jobs by hand.
+
+### Is lumic an AI consulting company or an AI development company?
+
+Both. lumic is based in St. Louis. Its FDEs start with an on-site day and a written proposal, then build the AI agents, automations and integrations inside the systems a business runs, and keep them working for a monthly fee.
+
+### How should a St. Louis business choose an AI consultant?
+
+Ask whether the consultant works on site, builds inside the systems the business already runs, keeps a person approving before anything posts, publishes prices, and stays to run what was built. The full checklist: [How to choose an AI implementation partner](https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/).
 
 ### What does an AI consultant in St. Louis do?
 

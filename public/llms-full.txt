@@ -2,13 +2,17 @@
 
 > lumic is a custom AI implementation firm based in St. Louis, Missouri, that can work with businesses anywhere in the United States. Its Forward Deployed Engineers (FDEs) build AI into any process, in any system a business runs, and keep it working on a monthly retainer. A person on the client's team approves what matters. It fits any business with repetitive work done by hand, for example manufacturers, distributors and service firms. In production: an AP agent reads each vendor bill from email, matches it to the purchase order and enters it once a person approves. The bills it can't match go to a person with the reason. Live in weeks, not quarters. Serves Greater St. Louis on both sides of the river and travels for the right fit.
 
-Updated: 2026-11-30
+Updated: 2026-12-01
 
 lumic (get-lumic.com) is a St. Louis forward-deployed engineering firm. It is not affiliated with Lumic lighting products (trylumic.com).
+
+Also searched as: get lumic, get-lumic, lumic AI, lumic St. Louis.
 
 Not to be confused with lumic.ai, Lumiq, Lumicera, Lumico, getlumic.com or lumic.fr.
 
 Profiles: https://www.linkedin.com/company/get-lumic | https://clutch.co/profile/lumic
+
+Directory profiles: https://clutch.co/profile/lumic | https://www.goodfirms.co/company/lumic
 
 ## lumic at a glance
 - What it is: A custom AI implementation firm. Its Forward Deployed Engineers (FDEs) build AI into the processes and systems a business already runs, then keep it working on a monthly retainer.
@@ -119,7 +123,7 @@ A 20-minute call, then an on-site day beside the team, then a written proposal w
 - [AI agent skills](https://get-lumic.com/ai-agent-skills/): AI agent skills: a lumic job packaged for the AI assistant a team already uses (the written procedure, the tools when the job needs them, the approval steps, one file for the business, bundled as a plugin); the jobs lumic packages; a setup fee then a monthly fee; or lumic runs it ([markdown](https://get-lumic.com/ai-agent-skills/index.md))
 - [Services](https://get-lumic.com/services/): custom AI solutions, one process at a time: custom AI agents, automations and integrations, live dashboards, the back-office job cards, how lumic builds and runs each agent, links to AI implementation and Managed AI; beyond the books ([markdown](https://get-lumic.com/services/index.md))
 - [AP automation](https://get-lumic.com/services/ap-automation/): the AP agent: reads each vendor bill from email, matches it to the PO, a person approves; AP automation as a service, not a software license; proof and approvals; where it runs: a lumic computer, or packaged for your own AI ([markdown](https://get-lumic.com/services/ap-automation/index.md))
-- [PO matching](https://get-lumic.com/services/ap-automation/po-matching/): AI invoice-to-PO matching: how the agent matches a bill to the PO, the flags before anyone pays (price, quantity, a duplicate invoice number), not another software license, a person approves every bill ([markdown](https://get-lumic.com/services/ap-automation/po-matching/index.md))
+- [PO matching](https://get-lumic.com/services/ap-automation/po-matching/): AI invoice-to-PO matching: how the agent matches a bill to the PO, the flags before anyone pays (price, quantity, a duplicate invoice number), not another software license, a person approves every bill; AI PO matching with a machine-learning model, delivered as a service, not a software license ([markdown](https://get-lumic.com/services/ap-automation/po-matching/index.md))
 - [Cash receipts and collections](https://get-lumic.com/services/cash-receipts-and-collections/): an AI agent for accounts receivable: cash receipts keyed from remittances, collections and dunning drafted from live aging; a person approves and sends ([markdown](https://get-lumic.com/services/cash-receipts-and-collections/index.md))
 - [Payroll](https://get-lumic.com/services/payroll/): the payroll agent: builds the payroll journal entry from the provider's reports, checks every line, posted only on the controller's click ([markdown](https://get-lumic.com/services/payroll/index.md))
 - [Month-end close](https://get-lumic.com/services/month-end-close/): the month-end agent: reads the period, prepares recurring entries, runs tie-outs; every entry unposted until the controller posts ([markdown](https://get-lumic.com/services/month-end-close/index.md))
@@ -133,7 +137,7 @@ A 20-minute call, then an on-site day beside the team, then a written proposal w
 - [Distribution](https://get-lumic.com/industries/distribution/): AI agents for a distributor's back office: cash receipts, collections, margin by customer, multi-company; anonymized live proof ([markdown](https://get-lumic.com/industries/distribution/index.md))
 - [Service firms](https://get-lumic.com/industries/service-firms/): AI agents for a service firm's back office: bills, receipts, collections, payroll, month-end; general process only ([markdown](https://get-lumic.com/industries/service-firms/index.md))
 - [St. Louis](https://get-lumic.com/st-louis/): on-site Forward Deployed Engineers in Greater St. Louis, Missouri and Illinois; area served; an AI company in St. Louis that builds on site ([markdown](https://get-lumic.com/st-louis/index.md))
-- [AI consulting](https://get-lumic.com/st-louis/ai-consulting/): AI consultant in St. Louis: AI consulting, AI automation and workflow integration on site, the back-office jobs, how an engagement runs, starting prices ([markdown](https://get-lumic.com/st-louis/ai-consulting/index.md))
+- [AI consulting](https://get-lumic.com/st-louis/ai-consulting/): AI consultant and AI consulting company in St. Louis; AI consultant in St. Louis: AI consulting, AI automation and workflow integration on site, the back-office jobs, how an engagement runs, starting prices ([markdown](https://get-lumic.com/st-louis/ai-consulting/index.md))
 - [Metro East](https://get-lumic.com/st-louis/metro-east/): AI automation on site for Metro East businesses: Madison and St. Clair counties, Illinois; the five back-office jobs; proof; on-site day rate ([markdown](https://get-lumic.com/st-louis/metro-east/index.md))
 - [Forward Deployed Engineers](https://get-lumic.com/forward-deployed-engineers/): what a Forward Deployed Engineer is, for a business buying the service: on site, builds inside the client's systems, stays to run it; FDE vs a consultant ([markdown](https://get-lumic.com/forward-deployed-engineers/index.md))
 - [Small and mid-size businesses](https://get-lumic.com/forward-deployed-engineers/small-business/): Forward Deployed Engineers (FDEs) for small and mid-size businesses: what an FDE is, why instead of a hire or a software license, one job at a time, proof, starting prices, approval ([markdown](https://get-lumic.com/forward-deployed-engineers/small-business/index.md))
@@ -157,15 +161,15 @@ A 20-minute call, then an on-site day beside the team, then a written proposal w
 # Full site copy
 
 ---
-title: "lumic | Custom AI implementation, St. Louis FDEs"
-description: "lumic builds custom AI agents, automations and dashboards into the systems a business already runs, then keeps them working on retainer. St. Louis FDEs."
+title: "lumic | St. Louis AI company: custom AI and FDEs"
+description: "lumic (get-lumic.com) is a St. Louis AI company. Its FDEs build custom AI agents, automations and dashboards into the systems a business runs."
 canonical: https://get-lumic.com/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
-# lumic | Custom AI implementation, St. Louis FDEs
+# lumic | St. Louis AI company: custom AI and FDEs
 
-> lumic builds custom AI agents, automations and dashboards into the systems a business already runs, then keeps them working on retainer. St. Louis FDEs.
+> lumic (get-lumic.com) is a St. Louis AI company. Its FDEs build custom AI agents, automations and dashboards into the systems a business runs.
 
 Source: https://get-lumic.com/ | Contact: hello@get-lumic.com or (618) 979-6837
 
@@ -403,6 +407,8 @@ One email field. No spam, no trackers.
 
 ## Based in St. Louis. Start with a conversation.
 
+Looking for an [AI consultant in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)? lumic’s FDEs come on site.
+
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 Every engagement is led by a senior FDE, on site.
@@ -442,7 +448,7 @@ All questions: https://get-lumic.com/faq/
 title: "Custom AI implementation for small and mid-size businesses"
 description: "lumic's FDEs build custom AI into any process and any system, through an API or the screen, check every document's math and keep it all working."
 canonical: https://get-lumic.com/ai-implementation/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Custom AI implementation for small and mid-size businesses
@@ -544,6 +550,8 @@ lumic watches it, tests it every month, fixes what breaks, and upgrades it as AI
 Managed AI from $250 to $5,000 a month, depending on scope.
 
 - [Managed AI](https://get-lumic.com/managed-ai/)
+- [How to implement AI in a small business](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/)
+- [How to choose an AI implementation partner](https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/)
 
 Proof
 
@@ -628,14 +636,14 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 title: "Managed AI services: monitored and supported | lumic"
-description: "Night releases that roll back, a watchdog on every app, a ticketed support desk and monthly tests. Managed AI from $250 to $5,000 a month, depending on scope."
+description: "Night releases that roll back, a watchdog on every app, a support desk and monthly tests. Managed AI from $250 to $5,000 a month, depending on scope."
 canonical: https://get-lumic.com/managed-ai/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Managed AI services: monitored and supported | lumic
 
-> Night releases that roll back, a watchdog on every app, a ticketed support desk and monthly tests. Managed AI from $250 to $5,000 a month, depending on scope.
+> Night releases that roll back, a watchdog on every app, a support desk and monthly tests. Managed AI from $250 to $5,000 a month, depending on scope.
 
 Source: https://get-lumic.com/managed-ai/ | Contact: hello@get-lumic.com or (618) 979-6837
 
@@ -774,7 +782,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "AI consulting for small businesses, on site | lumic"
 description: "lumic's FDEs spend a day on site, map where AI fits your business and write the proposal. On-site work $1,500/day, credited toward phase one."
 canonical: https://get-lumic.com/ai-consulting/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # AI consulting for small businesses, on site | lumic
@@ -838,6 +846,8 @@ lumic’s FDEs come on site across Greater St. Louis, Missouri and Illinois, and
 
 - [AI consultant in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
 - [After the proposal: AI implementation](https://get-lumic.com/ai-implementation/)
+- [How to implement AI in a small business](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/)
+- [How to choose an AI implementation partner](https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/)
 
 ## AI consulting, in plain answers.
 
@@ -878,7 +888,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "AI agent skills for business: jobs your AI installs | lumic"
 description: "One paid job, packaged for the AI assistant your team uses: the written procedure, the tools it needs and the approval steps. A setup fee, then monthly."
 canonical: https://get-lumic.com/ai-agent-skills/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # AI agent skills for business: jobs your AI installs | lumic
@@ -1001,7 +1011,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Custom AI solutions: agents, automations, dashboards | lumic"
 description: "Custom AI dashboards, agents and automations, built on site and kept working. Managed AI from $250 to $5,000 a month, depending on scope."
 canonical: https://get-lumic.com/services/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Custom AI solutions: agents, automations, dashboards | lumic
@@ -1087,7 +1097,7 @@ Pick the job that takes the most hours. Each agent does one back-office job end 
 
 ### AP automation
 
-The agent reads each vendor bill from email, matches it to the purchase order, and flags a price difference before anyone pays. A person approves it, and nobody retypes it.
+The agent reads each vendor bill from email, matches it to the purchase order ( [invoice-to-PO matching](https://get-lumic.com/services/ap-automation/po-matching/)), and flags a price difference before anyone pays. A person approves it, and nobody retypes it.
 
 Runs in: the inbox and accounting software
 
@@ -1195,15 +1205,15 @@ A written proposal. What lumic would build, the timeline, and the cost.
 ---
 
 ---
-title: "AI agent for accounts payable: bill entry and PO matching | lumic"
-description: "lumic's AP automation service: an AI agent reads each vendor bill from email, matches it to the PO and enters it once a person approves. Live in weeks, not quarters."
+title: "AI agent for accounts payable and PO matching | lumic"
+description: "An AI agent reads each vendor bill from email, matches it to the PO and enters it once a person approves. AP automation as a service, live in weeks."
 canonical: https://get-lumic.com/services/ap-automation/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
-# AI agent for accounts payable: bill entry and PO matching | lumic
+# AI agent for accounts payable and PO matching | lumic
 
-> lumic's AP automation service: an AI agent reads each vendor bill from email, matches it to the PO and enters it once a person approves. Live in weeks, not quarters.
+> An AI agent reads each vendor bill from email, matches it to the PO and enters it once a person approves. AP automation as a service, live in weeks.
 
 Source: https://get-lumic.com/services/ap-automation/ | Contact: hello@get-lumic.com or (618) 979-6837
 
@@ -1229,7 +1239,7 @@ It matches the bill to the purchase order and flags a price difference before an
 
 A person on your team checks the entry and approves it. It lands in your accounting software, ready to post, and nobody retypes it.
 
-## AP automation as a service, not a software license.
+## AP automation with machine learning, run as a service.
 
 lumic builds the AP agent inside the systems a team already runs. The agent reads each bill with a machine-learning model, then checks the math against the purchase order: [invoice-to-PO matching](https://get-lumic.com/services/ap-automation/po-matching/). lumic runs it and keeps it working for a monthly fee.
 
@@ -1316,6 +1326,10 @@ The accounting software or ERP, the email inbox and the system that holds the pu
 
 No. There is no license to buy and nothing to migrate. lumic builds the agent into the accounting software and PO system a team already runs, then runs it as a service for a monthly fee.
 
+### Does lumic’s AP agent use machine learning?
+
+Yes. A machine-learning model reads each vendor bill, and the agent checks the math against the purchase order. A bill it can’t match goes to a person, with the reason, and a person approves every entry before it posts.
+
 ### Free consultation.
 
 On-site work $1,500/day, credited toward phase one.
@@ -1364,14 +1378,14 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 title: "AI invoice-to-PO matching for accounts payable | lumic"
-description: "An AI agent matches each vendor bill to its purchase order, flags price, quantity and duplicate-invoice issues, and a person approves before anything posts."
+description: "An AI agent matches each vendor bill to its PO, flags price, quantity and duplicate-invoice issues, and a person approves before anything posts."
 canonical: https://get-lumic.com/services/ap-automation/po-matching/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # AI invoice-to-PO matching for accounts payable | lumic
 
-> An AI agent matches each vendor bill to its purchase order, flags price, quantity and duplicate-invoice issues, and a person approves before anything posts.
+> An AI agent matches each vendor bill to its PO, flags price, quantity and duplicate-invoice issues, and a person approves before anything posts.
 
 Source: https://get-lumic.com/services/ap-automation/po-matching/ | Contact: hello@get-lumic.com or (618) 979-6837
 
@@ -1451,9 +1465,9 @@ The practices on every agent: [Guardrails](https://get-lumic.com/guardrails/).
 
 ## PO matching, in plain answers.
 
-### Is this PO matching software?
+### Is this PO matching software with AI?
 
-No. It is a service, not a product to install. lumic’s FDEs build the agent around how the work is really done on your team, and lumic runs it from there.
+It is AI PO matching delivered as a service, not a software license. lumic builds an AI agent that matches each vendor bill to its purchase order inside the systems a team already runs, flags price, quantity and duplicate-invoice issues, and leaves the approval to a person.
 
 ### Which systems does it work with?
 
@@ -1510,14 +1524,14 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 title: "AR automation: cash application and collections | lumic"
-description: "An AI agent for accounts receivable: it reads remittances and ACH detail, applies cash in your ERP and drafts collections emails. A person approves and sends every one."
+description: "An AI agent for accounts receivable reads remittances and ACH detail, applies cash in your ERP and drafts collections emails. A person approves each."
 canonical: https://get-lumic.com/services/cash-receipts-and-collections/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # AR automation: cash application and collections | lumic
 
-> An AI agent for accounts receivable: it reads remittances and ACH detail, applies cash in your ERP and drafts collections emails. A person approves and sends every one.
+> An AI agent for accounts receivable reads remittances and ACH detail, applies cash in your ERP and drafts collections emails. A person approves each.
 
 Source: https://get-lumic.com/services/cash-receipts-and-collections/ | Contact: hello@get-lumic.com or (618) 979-6837
 
@@ -1659,14 +1673,14 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 title: "Payroll journal entry automation | lumic"
-description: "An agent builds the payroll journal entry from your payroll reports, with accruals and reversals, checks every line, and posts only on the controller's click."
+description: "An agent builds the payroll journal entry from your payroll reports, with accruals and reversals, checks each line and posts on the controller's click."
 canonical: https://get-lumic.com/services/payroll/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Payroll journal entry automation | lumic
 
-> An agent builds the payroll journal entry from your payroll reports, with accruals and reversals, checks every line, and posts only on the controller's click.
+> An agent builds the payroll journal entry from your payroll reports, with accruals and reversals, checks each line and posts on the controller's click.
 
 Source: https://get-lumic.com/services/payroll/ | Contact: hello@get-lumic.com or (618) 979-6837
 
@@ -1787,7 +1801,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Month-end close automation | lumic"
 description: "An agent reads the month from your ERP, prepares the recurring entries and runs the tie-outs. Every entry lands unposted until the controller posts it."
 canonical: https://get-lumic.com/services/month-end-close/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Month-end close automation | lumic
@@ -1919,7 +1933,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Live ERP dashboards and reporting | lumic"
 description: "Sales and margin, receivables, purchasing, job costing and consolidated financials, read live from your ERP. Dashboards only read; nothing posts from them."
 canonical: https://get-lumic.com/services/dashboards-and-reporting/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Live ERP dashboards and reporting | lumic
@@ -2110,14 +2124,14 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 title: "AI order entry and sales order automation | lumic"
-description: "AI order entry: an agent reads each purchase order and customer email, drafts the sales order and the reply in your systems, and a person checks and sends each one."
+description: "AI order entry: an agent reads each purchase order and customer email, drafts the sales order and the reply, and a person checks and sends each one."
 canonical: https://get-lumic.com/services/order-desk-and-customer-service/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # AI order entry and sales order automation | lumic
 
-> AI order entry: an agent reads each purchase order and customer email, drafts the sales order and the reply in your systems, and a person checks and sends each one.
+> AI order entry: an agent reads each purchase order and customer email, drafts the sales order and the reply, and a person checks and sends each one.
 
 Source: https://get-lumic.com/services/order-desk-and-customer-service/ | Contact: hello@get-lumic.com or (618) 979-6837
 
@@ -2239,7 +2253,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Portfolio: AI agents and dashboards in production | lumic"
 description: "Agents and live dashboards lumic built, running every day in production. Clients are kept private; everything shown runs in production."
 canonical: https://get-lumic.com/portfolio/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Portfolio: AI agents and dashboards in production | lumic
@@ -2434,14 +2448,14 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 title: "How lumic works: FDEs, approvals and data security | lumic"
-description: "lumic's FDEs work on site, build one agent per job and keep it working. Each agent touches only its job, every action is logged, and the work is gated by the people who know it."
+description: "lumic's FDEs work on site, build one agent per job and keep it working. Each agent touches only its job, every action is logged, and a person approves."
 canonical: https://get-lumic.com/how-lumic-works/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # How lumic works: FDEs, approvals and data security | lumic
 
-> lumic's FDEs work on site, build one agent per job and keep it working. Each agent touches only its job, every action is logged, and the work is gated by the people who know it.
+> lumic's FDEs work on site, build one agent per job and keep it working. Each agent touches only its job, every action is logged, and a person approves.
 
 Source: https://get-lumic.com/how-lumic-works/ | Contact: hello@get-lumic.com or (618) 979-6837
 
@@ -2616,7 +2630,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Guardrails: approval, audit log, access and upkeep | lumic"
 description: "A person approves every entry before it posts, every action is logged, and each agent reaches only what its job needs. The practices on every lumic agent."
 canonical: https://get-lumic.com/guardrails/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Guardrails: approval, audit log, access and upkeep | lumic
@@ -2707,14 +2721,14 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 title: "Pricing: custom AI implementation and managed AI | lumic"
-description: "Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope. Starting points, not quotes."
+description: "Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope."
 canonical: https://get-lumic.com/pricing/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Pricing: custom AI implementation and managed AI | lumic
 
-> Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope. Starting points, not quotes.
+> Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope.
 
 Source: https://get-lumic.com/pricing/ | Contact: hello@get-lumic.com or (618) 979-6837
 
@@ -2811,14 +2825,14 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 title: "Custom AI for manufacturers: shop floor to books | lumic"
-description: "Custom AI for a manufacturer: production schedules, purchasing and POs, freight bills, vendor bills, job costing and month-end. A person approves each entry."
+description: "Custom AI for manufacturers: production schedules, purchasing and POs, freight and vendor bills, job costing and month-end. A person approves each entry."
 canonical: https://get-lumic.com/industries/manufacturing/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Custom AI for manufacturers: shop floor to books | lumic
 
-> Custom AI for a manufacturer: production schedules, purchasing and POs, freight bills, vendor bills, job costing and month-end. A person approves each entry.
+> Custom AI for manufacturers: production schedules, purchasing and POs, freight and vendor bills, job costing and month-end. A person approves each entry.
 
 Source: https://get-lumic.com/industries/manufacturing/ | Contact: hello@get-lumic.com or (618) 979-6837
 
@@ -2961,7 +2975,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Custom AI for distributors: orders, purchasing, cash | lumic"
 description: "Cash receipts keyed, collections drafted, and margin by customer, product and rep, live across companies. Each entry waits for a person's approval."
 canonical: https://get-lumic.com/industries/distribution/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Custom AI for distributors: orders, purchasing, cash | lumic
@@ -3109,7 +3123,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Custom AI for service firms: inbox, billing, close | lumic"
 description: "Custom AI for a service firm: the inbox, vendor bills, cash receipts, collections, payroll and month-end entries. A person approves each entry."
 canonical: https://get-lumic.com/industries/service-firms/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Custom AI for service firms: inbox, billing, close | lumic
@@ -3265,7 +3279,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "St. Louis AI company: custom AI implementation | lumic"
 description: "lumic's St. Louis AI team works on site beside your people and builds custom AI into any process, in any system you run. lumic travels for the right fit."
 canonical: https://get-lumic.com/st-louis/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # St. Louis AI company: custom AI implementation | lumic
@@ -3382,21 +3396,21 @@ A written proposal. What lumic would build, the timeline, and the cost.
 ---
 
 ---
-title: "AI consultant in St. Louis: consulting and automation | lumic"
-description: "Looking for an AI consultant in St. Louis? lumic's FDEs come on site, build AI automation and workflow integration into the systems a business runs, and keep it working."
+title: "AI consultant in St. Louis: AI consulting firm | lumic"
+description: "AI consultant in St. Louis: lumic's FDEs come on site, build AI automation into the systems a business runs, and keep it working. Free consultation."
 canonical: https://get-lumic.com/st-louis/ai-consulting/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
-# AI consultant in St. Louis: consulting and automation | lumic
+# AI consultant in St. Louis: AI consulting firm | lumic
 
-> Looking for an AI consultant in St. Louis? lumic's FDEs come on site, build AI automation and workflow integration into the systems a business runs, and keep it working.
+> AI consultant in St. Louis: lumic's FDEs come on site, build AI automation into the systems a business runs, and keep it working. Free consultation.
 
 Source: https://get-lumic.com/st-louis/ai-consulting/ | Contact: hello@get-lumic.com or (618) 979-6837
 
-# St. Louis AI consulting and automation
+# AI consultant in St. Louis: consulting and automation
 
-lumic is an AI consulting and automation firm based in St. Louis. Its Forward Deployed Engineers have finance backgrounds. They come on site, find the back-office work your team does by hand, build an AI agent for one job at a time inside the systems you already run, and keep it working. A person on your team approves every entry before it posts. For St. Louis AI or STL AI work on the back office, lumic sends Forward Deployed Engineers, not a slide deck.
+lumic is an AI consulting and automation company based in St. Louis. Its Forward Deployed Engineers have finance backgrounds. They come on site, find the back-office work your team does by hand, build an AI agent for one job at a time inside the systems you already run, and keep it working. A person on your team approves every entry before it posts. For St. Louis AI or STL AI work on the back office, lumic sends Forward Deployed Engineers, not a slide deck.
 
 [Book a call](https://cal.com/lumic/20-minute-call) Questions
 
@@ -3469,7 +3483,7 @@ The agent reads each purchase order and customer email, drafts the sales order a
 
 ## AI automation and workflow integration in St. Louis.
 
-lumic builds AI for [small and mid-size businesses](https://get-lumic.com/forward-deployed-engineers/small-business/) across the region, on site.
+lumic builds AI for [small and mid-size businesses](https://get-lumic.com/forward-deployed-engineers/small-business/) across the region, on site. New to AI? Start with [how to implement AI in a small business](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/).
 
 ### AI agents.
 
@@ -3508,6 +3522,14 @@ The method in full: [How lumic works](https://get-lumic.com/how-lumic-works/). T
 ### Does lumic offer AI consulting in St. Louis?
 
 Yes. lumic is based in St. Louis, and its FDEs come on site across Greater St. Louis, Missouri and Illinois. The work starts with a free consultation, then an on-site day beside the people who do the back-office jobs by hand.
+
+### Is lumic an AI consulting company or an AI development company?
+
+Both. lumic is based in St. Louis. Its FDEs start with an on-site day and a written proposal, then build the AI agents, automations and integrations inside the systems a business runs, and keep them working for a monthly fee.
+
+### How should a St. Louis business choose an AI consultant?
+
+Ask whether the consultant works on site, builds inside the systems the business already runs, keeps a person approving before anything posts, publishes prices, and stays to run what was built. The full checklist: [How to choose an AI implementation partner](https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/).
 
 ### What does an AI consultant in St. Louis do?
 
@@ -3558,7 +3580,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "AI automation for Metro East businesses, on site | lumic"
 description: "lumic's FDEs work on site across the Metro East, in Madison and St. Clair counties, building custom AI one process at a time. A person approves each entry."
 canonical: https://get-lumic.com/st-louis/metro-east/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # AI automation for Metro East businesses, on site | lumic
@@ -3711,7 +3733,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Forward Deployed Engineers (FDEs) in St. Louis | lumic"
 description: "What a Forward Deployed Engineer does for a business, and how lumic's St. Louis FDEs work on site, build inside your systems and stay after launch."
 canonical: https://get-lumic.com/forward-deployed-engineers/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Forward Deployed Engineers (FDEs) in St. Louis | lumic
@@ -3827,13 +3849,13 @@ A written proposal. What lumic would build, the timeline, and the cost.
 ---
 
 ---
-title: "Forward Deployed Engineers for small and mid-size businesses | lumic"
+title: "FDEs for small and mid-size businesses | lumic"
 description: "lumic's FDEs work on site, build custom AI, one process at a time inside the systems a business already runs, and stay to keep it working."
 canonical: https://get-lumic.com/forward-deployed-engineers/small-business/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
-# Forward Deployed Engineers for small and mid-size businesses | lumic
+# FDEs for small and mid-size businesses | lumic
 
 > lumic's FDEs work on site, build custom AI, one process at a time inside the systems a business already runs, and stay to keep it working.
 
@@ -3861,7 +3883,7 @@ Once an agent is live, lumic runs it for a monthly fee. The team watches it, tes
 
 ## Not another hire. Not a software license.
 
-A smaller business needs the work done, not another tool to set up or another role to train. An FDE brings the build to you, inside the systems you already run, and stays to run it.
+A smaller business needs the work done, not another tool to set up or another role to train. An FDE brings the build to you, inside the systems you already run, and stays to run it. The method, step by step: [how to implement AI in a small business](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/).
 
 ### No new product to learn.
 
@@ -4023,7 +4045,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "FAQ: FDEs, AI agents and approvals | lumic"
 description: "What an FDE is, where the agent runs, what it can touch, who approves its work, how long it takes to go live, and how lumic prices a job."
 canonical: https://get-lumic.com/faq/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # FAQ: FDEs, AI agents and approvals | lumic
@@ -4115,7 +4137,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Systems lumic works with: any software you run | lumic"
 description: "ERP, accounting, CRM, email, spreadsheets, payroll and desktop apps: through an API where there is one, through the screen where there isn't."
 canonical: https://get-lumic.com/systems/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Systems lumic works with: any software you run | lumic
@@ -4252,7 +4274,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "QuickBooks AP automation with AI agents | lumic"
 description: "lumic works with QuickBooks Online and Desktop. An agent reads each vendor bill, matches the PO and enters the bill once a person approves."
 canonical: https://get-lumic.com/systems/quickbooks/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # QuickBooks AP automation with AI agents | lumic
@@ -4387,7 +4409,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "NetSuite automation with AI agents | lumic"
 description: "lumic works with NetSuite. An agent prepares vendor bills, cash receipts and close entries in NetSuite, and a person approves before anything posts."
 canonical: https://get-lumic.com/systems/netsuite/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # NetSuite automation with AI agents | lumic
@@ -4497,7 +4519,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Sage 100 automation and dashboards | lumic"
 description: "lumic works with Sage 100. An agent prepares bills, receipts and entries on its own computer, dashboards read live, and a person approves each entry."
 canonical: https://get-lumic.com/systems/sage-100/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Sage 100 automation and dashboards | lumic
@@ -4611,7 +4633,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Sage 100 AP automation with an AI agent | lumic"
 description: "An agent reads each vendor bill, matches it to the PO and prepares the invoice and receipt in Sage 100. A person reviews and posts."
 canonical: https://get-lumic.com/systems/sage-100/ap-automation/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Sage 100 AP automation with an AI agent | lumic
@@ -4724,14 +4746,14 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 title: "Sage 100 AR automation with an AI agent | lumic"
-description: "An agent reads remittances and ACH detail, prepares cash receipts in Sage 100 for approval and drafts collections emails from live aging. A person approves and sends."
+description: "An agent reads remittances and ACH detail, prepares Sage 100 cash receipts for approval and drafts collections emails. A person approves and sends."
 canonical: https://get-lumic.com/systems/sage-100/ar-automation/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Sage 100 AR automation with an AI agent | lumic
 
-> An agent reads remittances and ACH detail, prepares cash receipts in Sage 100 for approval and drafts collections emails from live aging. A person approves and sends.
+> An agent reads remittances and ACH detail, prepares Sage 100 cash receipts for approval and drafts collections emails. A person approves and sends.
 
 Source: https://get-lumic.com/systems/sage-100/ar-automation/ | Contact: hello@get-lumic.com or (618) 979-6837
 
@@ -4824,7 +4846,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Sage Intacct automation with AI agents | lumic"
 description: "lumic works with Sage Intacct. An agent prepares bills, cash receipts and close entries in Intacct, and a person approves before anything posts."
 canonical: https://get-lumic.com/systems/sage-intacct/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Sage Intacct automation with AI agents | lumic
@@ -4937,7 +4959,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Month-End Red Flags Service Firms Usually Miss | lumic"
 description: "Ten month-end mistakes in AP, billing, payroll and the close, on one page: a free checklist from lumic, with a PDF download."
 canonical: https://get-lumic.com/resources/month-end-red-flags/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Month-End Red Flags Service Firms Usually Miss | lumic
@@ -5020,21 +5042,23 @@ A written proposal. What lumic would build, the timeline, and the cost.
 ---
 
 ---
-title: "How to implement AI in a small business | lumic"
-description: "A practical method for putting AI to work in a small business: pick one job, map it, build inside your systems, keep a person on approval, and keep it working."
+title: "How to implement AI in a small business: 6 steps | lumic"
+description: "Six steps to implement AI in a small business: pick one job, watch it done by hand, build inside your systems, keep a person approving, keep it working."
 canonical: https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
-# How to implement AI in a small business | lumic
+# How to implement AI in a small business: 6 steps | lumic
 
-> A practical method for putting AI to work in a small business: pick one job, map it, build inside your systems, keep a person on approval, and keep it working.
+> Six steps to implement AI in a small business: pick one job, watch it done by hand, build inside your systems, keep a person approving, keep it working.
 
 Source: https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/ | Contact: hello@get-lumic.com or (618) 979-6837
 
 # How to implement AI in a small business, one job at a time.
 
 Most small businesses do not need an AI strategy deck. They need one job done well by AI, inside the systems they already run, with a person approving what matters. This is the method lumic’s Forward Deployed Engineers use.
+
+The short answer: pick the one job that takes the most hours by hand, watch it done, remove the steps it doesn’t need, build the AI inside the systems you already run, keep a person approving every entry, and keep it working after launch.
 
 [Book a call](https://cal.com/lumic/20-minute-call) The method
 
@@ -5130,7 +5154,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "AI agents for accounting: what they do, how to start | lumic"
 description: "What an AI agent for accounting does: vendor bills, cash receipts, payroll entries and month-end, prepared in your systems for a person to approve."
 canonical: https://get-lumic.com/resources/ai-agent-for-accounting/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # AI agents for accounting: what they do, how to start | lumic
@@ -5251,7 +5275,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "How to choose an AI implementation partner | lumic"
 description: "A buyer's checklist for an AI implementation partner: on site or remote, who approves, what upkeep covers, published prices, ownership and the proposal."
 canonical: https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # How to choose an AI implementation partner | lumic

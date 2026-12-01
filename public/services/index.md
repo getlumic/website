@@ -2,7 +2,7 @@
 title: "Custom AI solutions: agents, automations, dashboards | lumic"
 description: "Custom AI dashboards, agents and automations, built on site and kept working. Managed AI from $250 to $5,000 a month, depending on scope."
 canonical: https://get-lumic.com/services/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Custom AI solutions: agents, automations, dashboards | lumic
@@ -88,7 +88,7 @@ Pick the job that takes the most hours. Each agent does one back-office job end 
 
 ### AP automation
 
-The agent reads each vendor bill from email, matches it to the purchase order, and flags a price difference before anyone pays. A person approves it, and nobody retypes it.
+The agent reads each vendor bill from email, matches it to the purchase order ( [invoice-to-PO matching](https://get-lumic.com/services/ap-automation/po-matching/)), and flags a price difference before anyone pays. A person approves it, and nobody retypes it.
 
 Runs in: the inbox and accounting software
 

@@ -1,13 +1,13 @@
 ---
-title: "lumic | Custom AI implementation, St. Louis FDEs"
-description: "lumic builds custom AI agents, automations and dashboards into the systems a business already runs, then keeps them working on retainer. St. Louis FDEs."
+title: "lumic | St. Louis AI company: custom AI and FDEs"
+description: "lumic (get-lumic.com) is a St. Louis AI company. Its FDEs build custom AI agents, automations and dashboards into the systems a business runs."
 canonical: https://get-lumic.com/
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
-# lumic | Custom AI implementation, St. Louis FDEs
+# lumic | St. Louis AI company: custom AI and FDEs
 
-> lumic builds custom AI agents, automations and dashboards into the systems a business already runs, then keeps them working on retainer. St. Louis FDEs.
+> lumic (get-lumic.com) is a St. Louis AI company. Its FDEs build custom AI agents, automations and dashboards into the systems a business runs.
 
 Source: https://get-lumic.com/ | Contact: hello@get-lumic.com or (618) 979-6837
 
@@ -244,6 +244,8 @@ Ten month-end mistakes in AP, billing, payroll and the close, on one page. It wa
 One email field. No spam, no trackers.
 
 ## Based in St. Louis. Start with a conversation.
+
+Looking for an [AI consultant in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)? lumic’s FDEs come on site.
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
