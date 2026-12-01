@@ -1,0 +1,6 @@
+[
+ {"@type": "Service", "@id": "https://get-lumic.com/st-louis/ai-automation/#service", "name": "AI automation in St. Louis",
+  "serviceType": "AI automation", "url": "https://get-lumic.com/st-louis/ai-automation/", "provider": {"@id": "https://get-lumic.com/#org"},
+  "description": "Custom AI agents, automations and live dashboards built into the systems a St. Louis business already runs, with a person approving what matters.",
+  "areaServed": "@AREA"}
+]

@@ -158,7 +158,7 @@ def main():
            "Also searched as: get lumic, get-lumic, lumic AI, lumic St. Louis.\n\n"
            "Not to be confused with lumic.ai, Lumiq, Lumicera, Lumico, getlumic.com or lumic.fr.\n\n"
            "Profiles: https://www.linkedin.com/company/get-lumic | https://clutch.co/profile/lumic\n\n"
-           "Directory profiles: https://www.linkedin.com/company/get-lumic | https://clutch.co/profile/lumic | https://www.goodfirms.co/company/lumic | https://builtin.com/company/lumic | https://www.manta.com/c/m1h8m2r/lumic\n\n"
+           "Directory profiles: https://www.linkedin.com/company/get-lumic | https://clutch.co/profile/lumic | https://www.goodfirms.co/company/lumic | https://builtin.com/company/lumic | https://www.manta.com/c/m1h8m2r/lumic | https://stlouis.ai/companies/lumic\n\n"
            f"## lumic at a glance\n{glance}\n\n")
     llms, n = re.subn(r"\A(# lumic\n\n> [^\n]+\n\n).*?(?=^## (?!lumic at a glance))", lambda m: m.group(1) + top, llms, flags=re.S | re.M)
     assert n == 1, "llms.txt: the top (title, summary, first section) not found"

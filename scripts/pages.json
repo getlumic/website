@@ -113,6 +113,10 @@
       "href": "/st-louis/ai-consulting/"
     },
     {
+      "label": "AI automation, St. Louis",
+      "href": "/st-louis/ai-automation/"
+    },
+    {
       "label": "Metro East",
       "href": "/st-louis/metro-east/"
     },
@@ -524,6 +528,15 @@
         {
           "q": "What is an FDE?",
           "a": "FDE stands for Forward Deployed Engineer: an engineer who comes to you, learns how the work is really done, and builds AI inside your own systems."
+        },
+        {
+          "q": "Which back-office jobs does lumic automate for St. Louis businesses?",
+          "a": "Vendor bills and PO matching, cash receipts and collections, payroll entries, month-end entries, dashboards and the order desk. Each is a separate job with its own approval step. See AI automation in St. Louis.",
+          "html": "Vendor bills and PO matching, cash receipts and collections, payroll entries, month-end entries, dashboards and the order desk. Each is a separate job with its own approval step. See <a href=\"/st-louis/ai-automation/\">AI automation in St.&nbsp;Louis</a>."
+        },
+        {
+          "q": "What does a St. Louis business need to have ready?",
+          "a": "One job that people do by hand, and someone who can say what a correct result looks like. lumic's FDEs learn the rest by watching the job done."
         }
       ]
     },
@@ -579,6 +592,44 @@
           "q": "Which areas does lumic serve?",
           "a": "Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. lumic travels for the right fit.",
           "html": "Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. lumic travels for the right fit. The area in full: <a href=\"/st-louis/\">St. Louis</a>."
+        }
+      ]
+    },
+    {
+      "id": "st-louis-ai-automation",
+      "path": "/st-louis/ai-automation/",
+      "crumb": "AI automation",
+      "parent": {
+        "label": "St. Louis",
+        "href": "/st-louis/"
+      },
+      "purpose": "AI automation in St. Louis, built on site: the six back-office jobs an agent can take over, how an AI automation job runs (four steps and starting prices), where lumic works, plain answers",
+      "title": "AI automation in St. Louis: built on site | lumic",
+      "description": "AI automation in St. Louis: lumic's FDEs come on site, build agents into the systems a business runs, and keep them working. A person approves each step.",
+      "type": "WebPage",
+      "films": [],
+      "h1": "AI automation in St. Louis, built on site",
+      "main_service": true,
+      "faq": [
+        {
+          "q": "What is AI automation for a business?",
+          "a": "Software that takes over a job a person did by hand and leaves the final decision with a person. In lumic's version, one agent handles one job, such as reading vendor bills from email, and everything it produces waits for approval."
+        },
+        {
+          "q": "What should a St. Louis business automate first?",
+          "a": "Start with work that happens on a schedule and ends in an entry or a draft: bills, receipts, payroll entries, month-end entries. The test is whether a person can look at the result and say yes or no."
+        },
+        {
+          "q": "Does AI automation replace the ERP or accounting software?",
+          "a": "No. The agent works inside the software a team already runs, using its API where one exists and the system's own screens where it does not. The records it creates are the ones a clerk would key."
+        },
+        {
+          "q": "Can lumic come on site?",
+          "a": "Yes. On-site days are in person, and the Metro East in Illinois counts as home territory. Outside the region, the on-site day is by travel and the build runs remotely."
+        },
+        {
+          "q": "How does a project start?",
+          "a": "With a 20-minute call that costs nothing. After that comes a day on site and a written proposal covering the build, the schedule and the price."
         }
       ]
     },

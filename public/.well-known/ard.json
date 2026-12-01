@@ -224,6 +224,15 @@
    ]
   },
   {
+   "identifier": "urn:air:get-lumic.com:docs:st-louis-ai-automation-markdown",
+   "displayName": "AI automation as markdown",
+   "type": "text/markdown",
+   "url": "https://get-lumic.com/st-louis/ai-automation/index.md",
+   "representativeQueries": [
+    "AI automation in St. Louis: built on site"
+   ]
+  },
+  {
    "identifier": "urn:air:get-lumic.com:docs:metro-east-markdown",
    "displayName": "Metro East as markdown",
    "type": "text/markdown",

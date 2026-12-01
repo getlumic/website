@@ -1,0 +1,5 @@
+[
+ {"@type": "Service", "@id": "https://get-lumic.com/st-louis/#service", "name": "Custom AI implementation in St. Louis",
+  "serviceType": "AI implementation", "url": "https://get-lumic.com/st-louis/", "provider": {"@id": "https://get-lumic.com/#org"},
+  "areaServed": "@AREA"}
+]

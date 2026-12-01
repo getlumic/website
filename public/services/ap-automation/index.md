@@ -102,6 +102,10 @@ It is the same job either way. lumic runs it on a dedicated computer and keeps i
 
 [AI agent skills](https://get-lumic.com/ai-agent-skills/)
 
+## AP automation for St. Louis businesses
+
+lumic’s FDEs set up AP automation on site across Greater St. Louis, including the Metro East in Illinois. An agent reads each vendor bill from email, matches it to the purchase order and enters it once a person approves. The bills it can’t match go to a person with the reason. See [AI automation in St. Louis](https://get-lumic.com/st-louis/ai-automation/).
+
 ## AP automation, in plain answers.
 
 ### How long does it take to go live?
