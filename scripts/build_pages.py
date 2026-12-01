@@ -290,7 +290,11 @@ LABELS = {"/services/": "Services", "/ai-implementation/": "AI implementation", 
           "/resources/how-to-choose-an-ai-implementation-partner/": "How to choose an AI implementation partner",
           "/systems/sage-100/": "Sage 100", "/systems/sage-100/ap-automation/": "Sage 100 AP automation",
           "/systems/sage-100/ar-automation/": "Sage 100 AR automation",
-          "/services/ap-automation/po-matching/": "Invoice-to-PO matching"}
+          "/services/ap-automation/po-matching/": "Invoice-to-PO matching",
+          "/st-louis/ai-automation/": "AI automation in St.\u00a0Louis",
+          "/resources/what-to-automate-first-in-a-st-louis-business/": "What to automate first",
+          "/resources/how-to-choose-an-ai-consultant-in-st-louis/": "How to choose an AI consultant in St.\u00a0Louis",
+          "/resources/how-much-does-ai-consulting-cost-in-st-louis/": "What AI consulting costs in St.\u00a0Louis"}
 
 
 def related(hrefs):
@@ -340,6 +344,8 @@ def page_ld(p):
         for g in graph:  # an Article carries the same build-stamped date as its page (never hand-typed)
             if isinstance(g, dict) and g.get("@type") == "Article":
                 g["dateModified"] = modified
+    if p.get("main_service"):  # pages.json "main_service": the page's own Service node (its .jsonld) is the WebPage's mainEntity
+        graph[0]["mainEntity"] = {"@id": url + "#service"}
     if p["id"] == "faq":
         graph.append(faq_ld(CFG["faq"], url + "#faq"))
     if p.get("faq"):  # a page's own questions (pages.json "faq"), shown by {{page_faq}} and marked up from the same list

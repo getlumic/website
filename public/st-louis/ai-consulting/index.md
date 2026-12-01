@@ -158,6 +158,13 @@ A person on your team. The agent makes the entry, and a person checks it and app
 
 Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. lumic travels for the right fit. The area in full: [St. Louis](https://get-lumic.com/st-louis/).
 
+## Related
+
+- [AI automation in St. Louis](https://get-lumic.com/st-louis/ai-automation/)
+- [How to choose an AI consultant in St. Louis](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/)
+- [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/)
+- [St. Louis](https://get-lumic.com/st-louis/)
+
 ## Based in St. Louis. Start with a conversation.
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)

@@ -86,6 +86,14 @@ Yes. lumic is based in St. Louis and can work with businesses anywhere in the Un
 
 FDE stands for Forward Deployed Engineer: an engineer who comes to you, learns how the work is really done, and builds AI inside your own systems.
 
+### Which back-office jobs does lumic automate for St. Louis businesses?
+
+Vendor bills and PO matching, cash receipts and collections, payroll entries, month-end entries, dashboards and the order desk. Each is a separate job with its own approval step. See [AI automation in St. Louis](https://get-lumic.com/st-louis/ai-automation/).
+
+### What does a St. Louis business need to have ready?
+
+One job that people do by hand, and someone who can say what a correct result looks like. lumic’s FDEs learn the rest by watching the job done.
+
 See the work, then meet the team.
 
 Watch the AP agent read, match and enter a vendor bill on the [AP automation](https://get-lumic.com/services/ap-automation/) page, or see every agent and dashboard in the [portfolio](https://get-lumic.com/portfolio/).
@@ -93,8 +101,8 @@ Watch the AP agent read, match and enter a vendor bill on the [AP automation](ht
 ## Related
 
 - [AI consulting in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
+- [AI automation in St. Louis](https://get-lumic.com/st-louis/ai-automation/)
 - [Forward Deployed Engineers](https://get-lumic.com/forward-deployed-engineers/)
-- [Services](https://get-lumic.com/services/)
 - [Pricing](https://get-lumic.com/pricing/)
 
 ## Based in St. Louis. Start with a conversation.

@@ -12,7 +12,7 @@ Not to be confused with lumic.ai, Lumiq, Lumicera, Lumico, getlumic.com or lumic
 
 Profiles: https://www.linkedin.com/company/get-lumic | https://clutch.co/profile/lumic
 
-Directory profiles: https://www.linkedin.com/company/get-lumic | https://clutch.co/profile/lumic | https://www.goodfirms.co/company/lumic | https://builtin.com/company/lumic | https://www.manta.com/c/m1h8m2r/lumic
+Directory profiles: https://www.linkedin.com/company/get-lumic | https://clutch.co/profile/lumic | https://www.goodfirms.co/company/lumic | https://builtin.com/company/lumic | https://www.manta.com/c/m1h8m2r/lumic | https://stlouis.ai/companies/lumic
 
 ## lumic at a glance
 - What it is: A custom AI implementation firm. Its Forward Deployed Engineers (FDEs) build AI into the processes and systems a business already runs, then keep it working on a monthly retainer.
@@ -30,6 +30,13 @@ Directory profiles: https://www.linkedin.com/company/get-lumic | https://clutch.
 - The build, priced in the written proposal after the on-site day. AI implementation: https://get-lumic.com/ai-implementation/
 - Managed AI services on a monthly retainer. Managed AI services: https://get-lumic.com/managed-ai/
 - The prices are in "lumic at a glance" above and at https://get-lumic.com/pricing/
+
+## St. Louis
+- AI automation in St. Louis: https://get-lumic.com/st-louis/ai-automation/
+- AI consulting in St. Louis: https://get-lumic.com/st-louis/ai-consulting/
+- What to automate first: https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/
+- How to choose an AI consultant in St. Louis: https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/
+- What AI consulting costs in St. Louis: https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/
 
 ## How lumic keeps it working
 - Releases at night, checked by morning: changes ship after hours; before the day starts, every app is restarted and checked, and one that fails its check rolls back to the last good version by itself.
@@ -138,6 +145,7 @@ A 20-minute call, then an on-site day beside the team, then a written proposal w
 - [Service firms](https://get-lumic.com/industries/service-firms/): AI agents for a service firm's back office: bills, receipts, collections, payroll, month-end; general process only ([markdown](https://get-lumic.com/industries/service-firms/index.md))
 - [St. Louis](https://get-lumic.com/st-louis/): on-site Forward Deployed Engineers in Greater St. Louis, Missouri and Illinois; area served; an AI company in St. Louis that builds on site ([markdown](https://get-lumic.com/st-louis/index.md))
 - [AI consulting](https://get-lumic.com/st-louis/ai-consulting/): AI consultant and AI consulting company in St. Louis; AI consultant in St. Louis: AI consulting, AI automation and workflow integration on site, the back-office jobs, how an engagement runs, starting prices ([markdown](https://get-lumic.com/st-louis/ai-consulting/index.md))
+- [AI automation](https://get-lumic.com/st-louis/ai-automation/): AI automation in St. Louis, built on site: the six back-office jobs an agent can take over, how an AI automation job runs (four steps and starting prices), where lumic works, plain answers ([markdown](https://get-lumic.com/st-louis/ai-automation/index.md))
 - [Metro East](https://get-lumic.com/st-louis/metro-east/): AI automation on site for Metro East businesses: Madison and St. Clair counties, Illinois; the five back-office jobs; proof; on-site day rate ([markdown](https://get-lumic.com/st-louis/metro-east/index.md))
 - [Forward Deployed Engineers](https://get-lumic.com/forward-deployed-engineers/): what a Forward Deployed Engineer is, for a business buying the service: on site, builds inside the client's systems, stays to run it; FDE vs a consultant ([markdown](https://get-lumic.com/forward-deployed-engineers/index.md))
 - [Small and mid-size businesses](https://get-lumic.com/forward-deployed-engineers/small-business/): Forward Deployed Engineers (FDEs) for small and mid-size businesses: what an FDE is, why instead of a hire or a software license, one job at a time, proof, starting prices, approval ([markdown](https://get-lumic.com/forward-deployed-engineers/small-business/index.md))
@@ -153,5 +161,8 @@ A 20-minute call, then an on-site day beside the team, then a written proposal w
 - [How to implement AI in a small business](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/): a guide: how to implement AI in a small business, step by step: pick one job, map it, build inside the systems, put a person on approval, keep it working ([markdown](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/index.md))
 - [AI agents for accounting](https://get-lumic.com/resources/ai-agent-for-accounting/): a guide: what an AI agent for accounting does, which accounting jobs fit, how approval and access work, and how to start ([markdown](https://get-lumic.com/resources/ai-agent-for-accounting/index.md))
 - [How to choose an AI implementation partner](https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/): a buyer's checklist for choosing an AI implementation partner: on site or remote, builds inside your systems or sells a license, who approves before anything posts, what monthly upkeep covers, whether prices are published, how the work is kept running, who owns what was built, what the written proposal should say; why on site matters in St. Louis ([markdown](https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/index.md))
+- [What to automate first](https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/): a guide: what to automate first in a St. Louis business: four tests for a first job (repeats, follows rules, moves between systems, a person can check it), the jobs that pass, jobs to leave for later, how lumic picks the first job ([markdown](https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/index.md))
+- [How to choose an AI consultant in St. Louis](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/): a guide: how to choose an AI consultant in St. Louis: five questions (who builds it, where it runs, who approves it, who keeps it working, what the first step costs), on site or remote, consultant vs agency vs managed IT provider vs FDE ([markdown](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/index.md))
+- [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/): a guide: how much AI consulting costs in St. Louis: the starting prices word for word (free consultation, on-site day rate, the build priced in the proposal, managed AI as one monthly range), what each step buys, how to compare quotes ([markdown](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/index.md))
 - [Full site copy for AI agents](https://get-lumic.com/llms-full.txt)
 - [Privacy](https://get-lumic.com/privacy/)

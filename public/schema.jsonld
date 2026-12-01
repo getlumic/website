@@ -125,7 +125,8 @@
     "https://clutch.co/profile/lumic",
     "https://www.goodfirms.co/company/lumic",
     "https://builtin.com/company/lumic",
-    "https://www.manta.com/c/m1h8m2r/lumic"
+    "https://www.manta.com/c/m1h8m2r/lumic",
+    "https://stlouis.ai/companies/lumic"
    ],
    "contactPoint": [
     {
@@ -2489,6 +2490,46 @@
    ]
   },
   {
+   "@type": "Service",
+   "@id": "https://get-lumic.com/st-louis/#service",
+   "name": "Custom AI implementation in St. Louis",
+   "serviceType": "AI implementation",
+   "url": "https://get-lumic.com/st-louis/",
+   "provider": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "areaServed": [
+    {
+     "@type": "City",
+     "name": "St. Louis, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "St. Louis County, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "St. Charles County, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Jefferson County, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Franklin County, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Madison County, Illinois"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "St. Clair County, Illinois"
+    }
+   ]
+  },
+  {
    "@type": "FAQPage",
    "@id": "https://get-lumic.com/st-louis/#faq",
    "mainEntity": [
@@ -2506,6 +2547,22 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "FDE stands for Forward Deployed Engineer: an engineer who comes to you, learns how the work is really done, and builds AI inside your own systems."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which back-office jobs does lumic automate for St. Louis businesses?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Vendor bills and PO matching, cash receipts and collections, payroll entries, month-end entries, dashboards and the order desk. Each is a separate job with its own approval step. See AI automation in St. Louis."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does a St. Louis business need to have ready?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "One job that people do by hand, and someone who can say what a correct result looks like. lumic’s FDEs learn the rest by watching the job done."
      }
     }
    ]
@@ -2671,6 +2728,138 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. lumic travels for the right fit. The area in full: St. Louis."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://get-lumic.com/st-louis/ai-automation/#webpage",
+   "url": "https://get-lumic.com/st-louis/ai-automation/",
+   "name": "AI automation in St. Louis: built on site | lumic",
+   "description": "AI automation in St. Louis: lumic's FDEs come on site, build agents into the systems a business runs, and keep them working. A person approves each step.",
+   "inLanguage": "en",
+   "about": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "publisher": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "breadcrumb": {
+    "@id": "https://get-lumic.com/st-louis/ai-automation/#breadcrumb"
+   },
+   "dateModified": "2026-12-01",
+   "mainEntity": {
+    "@id": "https://get-lumic.com/st-louis/ai-automation/#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://get-lumic.com/st-louis/ai-automation/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://get-lumic.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "St. Louis",
+     "item": "https://get-lumic.com/st-louis/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AI automation",
+     "item": "https://get-lumic.com/st-louis/ai-automation/"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://get-lumic.com/st-louis/ai-automation/#service",
+   "name": "AI automation in St. Louis",
+   "serviceType": "AI automation",
+   "url": "https://get-lumic.com/st-louis/ai-automation/",
+   "provider": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "description": "Custom AI agents, automations and live dashboards built into the systems a St. Louis business already runs, with a person approving what matters.",
+   "areaServed": [
+    {
+     "@type": "City",
+     "name": "St. Louis, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "St. Louis County, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "St. Charles County, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Jefferson County, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Franklin County, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Madison County, Illinois"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "St. Clair County, Illinois"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://get-lumic.com/st-louis/ai-automation/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is AI automation for a business?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Software that takes over a job a person did by hand and leaves the final decision with a person. In lumic’s version, one agent handles one job, such as reading vendor bills from email, and everything it produces waits for approval."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What should a St. Louis business automate first?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Start with work that happens on a schedule and ends in an entry or a draft: bills, receipts, payroll entries, month-end entries. The test is whether a person can look at the result and say yes or no. Details: What to automate first."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does AI automation replace the ERP or accounting software?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The agent works inside the software a team already runs, using its API where one exists and the system’s own screens where it does not. The records it creates are the ones a clerk would key."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can lumic come on site?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. On-site days are in person, and the Metro East in Illinois counts as home territory. Outside the region, the on-site day is by travel and the build runs remotely."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does a project start?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "With a 20-minute call that costs nothing. After that comes a day on site and a written proposal covering the build, the schedule and the price."
      }
     }
    ]
@@ -3985,6 +4174,240 @@
     "@id": "https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/#webpage"
    },
    "datePublished": "2026-11-25",
+   "inLanguage": "en",
+   "dateModified": "2026-12-01"
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/#webpage",
+   "url": "https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/",
+   "name": "What to automate first in a St. Louis business | lumic",
+   "description": "What to automate first: pick the job that repeats, follows rules and moves between systems. Four tests, six common jobs, and how lumic's FDEs choose.",
+   "inLanguage": "en",
+   "about": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "publisher": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "breadcrumb": {
+    "@id": "https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/#breadcrumb"
+   },
+   "dateModified": "2026-12-01"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://get-lumic.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "What to automate first",
+     "item": "https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/#article",
+   "headline": "What to automate first in a St. Louis business",
+   "description": "What to automate first: pick the job that repeats, follows rules and moves between systems. Four tests, six common jobs, and how lumic's FDEs choose.",
+   "author": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "publisher": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "mainEntityOfPage": {
+    "@id": "https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/#webpage"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "AI automation"
+   },
+   "datePublished": "2026-12-01",
+   "inLanguage": "en",
+   "dateModified": "2026-12-01"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How many jobs should a business automate at once?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "One. A single job can be tested on real work and trusted before a second one follows it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to replace my ERP first?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The agent works inside the ERP, accounting software, email and spreadsheets already in use."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can an agent post entries without approval?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not at lumic. Every entry waits for a person on your team to approve it, and the log records each action."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/#webpage",
+   "url": "https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/",
+   "name": "How to choose an AI consultant in St. Louis | lumic",
+   "description": "How to choose an AI consultant in St. Louis: five questions about who builds it, where it runs, who approves it and who keeps it working.",
+   "inLanguage": "en",
+   "about": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "publisher": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "breadcrumb": {
+    "@id": "https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/#breadcrumb"
+   },
+   "dateModified": "2026-12-01"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://get-lumic.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "How to choose an AI consultant in St. Louis",
+     "item": "https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/#article",
+   "headline": "How to choose an AI consultant in St. Louis",
+   "description": "How to choose an AI consultant in St. Louis: five questions about who builds it, where it runs, who approves it and who keeps it working.",
+   "author": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "publisher": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "mainEntityOfPage": {
+    "@id": "https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/#webpage"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "AI consulting"
+   },
+   "datePublished": "2026-12-01",
+   "inLanguage": "en",
+   "dateModified": "2026-12-01"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does an AI consultant in St. Louis need to be local?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not always, but an on-site day is where the screens, checks and exceptions show up. lumic is based in St. Louis and comes to businesses across Greater St. Louis."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the difference between an AI consultant and an FDE?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A consultant stops at the recommendation. An FDE continues into the build and the monthly care, in the systems the team already uses."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does the first conversation with lumic cover?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A 20-minute call about one job your people do by hand. It is free."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/#webpage",
+   "url": "https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/",
+   "name": "How much does AI consulting cost in St. Louis? | lumic",
+   "description": "Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope.",
+   "inLanguage": "en",
+   "about": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "publisher": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "breadcrumb": {
+    "@id": "https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/#breadcrumb"
+   },
+   "dateModified": "2026-12-01"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://get-lumic.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "What AI consulting costs in St. Louis",
+     "item": "https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/#article",
+   "headline": "How much does AI consulting cost in St. Louis?",
+   "description": "Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope.",
+   "author": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "publisher": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "mainEntityOfPage": {
+    "@id": "https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/#webpage"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "AI consulting"
+   },
+   "datePublished": "2026-12-01",
    "inLanguage": "en",
    "dateModified": "2026-12-01"
   }
