@@ -15,6 +15,8 @@ Source: https://get-lumic.com/resources/month-end-red-flags/ | Contact: hello@ge
 
 A short checklist for engineering firms, staffing firms, construction services and agencies. Each item is a habit that quietly slows the close or leaks margin. Count how many sound familiar.
 
+Updated December 2026
+
 [Download the PDF](https://get-lumic.com/resources/month-end-red-flags.pdf)
 
 ## Ten red flags.
