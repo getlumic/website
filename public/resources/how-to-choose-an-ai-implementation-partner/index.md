@@ -15,6 +15,8 @@ Source: https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partn
 
 An AI implementation partner builds AI into the work a business already does, then keeps it running. A good one is easy to tell apart with a few plain questions. This checklist covers them, whichever partner you choose.
 
+Updated December 2026
+
 The checklist
 
 ## Eight questions, before you sign.

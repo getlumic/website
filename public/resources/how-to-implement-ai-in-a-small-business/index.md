@@ -17,6 +17,8 @@ Most small businesses do not need an AI strategy deck. They need one job done we
 
 The short answer: pick the one job that takes the most hours by hand, watch it done, remove the steps it doesn’t need, build the AI inside the systems you already run, keep a person approving every entry, and keep it working after launch.
 
+Updated December 2026
+
 [Book a call](https://cal.com/lumic/20-minute-call) The method
 
 ## Six steps, in order.

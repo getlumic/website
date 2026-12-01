@@ -12,7 +12,7 @@ Not to be confused with lumic.ai, Lumiq, Lumicera, Lumico, getlumic.com or lumic
 
 Profiles: https://www.linkedin.com/company/get-lumic | https://clutch.co/profile/lumic
 
-Directory profiles: https://clutch.co/profile/lumic | https://www.goodfirms.co/company/lumic
+Directory profiles: https://www.linkedin.com/company/get-lumic | https://clutch.co/profile/lumic | https://www.goodfirms.co/company/lumic | https://builtin.com/company/lumic
 
 ## lumic at a glance
 - What it is: A custom AI implementation firm. Its Forward Deployed Engineers (FDEs) build AI into the processes and systems a business already runs, then keep it working on a monthly retainer.
@@ -56,7 +56,7 @@ Directory profiles: https://clutch.co/profile/lumic | https://www.goodfirms.co/c
 ## What makes lumic different
 1. The agent makes the entry itself, the same records a clerk would key. A person approves it, and nobody retypes it.
 2. Live and working: an AP agent reads each vendor bill from email, matches it to the purchase order and enters it once a person approves. The bills it can't match go to a person with the reason. Live in weeks, not quarters.
-3. A team that has done the controller and finance work itself: finance people who code, not coders learning finance. Every engagement is run by FDEs with finance training, backed by a bench of agents that do the volume.
+3. Built around how AP, AR and month-end actually run. Every engagement is run by FDEs with finance training, backed by a bench of agents that do the volume.
 
 ## What lumic does
 - lumic's FDEs start beside the client's team and watch one job done by hand: the screens, the checks, the exceptions.
@@ -5060,6 +5060,8 @@ Most small businesses do not need an AI strategy deck. They need one job done we
 
 The short answer: pick the one job that takes the most hours by hand, watch it done, remove the steps it doesn’t need, build the AI inside the systems you already run, keep a person approving every entry, and keep it working after launch.
 
+Updated December 2026
+
 [Book a call](https://cal.com/lumic/20-minute-call) The method
 
 ## Six steps, in order.
@@ -5166,6 +5168,8 @@ Source: https://get-lumic.com/resources/ai-agent-for-accounting/ | Contact: hell
 # AI agents for accounting: what they do, and how to start.
 
 An AI agent for accounting does one job a clerk does today, such as [entering vendor bills](https://get-lumic.com/services/ap-automation/) or preparing month-end entries, inside the accounting software or ERP you already run. It prepares the entry; a person approves it before anything posts.
+
+Updated December 2026
 
 [Book a call](https://cal.com/lumic/20-minute-call) The jobs that fit
 
@@ -5287,6 +5291,8 @@ Source: https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partn
 # How to choose an AI implementation partner.
 
 An AI implementation partner builds AI into the work a business already does, then keeps it running. A good one is easy to tell apart with a few plain questions. This checklist covers them, whichever partner you choose.
+
+Updated December 2026
 
 The checklist
 

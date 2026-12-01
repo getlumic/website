@@ -15,6 +15,8 @@ Source: https://get-lumic.com/resources/ai-agent-for-accounting/ | Contact: hell
 
 An AI agent for accounting does one job a clerk does today, such as [entering vendor bills](https://get-lumic.com/services/ap-automation/) or preparing month-end entries, inside the accounting software or ERP you already run. It prepares the entry; a person approves it before anything posts.
 
+Updated December 2026
+
 [Book a call](https://cal.com/lumic/20-minute-call) The jobs that fit
 
 ## Repetitive, rule-bound, and checked by a person.

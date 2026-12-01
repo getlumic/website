@@ -123,7 +123,8 @@
     "https://www.linkedin.com/company/get-lumic",
     "https://github.com/getlumic",
     "https://clutch.co/profile/lumic",
-    "https://www.goodfirms.co/company/lumic"
+    "https://www.goodfirms.co/company/lumic",
+    "https://builtin.com/company/lumic"
    ],
    "contactPoint": [
     {
@@ -419,7 +420,7 @@
      "name": "What does an AI implementation cost?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope. Final pricing depends on your workflow and systems. These figures are starting points, not quotes."
+      "text": "Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope. Final pricing depends on your workflow and systems. These figures are starting points, not quotes. Details: Pricing."
      }
     }
    ]
@@ -546,7 +547,7 @@
      "name": "What does the retainer cost?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Managed AI from $250 to $5,000 a month, depending on scope. The build is a separate, one-time cost, priced in the written proposal. These figures are starting points, not quotes."
+      "text": "Managed AI from $250 to $5,000 a month, depending on scope. The build is a separate, one-time cost, priced in the written proposal. These figures are starting points, not quotes. Details: Pricing."
      }
     }
    ]
@@ -664,7 +665,7 @@
      "name": "What does the on-site day cost?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "On-site work $1,500/day, credited toward phase one. The consultation before it is free."
+      "text": "On-site work $1,500/day, credited toward phase one. The consultation before it is free. Details: Pricing."
      }
     },
     {
@@ -792,7 +793,7 @@
      "name": "What does it cost?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "A setup fee, then a monthly fee, quoted per job. There is no per-use charge."
+      "text": "A setup fee, then a monthly fee, quoted per job. There is no per-use charge. Details: Pricing."
      }
     }
    ]
@@ -1058,7 +1059,7 @@
      "name": "Which systems does the AP agent work with?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "The accounting software or ERP, the email inbox and the system that holds the purchase orders: the ones your team already runs."
+      "text": "The accounting software or ERP, the email inbox and the system that holds the purchase orders: the ones your team already runs. The list: Systems lumic works with."
      }
     },
     {
@@ -1193,7 +1194,7 @@
      "name": "Which systems does it work with?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "The accounting software or ERP, the inbox the bills arrive in, and the system that holds the purchase orders. Where a system has an API, the agent uses it; where it does not, the agent works through its screens."
+      "text": "The accounting software or ERP, the inbox the bills arrive in, and the system that holds the purchase orders. Where a system has an API, the agent uses it; where it does not, the agent works through its screens. The list: Systems lumic works with."
      }
     },
     {
@@ -1601,7 +1602,7 @@
      "name": "Which systems do the dashboards read?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "The ERP or accounting software your team already runs, and the spreadsheets and other data around it."
+      "text": "The ERP or accounting software your team already runs, and the spreadsheets and other data around it. The list: Systems lumic works with."
      }
     }
    ]
@@ -1722,7 +1723,7 @@
      "name": "Can an agent enter sales orders?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. The agent drafts each sales order in your systems from the purchase order, and a person checks it before it goes in. It works through an API where the system has one, and through the screen where it does not."
+      "text": "Yes. The agent drafts each sales order in your systems from the purchase order, and a person checks it before it goes in. It works through an API where the system has one, and through the screen where it does not. The list: Systems lumic works with."
      }
     }
    ]
@@ -2668,7 +2669,7 @@
      "name": "Which areas does lumic serve?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. lumic travels for the right fit."
+      "text": "Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. lumic travels for the right fit. The area in full: St. Louis."
      }
     }
    ]
@@ -2880,7 +2881,7 @@
      "name": "What do lumic’s FDEs build?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "AI agents for back-office jobs: vendor bills, cash receipts and collections, payroll journal entries, month-end close entries, and live dashboards. A person on your team approves every entry before it posts."
+      "text": "AI agents for back-office jobs: vendor bills, cash receipts and collections, payroll journal entries, month-end close entries, and live dashboards. A person on your team approves every entry before it posts. The jobs in full: Services."
      }
     },
     {
@@ -3009,7 +3010,7 @@
      "name": "What does it cost to start?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope. Final pricing depends on your workflow and systems. These figures are starting points, not quotes."
+      "text": "Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope. Final pricing depends on your workflow and systems. These figures are starting points, not quotes. Details: Pricing."
      }
     }
    ]
@@ -3099,7 +3100,7 @@
      "name": "What does it cost?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "It depends on the job. The consultation is free, and on-site work is $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope. The build is a separate, one-time cost, priced in the written proposal. These figures are starting points, not quotes."
+      "text": "It depends on the job. The consultation is free, and on-site work is $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope. The build is a separate, one-time cost, priced in the written proposal. These figures are starting points, not quotes. Details: Pricing."
      }
     },
     {

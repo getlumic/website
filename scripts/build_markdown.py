@@ -158,7 +158,7 @@ def main():
            "Also searched as: get lumic, get-lumic, lumic AI, lumic St. Louis.\n\n"
            "Not to be confused with lumic.ai, Lumiq, Lumicera, Lumico, getlumic.com or lumic.fr.\n\n"
            "Profiles: https://www.linkedin.com/company/get-lumic | https://clutch.co/profile/lumic\n\n"
-           "Directory profiles: https://clutch.co/profile/lumic | https://www.goodfirms.co/company/lumic\n\n"
+           "Directory profiles: https://www.linkedin.com/company/get-lumic | https://clutch.co/profile/lumic | https://www.goodfirms.co/company/lumic | https://builtin.com/company/lumic\n\n"
            f"## lumic at a glance\n{glance}\n\n")
     llms, n = re.subn(r"\A(# lumic\n\n> [^\n]+\n\n).*?(?=^## (?!lumic at a glance))", lambda m: m.group(1) + top, llms, flags=re.S | re.M)
     assert n == 1, "llms.txt: the top (title, summary, first section) not found"
@@ -204,6 +204,15 @@ def main():
         seen = {g.get("@id") for g in graph if g.get("@id")}
         graph += [g for g in ld_of(h)["@graph"] if not g.get("@id") or g["@id"] not in seen]
         print(src.parent.relative_to(PUB).as_posix() + "/index.md", len(md), "chars")
+
+    # /privacy/ is hand-written (outside pages.json); its markdown twin comes from the same page_md, not in llms-full
+    src = PUB / "privacy" / "index.html"
+    h = io.open(src, encoding="utf-8").read()
+    t = re.search(r"<title>(.*?)</title>", h).group(1)
+    d = re.search(r'<meta name="description" content="(.*?)"', h).group(1)
+    md = (f"---\ntitle: \"{t}\"\ndescription: \"{d}\"\ncanonical: {SITE}/privacy/\nlast_updated: {today}\n---\n\n"
+          f"# {t}\n\n> {d}\n\nSource: {SITE}/privacy/ | Contact: hello@get-lumic.com or (618) 979-6837\n\n{page_md(h)}\n")
+    io.open(src.parent / "index.md", "w", encoding="utf-8", newline="\n").write(md)
 
     full = f"{llms}\n\n---\n\n# Full site copy\n\n" + "\n\n---\n\n".join(copies)
     io.open(PUB / "llms-full.txt", "w", encoding="utf-8", newline="\n").write(full)

@@ -261,7 +261,14 @@ def faq_items(items, indent="            "):
 
 def faq_ld(items, at):
     return {"@type": "FAQPage", "@id": at, "mainEntity": [
-        {"@type": "Question", "name": curly(f["q"]), "acceptedAnswer": {"@type": "Answer", "text": curly(f["a"])}} for f in items]}
+        {"@type": "Question", "name": curly(f["q"]), "acceptedAnswer": {"@type": "Answer", "text": curly(ld_text(f))}} for f in items]}
+
+
+def ld_text(f):
+    """The answer as the page shows it: the html variant (with its "Details: ..." link sentence) as plain text."""
+    if not f.get("html"):
+        return f["a"]
+    return html.unescape(re.sub(r"<[^>]+>", "", f["html"])).replace("\u2011", "-")
 
 
 # One "Related" list per page (at most 4 links, placed last, before the contact block): {{related /a/ /b/ ...}}
@@ -377,7 +384,8 @@ def build_page(p):
                  "{{book_pricing}}": BOOK_PRICING, "{{pricing_block}}": PRICING_BLOCK, "{{pricing_section}}": PRICING_SECTION, "{{checklist}}": checklist(p["path"]), "{{price_onsite}}": PRICE_ONSITE,
                  "{{price_build}}": PRICE_BUILD, "{{price_agents}}": PRICE_AGENTS, "{{four_steps}}": FOUR_STEPS, "{{four_steps_plain}}": FOUR_STEPS_PLAIN, "{{at_a_glance}}": glance_items(), "{{price_build_line}}": PRICE_BUILD_LINE, "{{fee_covers}}": FEE_COVERS, "{{fee_covers_line}}": FEE_COVERS_LINE, "{{fee_covers_short}}": FEE_COVERS_SHORT, "{{price_final}}": PRICE_FINAL, "{{arrow}}": ARROW,
                  "{{film_overview}}": FILM_OVERVIEW, "{{films_list}}": films_list(), "{{faq_items}}": faq_items(CFG["faq"], "        "),
-                 "{{page_faq}}": faq_items(p.get("faq", []), "        ")}.items():
+                 "{{page_faq}}": faq_items(p.get("faq", []), "        "),
+                 "{{updated}}": '<p class="pf-meta">Updated ' + datetime.date.fromisoformat(page_lastmod(p)).strftime("%B %Y") + "</p>"}.items():
         body = body.replace(k, v)
     body = re.sub(r"\{\{related ([^}]+)\}\}", lambda m: related(m.group(1).split()), body)
     assert "{{" not in body, f'{p["id"]}: unfilled token {re.search(r"{{.*?}}", body).group(0)}'
