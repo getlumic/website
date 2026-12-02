@@ -936,6 +936,17 @@
           "a": "A 20-minute call about one job your people do by hand. It is free."
         }
       ]
+    },
+    {
+      "id": "guide-ai-consulting-cost-st-louis",
+      "path": "/resources/how-much-does-ai-consulting-cost-in-st-louis/",
+      "crumb": "What AI consulting costs in St. Louis",
+      "purpose": "a guide: how much AI consulting costs in St. Louis: the starting prices word for word (free consultation, on-site day rate, the build priced in the proposal, managed AI as one monthly range), what each step buys, how to compare quotes",
+      "title": "How much does AI consulting cost in St. Louis? | lumic",
+      "description": "Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope.",
+      "type": "WebPage",
+      "films": [],
+      "h1": "How much does AI consulting cost in St. Louis?"
     }
   ],
   "glance": [

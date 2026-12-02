@@ -377,6 +377,15 @@
    ]
   },
   {
+   "identifier": "urn:air:get-lumic.com:docs:guide-ai-consulting-cost-st-louis-markdown",
+   "displayName": "What AI consulting costs in St. Louis as markdown",
+   "type": "text/markdown",
+   "url": "https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/index.md",
+   "representativeQueries": [
+    "How much does AI consulting cost in St. Louis?"
+   ]
+  },
+  {
    "identifier": "urn:air:get-lumic.com:docs:schema",
    "displayName": "Organization, services, pages and FAQ (schema.org)",
    "type": "application/ld+json",
