@@ -5004,7 +5004,7 @@ Last reviewed: December 2026
 
 ## What can AI do in Sage 100?
 
-- Sage 100 job → What the agent does → What stays with a person
+- Job → What the agent does → What stays with a person
 - Vendor bills (Accounts Payable) → Reads each bill from email, matches it to the purchase order, prepares the AP invoice and the PO receipt in an unposted batch → Reviews and posts the batch
 - Flags on a bill → Flags a price or quantity that differs from the PO, and a duplicate invoice number → Decides what to do with each flag
 - Cash receipts (Accounts Receivable) → Reads remittances and ACH detail, prepares the cash receipt → Approves each receipt
