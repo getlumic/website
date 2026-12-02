@@ -274,7 +274,7 @@ header.nav{position:sticky;top:0;z-index:var(--z-nav);background:var(--nav-fill)
 .alts td{padding:var(--space-4) 0;border-top:var(--hair);vertical-align:top}
 .alts td.o{color:var(--ink-muted);padding-right:var(--space-4);width:48%}
 .alts td.nw{color:var(--ink);font-weight:600}
-.alts td.ar,.alts th.ar{display:none}
+.alts td.ar,.alts th.ar,.alts th[aria-hidden="true"]{display:none}
 
 /* ---------- founders ---------- */
 .founders{margin-top:clamp(64px,7vw,96px);padding-top:clamp(48px,5vw,80px);border-top:var(--hair-soft)}
@@ -558,7 +558,9 @@ html.lb-open{overflow:hidden}
 .ol-steps p{font-size:var(--text-sm);color:var(--ink-muted)}
 /* one link per line, never chained */
 ul.links{list-style:none;margin:var(--space-6) 0 0;padding:0;display:grid;gap:var(--space-3);justify-items:start}
-ul.links .more-link{margin-top:0}
+ul.links .more-link{margin-top:0;font-weight:500}
+ul.links .more-link svg{display:none}
+@media (min-width:621px){ul.links:has(li:nth-child(3)){grid-template-columns:repeat(2,minmax(0,max-content));column-gap:var(--space-12);row-gap:var(--space-2)}}
 /* related pages: plain links in two columns, no arrows */
 .related-s{padding:0 0 clamp(8px,1.2vw,16px)}
 .related-s ul.links{margin-top:var(--space-4);grid-template-columns:repeat(2,minmax(0,max-content));column-gap:var(--space-12);row-gap:var(--space-2)}
@@ -584,3 +586,4 @@ section:has(+ .related-s){padding-bottom:clamp(56px,6vw,80px)}
 .dt tr>:last-child{padding-right:0}
 @media (max-width:720px){.dt-wrap{overflow:visible}.dt,.dt tbody,.dt tr,.dt th,.dt td{display:block;width:auto;min-width:0}.dt{font-size:var(--text-xs)}.dt thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}.dt tr{padding:var(--space-3) 0;border-bottom:var(--hair)}.dt tbody th,.dt td{border-bottom:0;padding:4px 0}.dt tbody th{font-size:var(--text-sm);padding-bottom:6px}.dt td[data-label]::before{content:attr(data-label);display:block;font-size:var(--text-micro);font-weight:600;color:var(--ink-muted);margin:6px 0 2px}}
 .lead.flush-top{margin-top:0}
+.pgrid.rows .pf>p:first-of-type{color:var(--ink)}
