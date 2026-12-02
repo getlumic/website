@@ -63,7 +63,7 @@ If revenue, margin and receivables come from a weekly export, the numbers are al
 
 Every one of these is a job an agent can take on. lumic builds AI agents that prepare bills, receipts, payroll entries and month-end entries in the systems a firm already runs, and a person approves each entry before anything posts.
 
-Book a 20-minute call: [cal.com/lumic/20-minute-call](https://cal.com/lumic/20-minute-call) [hello@get-lumic.com](mailto:hello@get-lumic.com) · [get-lumic.com](https://get-lumic.com/)
+Book a 20-minute call: [cal.com/lumic/20-minute-call](https://cal.com/lumic/20-minute-call) [hello@get-lumic.com](mailto:hello@get-lumic.com) [get-lumic.com](https://get-lumic.com/)
 
 ## Based in St. Louis. Start with a conversation.
 
