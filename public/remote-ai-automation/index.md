@@ -2,7 +2,7 @@
 title: "Remote AI automation for small businesses | lumic"
 description: "lumic builds AI agents for businesses anywhere in the United States. Your team records the work on screen, and a person approves each entry."
 canonical: https://get-lumic.com/remote-ai-automation/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Remote AI automation for small businesses | lumic
@@ -11,9 +11,9 @@ last_updated: 2026-12-01
 
 Source: https://get-lumic.com/remote-ai-automation/ | Contact: hello@get-lumic.com or (618) 979-6837
 
-# Remote AI automation for small and mid-size businesses.
+# Remote AI automation for small and mid‑size businesses.
 
-lumic builds AI automation for small and mid-size businesses anywhere in the United States, with no on-site visit needed. Your team records a few hours of its own work on screen. lumic’s Forward Deployed Engineers build an AI agent for that job inside the systems you already run, and a person on your team approves before anything posts.
+lumic builds AI automation for small and mid‑size businesses anywhere in the United States, with no on-site visit needed. Your team records a few hours of its own work on screen. lumic’s Forward Deployed Engineers build an AI agent for that job inside the systems you already run, and a person on your team approves before anything posts.
 
 Last reviewed: December 2026
 

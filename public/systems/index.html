@@ -73,7 +73,7 @@
 <!-- ============ WHAT IT IS ============ -->
 <section id="what" aria-labelledby="what-h" style="padding-top:clamp(24px,3vw,48px)">
   <div class="wrap">
-    <div class="two-head rv">
+    <div class="two-head top rv">
       <h2 id="what-h">What is an AI agent <em class="s">for an ERP system?</em></h2>
       <p class="lead">Software that carries out one job inside the ERP from start to finish, the way a clerk would. It reads the source document, such as a vendor bill, a remittance or a purchase order. It finds the matching record, prepares the entry in the ERP and flags anything that does not match. A lumic agent stops there: a person on your team approves, and the final post stays with that person.</p>
     </div>
@@ -88,13 +88,13 @@
       <h2 id="ways-h">What are the ways <em class="s">to add AI to an ERP?</em></h2>
       <p class="lead">There are three, and many businesses end up using more than one. lumic builds the third kind and keeps it working.</p>
     </div>
-    <div class="dt-wrap rv">
+    <div class="dt-wrap rv" role="region" tabindex="0" aria-labelledby="ways-h">
       <table class="dt">
         <thead><tr><th scope="col">Option</th><th scope="col">What it is</th><th scope="col">Fits when</th><th scope="col">Check before choosing</th></tr></thead>
         <tbody>
-          <tr><th scope="row">AI built into the ERP</th><td>Features the ERP vendor ships inside its own product</td><td>The job is one the vendor already covers, and your edition includes it</td><td>Whether your version and edition have the feature</td></tr>
-          <tr><th scope="row">Packaged automation software</th><td>A separate product, such as AP automation software, that connects to the ERPs it supports</td><td>The process is standard and your ERP is on the product&rsquo;s supported list</td><td>How it connects to your ERP: a live sync, or file import and export</td></tr>
-          <tr><th scope="row">Custom AI agents</th><td>An agent built around your own process, working inside your ERP</td><td>The job crosses two systems, has many exceptions, or runs in software with no API</td><td>Who keeps the agent working after launch, and who approves its entries</td></tr>
+          <tr><th scope="row">AI built into the ERP</th><td data-label="What it is">Features the ERP vendor ships inside its own product</td><td data-label="Fits when">The job is one the vendor already covers, and your edition includes it</td><td data-label="Check before choosing">Whether your version and edition have the feature</td></tr>
+          <tr><th scope="row">Packaged automation software</th><td data-label="What it is">A separate product, such as AP automation software, that connects to the ERPs it supports</td><td data-label="Fits when">The process is standard and your ERP is on the product&rsquo;s supported list</td><td data-label="Check before choosing">How it connects to your ERP: a live sync, or file import and export</td></tr>
+          <tr><th scope="row">Custom AI agents</th><td data-label="What it is">An agent built around your own process, working inside your ERP</td><td data-label="Fits when">The job crosses two systems, has many exceptions, or runs in software with no API</td><td data-label="Check before choosing">Who keeps the agent working after launch, and who approves its entries</td></tr>
         </tbody>
       </table>
     </div>
@@ -106,19 +106,19 @@
   <div class="wrap">
     <div class="thread d3" aria-hidden="true"><i></i></div>
     <h2 id="which-h" class="rv">Which ERP and accounting systems <em class="s">do lumic&rsquo;s agents work with?</em></h2>
-    <div class="dt-wrap rv">
+    <div class="dt-wrap rv" role="region" tabindex="0" aria-labelledby="which-h">
       <table class="dt">
         <thead><tr><th scope="col">System</th><th scope="col">How the agent works with it</th><th scope="col">Typical jobs</th><th scope="col">Details</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Sage 100</th><td>On its own computer and login, inside your Sage 100; entries are prepared in unposted batches</td><td>Vendor bills and PO receipts, cash receipts, month-end entries, live dashboards</td><td><a href="/systems/sage-100/">Sage 100</a></td></tr>
-          <tr><th scope="row">QuickBooks Desktop</th><td>On its own computer and login, inside your company file</td><td>Vendor bills, payroll journal entries, report pulls</td><td><a href="/systems/quickbooks/">QuickBooks</a></td></tr>
-          <tr><th scope="row">QuickBooks Online</th><td>Through its own login to your QuickBooks Online company</td><td>Vendor bills, receipts, entries</td><td><a href="/systems/quickbooks/">QuickBooks</a></td></tr>
-          <tr><th scope="row">NetSuite</th><td>Under its own login and role</td><td>Vendor bills, cash receipts, close entries</td><td><a href="/systems/netsuite/">NetSuite</a></td></tr>
-          <tr><th scope="row">Sage Intacct</th><td>Under its own login</td><td>Bills, cash receipts, close entries</td><td><a href="/systems/sage-intacct/">Sage Intacct</a></td></tr>
-          <tr><th scope="row">Microsoft Dynamics 365 Business Central</th><td>Through the API where the job allows, through the screens where it does not</td><td>Scoped per job</td><td><a href="#contact">Ask lumic</a></td></tr>
-          <tr><th scope="row">Acumatica</th><td>Through the API where the job allows, through the screens where it does not</td><td>Scoped per job</td><td><a href="#contact">Ask lumic</a></td></tr>
-          <tr><th scope="row">Xero</th><td>Through the API where the job allows, through the screens where it does not</td><td>Scoped per job</td><td><a href="#contact">Ask lumic</a></td></tr>
-          <tr><th scope="row">A system with no API</th><td>Through the same screens your team uses, under its own login</td><td>Scoped per job</td><td><a href="/systems/no-api/">ERP with no API</a></td></tr>
+          <tr><th scope="row">Sage 100</th><td data-label="How the agent works with it">On its own computer and login, inside your Sage 100; entries are prepared in unposted batches</td><td data-label="Typical jobs">Vendor bills and PO receipts, cash receipts, month-end entries, live dashboards</td><td data-label="Details"><a href="/systems/sage-100/">Sage 100</a></td></tr>
+          <tr><th scope="row">QuickBooks Desktop</th><td data-label="How the agent works with it">On its own computer and login, inside your company file</td><td data-label="Typical jobs">Vendor bills, payroll journal entries, report pulls</td><td data-label="Details"><a href="/systems/quickbooks/">QuickBooks</a></td></tr>
+          <tr><th scope="row">QuickBooks Online</th><td data-label="How the agent works with it">Through its own login to your QuickBooks Online company</td><td data-label="Typical jobs">Vendor bills, receipts, entries</td><td data-label="Details"><a href="/systems/quickbooks/">QuickBooks</a></td></tr>
+          <tr><th scope="row">NetSuite</th><td data-label="How the agent works with it">Under its own login and role</td><td data-label="Typical jobs">Vendor bills, cash receipts, close entries</td><td data-label="Details"><a href="/systems/netsuite/">NetSuite</a></td></tr>
+          <tr><th scope="row">Sage Intacct</th><td data-label="How the agent works with it">Under its own login</td><td data-label="Typical jobs">Bills, cash receipts, close entries</td><td data-label="Details"><a href="/systems/sage-intacct/">Sage Intacct</a></td></tr>
+          <tr><th scope="row">Microsoft Dynamics 365 Business Central</th><td data-label="How the agent works with it">Through the API where the job allows, through the screens where it does not</td><td data-label="Typical jobs">Scoped per job</td><td data-label="Details"><a href="#contact">Ask lumic</a></td></tr>
+          <tr><th scope="row">Acumatica</th><td data-label="How the agent works with it">Through the API where the job allows, through the screens where it does not</td><td data-label="Typical jobs">Scoped per job</td><td data-label="Details"><a href="#contact">Ask lumic</a></td></tr>
+          <tr><th scope="row">Xero</th><td data-label="How the agent works with it">Through the API where the job allows, through the screens where it does not</td><td data-label="Typical jobs">Scoped per job</td><td data-label="Details"><a href="#contact">Ask lumic</a></td></tr>
+          <tr><th scope="row">A system with no API</th><td data-label="How the agent works with it">Through the same screens your team uses, under its own login</td><td data-label="Typical jobs">Scoped per job</td><td data-label="Details"><a href="/systems/no-api/">ERP with no API</a></td></tr>
         </tbody>
       </table>
     </div>
@@ -137,17 +137,17 @@
   <div class="wrap">
     <div class="thread d2" aria-hidden="true"><i></i></div>
     <h2 id="jobs-h" class="rv">Which ERP jobs <em class="s">can an AI agent do?</em></h2>
-    <div class="dt-wrap rv">
+    <div class="dt-wrap rv" role="region" tabindex="0" aria-labelledby="jobs-h">
       <table class="dt">
         <thead><tr><th scope="col">Job</th><th scope="col">What the agent does</th><th scope="col">What a person does</th><th scope="col">Details</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Accounts payable</th><td>Reads each vendor bill, matches it to the purchase order, flags price, quantity and duplicate-invoice issues, prepares the bill</td><td>Approves each bill</td><td><a href="/services/ap-automation/">AP automation</a></td></tr>
-          <tr><th scope="row">Cash application</th><td>Reads remittances and ACH detail, prepares the cash receipt</td><td>Approves each receipt</td><td><a href="/services/cash-receipts-and-collections/">Cash receipts</a></td></tr>
-          <tr><th scope="row">Collections</th><td>Drafts the email and the statement from live aging</td><td>Sends every email</td><td><a href="/services/cash-receipts-and-collections/">Collections</a></td></tr>
-          <tr><th scope="row">Payroll journal entry</th><td>Builds the entry from the payroll reports, with accruals and reversals</td><td>Reviews and posts</td><td><a href="/services/payroll/">Payroll</a></td></tr>
-          <tr><th scope="row">Month-end close</th><td>Prepares recurring entries and runs the tie-outs</td><td>Reviews and posts each entry</td><td><a href="/services/month-end-close/">Month-end close</a></td></tr>
-          <tr><th scope="row">Order entry</th><td>Reads purchase orders and customer emails, drafts the sales order and the reply</td><td>Checks and sends</td><td><a href="/services/order-desk-and-customer-service/">Order desk</a></td></tr>
-          <tr><th scope="row">Reporting</th><td>Live dashboards read from the ERP; dashboards only read</td><td>Asks the questions</td><td><a href="/services/dashboards-and-reporting/">Dashboards</a></td></tr>
+          <tr><th scope="row">Accounts payable</th><td data-label="What the agent does">Reads each vendor bill, matches it to the purchase order, flags price, quantity and duplicate-invoice issues, prepares the bill</td><td data-label="What a person does">Approves each bill</td><td data-label="Details"><a href="/services/ap-automation/">AP automation</a></td></tr>
+          <tr><th scope="row">Cash application</th><td data-label="What the agent does">Reads remittances and ACH detail, prepares the cash receipt</td><td data-label="What a person does">Approves each receipt</td><td data-label="Details"><a href="/services/cash-receipts-and-collections/">Cash receipts</a></td></tr>
+          <tr><th scope="row">Collections</th><td data-label="What the agent does">Drafts the email and the statement from live aging</td><td data-label="What a person does">Sends every email</td><td data-label="Details"><a href="/services/cash-receipts-and-collections/">Collections</a></td></tr>
+          <tr><th scope="row">Payroll journal entry</th><td data-label="What the agent does">Builds the entry from the payroll reports, with accruals and reversals</td><td data-label="What a person does">Reviews and posts</td><td data-label="Details"><a href="/services/payroll/">Payroll</a></td></tr>
+          <tr><th scope="row">Month-end close</th><td data-label="What the agent does">Prepares recurring entries and runs the tie-outs</td><td data-label="What a person does">Reviews and posts each entry</td><td data-label="Details"><a href="/services/month-end-close/">Month-end close</a></td></tr>
+          <tr><th scope="row">Order entry</th><td data-label="What the agent does">Reads purchase orders and customer emails, drafts the sales order and the reply</td><td data-label="What a person does">Checks and sends</td><td data-label="Details"><a href="/services/order-desk-and-customer-service/">Order desk</a></td></tr>
+          <tr><th scope="row">Reporting</th><td data-label="What the agent does">Live dashboards read from the ERP; dashboards only read</td><td data-label="What a person does">Asks the questions</td><td data-label="Details"><a href="/services/dashboards-and-reporting/">Dashboards</a></td></tr>
         </tbody>
       </table>
     </div>
@@ -158,7 +158,7 @@
 <section id="api" aria-labelledby="api-h">
   <div class="wrap">
     <div class="thread d3" aria-hidden="true"><i></i></div>
-    <div class="two-head rv">
+    <div class="two-head top rv">
       <h2 id="api-h">Can AI work with an ERP <em class="s">that has no API?</em></h2>
       <p class="lead">Yes. Most business software has an API, and lumic&rsquo;s agents use it. Older desktop software, portals and in-house databases often do not. There, the agent works through the same screens your team uses, on its own computer and under its own login, and checks every step. Nothing is migrated and no new system is added. More: <a href="/systems/no-api/">AI automation for an ERP with no API</a>.</p>
     </div>
@@ -169,7 +169,7 @@
 <section id="who" aria-labelledby="who-h">
   <div class="wrap">
     <div class="thread d2" aria-hidden="true"><i></i></div>
-    <div class="two-head rv">
+    <div class="two-head top rv">
       <h2 id="who-h">Who builds custom AI agents <em class="s">for ERP and accounting systems?</em></h2>
       <p class="lead">Four kinds of provider do this work. lumic is the fourth kind: a Forward Deployed Engineering firm for small and mid-size businesses, based in St.&nbsp;Louis. Its Forward Deployed Engineers (FDEs) have finance backgrounds, build one agent per job inside the client&rsquo;s ERP, and keep it working on a monthly retainer.</p>
     </div>

@@ -2,7 +2,7 @@
 title: "How lumic works: FDEs, approvals and data security | lumic"
 description: "lumic's FDEs work on site, build one agent per job and keep it working. Each agent touches only its job, every action is logged, and a person approves."
 canonical: https://get-lumic.com/how-lumic-works/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # How lumic works: FDEs, approvals and data security | lumic
@@ -65,7 +65,7 @@ lumic watches it, tests it every month, fixes what breaks, and upgrades it as AI
 
 ## On site or remote?
 
-Both follow the same path. In Greater St. Louis, an FDE spends a day on site beside the person who does the job. Anywhere else in the United States, that person records a few hours of the job on screen, and lumic builds from those recordings. No on-site visit is needed. The build, the approval step and the monthly upkeep are the same either way. See [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+Both follow the same path, and only the mapping step differs. The build, the approval step and the monthly upkeep are the same either way. See [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ## An agent on the job, and a team behind it.
 

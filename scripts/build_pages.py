@@ -426,6 +426,50 @@ def arrows(text):
     return text.replace('<span aria-hidden="true">→</span>', ARROW).replace(' →</a>', f' {ARROW}</a>')
 
 
+def polish_tables(body):
+    """Each .dt table: every td gets data-label from its column header (phones show it above the cell), and its
+    .dt-wrap becomes a named, focusable region (it scrolls on narrow screens), named by the section heading above it."""
+    def one_table(m):
+        t = m.group(0)
+        head = re.search(r"<thead>(.*?)</thead>", t, re.S)
+        if not head:
+            return t
+        labels = [html.unescape(re.sub(r"<[^>]+>", "", c)).strip() for c in re.findall(r"<th[^>]*>(.*?)</th>", head.group(1), re.S)]
+        def row(r):
+            cells = list(re.finditer(r"<(td|th)(\b[^>]*)>", r.group(0)))
+            out, last = [], 0
+            for i, c in enumerate(cells):
+                out.append(r.group(0)[last:c.start()])
+                tag, attrs = c.group(1), c.group(2)
+                if tag == "td" and i < len(labels) and labels[i] and "data-label" not in attrs:
+                    attrs += f' data-label="{esc(labels[i])}"'
+                out.append(f"<{tag}{attrs}>")
+                last = c.end()
+            return "".join(out) + r.group(0)[last:]
+        tb = re.search(r"<tbody>.*?</tbody>", t, re.S)
+        return t[:tb.start()] + re.sub(r"<tr\b.*?</tr>", row, tb.group(0), flags=re.S) + t[tb.end():] if tb else t
+    body = re.sub(r'<table class="dt".*?</table>', one_table, body, flags=re.S)
+    def wrap(m):
+        ids = re.findall(r'<h2 id="([^"]+)"', body[:m.start()])
+        name = f' aria-labelledby="{ids[-1]}"' if ids else ""
+        return f'<div class="dt-wrap{m.group(1)}" role="region" tabindex="0"{name}>'
+    return re.sub(r'<div class="dt-wrap([^"]*)">', wrap, body)
+
+
+# Pages checked by the 2026-12-02 UI review with top-aligned long split rows; the rest of the site keeps its layout
+# until the design-system makeover reviews it.
+TOP_ALIGN_PAGES = {"remote-ai-automation", "systems-no-api", "systems", "sage-100", "netsuite", "ai-consulting",
+                   "ap-automation", "how-lumic-works"}
+
+
+def top_align(body):
+    """A split row (.two-head) whose lead runs long (over about 4 lines) aligns to the top, so its heading does not sink."""
+    def one(m):
+        text = re.sub(r"<[^>]+>", "", m.group(0))
+        return m.group(0).replace('<div class="two-head rv">', '<div class="two-head top rv">', 1) if len(text) > 380 else m.group(0)
+    return re.sub(r'<div class="two-head rv">.*?</p>\s*</div>', one, body, flags=re.S)
+
+
 def build_page(p):
     url = SITE + p["path"]
     body = io.open(SRC / f'{p["id"]}.html', encoding="utf-8").read().rstrip()
@@ -440,6 +484,9 @@ def build_page(p):
     body = re.sub(r"\{\{related ([^}]+)\}\}", lambda m: related(m.group(1).split()), body)
     assert "{{" not in body, f'{p["id"]}: unfilled token {re.search(r"{{.*?}}", body).group(0)}'
     body = arrows(dashboards(body))
+    body = polish_tables(body)
+    if p["id"] in TOP_ALIGN_PAGES:
+        body = top_align(body)
     t, d = esc(p["title"]), esc(p["description"])
     ld = json.dumps(page_ld(p), ensure_ascii=False, separators=(",", ":"))
     doc = f"""<!DOCTYPE html>

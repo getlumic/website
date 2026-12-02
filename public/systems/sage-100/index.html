@@ -74,18 +74,18 @@
 <section id="jobs" aria-labelledby="jobs-h" style="padding-top:clamp(24px,3vw,48px)">
   <div class="wrap">
     <h2 id="jobs-h" class="rv">What can AI do <em class="s">in Sage 100?</em></h2>
-    <div class="dt-wrap rv">
+    <div class="dt-wrap rv" role="region" tabindex="0" aria-labelledby="jobs-h">
       <table class="dt">
         <thead><tr><th scope="col">Job</th><th scope="col">What the agent does</th><th scope="col">What stays with a person</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Vendor bills (Accounts Payable)</th><td>Reads each bill from email, matches it to the purchase order, prepares the AP invoice and the PO receipt in an unposted batch</td><td>Reviews and posts the batch</td></tr>
-          <tr><th scope="row">Flags on a bill</th><td>Flags a price or quantity that differs from the PO, and a duplicate invoice number</td><td>Decides what to do with each flag</td></tr>
-          <tr><th scope="row">Cash receipts (Accounts Receivable)</th><td>Reads remittances and ACH detail, prepares the cash receipt</td><td>Approves each receipt</td></tr>
-          <tr><th scope="row">Collections</th><td>Drafts the email and the statement from live Sage 100 aging</td><td>Sends every email</td></tr>
-          <tr><th scope="row">Month-end entries (General Ledger)</th><td>Prepares recurring entries and runs the tie-outs; entries land unposted</td><td>The controller reviews and posts</td></tr>
-          <tr><th scope="row">Bank reconciliation</th><td>Runs the reconciliation and prepares the adjustments from it, listing what does not match</td><td>Approves each adjustment</td></tr>
-          <tr><th scope="row">Purchase orders</th><td>Drafts the purchase order for the ERP</td><td>Approves it before it is written back</td></tr>
-          <tr><th scope="row">Reporting</th><td>Dashboards read sales, margin, receivables and purchasing live</td><td>Dashboards only read; nothing posts from them</td></tr>
+          <tr><th scope="row">Vendor bills (Accounts Payable)</th><td data-label="What the agent does">Reads each bill from email, matches it to the purchase order, prepares the AP invoice and the PO receipt in an unposted batch</td><td data-label="What stays with a person">Reviews and posts the batch</td></tr>
+          <tr><th scope="row">Flags on a bill</th><td data-label="What the agent does">Flags a price or quantity that differs from the PO, and a duplicate invoice number</td><td data-label="What stays with a person">Decides what to do with each flag</td></tr>
+          <tr><th scope="row">Cash receipts (Accounts Receivable)</th><td data-label="What the agent does">Reads remittances and ACH detail, prepares the cash receipt</td><td data-label="What stays with a person">Approves each receipt</td></tr>
+          <tr><th scope="row">Collections</th><td data-label="What the agent does">Drafts the email and the statement from live Sage 100 aging</td><td data-label="What stays with a person">Sends every email</td></tr>
+          <tr><th scope="row">Month-end entries (General Ledger)</th><td data-label="What the agent does">Prepares recurring entries and runs the tie-outs; entries land unposted</td><td data-label="What stays with a person">The controller reviews and posts</td></tr>
+          <tr><th scope="row">Bank reconciliation</th><td data-label="What the agent does">Runs the reconciliation and prepares the adjustments from it, listing what does not match</td><td data-label="What stays with a person">Approves each adjustment</td></tr>
+          <tr><th scope="row">Purchase orders</th><td data-label="What the agent does">Drafts the purchase order for the ERP</td><td data-label="What stays with a person">Approves it before it is written back</td></tr>
+          <tr><th scope="row">Reporting</th><td data-label="What the agent does">Dashboards read sales, margin, receivables and purchasing live</td><td data-label="What stays with a person">Dashboards only read; nothing posts from them</td></tr>
         </tbody>
       </table>
     </div>
@@ -118,13 +118,13 @@
       <h2 id="options-h">What are the options <em class="s">for AI with Sage 100?</em></h2>
       <p class="lead">lumic builds the third option and keeps it working.</p>
     </div>
-    <div class="dt-wrap rv">
+    <div class="dt-wrap rv" role="region" tabindex="0" aria-labelledby="options-h">
       <table class="dt">
         <thead><tr><th scope="col">Option</th><th scope="col">Fits when</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Add-on products built for Sage 100</th><td>The add-on covers your process as it stands, and your Sage 100 version supports it</td></tr>
-          <tr><th scope="row">AP automation software with a Sage 100 integration</th><td>Your bills and approvals follow a standard path, and you want a product your team configures and runs</td></tr>
-          <tr><th scope="row">A custom AI agent that works inside Sage 100</th><td>The job has many exceptions, touches a second system, or needs the entry prepared in Sage 100 itself, in a batch your team posts</td></tr>
+          <tr><th scope="row">Add-on products built for Sage 100</th><td data-label="Fits when">The add-on covers your process as it stands, and your Sage 100 version supports it</td></tr>
+          <tr><th scope="row">AP automation software with a Sage 100 integration</th><td data-label="Fits when">Your bills and approvals follow a standard path, and you want a product your team configures and runs</td></tr>
+          <tr><th scope="row">A custom AI agent that works inside Sage 100</th><td data-label="Fits when">The job has many exceptions, touches a second system, or needs the entry prepared in Sage 100 itself, in a batch your team posts</td></tr>
         </tbody>
       </table>
     </div>
@@ -135,7 +135,7 @@
 <section id="how-it-works" aria-labelledby="hiw-h">
   <div class="wrap">
     <div class="thread d2" aria-hidden="true"><i></i></div>
-    <div class="two-head rv">
+    <div class="two-head top rv">
       <h2 id="hiw-h">Built around your Sage 100, <em class="s">not a template.</em></h2>
       <p class="lead">Every Sage 100 company is set up its own way, with its own modules, fields and month-end habits. lumic&rsquo;s Forward Deployed Engineers (FDEs) learn how the person who does the job today really does it, then build the agent around how your system works. An FDE is an engineer who builds inside the systems a business already runs and stays to keep the work running.</p>
     </div>
@@ -173,7 +173,7 @@
 <section id="where" aria-labelledby="where-h">
   <div class="wrap">
     <div class="thread d3" aria-hidden="true"><i></i></div>
-    <div class="two-head rv">
+    <div class="two-head top rv">
       <h2 id="where-h">On site in St.&nbsp;Louis. <em class="s">Remote anywhere in the United States.</em></h2>
       <p class="lead">lumic is based in St.&nbsp;Louis and works on site across Greater St.&nbsp;Louis, Missouri and Illinois. Sage 100 businesses elsewhere in the United States work with lumic remotely: the team records a few hours of the job on screen, and lumic builds from those recordings. See <a href="/remote-ai-automation/">remote AI automation</a>.</p>
     </div>

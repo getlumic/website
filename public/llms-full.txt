@@ -2,7 +2,7 @@
 
 > lumic is a St. Louis AI automation firm that can work with businesses anywhere in the United States. Its Forward Deployed Engineers (FDEs) build AI into any process, in any system a business runs, and keep it working on a monthly retainer. A person on the client's team approves what matters. It fits any business with repetitive work done by hand, for example manufacturers, distributors and service firms. In production: an AP agent reads each vendor bill from email, matches it to the purchase order and enters it once a person approves. The bills it can't match go to a person with the reason. Live in weeks, not quarters. Serves Greater St. Louis on both sides of the river and travels for the right fit.
 
-Updated: 2026-12-01
+Updated: 2026-12-02
 
 lumic (get-lumic.com) is a St. Louis AI automation firm with Forward Deployed Engineers. It is not affiliated with Lumic lighting products (trylumic.com).
 
@@ -186,7 +186,7 @@ A 20-minute call, then an on-site day beside the team (Greater St. Louis) or a f
 title: "lumic | AI agents for ERP and accounting systems, St. Louis"
 description: "lumic (get-lumic.com) is a St. Louis AI automation firm. Its AI agents work with the ERP and accounting systems you run, on site or remotely."
 canonical: https://get-lumic.com/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # lumic | AI agents for ERP and accounting systems, St. Louis
@@ -284,6 +284,8 @@ Systems lumic works with
 
 If your team runs it, lumic can work with it.
 
+lumic’s AI agents work with the ERP and accounting systems a business already runs: [AI agents for ERP and accounting systems](https://get-lumic.com/systems/). Outside Greater St. Louis, lumic works remotely with businesses anywhere in the United States: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+
 - QuickBooks Online
 - QuickBooks Desktop
 - NetSuite
@@ -308,11 +310,6 @@ If your team runs it, lumic can work with it.
 - Shopify
 
 Client names stay private.
-
-lumic’s AI agents work with the ERP and accounting systems a business already runs. Outside Greater St. Louis, lumic works remotely with businesses anywhere in the United States.
-
-- [AI agents for ERP and accounting systems](https://get-lumic.com/systems/)
-- [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 
 How lumic engages
 
@@ -929,7 +926,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "AI agent skills for business: jobs your AI installs | lumic"
 description: "One paid job, packaged for the AI assistant your team uses: the written procedure, the tools it needs and the approval steps. A setup fee, then monthly."
 canonical: https://get-lumic.com/ai-agent-skills/
-last_updated: 2026-12-01
+last_updated: 2026-11-25
 ---
 
 # AI agent skills for business: jobs your AI installs | lumic
@@ -2321,7 +2318,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Portfolio: AI agents and dashboards in production | lumic"
 description: "Agents and live dashboards lumic built, running every day in production. Clients are kept private; everything shown runs in production."
 canonical: https://get-lumic.com/portfolio/
-last_updated: 2026-12-01
+last_updated: 2026-11-25
 ---
 
 # Portfolio: AI agents and dashboards in production | lumic
@@ -2518,7 +2515,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "How lumic works: FDEs, approvals and data security | lumic"
 description: "lumic's FDEs work on site, build one agent per job and keep it working. Each agent touches only its job, every action is logged, and a person approves."
 canonical: https://get-lumic.com/how-lumic-works/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # How lumic works: FDEs, approvals and data security | lumic
@@ -2581,7 +2578,7 @@ lumic watches it, tests it every month, fixes what breaks, and upgrades it as AI
 
 ## On site or remote?
 
-Both follow the same path. In Greater St. Louis, an FDE spends a day on site beside the person who does the job. Anywhere else in the United States, that person records a few hours of the job on screen, and lumic builds from those recordings. No on-site visit is needed. The build, the approval step and the monthly upkeep are the same either way. See [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+Both follow the same path, and only the mapping step differs. The build, the approval step and the monthly upkeep are the same either way. See [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ## An agent on the job, and a team behind it.
 
@@ -2704,7 +2701,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Remote AI automation for small businesses | lumic"
 description: "lumic builds AI agents for businesses anywhere in the United States. Your team records the work on screen, and a person approves each entry."
 canonical: https://get-lumic.com/remote-ai-automation/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Remote AI automation for small businesses | lumic
@@ -2713,9 +2710,9 @@ last_updated: 2026-12-01
 
 Source: https://get-lumic.com/remote-ai-automation/ | Contact: hello@get-lumic.com or (618) 979-6837
 
-# Remote AI automation for small and mid-size businesses.
+# Remote AI automation for small and mid‑size businesses.
 
-lumic builds AI automation for small and mid-size businesses anywhere in the United States, with no on-site visit needed. Your team records a few hours of its own work on screen. lumic’s Forward Deployed Engineers build an AI agent for that job inside the systems you already run, and a person on your team approves before anything posts.
+lumic builds AI automation for small and mid‑size businesses anywhere in the United States, with no on-site visit needed. Your team records a few hours of its own work on screen. lumic’s Forward Deployed Engineers build an AI agent for that job inside the systems you already run, and a person on your team approves before anything posts.
 
 Last reviewed: December 2026
 
@@ -2880,7 +2877,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Guardrails: approval, audit log, access and upkeep | lumic"
 description: "A person approves every entry before it posts, every action is logged, and each agent reaches only what its job needs. The practices on every lumic agent."
 canonical: https://get-lumic.com/guardrails/
-last_updated: 2026-12-01
+last_updated: 2026-11-25
 ---
 
 # Guardrails: approval, audit log, access and upkeep | lumic
@@ -3225,7 +3222,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Custom AI for distributors: orders, purchasing, cash | lumic"
 description: "Cash receipts keyed, collections drafted, and margin by customer, product and rep, live across companies. Each entry waits for a person's approval."
 canonical: https://get-lumic.com/industries/distribution/
-last_updated: 2026-12-01
+last_updated: 2026-11-26
 ---
 
 # Custom AI for distributors: orders, purchasing, cash | lumic
@@ -3373,7 +3370,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Custom AI for service firms: inbox, billing, close | lumic"
 description: "Custom AI for a service firm: the inbox, vendor bills, cash receipts, collections, payroll and month-end entries. A person approves each entry."
 canonical: https://get-lumic.com/industries/service-firms/
-last_updated: 2026-12-01
+last_updated: 2026-11-25
 ---
 
 # Custom AI for service firms: inbox, billing, close | lumic
@@ -3990,7 +3987,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "AI automation for Metro East businesses, on site | lumic"
 description: "lumic's FDEs work on site across the Metro East, in Madison and St. Clair counties, building custom AI one process at a time. A person approves each entry."
 canonical: https://get-lumic.com/st-louis/metro-east/
-last_updated: 2026-12-01
+last_updated: 2026-11-25
 ---
 
 # AI automation for Metro East businesses, on site | lumic
@@ -4455,7 +4452,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "FAQ: FDEs, AI agents and approvals | lumic"
 description: "What an FDE is, where the agent runs, what it can touch, who approves its work, how long it takes to go live, and how lumic prices a job."
 canonical: https://get-lumic.com/faq/
-last_updated: 2026-12-01
+last_updated: 2026-11-24
 ---
 
 # FAQ: FDEs, AI agents and approvals | lumic

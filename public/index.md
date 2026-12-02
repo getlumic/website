@@ -2,7 +2,7 @@
 title: "lumic | AI agents for ERP and accounting systems, St. Louis"
 description: "lumic (get-lumic.com) is a St. Louis AI automation firm. Its AI agents work with the ERP and accounting systems you run, on site or remotely."
 canonical: https://get-lumic.com/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # lumic | AI agents for ERP and accounting systems, St. Louis
@@ -100,6 +100,8 @@ Systems lumic works with
 
 If your team runs it, lumic can work with it.
 
+lumic’s AI agents work with the ERP and accounting systems a business already runs: [AI agents for ERP and accounting systems](https://get-lumic.com/systems/). Outside Greater St. Louis, lumic works remotely with businesses anywhere in the United States: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+
 - QuickBooks Online
 - QuickBooks Desktop
 - NetSuite
@@ -124,11 +126,6 @@ If your team runs it, lumic can work with it.
 - Shopify
 
 Client names stay private.
-
-lumic’s AI agents work with the ERP and accounting systems a business already runs. Outside Greater St. Louis, lumic works remotely with businesses anywhere in the United States.
-
-- [AI agents for ERP and accounting systems](https://get-lumic.com/systems/)
-- [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 
 How lumic engages
 

@@ -322,7 +322,7 @@
    "isPartOf": {
     "@id": "https://get-lumic.com/#website"
    },
-   "dateModified": "2026-12-01"
+   "dateModified": "2026-12-02"
   },
   {
    "@type": "WebPage",
@@ -2062,7 +2062,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/how-lumic-works/#breadcrumb"
    },
-   "dateModified": "2026-12-01"
+   "dateModified": "2026-12-02"
   },
   {
    "@type": "BreadcrumbList",
@@ -2126,7 +2126,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/remote-ai-automation/#breadcrumb"
    },
-   "dateModified": "2026-12-01",
+   "dateModified": "2026-12-02",
    "mainEntity": {
     "@id": "https://get-lumic.com/remote-ai-automation/#service"
    }
