@@ -94,7 +94,7 @@ Runs in: the ERP and the inbox
 
 [See the full portfolio](https://get-lumic.com/portfolio/)
 
-Systems lumic works with
+### Systems lumic works with
 
 If your team runs it, lumic can work with it.
 

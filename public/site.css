@@ -92,7 +92,7 @@ p{text-wrap:pretty}
 .skip:focus{left:10px}
 h1,h2,h3,h4{color:var(--ink);font-weight:500;letter-spacing:-.02em}
 h2{font-size:var(--text-h2);line-height:1.08;max-width:19ch;text-wrap:balance}
-h3,.pf h2{font-size:var(--text-title);line-height:1.3;letter-spacing:-.01em;font-weight:600}
+h3,.pf h2{font-size:var(--text-title);line-height:1.3;letter-spacing:-.01em;font-weight:500}
 .lead{font-size:var(--text-lead);color:var(--ink-muted);max-width:56ch;margin-top:var(--space-5)}
 .lead.after{margin-top:var(--space-10)}
 .p-next{margin-top:var(--space-3)}
@@ -147,7 +147,7 @@ header.nav{position:sticky;top:0;z-index:var(--z-nav);background:var(--paper);bo
 
 /* ---------- hero: the one mesh on the screen ---------- */
 .hero{position:relative;isolation:isolate;overflow:hidden;padding:clamp(48px,6.5vw,92px) 0 clamp(44px,4.5vw,64px)}
-.hero::before{content:"";position:absolute;top:0;bottom:clamp(96px,9vw,130px);right:0;left:46%;z-index:-1;background:var(--mesh);-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%),linear-gradient(#000 60%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 30%),linear-gradient(#000 60%,transparent);mask-composite:intersect;pointer-events:none}
+.hero::before{content:"";position:absolute;top:0;height:58%;right:0;left:46%;z-index:-1;background:var(--mesh);-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%),linear-gradient(#000 60%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 30%),linear-gradient(#000 60%,transparent);mask-composite:intersect;pointer-events:none}
 .page-hero::before{content:none}
 @media (max-width:1060px){.hero::before{content:none}} /* stacked hero and phones: flat paper, text never sits on the mesh */
 /* orbit: two still hairline rings behind the home film (no spin, no glow) */
@@ -211,7 +211,8 @@ header.nav{position:sticky;top:0;z-index:var(--z-nav);background:var(--paper);bo
 
 /* ---------- proof: systems list, card grids and row lists ---------- */
 .runs{margin-top:var(--space-12)}
-.runs-l{font-size:var(--text-sm);font-weight:600;color:var(--ink);margin:0 0 var(--space-4)}
+.runs-l,.runs-h{font-size:var(--text-h3);font-weight:500;line-height:1.12;letter-spacing:-.02em;color:var(--ink);margin:0;max-width:none}
+.runs-h+.lead{margin-top:var(--space-3)}
 .runs ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:var(--space-2)}
 .runs li{display:inline-flex;align-items:center;padding:var(--space-2) var(--space-4);border:var(--hair);border-radius:var(--r-pill);background:var(--surface);font-size:var(--text-sm);color:var(--ink);white-space:nowrap}
 .runs .runs-note{margin:var(--space-2) 0 var(--space-4);max-width:62ch;font-size:var(--text-sm);line-height:1.55;color:var(--ink)}
@@ -235,7 +236,7 @@ header.nav{position:sticky;top:0;z-index:var(--z-nav);background:var(--paper);bo
 .pgrid.g2 .pf:nth-child(2n){padding-left:var(--space-8);border-left:var(--hair)}
 /* row list: a card grid read as rows (title left, text and link right), one hairline between rows */
 .pgrid.rows,.pgrid.rows.g2{display:block}
-.pgrid.rows .pf,.pgrid.rows.g2 .pf,.pgrid.rows .pf:not(:nth-child(3n+1)),.pgrid.rows.g2 .pf:nth-child(2n){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);column-gap:clamp(24px,4vw,64px);align-items:start;padding:var(--space-6) 0;border-left:0}
+.pgrid.rows .pf,.pgrid.rows.g2 .pf,.pgrid.rows .pf:not(:nth-child(3n+1)),.pgrid.rows.g2 .pf:nth-child(2n){display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);column-gap:clamp(24px,5vw,80px);align-items:start;padding:var(--space-6) 0;border-left:0}
 .pgrid.rows .pf>*{grid-column:2}
 .pgrid.rows .pf>h2,.pgrid.rows .pf>h3{grid-column:1;grid-row:1 / span 6;margin:0}
 .pgrid.rows .pf ul{margin-top:var(--space-3)}
@@ -249,12 +250,13 @@ header.nav{position:sticky;top:0;z-index:var(--z-nav);background:var(--paper);bo
 .how{background:var(--surface-2)}
 .steps{margin-top:var(--space-stack);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,56px);position:relative}
 .steps.s4{grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
-.track{position:absolute;left:0;right:0;top:20px;height:1px;background:var(--hairline);z-index:0}
+.track{display:none}
 .track i{display:none}
 .steps{counter-reset:step}
-.step{position:relative;z-index:var(--z-base);counter-increment:step}
-.step::before{content:counter(step);width:41px;height:41px;border-radius:50%;background:var(--surface);border:1px solid var(--cta);display:grid;place-items:center;font-size:var(--text-sm);font-weight:600;color:var(--cta);margin-bottom:var(--space-8);font-variant-numeric:tabular-nums}
-.step .n{width:41px;height:41px;border-radius:50%;background:var(--surface);border:1px solid var(--cta);display:grid;place-items:center;font-size:var(--text-micro);font-weight:600;color:var(--cta);margin-bottom:var(--space-8);font-variant-numeric:tabular-nums}
+.step{position:relative;z-index:var(--z-base);counter-increment:step;display:grid;grid-template-columns:24px minmax(0,1fr);column-gap:var(--space-3);align-content:start;padding-top:var(--space-5);border-top:1px solid var(--border-strong)}
+.step>*{grid-column:2}
+.step::before{content:counter(step) ".";grid-column:1;grid-row:1;font-size:var(--text-title);line-height:1.3;font-weight:500;color:var(--cta);font-variant-numeric:tabular-nums}
+.step .n{display:none;width:41px;height:41px;border-radius:50%;background:var(--surface);border:1px solid var(--cta);display:grid;place-items:center;font-size:var(--text-micro);font-weight:600;color:var(--cta);margin-bottom:var(--space-8);font-variant-numeric:tabular-nums}
 .step h3{font-size:var(--text-title);margin-bottom:var(--space-2)}
 .step p{font-size:var(--text-body);color:var(--ink);max-width:34ch}
 .step .founder-link.block,.step .founder-link{margin-top:var(--space-3)}
@@ -273,7 +275,7 @@ header.nav{position:sticky;top:0;z-index:var(--z-nav);background:var(--paper);bo
 .wl li.q{grid-template-columns:minmax(0,1fr)}
 .alts{margin-top:var(--space-10)}
 .why-grid .alts{margin-top:0}
-.alts .st2{font-size:var(--text-h4);line-height:1.25;letter-spacing:-.01em;color:var(--ink);margin-bottom:var(--space-6);font-weight:500}
+.alts .st2{font-size:var(--text-h3);line-height:1.12;letter-spacing:-.02em;color:var(--ink);margin-bottom:var(--space-6);font-weight:500}
 .alts table{width:100%;border-collapse:collapse;font-size:var(--text-sm)}
 .alts th{font-size:var(--text-micro);font-weight:600;color:var(--ink-muted);text-align:left;padding:0 0 var(--space-3)}
 .alts td{padding:var(--space-4) 0;border-top:var(--hair);vertical-align:top}
@@ -282,7 +284,7 @@ header.nav{position:sticky;top:0;z-index:var(--z-nav);background:var(--paper);bo
 .alts td.ar,.alts th.ar,.alts th[aria-hidden="true"]{display:none}
 
 /* ---------- founders ---------- */
-.founders{margin-top:clamp(40px,4vw,56px);padding-top:clamp(40px,4vw,56px);border-top:var(--hair-soft)}
+.founders{margin-top:clamp(40px,4vw,56px);padding-top:0}
 .founders .sub-h{font-size:var(--text-h3);font-weight:500;letter-spacing:-.02em;line-height:1.12;max-width:22ch;text-wrap:balance}
 .section-head{max-width:720px}
 .founder-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--space-6);margin-top:var(--space-stack)}
@@ -346,7 +348,7 @@ footer{padding:var(--space-14) 0 var(--space-12);border-top:var(--hair-soft)}
 .f-bot a{color:inherit}
 @media (hover:hover){.f-bot a:hover{color:var(--link)}}
 @media (max-width:860px){.f-cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:620px){.f-col:last-child{grid-column:1/-1}.f-col:last-child ul{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--space-6)}}
+@media (max-width:620px){.f-cols{grid-template-columns:minmax(0,1fr)}.f-col ul{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--space-6)}}
 
 /* ---------- reveal: section heads only, content visible without scripting (TASTE 31) ---------- */
 @media (prefers-reduced-motion:no-preference){
@@ -371,9 +373,6 @@ footer{padding:var(--space-14) 0 var(--space-12);border-top:var(--hair-soft)}
   .pgrid.rows .pf,.pgrid.rows.g2 .pf,.pgrid.rows .pf:not(:nth-child(3n+1)),.pgrid.rows.g2 .pf:nth-child(2n){grid-template-columns:minmax(0,1fr);padding:var(--space-6) 0}
   .pgrid.rows .pf>h2,.pgrid.rows .pf>h3,.pgrid.rows .pf>*{grid-column:1;grid-row:auto}
   .pgrid.rows .pf>h2,.pgrid.rows .pf>h3{margin-bottom:var(--space-2)}
-  .track{left:20px;right:auto;top:20px;bottom:20px;width:1px;height:auto}
-  .step{padding-left:72px}
-  .step::before{position:absolute;left:0;top:0;margin:0}
 }
 @media (max-width:620px){
   :root{--space-section:40px;--space-band:32px}
