@@ -2,7 +2,7 @@
 title: "How to implement AI in a small business: 6 steps | lumic"
 description: "Six steps to implement AI in a small business: pick one job, watch it done by hand, build inside your systems, keep a person approving, keep it working."
 canonical: https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # How to implement AI in a small business: 6 steps | lumic

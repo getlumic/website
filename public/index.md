@@ -11,11 +11,9 @@ last_updated: 2026-12-02
 
 Source: https://get-lumic.com/ | Contact: hello@get-lumic.com or (618) 979-6837
 
-Based in St. Louis Forward Deployed Engineers
-
 # Custom AI, built into your business and kept working.
 
-lumic’s Forward Deployed Engineers build custom AI for any process in any system your team runs: agents, automations and live dashboards. lumic keeps it working on a monthly retainer; a person on your team approves what matters.
+Based in St. Louis, lumic’s Forward Deployed Engineers build custom AI for any process in any system your team runs: agents, automations and live dashboards. lumic keeps it working on a monthly retainer; a person on your team approves what matters.
 
 [Book a call](https://cal.com/lumic/20-minute-call) See it running
 
@@ -127,8 +125,6 @@ lumic’s AI agents work with the ERP and accounting systems a business already 
 
 Client names stay private.
 
-How lumic engages
-
 ## Four steps, from a free call to managed AI.
 
 lumic’s Forward Deployed Engineers (FDEs) come to you, learn how the work is really done, and build AI into it. lumic does not sell software to configure yourself; the team stays to run what it builds.
@@ -168,8 +164,6 @@ Managed AI from $250 to $5,000 a month, depending on scope.
 - [What an AI agent for accounting does](https://get-lumic.com/resources/ai-agent-for-accounting/)
 - [One agent, step by step: AP automation](https://get-lumic.com/services/ap-automation/)
 - [Pricing](https://get-lumic.com/pricing/)
-
-Why lumic
 
 ## Forward Deployed Engineers who’ve closed the books.
 
@@ -228,8 +222,6 @@ A person on your team. The agent makes the entry, and a person checks it and app
 Weeks, not quarters. After the on-site day, lumic builds and tests the agent in your systems, then it goes live and lumic keeps it working.
 
 [All questions](https://get-lumic.com/faq/)
-
-Leadership
 
 ### Finance first. Engineers second.
 

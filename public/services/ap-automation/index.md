@@ -2,7 +2,7 @@
 title: "AI agent for accounts payable and PO matching | lumic"
 description: "An AI agent reads each vendor bill from email, matches it to the PO and enters it once a person approves. AP automation as a service, live in weeks."
 canonical: https://get-lumic.com/services/ap-automation/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # AI agent for accounts payable and PO matching | lumic
@@ -40,8 +40,6 @@ A person on your team checks the entry and approves it. It lands in your account
 ## AP automation with machine learning, run as a service.
 
 lumic builds the AP agent inside the systems a team already runs. The agent reads each bill with a machine-learning model, then checks the math against the purchase order: [invoice-to-PO matching](https://get-lumic.com/services/ap-automation/po-matching/). lumic runs it and keeps it working for a monthly fee.
-
-Proof
 
 ## Live and working.
 

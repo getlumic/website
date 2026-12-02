@@ -2,7 +2,7 @@
 title: "Custom AI for manufacturers: shop floor to books | lumic"
 description: "Custom AI for manufacturers: production schedules, purchasing and POs, freight and vendor bills, job costing and month-end. A person approves each entry."
 canonical: https://get-lumic.com/industries/manufacturing/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Custom AI for manufacturers: shop floor to books | lumic

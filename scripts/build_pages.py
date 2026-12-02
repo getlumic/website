@@ -88,17 +88,17 @@ PRICING_BLOCK = f"""<article class="keep rv" id="pricing">
 # The four steps (revamp 2026-11-24): the same wording on home (between its steps markers) and /how-lumic-works/
 # ({{four_steps}}). Each step links its own page and carries its approved pricing line word for word. Reuses .steps
 # (.s4: four columns on wide screens).
-_STEP_LINK = 'style="margin-top:14px"'
+_STEP_LINK = ''  # spacing lives in site.css (.founder-link.block)
 FOUR_STEPS = f"""<ol class="steps s4 rv">
       <li class="track" aria-hidden="true"><i></i></li>
-      <li class="step"><span class="n" aria-hidden="true">01</span><h3>Free consultation.</h3><p>A 20&#8209;minute call.<span class="ph-x"> You walk the team through the work your people do by hand.</span></p><a class="founder-link" {_STEP_LINK} href="{CAL}" target="_blank" rel="noopener">Book a call →</a></li>
-      <li class="step"><span class="n" aria-hidden="true">02</span><h3>On-site day or recorded sessions, then a written proposal.</h3><p>In Greater St.&nbsp;Louis, lumic&rsquo;s FDEs work beside your team for a day. Everywhere else, your team records the work on screen.<span class="ph-x"> The proposal says what lumic would build, the timeline and the cost.</span></p><p style="margin-top:10px"><strong>{PRICE_ONSITE}</strong></p><a class="founder-link" {_STEP_LINK} href="/ai-consulting/">AI consulting →</a></li>
-      <li class="step"><span class="n" aria-hidden="true">03</span><h3>Build.</h3><p>The team builds the agents, automations and dashboards inside your systems and sets up the approval step.<span class="ph-x"> Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.</span></p><p style="margin-top:10px"><strong>Priced in the written proposal.</strong></p><a class="founder-link" {_STEP_LINK} href="/ai-implementation/">AI implementation →</a></li>
-      <li class="step"><span class="n" aria-hidden="true">04</span><h3>Managed AI.</h3><p>lumic watches it, tests it every month, fixes what breaks, and upgrades it as AI improves. A person on your team approves what matters.</p><p style="margin-top:10px"><strong>{PRICE_AGENTS}</strong></p><a class="founder-link" {_STEP_LINK} href="/managed-ai/">Managed AI →</a></li>
+      <li class="step"><span class="n" aria-hidden="true">01</span><h3>Free consultation.</h3><p>A 20&#8209;minute call.<span class="ph-x"> You walk the team through the work your people do by hand.</span></p><a class="founder-link block" href="{CAL}" target="_blank" rel="noopener">Book a call</a></li>
+      <li class="step"><span class="n" aria-hidden="true">02</span><h3>On-site day or recorded sessions, then a written proposal.</h3><p>In Greater St.&nbsp;Louis, lumic&rsquo;s FDEs work beside your team for a day. Everywhere else, your team records the work on screen.<span class="ph-x"> The proposal says what lumic would build, the timeline and the cost.</span></p><p class="p-next"><strong>{PRICE_ONSITE}</strong></p><a class="founder-link block" href="/ai-consulting/">AI consulting</a></li>
+      <li class="step"><span class="n" aria-hidden="true">03</span><h3>Build.</h3><p>The team builds the agents, automations and dashboards inside your systems and sets up the approval step.<span class="ph-x"> Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.</span></p><p class="p-next"><strong>Priced in the written proposal.</strong></p><a class="founder-link block" href="/ai-implementation/">AI implementation</a></li>
+      <li class="step"><span class="n" aria-hidden="true">04</span><h3>Managed AI.</h3><p>lumic watches it, tests it every month, fixes what breaks, and upgrades it as AI improves. A person on your team approves what matters.</p><p class="p-next"><strong>{PRICE_AGENTS}</strong></p><a class="founder-link block" href="/managed-ai/">Managed AI</a></li>
     </ol>"""
 # The same four steps with their price lines taken out, for a page that shows the prices in one other place
 # (/how-lumic-works/: its "lumic at a glance" block carries all four price lines). {{four_steps_plain}}
-FOUR_STEPS_PLAIN = re.sub(r'<p style="margin-top:10px"><strong>.*?</strong></p>', "", FOUR_STEPS)
+FOUR_STEPS_PLAIN = re.sub(r'<p class="p-next"><strong>.*?</strong></p>', "", FOUR_STEPS)
 assert FOUR_STEPS_PLAIN.count("$") == 0 and FOUR_STEPS_PLAIN.count('class="step"') == 4
 
 
@@ -113,7 +113,6 @@ def glance_items():
 PRICING_SECTION = f"""<!-- ============ PRICING ============ -->
 <section id="plans" aria-label="Pricing">
   <div class="wrap">
-    <div class="thread" aria-hidden="true"><i></i></div>
     {PRICING_BLOCK}
   </div>
 </section>"""
@@ -127,10 +126,10 @@ def checklist(path):
     <div class="runs rv" data-checklist>
       <h2 id="checklist-h">Month-End Red Flags Service Firms Usually Miss</h2>
       <p class="lead">Ten month-end mistakes in AP, billing, payroll and the close, on one page. Enter an email and the checklist downloads right away.</p>
-      <form class="ck-form cta" method="post" action="/api/checklist" novalidate style="margin-top:20px;flex-wrap:wrap">
+      <form class="ck-form cta" method="post" action="/api/checklist" novalidate>
         <input type="hidden" name="page" value="{path}">
-        <input type="email" name="email" required autocomplete="email" inputmode="email" aria-label="Email address" placeholder="you@company.com" style="font:inherit;font-size:16px;padding:12px 16px;border:1px solid rgba(14,21,37,.16);border-radius:999px;min-width:0;flex:1 1 240px;max-width:360px;background:#fff;color:inherit">
-        <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+        <input type="email" name="email" required autocomplete="email" inputmode="email" aria-label="Email address" placeholder="you@company.com" class="ck-input">
+        <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
         <button class="btn btn-p" type="submit">Get the checklist</button>
       </form>
       <p class="pfilms-note" data-ck-msg role="status" aria-live="polite">One email field. No spam, no trackers.</p>
@@ -164,10 +163,9 @@ OVERVIEW_ALT = ("The lumic overview: AI reads a vendor bill, matches it to its p
 FILM_OVERVIEW = f"""<figure class="hero-fig">
         <div class="orbit" aria-hidden="true">
           <svg viewBox="0 0 400 400" fill="none">
-            <g class="ring r1"><circle cx="200" cy="200" r="150" stroke="rgba(94,92,230,.22)" stroke-width=".8"/><circle cx="350" cy="200" r="2.6" fill="#7a78f0"/></g>
-            <g class="ring r2"><circle cx="200" cy="200" r="104" stroke="rgba(94,92,230,.2)" stroke-width=".8" stroke-dasharray="1 4"/><circle cx="200" cy="96" r="2" fill="#5e5ce6"/></g>
+            <g class="ring r1"><circle cx="200" cy="200" r="150" stroke="currentColor" stroke-width=".8"/></g>
+            <g class="ring r2"><circle cx="200" cy="200" r="104" stroke="currentColor" stroke-width=".8" stroke-dasharray="1 4"/></g>
           </svg>
-          <span class="orb"></span>
         </div>
       <div class="fp" id="overview-film" data-voice="overview">
         <video muted playsinline preload="none" poster="{OV_POSTER}" aria-label="{OVERVIEW_ALT}">
@@ -199,24 +197,42 @@ def nav(current, home=False):
             f'    <a class="btn btn-p" href="{CAL}" target="_blank" rel="noopener">Book a call {ARROW}</a>\n  </div>\n</header>')
 
 
+FOOTER_GROUPS = [
+    ("What lumic builds", ["/services/", "/ai-implementation/", "/managed-ai/", "/ai-consulting/", "/ai-agent-skills/",
+                           "/services/ap-automation/", "/services/cash-receipts-and-collections/", "/services/payroll/",
+                           "/services/month-end-close/", "/services/dashboards-and-reporting/", "/systems/", "/remote-ai-automation/"]),
+    ("Industries and places", ["/industries/manufacturing/", "/industries/distribution/", "/industries/service-firms/", "/st-louis/",
+                               "/st-louis/ai-consulting/", "/st-louis/ai-automation/", "/st-louis/metro-east/"]),
+]
+
+
 def footer(home=False):
-    items = []
-    for n in CFG["footer"]:
-        ext = ' target="_blank" rel="noopener"' if n["href"].startswith("http") else ""
-        items.append(f'          <li><a href="{n["href"]}"{ext}>{esc(n["label"])}</a></li>')
+    """Three labelled columns (DESIGN.md): what lumic builds, industries and places, and everything else under "lumic".
+    The link list itself stays in pages.json "footer"; a link not named in FOOTER_GROUPS lands in the last column."""
+    grouped = {h for _, hs in FOOTER_GROUPS for h in hs}
+    by_href = {n["href"]: n for n in CFG["footer"]}
+    cols = [(t, [by_href[h] for h in hs if h in by_href]) for t, hs in FOOTER_GROUPS]
+    cols.append(("lumic", [n for n in CFG["footer"] if n["href"] not in grouped]))
+    assert sum(len(c) for _, c in cols) == len(CFG["footer"])
+    html_cols = []
+    for title, links in cols:
+        items = []
+        for n in links:
+            ext = ' target="_blank" rel="noopener"' if n["href"].startswith("http") else ""
+            items.append(f'            <li><a href="{n["href"]}"{ext}>{esc(n["label"])}</a></li>')
+        html_cols.append(f'        <div class="f-col">\n          <p class="f-h">{esc(title)}</p>\n          <ul>\n' + "\n".join(items) + '\n          </ul>\n        </div>')
     return (f'<footer>\n  <div class="wrap">\n    <div class="f-top">\n      <div>\n'
             f'        <a class="brand" href="{"#top" if home else "/"}" aria-label="lumic home">{BRAND}</a>\n'
             f'        <p>AI that works with your systems and keeps working.</p>\n        <p><a href="tel:+16189796837">(618) 979-6837</a></p>\n      </div>\n'
-            f'      <nav aria-label="Footer">\n        <ul class="f-links">\n' + "\n".join(items) + '\n        </ul>\n      </nav>\n    </div>\n'
+            f'      <nav class="f-cols" aria-label="Footer">\n' + "\n".join(html_cols) + '\n      </nav>\n    </div>\n'
             f'    <p class="f-bot"><span>© 2026 lumic</span><a href="/st-louis/">Serving Greater St. Louis, Missouri and Illinois</a><a href="/privacy/">Privacy</a></p>\n'
             f'  </div>\n</footer>')
 
 
 # The home page's contact block; on inner pages the side heading reads "How to start".
 CONTACT = f"""<!-- ============ CONTACT ============ -->
-<section class="contact" id="contact" aria-labelledby="contact-h" style="padding-top:clamp(40px,5vw,64px);padding-bottom:clamp(56px,6vw,88px)">
+<section class="contact snug short-b" id="contact" aria-labelledby="contact-h">
   <div class="wrap">
-    <div class="thread d3" aria-hidden="true" style="top:calc(-1 * clamp(40px,5vw,64px) + 8px);height:calc(2 * clamp(40px,5vw,64px) - 16px)"><i></i></div>
     <div class="cc rv">
       <div class="cc-l">
         <h2 id="contact-h">Based in St.&nbsp;Louis. Start with a <em class="s">conversation.</em></h2>

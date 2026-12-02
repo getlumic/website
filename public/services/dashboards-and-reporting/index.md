@@ -2,7 +2,7 @@
 title: "Live ERP dashboards and reporting | lumic"
 description: "Sales and margin, receivables, purchasing, job costing and consolidated financials, read live from your ERP. Dashboards only read; nothing posts from them."
 canonical: https://get-lumic.com/services/dashboards-and-reporting/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Live ERP dashboards and reporting | lumic
@@ -18,8 +18,6 @@ Sales and margin, receivables, purchasing, job costing and consolidated financia
 Works with: [the ERP and accounting systems your team runs](https://get-lumic.com/systems/), including [systems with no API](https://get-lumic.com/systems/no-api/).
 
 [Book a call](https://cal.com/lumic/20-minute-call) See the dashboards
-
-In production
 
 ## Eighteen live dashboards, running every day.
 

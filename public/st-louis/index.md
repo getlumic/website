@@ -2,7 +2,7 @@
 title: "St. Louis AI automation firm: custom AI, on site | lumic"
 description: "lumic's St. Louis AI team works on site beside your people and builds custom AI into any process, in any system you run. lumic travels for the right fit."
 canonical: https://get-lumic.com/st-louis/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # St. Louis AI automation firm: custom AI, on site | lumic
@@ -41,8 +41,6 @@ Illinois
 lumic is an AI company based in St. Louis. Its Forward Deployed Engineers build [custom AI](https://get-lumic.com/ai-implementation/) agents, automations and live dashboards inside the systems a business already runs, and keep them working. lumic builds AI automations for St. Louis businesses, including [vendor bill entry](https://get-lumic.com/services/ap-automation/) into the ERP or accounting software a business runs.
 
 [AI consultant in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
-
-How lumic works
 
 ## lumic starts where the work happens. Live in weeks, not quarters.
 

@@ -2,7 +2,7 @@
 title: "AI consultant in St. Louis: AI consulting firm | lumic"
 description: "AI consultant in St. Louis: lumic's FDEs come on site, build AI automation into the systems a business runs, and keep it working. Free consultation."
 canonical: https://get-lumic.com/st-louis/ai-consulting/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # AI consultant in St. Louis: AI consulting firm | lumic
@@ -20,8 +20,6 @@ lumic is a St. Louis AI automation and consulting firm. Its Forward Deployed Eng
 ## Looking for an AI consultant in St. Louis?
 
 A consultant can tell you where AI fits. lumic also builds it, inside your own systems, and stays to run it.
-
-What lumic automates
 
 ## Advice that ends in a working agent.
 
