@@ -105,11 +105,11 @@ Start with work that happens on a schedule and ends in an entry or a draft: bill
 
 ### Does AI automation replace the ERP or accounting software?
 
-No. The agent works inside the software a team already runs, using its API where one exists and the system’s own screens where it does not. The records it creates are the ones a clerk would key.
+No. The agent works inside the software a team already runs, using its API where one exists and the system’s own screens where it does not. The records it creates are the ones a clerk would key. Details: [AI for ERP: systems lumic works with](https://get-lumic.com/systems/).
 
 ### Can lumic come on site?
 
-Yes. On-site days are in person, and the Metro East in Illinois counts as home territory. Outside the region, the on-site day is by travel and the build runs remotely.
+Yes. On-site days are in person, and the Metro East in Illinois counts as home territory. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ### How does a project start?
 
@@ -126,13 +126,13 @@ With a 20-minute call that costs nothing. After that comes a day on site and a w
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

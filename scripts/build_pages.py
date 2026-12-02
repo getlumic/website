@@ -92,7 +92,7 @@ _STEP_LINK = 'style="margin-top:14px"'
 FOUR_STEPS = f"""<ol class="steps s4 rv">
       <li class="track" aria-hidden="true"><i></i></li>
       <li class="step"><span class="n" aria-hidden="true">01</span><h3>Free consultation.</h3><p>A 20&#8209;minute call.<span class="ph-x"> You walk the team through the work your people do by hand.</span></p><a class="founder-link" {_STEP_LINK} href="{CAL}" target="_blank" rel="noopener">Book a call →</a></li>
-      <li class="step"><span class="n" aria-hidden="true">02</span><h3>On-site day and written proposal.</h3><p>lumic&rsquo;s FDEs work beside your team where the work happens and write a proposal.<span class="ph-x"> They map where AI fits; the proposal says what to build, the timeline, and the cost.</span></p><p style="margin-top:10px"><strong>{PRICE_ONSITE}</strong></p><a class="founder-link" {_STEP_LINK} href="/ai-consulting/">AI consulting →</a></li>
+      <li class="step"><span class="n" aria-hidden="true">02</span><h3>On-site day or recorded sessions, then a written proposal.</h3><p>In Greater St.&nbsp;Louis, lumic&rsquo;s FDEs work beside your team for a day. Everywhere else, your team records the work on screen.<span class="ph-x"> The proposal says what lumic would build, the timeline and the cost.</span></p><p style="margin-top:10px"><strong>{PRICE_ONSITE}</strong></p><a class="founder-link" {_STEP_LINK} href="/ai-consulting/">AI consulting →</a></li>
       <li class="step"><span class="n" aria-hidden="true">03</span><h3>Build.</h3><p>The team builds the agents, automations and dashboards inside your systems and sets up the approval step.<span class="ph-x"> Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.</span></p><p style="margin-top:10px"><strong>Priced in the written proposal.</strong></p><a class="founder-link" {_STEP_LINK} href="/ai-implementation/">AI implementation →</a></li>
       <li class="step"><span class="n" aria-hidden="true">04</span><h3>Managed AI.</h3><p>lumic watches it, tests it every month, fixes what breaks, and upgrades it as AI improves. A person on your team approves what matters.</p><p style="margin-top:10px"><strong>{PRICE_AGENTS}</strong></p><a class="founder-link" {_STEP_LINK} href="/managed-ai/">Managed AI →</a></li>
     </ol>"""
@@ -229,13 +229,13 @@ CONTACT = f"""<!-- ============ CONTACT ============ -->
       <div class="cc-r">
         <div class="who">
           <div class="faces"><img src="/img/founders/christian.jpg" alt="Christian Gonzenbach" width="56" height="56" loading="lazy" decoding="async"><img src="/img/founders/josh.jpg" alt="Joshua Wittenauer" width="56" height="56" loading="lazy" decoding="async"></div>
-          <p>Every engagement is led by <b>a senior FDE</b>, on site.</p>
+          <p>Every engagement is led by <b>a senior FDE</b>.</p>
         </div>
         <div>
           <p class="cc-k">How to start</p>
           <ol class="nx">
             <li><span class="n">1</span><div><b>A 20&#8209;minute call.</b><span>You walk the team through the work your people do by hand.</span></div></li>
-            <li><span class="n">2</span><div><b>An on-site day.</b><span>lumic&rsquo;s FDEs work beside your team where the work happens. They come on site across Greater St.&nbsp;Louis and travel for the right fit.</span></div></li>
+            <li><span class="n">2</span><div><b>An on-site day or recorded workflow sessions.</b><span>In Greater St.&nbsp;Louis, lumic&rsquo;s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.</span></div></li>
             <li><span class="n">3</span><div><b>A written proposal.</b><span>What lumic would build, the timeline, and the cost.</span></div></li>
           </ol>
         </div>
@@ -275,7 +275,7 @@ def ld_text(f):
 LABELS = {"/services/": "Services", "/ai-implementation/": "AI implementation", "/managed-ai/": "Managed AI",
           "/ai-consulting/": "AI consulting", "/ai-agent-skills/": "AI agent skills", "/pricing/": "Pricing",
           "/how-lumic-works/": "How lumic works", "/guardrails/": "Guardrails", "/portfolio/": "Portfolio",
-          "/systems/": "Systems lumic works with", "/faq/": "Common questions", "/st-louis/": "St.\u00a0Louis",
+          "/systems/": "AI for ERP: systems lumic works with", "/faq/": "Common questions", "/st-louis/": "St.\u00a0Louis",
           "/st-louis/ai-consulting/": "AI consulting in St.\u00a0Louis", "/st-louis/metro-east/": "Metro East",
           "/forward-deployed-engineers/": "Forward Deployed Engineers",
           "/forward-deployed-engineers/small-business/": "FDEs for small and mid-size businesses",
@@ -291,6 +291,8 @@ LABELS = {"/services/": "Services", "/ai-implementation/": "AI implementation", 
           "/systems/sage-100/": "Sage 100", "/systems/sage-100/ap-automation/": "Sage 100 AP automation",
           "/systems/sage-100/ar-automation/": "Sage 100 AR automation",
           "/services/ap-automation/po-matching/": "Invoice-to-PO matching",
+          "/remote-ai-automation/": "Remote AI automation", "/systems/no-api/": "ERP with no API",
+          "/systems/quickbooks/": "QuickBooks", "/systems/netsuite/": "NetSuite", "/systems/sage-intacct/": "Sage Intacct",
           "/st-louis/ai-automation/": "AI automation in St.\u00a0Louis",
           "/resources/what-to-automate-first-in-a-st-louis-business/": "What to automate first",
           "/resources/how-to-choose-an-ai-consultant-in-st-louis/": "How to choose an AI consultant in St.\u00a0Louis",
@@ -317,8 +319,41 @@ def crumbs(p):
 
 
 def page_lastmod(p):
-    """The date a page last changed: the sitemap's lastmod and the JSON-LD dateModified, from the same git dates."""
-    return lastmod(SRC / f'{p["id"]}.html', ROOT / "scripts" / "pages.json")
+    """The date a page last changed: the sitemap's lastmod and the JSON-LD dateModified, from the same git dates. A page's date
+    moves with its own src files and its own pages.json entry only (SEO Scout 2026-12-01: real per-page dates, not one build date)."""
+    files = [SRC / f'{p["id"]}.html'] + ([SRC / f'{p["id"]}.jsonld'] if (SRC / f'{p["id"]}.jsonld').exists() else [])
+    return max(lastmod(*files), entry_lastmod(p["id"]))
+
+
+_PJ_AT = {}
+_PJ_LOG = []
+
+
+def _pages_at(sha):
+    """pages.json's page entries at one commit, by id (cached)."""
+    if sha not in _PJ_AT:
+        out = subprocess.run(["git", "-C", str(ROOT), "show", f"{sha}:scripts/pages.json"], capture_output=True).stdout.decode("utf-8")
+        try:
+            _PJ_AT[sha] = {x["id"]: x for x in json.loads(out)["pages"]}
+        except ValueError:
+            _PJ_AT[sha] = {}
+    return _PJ_AT[sha]
+
+
+def entry_lastmod(pid):
+    """The date of the last commit that changed this page's own pages.json entry (today when the working copy differs)."""
+    if not _PJ_LOG:
+        log = subprocess.run(["git", "-C", str(ROOT), "log", "--format=%H %cs", "--", "scripts/pages.json"], capture_output=True, text=True).stdout
+        _PJ_LOG.extend(tuple(l.split()) for l in log.splitlines() if l.strip())
+    today = datetime.date.today().isoformat()
+    cur = {x["id"]: x for x in json.loads(io.open(ROOT / "scripts" / "pages.json", encoding="utf-8").read())["pages"]}.get(pid)
+    if not _PJ_LOG or _pages_at(_PJ_LOG[0][0]).get(pid) != cur:
+        return today
+    for i, (sha, day) in enumerate(_PJ_LOG):
+        before = _pages_at(_PJ_LOG[i + 1][0]).get(pid) if i + 1 < len(_PJ_LOG) else None
+        if _pages_at(sha).get(pid) != before:
+            return day
+    return today
 
 
 # lumic is based in St. Louis and can work with businesses anywhere in the United States (the owner, 2026-11-25): a Service
@@ -332,7 +367,7 @@ def page_ld(p):
     graph = [
         {"@type": p["type"], "@id": url + "#webpage", "url": url, "name": p["title"], "description": p["description"],
          "inLanguage": "en", "about": {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"},
-         "breadcrumb": {"@id": url + "#breadcrumb"}, "dateModified": modified},
+         "isPartOf": {"@id": SITE + "/#website"}, "breadcrumb": {"@id": url + "#breadcrumb"}, "dateModified": modified},
         {"@type": "BreadcrumbList", "@id": url + "#breadcrumb", "itemListElement": [
             {"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(
                 [("Home", SITE + "/")] + [(x["label"], SITE + x["href"]) for x in trail(p)]
@@ -344,6 +379,14 @@ def page_ld(p):
         for g in graph:  # an Article carries the same build-stamped date as its page (never hand-typed)
             if isinstance(g, dict) and g.get("@type") == "Article":
                 g["dateModified"] = modified
+    if p.get("about_software"):  # a systems page is also about the software it works with
+        graph[0]["about"] = [{"@id": SITE + "/#org"}, {"@type": "SoftwareApplication", "name": p["about_software"],
+                                                       "applicationCategory": "BusinessApplication"}]
+    if p.get("systems_hub"):  # the hub lists its system pages
+        kids = [x for x in CFG["pages"] if x.get("parent", {}).get("href") == "/systems/"]
+        graph.append({"@type": "ItemList", "@id": url + "#systems", "name": "Systems pages", "numberOfItems": len(kids),
+                      "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": x["crumb"], "url": SITE + x["path"]}
+                                          for i, x in enumerate(kids)]})
     if p.get("main_service"):  # pages.json "main_service": the page's own Service node (its .jsonld) is the WebPage's mainEntity
         graph[0]["mainEntity"] = {"@id": url + "#service"}
     if p["id"] == "faq":
@@ -391,7 +434,8 @@ def build_page(p):
                  "{{price_build}}": PRICE_BUILD, "{{price_agents}}": PRICE_AGENTS, "{{four_steps}}": FOUR_STEPS, "{{four_steps_plain}}": FOUR_STEPS_PLAIN, "{{at_a_glance}}": glance_items(), "{{price_build_line}}": PRICE_BUILD_LINE, "{{fee_covers}}": FEE_COVERS, "{{fee_covers_line}}": FEE_COVERS_LINE, "{{fee_covers_short}}": FEE_COVERS_SHORT, "{{price_final}}": PRICE_FINAL, "{{arrow}}": ARROW,
                  "{{film_overview}}": FILM_OVERVIEW, "{{films_list}}": films_list(), "{{faq_items}}": faq_items(CFG["faq"], "        "),
                  "{{page_faq}}": faq_items(p.get("faq", []), "        "),
-                 "{{updated}}": '<p class="pf-meta">Updated ' + datetime.date.fromisoformat(page_lastmod(p)).strftime("%B %Y") + "</p>"}.items():
+                 "{{updated}}": '<p class="pf-meta">Updated ' + datetime.date.fromisoformat(page_lastmod(p)).strftime("%B %Y") + "</p>",
+                 "{{reviewed}}": '<p class="pf-meta">Last reviewed: ' + datetime.date.fromisoformat(page_lastmod(p)).strftime("%B %Y") + "</p>"}.items():
         body = body.replace(k, v)
     body = re.sub(r"\{\{related ([^}]+)\}\}", lambda m: related(m.group(1).split()), body)
     assert "{{" not in body, f'{p["id"]}: unfilled token {re.search(r"{{.*?}}", body).group(0)}'
@@ -478,8 +522,11 @@ def build_home():
     title = html.unescape(re.search(r"<title>(.*?)</title>", h).group(1))
     desc = html.unescape(re.search(r'<meta name="description" content="(.*?)">', h).group(1))
     webpage = {"@type": "WebPage", "@id": SITE + "/#webpage", "url": SITE + "/", "name": title, "description": desc, "inLanguage": "en",
-               "about": {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"}, "dateModified": modified}
-    ld["@graph"] = [g for g in ld["@graph"] if g.get("@id") != webpage["@id"]] + [webpage]
+               "about": {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"}, "isPartOf": {"@id": SITE + "/#website"},
+               "dateModified": modified}
+    website = {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": "lumic", "inLanguage": "en",
+               "publisher": {"@id": SITE + "/#org"}}
+    ld["@graph"] = [g for g in ld["@graph"] if g.get("@id") not in (webpage["@id"], website["@id"])] + [website, webpage]
     h = h[:m.start(2)] + json.dumps(ld, ensure_ascii=False, separators=(",", ":")) + h[m.end(2):]
     h = arrows(dashboards(h))
     io.open(f, "w", encoding="utf-8", newline="\n").write(h)

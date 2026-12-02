@@ -14,18 +14,18 @@ Profiles: https://www.linkedin.com/company/get-lumic | https://github.com/getlum
 
 ## lumic at a glance
 - What it is: A St. Louis AI automation firm. Its Forward Deployed Engineers (FDEs) build AI into the processes and systems a business already runs, then keep it working on a monthly retainer.
-- Where: Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere else in the United States by travel and remotely.
+- Where: Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere else in the United States remotely, from recorded workflow sessions.
 - Who it is for: Owner-run and mid-size businesses with repetitive work done by hand, for example manufacturers, distributors and service firms.
 - What it builds: AI agents, automations and live dashboards for the order desk, email, vendor bills, cash receipts, payroll entries, month-end and reporting.
 - How it is controlled: A person approves what matters before anything posts, and every action is logged.
 - Systems: lumic works with the ERP, accounting, email and spreadsheet tools a team already uses. https://get-lumic.com/systems/
 - Pricing: Free consultation. On-site work $1,500/day, credited toward phase one. The build is a separate, one-time cost, priced in the written proposal. Managed AI from $250 to $5,000 a month, depending on scope.
-- How to start: A 20-minute call, an on-site day, then a written proposal. hello@get-lumic.com or (618) 979-6837
+- How to start: A 20-minute call, an on-site day or recorded workflow sessions, then a written proposal. hello@get-lumic.com or (618) 979-6837
 
 ## How an engagement runs
 - A 20-minute call.
-- An on-site day beside the team. AI consulting, on site: https://get-lumic.com/ai-consulting/
-- The build, priced in the written proposal after the on-site day. AI implementation: https://get-lumic.com/ai-implementation/
+- An on-site day beside the team in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States. AI consulting, on site: https://get-lumic.com/ai-consulting/ Remote AI automation: https://get-lumic.com/remote-ai-automation/
+- The build, priced in the written proposal. AI implementation: https://get-lumic.com/ai-implementation/
 - Managed AI services on a monthly retainer. Managed AI services: https://get-lumic.com/managed-ai/
 - The prices are in "lumic at a glance" above and at https://get-lumic.com/pricing/
 
@@ -35,6 +35,19 @@ lumic, a St. Louis AI automation firm, works on site across Greater St. Louis, i
 - AI automation in St. Louis: https://get-lumic.com/st-louis/ai-automation/
 - AI consulting in St. Louis: https://get-lumic.com/st-louis/ai-consulting/
 - How to choose an AI consultant in St. Louis: https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/
+
+## AI for ERP
+lumic builds AI agents that work inside the ERP and accounting systems a business already runs, through an API where one exists and through the screens where it does not. A person approves each entry before it posts.
+- AI for ERP, the systems and the jobs: https://get-lumic.com/systems/
+- Sage 100: https://get-lumic.com/systems/sage-100/
+- NetSuite: https://get-lumic.com/systems/netsuite/
+- QuickBooks Online and QuickBooks Desktop: https://get-lumic.com/systems/quickbooks/
+- Sage Intacct: https://get-lumic.com/systems/sage-intacct/
+- An ERP with no API: https://get-lumic.com/systems/no-api/
+
+## Remote delivery
+A remote engagement starts from a few hours of recorded workflow sessions, which are screen recordings of the client's own process. No on-site work is needed. On-site days are available in Greater St. Louis.
+- Remote AI automation: https://get-lumic.com/remote-ai-automation/
 
 ## How lumic keeps it working
 - Releases at night, checked by morning: changes ship after hours; before the day starts, every app is restarted and checked, and one that fails its check rolls back to the last good version by itself.
@@ -107,7 +120,7 @@ lumic's leadership is finance trained and based in St. Louis. They have done the
 
 - Christian Gonzenbach, Forward Deployed Engineer. Finance trained. Designed the AP, payroll and month-end agents lumic builds, and reviews their work before it goes live.
 - Joshua Wittenauer, CFP®, Forward Deployed Engineer. Corporate-finance trained, with Power BI and SQL by trade. Leads lumic's AI-agent work and how each agent handles client data.
-- Every engagement is led by a senior FDE, on site.
+- Every engagement is led by a senior FDE.
 
 ## On-site area
 On site in Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. lumic travels for the right fit.
@@ -118,7 +131,7 @@ On site in Greater St. Louis: St. Louis City, St. Louis County, St. Charles Coun
 - Details: https://get-lumic.com/pricing/ | Book a call to talk real pricing: https://cal.com/lumic/20-minute-call
 
 ## How to start
-A 20-minute call, then an on-site day beside the team, then a written proposal with what lumic would build, the timeline and the cost. Contact: hello@get-lumic.com or (618) 979-6837
+A 20-minute call, then an on-site day beside the team (Greater St. Louis) or a few hours of recorded workflow sessions (anywhere else in the United States), then a written proposal with what lumic would build, the timeline and the cost. Contact: hello@get-lumic.com or (618) 979-6837
 
 ## Pages
 - [Home](https://get-lumic.com/): what lumic does, the demo film, services, lead portfolio, systems, contact ([markdown](https://get-lumic.com/index.md))
@@ -136,6 +149,7 @@ A 20-minute call, then an on-site day beside the team, then a written proposal w
 - [Order desk and customer service](https://get-lumic.com/services/order-desk-and-customer-service/): AI order entry and sales order automation: the order desk agent: reads purchase orders and customer emails, drafts the sales order and the reply; a person checks and sends each one; stock questions by email; where it runs: a lumic computer, or packaged for your own AI ([markdown](https://get-lumic.com/services/order-desk-and-customer-service/index.md))
 - [Portfolio](https://get-lumic.com/portfolio/): every agent and dashboard lumic runs in production; clients kept private ([markdown](https://get-lumic.com/portfolio/index.md))
 - [How lumic works](https://get-lumic.com/how-lumic-works/): the method: FDEs, the four steps (free consultation, on-site day and written proposal, build, managed AI), how each agent is built and run, approvals and access, leadership ([markdown](https://get-lumic.com/how-lumic-works/index.md))
+- [Remote AI automation](https://get-lumic.com/remote-ai-automation/): remote AI automation for small and mid-size businesses anywhere in the United States: recorded workflow sessions instead of an on-site day, the five steps, remote vs on site in a table, which jobs fit, how a remote agent reaches the systems, approval, support during and after the build, based in St. Louis ([markdown](https://get-lumic.com/remote-ai-automation/index.md))
 - [Guardrails](https://get-lumic.com/guardrails/): the practices on every agent, as already stated across the site: a person approves every entry, everything logged, access limited to the job, and any agent can be paused or revoked at any time ([markdown](https://get-lumic.com/guardrails/index.md))
 - [Pricing](https://get-lumic.com/pricing/): starting prices: free consultation, on-site day rate, managed AI as one monthly range by scope, a job installed on your own AI; starting points, not quotes ([markdown](https://get-lumic.com/pricing/index.md))
 - [Manufacturing](https://get-lumic.com/industries/manufacturing/): AI agents for a manufacturer's back office: AP against POs, job costing, purchasing; anonymized live proof ([markdown](https://get-lumic.com/industries/manufacturing/index.md))
@@ -148,13 +162,14 @@ A 20-minute call, then an on-site day beside the team, then a written proposal w
 - [Forward Deployed Engineers](https://get-lumic.com/forward-deployed-engineers/): what a Forward Deployed Engineer is, for a business buying the service: on site, builds inside the client's systems, stays to run it; FDE vs a consultant ([markdown](https://get-lumic.com/forward-deployed-engineers/index.md))
 - [Small and mid-size businesses](https://get-lumic.com/forward-deployed-engineers/small-business/): Forward Deployed Engineers (FDEs) for small and mid-size businesses: what an FDE is, why instead of a hire or a software license, one job at a time, proof, starting prices, approval ([markdown](https://get-lumic.com/forward-deployed-engineers/small-business/index.md))
 - [FAQ](https://get-lumic.com/faq/): common questions: FDEs, where the agent runs, access, approvals, time to go live, cost, area ([markdown](https://get-lumic.com/faq/index.md))
-- [Systems](https://get-lumic.com/systems/): the systems lumic works with; how an agent works inside a system; links to each systems page; with an API or without one ([markdown](https://get-lumic.com/systems/index.md))
+- [Systems](https://get-lumic.com/systems/): AI for ERP: AI agents for the ERP and accounting systems a business already runs; what an AI agent for an ERP is; three ways to add AI to an ERP; the systems and the jobs, in tables; ERPs with no API; who builds custom agents; how a project starts ([markdown](https://get-lumic.com/systems/index.md))
 - [QuickBooks](https://get-lumic.com/systems/quickbooks/): capability page: lumic works with QuickBooks Online and Desktop; vendor bills in QuickBooks Desktop; the jobs an agent does there; approval ([markdown](https://get-lumic.com/systems/quickbooks/index.md))
 - [NetSuite](https://get-lumic.com/systems/netsuite/): capability page: lumic works with NetSuite; the jobs an agent does there; approval ([markdown](https://get-lumic.com/systems/netsuite/index.md))
-- [Sage 100](https://get-lumic.com/systems/sage-100/): capability page: lumic works with Sage 100; the jobs an agent does there (AP and AR automation); Sage 100 business intelligence: live dashboards; approval ([markdown](https://get-lumic.com/systems/sage-100/index.md))
+- [Sage 100](https://get-lumic.com/systems/sage-100/): AI for Sage 100: what AI does in Sage 100 (AP, flags, cash receipts, collections, month-end, bank reconciliation, purchase orders, reporting), how to automate AP in Sage 100 step by step, the options, how the agent connects, Sage 100 business intelligence: live dashboards, on site in St. Louis or remote ([markdown](https://get-lumic.com/systems/sage-100/index.md))
 - [AP automation](https://get-lumic.com/systems/sage-100/ap-automation/): Sage 100 AP automation: an agent reads each vendor bill, matches the PO, prepares the AP invoice and PO receipt in an unposted batch; flags; access; a person posts ([markdown](https://get-lumic.com/systems/sage-100/ap-automation/index.md))
 - [AR automation](https://get-lumic.com/systems/sage-100/ar-automation/): Sage 100 AR automation: an agent reads remittances and ACH detail, prepares the cash receipt in Sage 100 for a person to approve, and drafts collections emails from live aging for a person to send; access; approval ([markdown](https://get-lumic.com/systems/sage-100/ar-automation/index.md))
 - [Sage Intacct](https://get-lumic.com/systems/sage-intacct/): capability page: lumic works with Sage Intacct; the jobs an agent does there; approval ([markdown](https://get-lumic.com/systems/sage-intacct/index.md))
+- [ERP with no API](https://get-lumic.com/systems/no-api/): AI automation for an ERP with no API: who can implement it (reseller, RPA implementer, FDE firm), what no API means, how an agent reaches a system with no API (an interface, files, the screens), AI agent vs RPA, controls, which systems, upkeep ([markdown](https://get-lumic.com/systems/no-api/index.md))
 - [Month-end red flags](https://get-lumic.com/resources/month-end-red-flags/): the free checklist: ten month-end red flags service firms usually miss; PDF download ([markdown](https://get-lumic.com/resources/month-end-red-flags/index.md))
 - [How to implement AI in a small business](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/): a guide: how to implement AI in a small business, step by step: pick one job, map it, build inside the systems, put a person on approval, keep it working ([markdown](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/index.md))
 - [AI agents for accounting](https://get-lumic.com/resources/ai-agent-for-accounting/): a guide: what an AI agent for accounting does, which accounting jobs fit, how approval and access work, and how to start ([markdown](https://get-lumic.com/resources/ai-agent-for-accounting/index.md))

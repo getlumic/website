@@ -566,3 +566,16 @@ section:has(+ .related-s){padding-bottom:clamp(56px,6vw,80px) !important}
 .glance dd{margin:6px 0 0;color:var(--text);line-height:1.55}
 @media (min-width:960px){.glance{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:959px){#glance{padding-top:16px!important;padding-bottom:0!important}.glance{margin-top:16px}.glance>div{padding:12px 0}.glance dd{margin-top:2px;line-height:1.5}}
+
+/* ---------- data tables (2026-12): hairline rules, left-aligned text, tabular numbers, no fills ---------- */
+.dt-wrap{margin-top:40px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.dt{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5;font-variant-numeric:tabular-nums}
+.dt thead th{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);text-align:left;padding:0 24px 12px 0;vertical-align:bottom;border-bottom:var(--hair)}
+.dt tbody th{font-size:15px;font-weight:600;color:var(--text-strong);text-align:left;padding:16px 24px 16px 0;vertical-align:top;border-bottom:var(--hair);min-width:9em}
+.dt td{padding:16px 24px 16px 0;border-bottom:var(--hair);vertical-align:top;color:var(--text)}
+.dt tr>:last-child{padding-right:0}
+.dt a{color:var(--primary-d);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+@media (max-width:720px){.dt{min-width:640px;font-size:14px}.dt tbody th{font-size:14px}}
+.page-hero .pf-meta{margin-top:14px;font-size:13px;font-weight:500;color:var(--muted)}
+.page-hero .pf-meta a{color:inherit}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}

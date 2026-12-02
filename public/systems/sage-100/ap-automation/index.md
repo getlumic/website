@@ -85,24 +85,28 @@ The agent leaves the batch unposted. Flagged bills wait for a person’s approva
 
 Yes. A lumic agent works with Sage 100 on its own dedicated computer, under its own login. It reads each vendor bill, matches it to the PO, and prepares the AP invoice and PO receipt in an unposted batch. A person reviews the batch and posts it.
 
+### Does Sage 100 AP automation need an on-site visit?
+
+Not outside Greater St. Louis. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed. In Greater St. Louis, an on-site day is available. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+
 ## Related
 
 - [AP automation](https://get-lumic.com/services/ap-automation/)
 - [Sage 100](https://get-lumic.com/systems/sage-100/)
-- [Sage 100 AR automation](https://get-lumic.com/systems/sage-100/ar-automation/)
-- [Pricing](https://get-lumic.com/pricing/)
+- [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
+- [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 
 ## Based in St. Louis. Start with a conversation.
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

@@ -69,8 +69,12 @@
       "href": "/services/dashboards-and-reporting/"
     },
     {
-      "label": "Systems",
+      "label": "AI for ERP",
       "href": "/systems/"
+    },
+    {
+      "label": "Remote AI automation",
+      "href": "/remote-ai-automation/"
     },
     {
       "label": "Manufacturing",
@@ -456,6 +460,44 @@
       "films": []
     },
     {
+      "id": "remote-ai-automation",
+      "path": "/remote-ai-automation/",
+      "crumb": "Remote AI automation",
+      "purpose": "remote AI automation for small and mid-size businesses anywhere in the United States: recorded workflow sessions instead of an on-site day, the five steps, remote vs on site in a table, which jobs fit, how a remote agent reaches the systems, approval, support during and after the build, based in St. Louis",
+      "title": "Remote AI automation for small businesses | lumic",
+      "description": "lumic builds AI agents for businesses anywhere in the United States. Your team records the work on screen, and a person approves each entry.",
+      "type": "WebPage",
+      "films": [],
+      "h1": "Remote AI automation for small and mid-size businesses.",
+      "main_service": true,
+      "faq": [
+        {
+          "q": "Does lumic need to visit in person?",
+          "a": "No. For a remote client, lumic maps the job from screen recordings instead of a visit, then builds the agent and stays in touch through the build. Businesses in Greater St. Louis can still book an on-site day."
+        },
+        {
+          "q": "What does your team need to record?",
+          "a": "One job, done the way it is done today, on screen. For example: entering a day of vendor bills, applying a batch of cash receipts, or building a month-end entry. Include the exceptions, because those are what the agent has to handle."
+        },
+        {
+          "q": "Can lumic automate a desktop or on-premises system remotely?",
+          "a": "Yes. Older desktop accounting software and in-house databases are handled like cloud systems: the agent reaches them through an API where one exists, or through the screens your team uses."
+        },
+        {
+          "q": "Which businesses does remote delivery fit?",
+          "a": "Owner-run and mid-size businesses with repetitive work done by hand on a screen, for example manufacturers, distributors and service firms. It fits a team that wants the work done inside the systems it already uses, with a person approving what matters."
+        },
+        {
+          "q": "Is this the same as buying automation software?",
+          "a": "No. lumic does not sell software for you to configure. Its FDEs build the agent around your process, and lumic keeps it working every month."
+        },
+        {
+          "q": "Where is lumic based?",
+          "a": "In St. Louis, Missouri. lumic works on site across Greater St. Louis, including the Metro East in Illinois, and remotely with businesses anywhere else in the United States."
+        }
+      ]
+    },
+    {
       "id": "guardrails",
       "path": "/guardrails/",
       "crumb": "Guardrails",
@@ -523,7 +565,8 @@
       "faq": [
         {
           "q": "Does lumic work outside St. Louis?",
-          "a": "Yes. lumic is based in St. Louis and can work with businesses anywhere in the United States. On-site days are in person: across Greater St. Louis as standard, and elsewhere by travel. The rest of the work runs remotely."
+          "a": "Yes. lumic is based in St. Louis and can work with businesses anywhere in the United States. On-site days are in person across Greater St. Louis. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed.",
+          "html": "Yes. lumic is based in St. Louis and can work with businesses anywhere in the United States. On-site days are in person across Greater St. Louis. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed. Details: <a href=\"/remote-ai-automation/\">remote AI automation</a>."
         },
         {
           "q": "What is an FDE?",
@@ -621,11 +664,13 @@
         },
         {
           "q": "Does AI automation replace the ERP or accounting software?",
-          "a": "No. The agent works inside the software a team already runs, using its API where one exists and the system's own screens where it does not. The records it creates are the ones a clerk would key."
+          "a": "No. The agent works inside the software a team already runs, using its API where one exists and the system's own screens where it does not. The records it creates are the ones a clerk would key.",
+          "html": "No. The agent works inside the software a team already runs, using its API where one exists and the system's own screens where it does not. The records it creates are the ones a clerk would key. Details: <a href=\"/systems/\">AI for ERP: systems lumic works with</a>."
         },
         {
           "q": "Can lumic come on site?",
-          "a": "Yes. On-site days are in person, and the Metro East in Illinois counts as home territory. Outside the region, the on-site day is by travel and the build runs remotely."
+          "a": "Yes. On-site days are in person, and the Metro East in Illinois counts as home territory. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed.",
+          "html": "Yes. On-site days are in person, and the Metro East in Illinois counts as home territory. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed. Details: <a href=\"/remote-ai-automation/\">remote AI automation</a>."
         },
         {
           "q": "How does a project start?",
@@ -679,7 +724,8 @@
         },
         {
           "q": "Where are lumic's FDEs based?",
-          "a": "In St. Louis. They can work with businesses anywhere in the United States: on site across Greater St. Louis, Missouri and Illinois, and by travel and remotely elsewhere."
+          "a": "In St. Louis. They work on site across Greater St. Louis, Missouri and Illinois. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed.",
+          "html": "In St. Louis. They work on site across Greater St. Louis, Missouri and Illinois. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed. Details: <a href=\"/remote-ai-automation/\">remote AI automation</a>."
         },
         {
           "q": "What do lumic's FDEs build?",
@@ -737,11 +783,36 @@
       "path": "/systems/",
       "crumb": "Systems",
       "systems_hub": true,
-      "purpose": "the systems lumic works with; how an agent works inside a system; links to each systems page; with an API or without one",
-      "title": "Systems lumic works with: any software you run | lumic",
-      "description": "ERP, accounting, CRM, email, spreadsheets, payroll and desktop apps: through an API where there is one, through the screen where there isn't.",
+      "purpose": "AI for ERP: AI agents for the ERP and accounting systems a business already runs; what an AI agent for an ERP is; three ways to add AI to an ERP; the systems and the jobs, in tables; ERPs with no API; who builds custom agents; how a project starts",
+      "title": "AI for ERP: agents for the ERP you already run | lumic",
+      "description": "AI for ERP without replacing it. lumic builds AI agents that work with QuickBooks, NetSuite, Sage 100, Sage Intacct and more. A person approves each entry.",
       "type": "CollectionPage",
-      "films": []
+      "films": [],
+      "h1": "AI agents for the ERP and accounting systems your team already runs.",
+      "main_service": true,
+      "faq": [
+        {
+          "q": "What is the best AI for ERP?",
+          "a": "There is no single best AI for ERP. It depends on the ERP, the job and who will keep it running. An ERP's built-in AI fits jobs the vendor already covers. Packaged software fits a standard process on a supported ERP. A custom agent fits a job that spans two systems, breaks the standard path often, or sits in software with no API."
+        },
+        {
+          "q": "Does adding AI mean replacing the ERP?",
+          "a": "No. A lumic agent works inside the ERP your team already runs. There is no migration and no new system to learn."
+        },
+        {
+          "q": "Can an AI agent post entries to the ERP by itself?",
+          "a": "A lumic agent does not. It prepares each entry, and a person on your team approves it before anything posts. Every action the agent takes is logged."
+        },
+        {
+          "q": "Which ERP systems does lumic work with?",
+          "a": "QuickBooks Online and QuickBooks Desktop, NetSuite, Sage 100, Sage Intacct, Microsoft Dynamics 365 Business Central, Acumatica and Xero, along with the payroll, email and spreadsheet tools around them."
+        },
+        {
+          "q": "Does lumic work with businesses outside St. Louis?",
+          "a": "Yes. lumic is based in St. Louis and works on site across Greater St. Louis. For businesses anywhere else in the United States it works remotely, from a few hours of recorded workflow sessions.",
+          "html": "Yes. lumic is based in St. Louis and works on site across Greater St. Louis. For businesses anywhere else in the United States it works remotely, from a few hours of recorded workflow sessions. Details: <a href=\"/remote-ai-automation/\">remote AI automation</a>."
+        }
+      ]
     },
     {
       "id": "quickbooks",
@@ -788,11 +859,36 @@
         "href": "/systems/"
       },
       "system": "sage-100",
-      "purpose": "capability page: lumic works with Sage 100; the jobs an agent does there (AP and AR automation); Sage 100 business intelligence: live dashboards; approval",
-      "title": "Sage 100 automation and dashboards | lumic",
-      "description": "lumic works with Sage 100. An agent prepares bills, receipts and entries on its own computer, dashboards read live, and a person approves each entry.",
+      "purpose": "AI for Sage 100: what AI does in Sage 100 (AP, flags, cash receipts, collections, month-end, bank reconciliation, purchase orders, reporting), how to automate AP in Sage 100 step by step, the options, how the agent connects, Sage 100 business intelligence: live dashboards, on site in St. Louis or remote",
+      "title": "AI for Sage 100: agents for AP, AR and month-end | lumic",
+      "description": "lumic's AI agents work with Sage 100: vendor bills, PO receipts, cash receipts and month-end entries prepared in unposted batches. A person posts each.",
       "type": "WebPage",
-      "films": []
+      "films": [],
+      "h1": "AI agents and live dashboards that work with Sage 100.",
+      "main_service": true,
+      "about_software": "Sage 100",
+      "faq": [
+        {
+          "q": "Can AI work with Sage 100?",
+          "a": "Yes. A lumic agent prepares AP invoices, PO receipts, cash receipts and journal entries in unposted Sage 100 batches, under a login of its own. A person reviews and posts each batch."
+        },
+        {
+          "q": "Does the agent post to Sage 100 on its own?",
+          "a": "No. The agent prepares the batch and leaves it unposted. A person on your team reviews it and posts it. Flagged items wait for a person's approval."
+        },
+        {
+          "q": "Does Sage 100 have to be replaced?",
+          "a": "No. Sage 100 stays the system of record, and the agent works in it as it is set up today. Nothing is migrated."
+        },
+        {
+          "q": "Is this Sage 100 AP automation software?",
+          "a": "No. lumic does not sell software to configure yourself. Its FDEs build an agent around your AP process in Sage 100, and lumic watches it, tests it every month, fixes what breaks and upgrades it."
+        },
+        {
+          "q": "Can lumic work with a Sage 100 business outside St. Louis?",
+          "a": "Yes. Outside Greater St. Louis, lumic works remotely from a few hours of recorded workflow sessions. No on-site visit is needed."
+        }
+      ]
     },
     {
       "id": "sage-100-ap-automation",
@@ -819,6 +915,11 @@
         {
           "q": "Can AI work with Sage 100?",
           "a": "Yes. A lumic agent works with Sage 100 on its own dedicated computer, under its own login. It reads each vendor bill, matches it to the PO, and prepares the AP invoice and PO receipt in an unposted batch. A person reviews the batch and posts it."
+        },
+        {
+          "q": "Does Sage 100 AP automation need an on-site visit?",
+          "a": "Not outside Greater St. Louis. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed. In Greater St. Louis, an on-site day is available.",
+          "html": "Not outside Greater St. Louis. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed. In Greater St. Louis, an on-site day is available. Details: <a href=\"/remote-ai-automation/\">remote AI automation</a>."
         }
       ]
     },
@@ -868,6 +969,49 @@
       "description": "lumic works with Sage Intacct. An agent prepares bills, cash receipts and close entries in Intacct, and a person approves before anything posts.",
       "type": "WebPage",
       "films": []
+    },
+    {
+      "id": "systems-no-api",
+      "path": "/systems/no-api/",
+      "crumb": "ERP with no API",
+      "parent": {
+        "label": "Systems",
+        "href": "/systems/"
+      },
+      "system": [
+        "quickbooks",
+        "sage-100"
+      ],
+      "purpose": "AI automation for an ERP with no API: who can implement it (reseller, RPA implementer, FDE firm), what no API means, how an agent reaches a system with no API (an interface, files, the screens), AI agent vs RPA, controls, which systems, upkeep",
+      "title": "AI automation for an ERP with no API | lumic",
+      "description": "Who can automate an ERP with no API? lumic builds AI agents that work through the screens your team uses. A person approves each entry before it posts.",
+      "type": "WebPage",
+      "films": [],
+      "h1": "AI automation for an ERP with no API.",
+      "main_service": true,
+      "faq": [
+        {
+          "q": "Can AI automate an ERP that has no API?",
+          "a": "Yes. An AI agent can work through the same screens a person uses, with a login of its own. A lumic agent prepares each entry and checks each step, and a person approves before anything posts."
+        },
+        {
+          "q": "Is this screen scraping?",
+          "a": "Not in the old sense. The agent uses a supported interface or the system's own files where they exist. Where they do not, it works the screens the way a trained clerk would, reads what is on them, and stops when something does not match."
+        },
+        {
+          "q": "Does the ERP have to be upgraded or replaced?",
+          "a": "No. The agent works inside the system your team already runs. There is no new system to learn."
+        },
+        {
+          "q": "Does the agent post entries by itself?",
+          "a": "A lumic agent does not. It prepares the entry and a person on your team approves it. The final post stays with that person, and every action is logged."
+        },
+        {
+          "q": "Can this be done remotely?",
+          "a": "Yes. Your team records a few hours of the job on screen, and lumic builds from those recordings. No on-site visit is needed. Businesses in Greater St. Louis can still choose an on-site day.",
+          "html": "Yes. Your team records a few hours of the job on screen, and lumic builds from those recordings. No on-site visit is needed. Businesses in Greater St. Louis can still choose an on-site day. Details: <a href=\"/remote-ai-automation/\">remote AI automation</a>."
+        }
+      ]
     },
     {
       "id": "month-end-red-flags",
@@ -945,7 +1089,7 @@
     },
     {
       "q": "Where",
-      "a": "Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere else in the United States by travel and remotely.",
+      "a": "Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere else in the United States remotely, from recorded workflow sessions.",
       "page": true
     },
     {
@@ -964,7 +1108,7 @@
     {
       "q": "Systems",
       "a": "lumic works with the ERP, accounting, email and spreadsheet tools a team already uses.",
-      "html": "lumic works with the ERP, accounting, email and spreadsheet tools a team already uses: <a href=\"/systems/\">Systems lumic works with</a>.",
+      "html": "lumic works with the ERP, accounting, email and spreadsheet tools a team already uses: <a href=\"/systems/\">AI for ERP: systems lumic works with</a>.",
       "page": true
     },
     {
@@ -975,8 +1119,8 @@
     },
     {
       "q": "How to start",
-      "a": "A 20-minute call, an on-site day, then a written proposal. hello@get-lumic.com or (618) 979-6837",
-      "html": "A 20&#8209;minute call, an on-site day, then a written proposal. <a href=\"mailto:hello@get-lumic.com?subject=lumic%20intro%20call\">hello@get-lumic.com</a>"
+      "a": "A 20-minute call, an on-site day or recorded workflow sessions, then a written proposal. hello@get-lumic.com or (618) 979-6837",
+      "html": "A 20&#8209;minute call, an on-site day or recorded workflow sessions, then a written proposal. <a href=\"mailto:hello@get-lumic.com?subject=lumic%20intro%20call\">hello@get-lumic.com</a>"
     }
   ],
   "faq": [
@@ -1010,7 +1154,8 @@
     },
     {
       "q": "Do you work outside St. Louis?",
-      "a": "Yes. lumic is based in St. Louis and can work with businesses anywhere in the United States. On-site days are in person: across Greater St. Louis as standard, and elsewhere by travel. The rest of the work runs remotely."
+      "a": "Yes. lumic is based in St. Louis and can work with businesses anywhere in the United States. On-site days are in person across Greater St. Louis. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed.",
+      "html": "Yes. lumic is based in St. Louis and can work with businesses anywhere in the United States. On-site days are in person across Greater St. Louis. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed. Details: <a href=\"/remote-ai-automation/\">remote AI automation</a>."
     },
     {
       "q": "Does lumic sell software?",

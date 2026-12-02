@@ -1,13 +1,13 @@
 ---
-title: "lumic | St. Louis AI company: custom AI and FDEs"
-description: "lumic (get-lumic.com) is a St. Louis AI automation firm. Its FDEs build custom AI agents, automations and dashboards into the systems a business runs."
+title: "lumic | AI agents for ERP and accounting systems, St. Louis"
+description: "lumic (get-lumic.com) is a St. Louis AI automation firm. Its AI agents work with the ERP and accounting systems you run, on site or remotely."
 canonical: https://get-lumic.com/
 last_updated: 2026-12-01
 ---
 
-# lumic | St. Louis AI company: custom AI and FDEs
+# lumic | AI agents for ERP and accounting systems, St. Louis
 
-> lumic (get-lumic.com) is a St. Louis AI automation firm. Its FDEs build custom AI agents, automations and dashboards into the systems a business runs.
+> lumic (get-lumic.com) is a St. Louis AI automation firm. Its AI agents work with the ERP and accounting systems you run, on site or remotely.
 
 Source: https://get-lumic.com/ | Contact: hello@get-lumic.com or (618) 979-6837
 
@@ -125,7 +125,10 @@ If your team runs it, lumic can work with it.
 
 Client names stay private.
 
-[How lumic works with your systems](https://get-lumic.com/systems/)
+lumic’s AI agents work with the ERP and accounting systems a business already runs. Outside Greater St. Louis, lumic works remotely with businesses anywhere in the United States.
+
+- [AI agents for ERP and accounting systems](https://get-lumic.com/systems/)
+- [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 
 How lumic engages
 
@@ -139,9 +142,9 @@ A 20‑minute call. You walk the team through the work your people do by hand.
 
 - [Book a call](https://cal.com/lumic/20-minute-call)
 
-### On-site day and written proposal.
+### On-site day or recorded sessions, then a written proposal.
 
-lumic’s FDEs work beside your team where the work happens and write a proposal. They map where AI fits; the proposal says what to build, the timeline, and the cost.
+In Greater St. Louis, lumic’s FDEs work beside your team for a day. Everywhere else, your team records the work on screen. The proposal says what lumic would build, the timeline and the cost.
 
 On-site work $1,500/day, credited toward phase one.
 
@@ -249,13 +252,13 @@ Looking for an [AI consultant in St. Louis](https://get-lumic.com/st-louis/ai-co
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 What happens next
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

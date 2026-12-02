@@ -15,6 +15,8 @@ Source: https://get-lumic.com/systems/netsuite/ | Contact: hello@get-lumic.com o
 
 lumic works with NetSuite. An agent prepares vendor bills, cash receipts and close entries in NetSuite, the same records your team keys today, and a person approves before anything posts. lumic builds it on site and keeps it working.
 
+Last reviewed: December 2026
+
 [Book a call](https://cal.com/lumic/20-minute-call) See the jobs
 
 ## Built around your NetSuite, not a template.
@@ -63,6 +65,10 @@ lumic builds it, and keeps it working.
 - A long reimplementation project → One job at a time, live in weeks
 - Build-and-ghost consultants → A team that stays on
 
+## Can an AI agent enter vendor bills into NetSuite?
+
+Yes. A lumic agent reads each vendor bill from email, finds the vendor and the purchase order in NetSuite, and prepares the bill under its own login and role. It flags a price or quantity that differs from the purchase order and an invoice number that already exists. A person on your team approves each bill. NetSuite’s own bill capture fits a standard flow. A custom agent fits when the bill also has to be matched or entered in a second system, or when your approval rule is specific to your business.
+
 ### Free consultation.
 
 On-site work $1,500/day, credited toward phase one.
@@ -83,21 +89,22 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 ## Related
 
-- [Systems lumic works with](https://get-lumic.com/systems/)
+- [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
+- [ERP with no API](https://get-lumic.com/systems/no-api/)
+- [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
-- [Portfolio](https://get-lumic.com/portfolio/)
 
 ## Based in St. Louis. Start with a conversation.
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

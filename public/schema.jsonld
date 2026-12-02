@@ -20,8 +20,8 @@
    "email": "hello@get-lumic.com",
    "telephone": "+1-618-979-6837",
    "slogan": "AI that works with your systems and keeps working.",
-   "description": "lumic is a St. Louis AI automation firm that can work with businesses anywhere in the United States. Its Forward Deployed Engineers (FDEs) build AI into any process, in any system a business runs, and keep it working on a monthly retainer. A person on the client's team approves what matters. It fits any business with repetitive work done by hand, for example manufacturers, distributors and service firms. In production: an AP agent reads each vendor bill from email, matches it to the purchase order and enters it once a person approves. The bills it can't match go to a person with the reason. Live in weeks, not quarters.",
-   "disambiguatingDescription": "lumic (get-lumic.com) is a St. Louis AI automation firm that can work with businesses anywhere in the United States. It is not lumic.ai, Lumiq, Lumicera, Lumico or getlumic.com, and it is not affiliated with Lumic lighting products (trylumic.com).",
+   "description": "lumic is a St. Louis AI automation firm that can work with businesses anywhere in the United States. Its Forward Deployed Engineers build AI agents that work with the ERP and accounting systems a small or mid-sized business already runs, including Sage 100, NetSuite and QuickBooks, on jobs such as accounts payable, invoice-to-PO matching, cash receipts and month-end close. A remote engagement starts from a few hours of recorded workflow sessions, which are screen recordings of the client's own process. No on-site work is needed. On-site days are available in Greater St. Louis. A person on the client's team approves what matters.",
+   "disambiguatingDescription": "lumic (get-lumic.com) is a St. Louis AI automation firm that can work with businesses anywhere in the United States. It is not lumic.ai, LUMIQ (lumiq.ai), Lumicera, Lumico, getlumic.com, LUMIC Sistemas (lumic.com.br, an ERP software vendor) or lumic.fr, and it is not affiliated with Lumic lighting products (trylumic.com).",
    "address": {
     "@type": "PostalAddress",
     "addressLocality": "St. Louis",
@@ -119,7 +119,17 @@
     "Power BI",
     "SQL Server",
     "Google Workspace",
-    "Shopify"
+    "Shopify",
+    "AI agents for ERP",
+    "AI for ERP",
+    "ERP automation",
+    "AI for Sage 100",
+    "AI for NetSuite",
+    "AI for QuickBooks",
+    "AI accounts payable automation",
+    "Invoice-to-PO matching",
+    "Cash application",
+    "Remote AI implementation"
    ],
    "sameAs": [
     "https://www.linkedin.com/company/get-lumic",
@@ -135,7 +145,7 @@
      "contactType": "sales",
      "email": "hello@get-lumic.com",
      "telephone": "+1-618-979-6837",
-     "areaServed": "US",
+     "areaServed": "United States",
      "availableLanguage": "English"
     }
    ],
@@ -287,17 +297,30 @@
    ]
   },
   {
+   "@type": "WebSite",
+   "@id": "https://get-lumic.com/#website",
+   "url": "https://get-lumic.com/",
+   "name": "lumic",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://get-lumic.com/#org"
+   }
+  },
+  {
    "@type": "WebPage",
    "@id": "https://get-lumic.com/#webpage",
    "url": "https://get-lumic.com/",
-   "name": "lumic | St. Louis AI company: custom AI and FDEs",
-   "description": "lumic (get-lumic.com) is a St. Louis AI automation firm. Its FDEs build custom AI agents, automations and dashboards into the systems a business runs.",
+   "name": "lumic | AI agents for ERP and accounting systems, St. Louis",
+   "description": "lumic (get-lumic.com) is a St. Louis AI automation firm. Its AI agents work with the ERP and accounting systems you run, on site or remotely.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"
    },
    "publisher": {
     "@id": "https://get-lumic.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
    },
    "dateModified": "2026-12-01"
   },
@@ -313,6 +336,9 @@
    },
    "publisher": {
     "@id": "https://get-lumic.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
    },
    "breadcrumb": {
     "@id": "https://get-lumic.com/ai-implementation/#breadcrumb"
@@ -441,6 +467,9 @@
    "publisher": {
     "@id": "https://get-lumic.com/#org"
    },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
    "breadcrumb": {
     "@id": "https://get-lumic.com/managed-ai/#breadcrumb"
    },
@@ -568,6 +597,9 @@
    "publisher": {
     "@id": "https://get-lumic.com/#org"
    },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
    "breadcrumb": {
     "@id": "https://get-lumic.com/ai-consulting/#breadcrumb"
    },
@@ -694,10 +726,13 @@
    "publisher": {
     "@id": "https://get-lumic.com/#org"
    },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
    "breadcrumb": {
     "@id": "https://get-lumic.com/ai-agent-skills/#breadcrumb"
    },
-   "dateModified": "2026-12-01"
+   "dateModified": "2026-11-25"
   },
   {
    "@type": "BreadcrumbList",
@@ -813,6 +848,9 @@
    },
    "publisher": {
     "@id": "https://get-lumic.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
    },
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/#breadcrumb"
@@ -946,6 +984,9 @@
    },
    "publisher": {
     "@id": "https://get-lumic.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
    },
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/ap-automation/#breadcrumb"
@@ -1096,6 +1137,9 @@
    "publisher": {
     "@id": "https://get-lumic.com/#org"
    },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/ap-automation/po-matching/#breadcrumb"
    },
@@ -1223,6 +1267,9 @@
    "publisher": {
     "@id": "https://get-lumic.com/#org"
    },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/cash-receipts-and-collections/#breadcrumb"
    },
@@ -1328,6 +1375,9 @@
    "publisher": {
     "@id": "https://get-lumic.com/#org"
    },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/payroll/#breadcrumb"
    },
@@ -1419,6 +1469,9 @@
    "publisher": {
     "@id": "https://get-lumic.com/#org"
    },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/month-end-close/#breadcrumb"
    },
@@ -1509,6 +1562,9 @@
    },
    "publisher": {
     "@id": "https://get-lumic.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
    },
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/dashboards-and-reporting/#breadcrumb"
@@ -1622,6 +1678,9 @@
    },
    "publisher": {
     "@id": "https://get-lumic.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
    },
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/order-desk-and-customer-service/#breadcrumb"
@@ -1744,10 +1803,13 @@
    "publisher": {
     "@id": "https://get-lumic.com/#org"
    },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
    "breadcrumb": {
     "@id": "https://get-lumic.com/portfolio/#breadcrumb"
    },
-   "dateModified": "2026-12-01",
+   "dateModified": "2026-11-25",
    "mainEntity": {
     "@id": "https://get-lumic.com/portfolio/#items"
    }
@@ -1994,6 +2056,9 @@
    "publisher": {
     "@id": "https://get-lumic.com/#org"
    },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
    "breadcrumb": {
     "@id": "https://get-lumic.com/how-lumic-works/#breadcrumb"
    },
@@ -2044,6 +2109,127 @@
   },
   {
    "@type": "WebPage",
+   "@id": "https://get-lumic.com/remote-ai-automation/#webpage",
+   "url": "https://get-lumic.com/remote-ai-automation/",
+   "name": "Remote AI automation for small businesses | lumic",
+   "description": "lumic builds AI agents for businesses anywhere in the United States. Your team records the work on screen, and a person approves each entry.",
+   "inLanguage": "en",
+   "about": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "publisher": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
+   "breadcrumb": {
+    "@id": "https://get-lumic.com/remote-ai-automation/#breadcrumb"
+   },
+   "dateModified": "2026-12-01",
+   "mainEntity": {
+    "@id": "https://get-lumic.com/remote-ai-automation/#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://get-lumic.com/remote-ai-automation/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://get-lumic.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Remote AI automation",
+     "item": "https://get-lumic.com/remote-ai-automation/"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://get-lumic.com/remote-ai-automation/#service",
+   "name": "Remote AI automation",
+   "serviceType": "Remote AI implementation",
+   "provider": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "United States"
+    }
+   ],
+   "audience": {
+    "@type": "BusinessAudience",
+    "name": "Small and mid-sized businesses"
+   },
+   "url": "https://get-lumic.com/remote-ai-automation/",
+   "description": "lumic builds AI agents for small and mid-size businesses anywhere in the United States from a few hours of recorded workflow sessions, with no on-site visit needed. A person on the client's team approves before anything posts.",
+   "availableChannel": {
+    "@type": "ServiceChannel",
+    "name": "Remote delivery from recorded workflow sessions"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://get-lumic.com/remote-ai-automation/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does lumic need to visit in person?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. For a remote client, lumic maps the job from screen recordings instead of a visit, then builds the agent and stays in touch through the build. Businesses in Greater St. Louis can still book an on-site day."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does your team need to record?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "One job, done the way it is done today, on screen. For example: entering a day of vendor bills, applying a batch of cash receipts, or building a month-end entry. Include the exceptions, because those are what the agent has to handle."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can lumic automate a desktop or on-premises system remotely?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Older desktop accounting software and in-house databases are handled like cloud systems: the agent reaches them through an API where one exists, or through the screens your team uses."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which businesses does remote delivery fit?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Owner-run and mid-size businesses with repetitive work done by hand on a screen, for example manufacturers, distributors and service firms. It fits a team that wants the work done inside the systems it already uses, with a person approving what matters."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is this the same as buying automation software?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. lumic does not sell software for you to configure. Its FDEs build the agent around your process, and lumic keeps it working every month."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where is lumic based?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In St. Louis, Missouri. lumic works on site across Greater St. Louis, including the Metro East in Illinois, and remotely with businesses anywhere else in the United States."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "WebPage",
    "@id": "https://get-lumic.com/guardrails/#webpage",
    "url": "https://get-lumic.com/guardrails/",
    "name": "Guardrails: approval, audit log, access and upkeep | lumic",
@@ -2055,10 +2241,13 @@
    "publisher": {
     "@id": "https://get-lumic.com/#org"
    },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
    "breadcrumb": {
     "@id": "https://get-lumic.com/guardrails/#breadcrumb"
    },
-   "dateModified": "2026-12-01"
+   "dateModified": "2026-11-25"
   },
   {
    "@type": "BreadcrumbList",
@@ -2090,6 +2279,9 @@
    },
    "publisher": {
     "@id": "https://get-lumic.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
    },
    "breadcrumb": {
     "@id": "https://get-lumic.com/pricing/#breadcrumb"
@@ -2181,7 +2373,7 @@
        "@type": "UnitPriceSpecification",
        "minPrice": 1500,
        "priceCurrency": "USD",
-       "unitText": "day"
+       "unitText": "DAY"
       }
      },
      {
@@ -2211,6 +2403,9 @@
    },
    "publisher": {
     "@id": "https://get-lumic.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
    },
    "breadcrumb": {
     "@id": "https://get-lumic.com/industries/manufacturing/#breadcrumb"
@@ -2297,10 +2492,13 @@
    "publisher": {
     "@id": "https://get-lumic.com/#org"
    },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
    "breadcrumb": {
     "@id": "https://get-lumic.com/industries/distribution/#breadcrumb"
    },
-   "dateModified": "2026-12-01"
+   "dateModified": "2026-11-26"
   },
   {
    "@type": "BreadcrumbList",
@@ -2382,10 +2580,13 @@
    "publisher": {
     "@id": "https://get-lumic.com/#org"
    },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
    "breadcrumb": {
     "@id": "https://get-lumic.com/industries/service-firms/#breadcrumb"
    },
-   "dateModified": "2026-12-01"
+   "dateModified": "2026-11-25"
   },
   {
    "@type": "BreadcrumbList",
@@ -2467,6 +2668,9 @@
    "publisher": {
     "@id": "https://get-lumic.com/#org"
    },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
    "breadcrumb": {
     "@id": "https://get-lumic.com/st-louis/#breadcrumb"
    },
@@ -2539,7 +2743,7 @@
      "name": "Does lumic work outside St. Louis?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. lumic is based in St. Louis and can work with businesses anywhere in the United States. On-site days are in person: across Greater St. Louis as standard, and elsewhere by travel. The rest of the work runs remotely."
+      "text": "Yes. lumic is based in St. Louis and can work with businesses anywhere in the United States. On-site days are in person across Greater St. Louis. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed. Details: remote AI automation."
      }
     },
     {
@@ -2580,6 +2784,9 @@
    },
    "publisher": {
     "@id": "https://get-lumic.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
    },
    "breadcrumb": {
     "@id": "https://get-lumic.com/st-louis/ai-consulting/#breadcrumb"
@@ -2746,6 +2953,9 @@
    "publisher": {
     "@id": "https://get-lumic.com/#org"
    },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
    "breadcrumb": {
     "@id": "https://get-lumic.com/st-louis/ai-automation/#breadcrumb"
    },
@@ -2844,7 +3054,7 @@
      "name": "Does AI automation replace the ERP or accounting software?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. The agent works inside the software a team already runs, using its API where one exists and the system’s own screens where it does not. The records it creates are the ones a clerk would key."
+      "text": "No. The agent works inside the software a team already runs, using its API where one exists and the system’s own screens where it does not. The records it creates are the ones a clerk would key. Details: AI for ERP: systems lumic works with."
      }
     },
     {
@@ -2852,7 +3062,7 @@
      "name": "Can lumic come on site?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. On-site days are in person, and the Metro East in Illinois counts as home territory. Outside the region, the on-site day is by travel and the build runs remotely."
+      "text": "Yes. On-site days are in person, and the Metro East in Illinois counts as home territory. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed. Details: remote AI automation."
      }
     },
     {
@@ -2878,10 +3088,13 @@
    "publisher": {
     "@id": "https://get-lumic.com/#org"
    },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
    "breadcrumb": {
     "@id": "https://get-lumic.com/st-louis/metro-east/#breadcrumb"
    },
-   "dateModified": "2026-12-01"
+   "dateModified": "2026-11-25"
   },
   {
    "@type": "BreadcrumbList",
@@ -2966,6 +3179,9 @@
    },
    "publisher": {
     "@id": "https://get-lumic.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
    },
    "breadcrumb": {
     "@id": "https://get-lumic.com/forward-deployed-engineers/#breadcrumb"
@@ -3064,7 +3280,7 @@
      "name": "Where are lumic’s FDEs based?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "In St. Louis. They can work with businesses anywhere in the United States: on site across Greater St. Louis, Missouri and Illinois, and by travel and remotely elsewhere."
+      "text": "In St. Louis. They work on site across Greater St. Louis, Missouri and Illinois. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed. Details: remote AI automation."
      }
     },
     {
@@ -3097,6 +3313,9 @@
    },
    "publisher": {
     "@id": "https://get-lumic.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
    },
    "breadcrumb": {
     "@id": "https://get-lumic.com/forward-deployed-engineers/small-business/#breadcrumb"
@@ -3219,10 +3438,13 @@
    "publisher": {
     "@id": "https://get-lumic.com/#org"
    },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
    "breadcrumb": {
     "@id": "https://get-lumic.com/faq/#breadcrumb"
    },
-   "dateModified": "2026-12-01"
+   "dateModified": "2026-11-24"
   },
   {
    "@type": "BreadcrumbList",
@@ -3299,7 +3521,7 @@
      "name": "Do you work outside St. Louis?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. lumic is based in St. Louis and can work with businesses anywhere in the United States. On-site days are in person: across Greater St. Louis as standard, and elsewhere by travel. The rest of the work runs remotely."
+      "text": "Yes. lumic is based in St. Louis and can work with businesses anywhere in the United States. On-site days are in person across Greater St. Louis. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed. Details: remote AI automation."
      }
     },
     {
@@ -3340,8 +3562,8 @@
    "@type": "CollectionPage",
    "@id": "https://get-lumic.com/systems/#webpage",
    "url": "https://get-lumic.com/systems/",
-   "name": "Systems lumic works with: any software you run | lumic",
-   "description": "ERP, accounting, CRM, email, spreadsheets, payroll and desktop apps: through an API where there is one, through the screen where there isn't.",
+   "name": "AI for ERP: agents for the ERP you already run | lumic",
+   "description": "AI for ERP without replacing it. lumic builds AI agents that work with QuickBooks, NetSuite, Sage 100, Sage Intacct and more. A person approves each entry.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"
@@ -3349,10 +3571,16 @@
    "publisher": {
     "@id": "https://get-lumic.com/#org"
    },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/#breadcrumb"
    },
-   "dateModified": "2026-12-01"
+   "dateModified": "2026-12-01",
+   "mainEntity": {
+    "@id": "https://get-lumic.com/systems/#service"
+   }
   },
   {
    "@type": "BreadcrumbList",
@@ -3373,6 +3601,111 @@
    ]
   },
   {
+   "@type": "Service",
+   "@id": "https://get-lumic.com/systems/#service",
+   "name": "AI agents for ERP and accounting systems",
+   "serviceType": "AI agents for ERP and accounting systems",
+   "provider": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "United States"
+    }
+   ],
+   "audience": {
+    "@type": "BusinessAudience",
+    "name": "Small and mid-sized businesses"
+   },
+   "url": "https://get-lumic.com/systems/",
+   "description": "lumic builds AI agents that work inside the ERP and accounting systems a business already runs, through an API or through the screens, and a person approves each entry before it posts."
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://get-lumic.com/systems/#systems",
+   "name": "Systems pages",
+   "numberOfItems": 5,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "QuickBooks",
+     "url": "https://get-lumic.com/systems/quickbooks/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "NetSuite",
+     "url": "https://get-lumic.com/systems/netsuite/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Sage 100",
+     "url": "https://get-lumic.com/systems/sage-100/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Sage Intacct",
+     "url": "https://get-lumic.com/systems/sage-intacct/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "ERP with no API",
+     "url": "https://get-lumic.com/systems/no-api/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://get-lumic.com/systems/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is the best AI for ERP?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There is no single best AI for ERP. It depends on the ERP, the job and who will keep it running. An ERP’s built-in AI fits jobs the vendor already covers. Packaged software fits a standard process on a supported ERP. A custom agent fits a job that spans two systems, breaks the standard path often, or sits in software with no API."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does adding AI mean replacing the ERP?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. A lumic agent works inside the ERP your team already runs. There is no migration and no new system to learn."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can an AI agent post entries to the ERP by itself?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A lumic agent does not. It prepares each entry, and a person on your team approves it before anything posts. Every action the agent takes is logged."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which ERP systems does lumic work with?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "QuickBooks Online and QuickBooks Desktop, NetSuite, Sage 100, Sage Intacct, Microsoft Dynamics 365 Business Central, Acumatica and Xero, along with the payroll, email and spreadsheet tools around them."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does lumic work with businesses outside St. Louis?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. lumic is based in St. Louis and works on site across Greater St. Louis. For businesses anywhere else in the United States it works remotely, from a few hours of recorded workflow sessions. Details: remote AI automation."
+     }
+    }
+   ]
+  },
+  {
    "@type": "WebPage",
    "@id": "https://get-lumic.com/systems/quickbooks/#webpage",
    "url": "https://get-lumic.com/systems/quickbooks/",
@@ -3384,6 +3717,9 @@
    },
    "publisher": {
     "@id": "https://get-lumic.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
    },
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/quickbooks/#breadcrumb"
@@ -3490,6 +3826,9 @@
    "publisher": {
     "@id": "https://get-lumic.com/#org"
    },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/netsuite/#breadcrumb"
    },
@@ -3572,19 +3911,32 @@
    "@type": "WebPage",
    "@id": "https://get-lumic.com/systems/sage-100/#webpage",
    "url": "https://get-lumic.com/systems/sage-100/",
-   "name": "Sage 100 automation and dashboards | lumic",
-   "description": "lumic works with Sage 100. An agent prepares bills, receipts and entries on its own computer, dashboards read live, and a person approves each entry.",
+   "name": "AI for Sage 100: agents for AP, AR and month-end | lumic",
+   "description": "lumic's AI agents work with Sage 100: vendor bills, PO receipts, cash receipts and month-end entries prepared in unposted batches. A person posts each.",
    "inLanguage": "en",
-   "about": {
-    "@id": "https://get-lumic.com/#org"
-   },
+   "about": [
+    {
+     "@id": "https://get-lumic.com/#org"
+    },
+    {
+     "@type": "SoftwareApplication",
+     "name": "Sage 100",
+     "applicationCategory": "BusinessApplication"
+    }
+   ],
    "publisher": {
     "@id": "https://get-lumic.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
    },
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/sage-100/#breadcrumb"
    },
-   "dateModified": "2026-12-01"
+   "dateModified": "2026-12-01",
+   "mainEntity": {
+    "@id": "https://get-lumic.com/systems/sage-100/#service"
+   }
   },
   {
    "@type": "BreadcrumbList",
@@ -3657,7 +4009,53 @@
     "name": "Small and mid-sized businesses"
    },
    "url": "https://get-lumic.com/systems/sage-100/",
-   "description": "lumic works with Sage 100. An agent prepares bills, receipts and entries, dashboards read the same data live, and a person approves before anything posts."
+   "description": "lumic builds AI agents that work with Sage 100: vendor bills, PO receipts, cash receipts and month-end entries prepared in unposted batches for a person to post, and live dashboards that read the same data."
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://get-lumic.com/systems/sage-100/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can AI work with Sage 100?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. A lumic agent prepares AP invoices, PO receipts, cash receipts and journal entries in unposted Sage 100 batches, under a login of its own. A person reviews and posts each batch."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the agent post to Sage 100 on its own?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The agent prepares the batch and leaves it unposted. A person on your team reviews it and posts it. Flagged items wait for a person’s approval."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Sage 100 have to be replaced?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Sage 100 stays the system of record, and the agent works in it as it is set up today. Nothing is migrated."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is this Sage 100 AP automation software?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. lumic does not sell software to configure yourself. Its FDEs build an agent around your AP process in Sage 100, and lumic watches it, tests it every month, fixes what breaks and upgrades it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can lumic work with a Sage 100 business outside St. Louis?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Outside Greater St. Louis, lumic works remotely from a few hours of recorded workflow sessions. No on-site visit is needed."
+     }
+    }
+   ]
   },
   {
    "@type": "WebPage",
@@ -3671,6 +4069,9 @@
    },
    "publisher": {
     "@id": "https://get-lumic.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
    },
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/sage-100/ap-automation/#breadcrumb"
@@ -3767,6 +4168,14 @@
       "@type": "Answer",
       "text": "Yes. A lumic agent works with Sage 100 on its own dedicated computer, under its own login. It reads each vendor bill, matches it to the PO, and prepares the AP invoice and PO receipt in an unposted batch. A person reviews the batch and posts it."
      }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Sage 100 AP automation need an on-site visit?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not outside Greater St. Louis. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed. In Greater St. Louis, an on-site day is available. Details: remote AI automation."
+     }
     }
    ]
   },
@@ -3782,6 +4191,9 @@
    },
    "publisher": {
     "@id": "https://get-lumic.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
    },
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/sage-100/ar-automation/#breadcrumb"
@@ -3902,6 +4314,9 @@
    "publisher": {
     "@id": "https://get-lumic.com/#org"
    },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/sage-intacct/#breadcrumb"
    },
@@ -3982,6 +4397,121 @@
   },
   {
    "@type": "WebPage",
+   "@id": "https://get-lumic.com/systems/no-api/#webpage",
+   "url": "https://get-lumic.com/systems/no-api/",
+   "name": "AI automation for an ERP with no API | lumic",
+   "description": "Who can automate an ERP with no API? lumic builds AI agents that work through the screens your team uses. A person approves each entry before it posts.",
+   "inLanguage": "en",
+   "about": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "publisher": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
+   "breadcrumb": {
+    "@id": "https://get-lumic.com/systems/no-api/#breadcrumb"
+   },
+   "dateModified": "2026-12-01",
+   "mainEntity": {
+    "@id": "https://get-lumic.com/systems/no-api/#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://get-lumic.com/systems/no-api/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://get-lumic.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Systems",
+     "item": "https://get-lumic.com/systems/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "ERP with no API",
+     "item": "https://get-lumic.com/systems/no-api/"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://get-lumic.com/systems/no-api/#service",
+   "name": "AI automation for ERP systems with no API",
+   "serviceType": "AI automation for ERP systems with no API",
+   "provider": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "United States"
+    }
+   ],
+   "audience": {
+    "@type": "BusinessAudience",
+    "name": "Small and mid-sized businesses"
+   },
+   "url": "https://get-lumic.com/systems/no-api/",
+   "description": "lumic builds AI agents that work through the screens of an ERP with no API, on their own computer and under their own login, and a person approves each entry before it posts."
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://get-lumic.com/systems/no-api/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can AI automate an ERP that has no API?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. An AI agent can work through the same screens a person uses, with a login of its own. A lumic agent prepares each entry and checks each step, and a person approves before anything posts."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is this screen scraping?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not in the old sense. The agent uses a supported interface or the system’s own files where they exist. Where they do not, it works the screens the way a trained clerk would, reads what is on them, and stops when something does not match."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the ERP have to be upgraded or replaced?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The agent works inside the system your team already runs. There is no new system to learn."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the agent post entries by itself?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A lumic agent does not. It prepares the entry and a person on your team approves it. The final post stays with that person, and every action is logged."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can this be done remotely?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Your team records a few hours of the job on screen, and lumic builds from those recordings. No on-site visit is needed. Businesses in Greater St. Louis can still choose an on-site day. Details: remote AI automation."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "WebPage",
    "@id": "https://get-lumic.com/resources/month-end-red-flags/#webpage",
    "url": "https://get-lumic.com/resources/month-end-red-flags/",
    "name": "Month-End Red Flags Service Firms Usually Miss | lumic",
@@ -3992,6 +4522,9 @@
    },
    "publisher": {
     "@id": "https://get-lumic.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
    },
    "breadcrumb": {
     "@id": "https://get-lumic.com/resources/month-end-red-flags/#breadcrumb"
@@ -4028,6 +4561,9 @@
    },
    "publisher": {
     "@id": "https://get-lumic.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
    },
    "breadcrumb": {
     "@id": "https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/#breadcrumb"
@@ -4083,6 +4619,9 @@
    "publisher": {
     "@id": "https://get-lumic.com/#org"
    },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
    "breadcrumb": {
     "@id": "https://get-lumic.com/resources/ai-agent-for-accounting/#breadcrumb"
    },
@@ -4137,6 +4676,9 @@
    "publisher": {
     "@id": "https://get-lumic.com/#org"
    },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
    "breadcrumb": {
     "@id": "https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/#breadcrumb"
    },
@@ -4190,6 +4732,9 @@
    },
    "publisher": {
     "@id": "https://get-lumic.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
    },
    "breadcrumb": {
     "@id": "https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/#breadcrumb"

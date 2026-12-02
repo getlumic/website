@@ -33,7 +33,7 @@
       "@type": "UnitPriceSpecification",
       "minPrice": 1500,
       "priceCurrency": "USD",
-      "unitText": "day"
+      "unitText": "DAY"
      }
     },
     {
