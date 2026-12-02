@@ -101,7 +101,7 @@ Software that takes over a job a person did by hand and leaves the final decisio
 
 ### What should a St. Louis business automate first?
 
-Start with work that happens on a schedule and ends in an entry or a draft: bills, receipts, payroll entries, month-end entries. The test is whether a person can look at the result and say yes or no.
+Start with work that happens on a schedule and ends in an entry or a draft: bills, receipts, payroll entries, month-end entries. The test is whether a person can look at the result and say yes or no. Details: [What to automate first](https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/).
 
 ### Does AI automation replace the ERP or accounting software?
 
@@ -120,7 +120,7 @@ With a 20-minute call that costs nothing. After that comes a day on site and a w
 - [St. Louis](https://get-lumic.com/st-louis/)
 - [AI consulting in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
 - [How to choose an AI consultant in St. Louis](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/)
-- [Pricing](https://get-lumic.com/pricing/)
+- [What to automate first](https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/)
 
 ## Based in St. Louis. Start with a conversation.
 

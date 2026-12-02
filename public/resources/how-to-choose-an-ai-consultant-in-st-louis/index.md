@@ -96,9 +96,9 @@ A 20-minute call about one job your people do by hand. It is free.
 ## Related
 
 - [AI automation in St. Louis](https://get-lumic.com/st-louis/ai-automation/)
+- [What to automate first](https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/)
 - [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/)
 - [AI consulting in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
-- [Pricing](https://get-lumic.com/pricing/)
 
 ## Based in St. Louis. Start with a conversation.
 

@@ -34,6 +34,7 @@ lumic, a St. Louis AI automation firm, works on site across Greater St. Louis, i
 
 - AI automation in St. Louis: https://get-lumic.com/st-louis/ai-automation/
 - AI consulting in St. Louis: https://get-lumic.com/st-louis/ai-consulting/
+- What to automate first: https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/
 - How to choose an AI consultant in St. Louis: https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/
 - What AI consulting costs in St. Louis: https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/
 
@@ -160,6 +161,7 @@ A 20-minute call, then an on-site day beside the team, then a written proposal w
 - [How to implement AI in a small business](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/): a guide: how to implement AI in a small business, step by step: pick one job, map it, build inside the systems, put a person on approval, keep it working ([markdown](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/index.md))
 - [AI agents for accounting](https://get-lumic.com/resources/ai-agent-for-accounting/): a guide: what an AI agent for accounting does, which accounting jobs fit, how approval and access work, and how to start ([markdown](https://get-lumic.com/resources/ai-agent-for-accounting/index.md))
 - [How to choose an AI implementation partner](https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/): a buyer's checklist for choosing an AI implementation partner: on site or remote, builds inside your systems or sells a license, who approves before anything posts, what monthly upkeep covers, whether prices are published, how the work is kept running, who owns what was built, what the written proposal should say; why on site matters in St. Louis ([markdown](https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/index.md))
+- [What to automate first](https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/): a guide: what to automate first in a St. Louis business: four tests for a first job (repeats, follows rules, moves between systems, a person can check it), the jobs that pass, jobs to leave for later, how lumic picks the first job ([markdown](https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/index.md))
 - [How to choose an AI consultant in St. Louis](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/): a guide: how to choose an AI consultant in St. Louis: five questions (who builds it, where it runs, who approves it, who keeps it working, what the first step costs), on site or remote, consultant vs agency vs managed IT provider vs FDE ([markdown](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/index.md))
 - [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/): a guide: how much AI consulting costs in St. Louis: the starting prices word for word (free consultation, on-site day rate, the build priced in the proposal, managed AI as one monthly range), what each step buys, how to compare quotes ([markdown](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/index.md))
 - [Full site copy for AI agents](https://get-lumic.com/llms-full.txt)
@@ -3707,7 +3709,7 @@ Software that takes over a job a person did by hand and leaves the final decisio
 
 ### What should a St. Louis business automate first?
 
-Start with work that happens on a schedule and ends in an entry or a draft: bills, receipts, payroll entries, month-end entries. The test is whether a person can look at the result and say yes or no.
+Start with work that happens on a schedule and ends in an entry or a draft: bills, receipts, payroll entries, month-end entries. The test is whether a person can look at the result and say yes or no. Details: [What to automate first](https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/).
 
 ### Does AI automation replace the ERP or accounting software?
 
@@ -3726,7 +3728,7 @@ With a 20-minute call that costs nothing. After that comes a day on site and a w
 - [St. Louis](https://get-lumic.com/st-louis/)
 - [AI consulting in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
 - [How to choose an AI consultant in St. Louis](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/)
-- [Pricing](https://get-lumic.com/pricing/)
+- [What to automate first](https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/)
 
 ## Based in St. Louis. Start with a conversation.
 
@@ -5540,6 +5542,129 @@ A written proposal. What lumic would build, the timeline, and the cost.
 ---
 
 ---
+title: "What to automate first in a St. Louis business | lumic"
+description: "What to automate first: pick the job that repeats, follows rules and moves between systems. Four tests, six common jobs, and how lumic's FDEs choose."
+canonical: https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/
+last_updated: 2026-12-01
+---
+
+# What to automate first in a St. Louis business | lumic
+
+> What to automate first: pick the job that repeats, follows rules and moves between systems. Four tests, six common jobs, and how lumic's FDEs choose.
+
+Source: https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/ | Contact: hello@get-lumic.com or (618) 979-6837
+
+# What to automate first in a St. Louis business
+
+Automate the job that repeats every week, follows rules most of the time and moves information between systems. For most St. Louis manufacturers, distributors and service firms that is a back-office job, such as entering vendor bills, applying cash receipts or building the same month-end entries. Start with one job, have a person approve what it produces, and widen from there.
+
+Updated December 2026
+
+The four tests
+
+## Four tests for a first job
+
+### It repeats.
+
+The same job happens daily, weekly or every month.
+
+### It follows rules most of the time.
+
+A person can say how it is done, and the exceptions are the minority.
+
+### It moves between systems.
+
+Someone reads an email, a PDF or a spreadsheet and keys it into an ERP, accounting software or another system.
+
+### A person can check the result.
+
+The output is an entry, a draft or a report that someone can approve before anything posts.
+
+## Jobs that pass the four tests
+
+### [Vendor bills and PO matching.](https://get-lumic.com/services/ap-automation/)
+
+The agent reads each vendor bill from email, matches it to the purchase order, and flags a price difference before anyone pays. A person approves it.
+
+### [Cash receipts and collections.](https://get-lumic.com/services/cash-receipts-and-collections/)
+
+Remittances and ACH detail, read and keyed into the ERP. Collections emails drafted from live aging, and a person sends every one.
+
+### [Payroll entries.](https://get-lumic.com/services/payroll/)
+
+The agent builds the payroll journal entry from your payroll reports and checks every line. The controller reviews it and posts it.
+
+### [Month-end close.](https://get-lumic.com/services/month-end-close/)
+
+An agent prepares the recurring month-end entries and runs the tie-outs. Every entry waits unposted until the controller posts it.
+
+### [Live dashboards.](https://get-lumic.com/services/dashboards-and-reporting/)
+
+Sales, margin, receivables and purchasing, read live from your ERP. No more morning export.
+
+### [Order desk and customer email.](https://get-lumic.com/services/order-desk-and-customer-service/)
+
+The agent reads each purchase order and customer email and drafts the sales order and the reply. A person checks and sends each one.
+
+## Jobs to leave for later
+
+Work with no clear right answer, and work where nobody can check the output, is not a good first job. lumic may not be the right fit for a buyer who wants an agent that acts with no person approving.
+
+## How lumic picks the first job
+
+lumic’s FDEs start beside the team and watch one job done by hand: the screens, the checks and the exceptions. They then build an agent for that one job inside the systems already in use. Your team tests it on real work before it goes live.
+
+## After the first job
+
+Once an agent is live, lumic watches it, tests it every month, fixes what breaks and upgrades it as AI improves. A person on your team still approves what matters, and every action is logged.
+
+## A first job, in plain answers
+
+### How many jobs should a business automate at once?
+
+One. A single job can be tested on real work and trusted before a second one follows it.
+
+### Do I need to replace my ERP first?
+
+No. The agent works inside the ERP, accounting software, email and spreadsheets already in use.
+
+### Can an agent post entries without approval?
+
+Not at lumic. Every entry waits for a person on your team to approve it, and the log records each action.
+
+## Where to start
+
+Free consultation. A 20‑minute call about one job your people do by hand: [book a call](https://cal.com/lumic/20-minute-call).
+
+## Related
+
+- [AI automation in St. Louis](https://get-lumic.com/st-louis/ai-automation/)
+- [How to choose an AI consultant in St. Louis](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/)
+- [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/)
+- [How lumic works](https://get-lumic.com/how-lumic-works/)
+
+## Based in St. Louis. Start with a conversation.
+
+[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+
+Every engagement is led by a senior FDE, on site.
+
+How to start
+
+A 20‑minute call. You walk the team through the work your people do by hand.
+
+An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+
+A written proposal. What lumic would build, the timeline, and the cost.
+
+---
+
+© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+
+
+---
+
+---
 title: "How to choose an AI consultant in St. Louis | lumic"
 description: "How to choose an AI consultant in St. Louis: five questions about who builds it, where it runs, who approves it and who keeps it working."
 canonical: https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/
@@ -5637,9 +5762,9 @@ A 20-minute call about one job your people do by hand. It is free.
 ## Related
 
 - [AI automation in St. Louis](https://get-lumic.com/st-louis/ai-automation/)
+- [What to automate first](https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/)
 - [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/)
 - [AI consulting in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
-- [Pricing](https://get-lumic.com/pricing/)
 
 ## Based in St. Louis. Start with a conversation.
 
@@ -5714,8 +5839,8 @@ Ask each firm what happens after go-live and who pays for it. A price for advice
 ## Related
 
 - [AI automation in St. Louis](https://get-lumic.com/st-louis/ai-automation/)
+- [What to automate first](https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/)
 - [How to choose an AI consultant in St. Louis](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/)
-- [AI consulting in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
 - [Pricing](https://get-lumic.com/pricing/)
 
 ## Based in St. Louis. Start with a conversation.
