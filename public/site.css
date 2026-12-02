@@ -597,3 +597,8 @@ section.tight{padding-top:clamp(24px,3vw,48px)}
 .step::before{content:counter(step);grid-column:1;grid-row:1 / span 3;width:41px;height:41px;border-radius:50%;background:#ffffff;border:1px solid rgba(94,92,230,.4);display:grid;place-items:center;font-size:13px;font-weight:600;color:var(--primary-d);font-variant-numeric:tabular-nums}
 .step h3{margin-top:9px}
 @media (max-width:860px){.step{padding-left:0}}
+/* rule 6: no glow under buttons or the play disc; rule 7: no glass on the Sound button or the lightbox scrim */
+.btn-p{box-shadow:none}
+.fp-pp{box-shadow:none}
+.snd{background:#ffffff;-webkit-backdrop-filter:none;backdrop-filter:none}
+.lb::backdrop{-webkit-backdrop-filter:none;backdrop-filter:none}
