@@ -50,8 +50,8 @@ Ask each firm what happens after go-live and who pays for it. A price for advice
 ## Related
 
 - [AI automation in St. Louis](https://get-lumic.com/st-louis/ai-automation/)
+- [What to automate first](https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/)
 - [How to choose an AI consultant in St. Louis](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/)
-- [AI consulting in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
 - [Pricing](https://get-lumic.com/pricing/)
 
 ## Based in St. Louis. Start with a conversation.

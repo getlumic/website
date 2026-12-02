@@ -660,7 +660,8 @@
         },
         {
           "q": "What should a St. Louis business automate first?",
-          "a": "Start with work that happens on a schedule and ends in an entry or a draft: bills, receipts, payroll entries, month-end entries. The test is whether a person can look at the result and say yes or no."
+          "a": "Start with work that happens on a schedule and ends in an entry or a draft: bills, receipts, payroll entries, month-end entries. The test is whether a person can look at the result and say yes or no.",
+          "html": "Start with work that happens on a schedule and ends in an entry or a draft: bills, receipts, payroll entries, month-end entries. The test is whether a person can look at the result and say yes or no. Details: <a href=\"/resources/what-to-automate-first-in-a-st-louis-business/\">What to automate first</a>."
         },
         {
           "q": "Does AI automation replace the ERP or accounting software?",
@@ -1055,6 +1056,31 @@
       "type": "WebPage",
       "films": [],
       "h1": "How to choose an AI implementation partner."
+    },
+    {
+      "id": "guide-what-to-automate-first",
+      "path": "/resources/what-to-automate-first-in-a-st-louis-business/",
+      "crumb": "What to automate first",
+      "purpose": "a guide: what to automate first in a St. Louis business: four tests for a first job (repeats, follows rules, moves between systems, a person can check it), the jobs that pass, jobs to leave for later, how lumic picks the first job",
+      "title": "What to automate first in a St. Louis business | lumic",
+      "description": "What to automate first: pick the job that repeats, follows rules and moves between systems. Four tests, six common jobs, and how lumic's FDEs choose.",
+      "type": "WebPage",
+      "films": [],
+      "h1": "What to automate first in a St. Louis business",
+      "faq": [
+        {
+          "q": "How many jobs should a business automate at once?",
+          "a": "One. A single job can be tested on real work and trusted before a second one follows it."
+        },
+        {
+          "q": "Do I need to replace my ERP first?",
+          "a": "No. The agent works inside the ERP, accounting software, email and spreadsheets already in use."
+        },
+        {
+          "q": "Can an agent post entries without approval?",
+          "a": "Not at lumic. Every entry waits for a person on your team to approve it, and the log records each action."
+        }
+      ]
     },
     {
       "id": "guide-choose-ai-consultant-st-louis",

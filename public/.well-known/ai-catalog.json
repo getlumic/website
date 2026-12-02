@@ -386,6 +386,15 @@
    ]
   },
   {
+   "identifier": "urn:air:get-lumic.com:docs:guide-what-to-automate-first-markdown",
+   "displayName": "What to automate first as markdown",
+   "type": "text/markdown",
+   "url": "https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/index.md",
+   "representativeQueries": [
+    "What to automate first in a St. Louis business"
+   ]
+  },
+  {
    "identifier": "urn:air:get-lumic.com:docs:guide-choose-ai-consultant-st-louis-markdown",
    "displayName": "How to choose an AI consultant in St. Louis as markdown",
    "type": "text/markdown",
