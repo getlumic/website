@@ -91,10 +91,10 @@ PRICING_BLOCK = f"""<article class="keep rv" id="pricing">
 _STEP_LINK = ''  # spacing lives in site.css (.founder-link.block)
 FOUR_STEPS = f"""<ol class="steps s4 rv">
       <li class="track" aria-hidden="true"><i></i></li>
-      <li class="step"><span class="n" aria-hidden="true">01</span><h3>Free consultation.</h3><p>A 20&#8209;minute call.<span class="ph-x"> You walk the team through the work your people do by hand.</span></p><a class="founder-link block" href="{CAL}" target="_blank" rel="noopener">Book a call</a></li>
-      <li class="step"><span class="n" aria-hidden="true">02</span><h3>On-site day or recorded sessions, then a written proposal.</h3><p>In Greater St.&nbsp;Louis, lumic&rsquo;s FDEs work beside your team for a day. Everywhere else, your team records the work on screen.<span class="ph-x"> The proposal says what lumic would build, the timeline and the cost.</span></p><p class="p-next"><strong>{PRICE_ONSITE}</strong></p><a class="founder-link block" href="/ai-consulting/">AI consulting</a></li>
-      <li class="step"><span class="n" aria-hidden="true">03</span><h3>Build.</h3><p>The team builds the agents, automations and dashboards inside your systems and sets up the approval step.<span class="ph-x"> Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.</span></p><p class="p-next"><strong>Priced in the written proposal.</strong></p><a class="founder-link block" href="/ai-implementation/">AI implementation</a></li>
-      <li class="step"><span class="n" aria-hidden="true">04</span><h3>Managed AI.</h3><p>lumic watches it, tests it every month, fixes what breaks, and upgrades it as AI improves. A person on your team approves what matters.</p><p class="p-next"><strong>{PRICE_AGENTS}</strong></p><a class="founder-link block" href="/managed-ai/">Managed AI</a></li>
+      <li class="step"><h3>Free consultation.</h3><p>A 20&#8209;minute call.<span class="ph-x"> You walk the team through the work your people do by hand.</span></p><a class="founder-link block" href="{CAL}" target="_blank" rel="noopener">Book a call</a></li>
+      <li class="step"><h3>On-site day or recorded sessions, then a written proposal.</h3><p>In Greater St.&nbsp;Louis, lumic&rsquo;s FDEs work beside your team for a day. Everywhere else, your team records the work on screen.<span class="ph-x"> The proposal says what lumic would build, the timeline and the cost.</span></p><p class="p-next"><strong>{PRICE_ONSITE}</strong></p><a class="founder-link block" href="/ai-consulting/">AI consulting</a></li>
+      <li class="step"><h3>Build.</h3><p>The team builds the agents, automations and dashboards inside your systems and sets up the approval step.<span class="ph-x"> Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.</span></p><p class="p-next"><strong>Priced in the written proposal.</strong></p><a class="founder-link block" href="/ai-implementation/">AI implementation</a></li>
+      <li class="step"><h3>Managed AI.</h3><p>lumic watches it, tests it every month, fixes what breaks, and upgrades it as AI improves. A person on your team approves what matters.</p><p class="p-next"><strong>{PRICE_AGENTS}</strong></p><a class="founder-link block" href="/managed-ai/">Managed AI</a></li>
     </ol>"""
 # The same four steps with their price lines taken out, for a page that shows the prices in one other place
 # (/how-lumic-works/: its "lumic at a glance" block carries all four price lines). {{four_steps_plain}}
@@ -244,7 +244,7 @@ CONTACT = f"""<!-- ============ CONTACT ============ -->
       </div>
       <div class="cc-r">
         <div class="who">
-          <div class="faces"><img src="/img/founders/christian.jpg" alt="Christian Gonzenbach" width="56" height="56" loading="lazy" decoding="async"><img src="/img/founders/josh.jpg" alt="Joshua Wittenauer" width="56" height="56" loading="lazy" decoding="async"></div>
+          <div class="faces"><img src="/img/founders/christian.jpg" alt="Christian Gonzenbach" width="56" height="56" decoding="async"><img src="/img/founders/josh.jpg" alt="Joshua Wittenauer" width="56" height="56" decoding="async"></div>
           <p>Every engagement is led by <b>a senior FDE</b>.</p>
         </div>
         <div>

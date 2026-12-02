@@ -54,9 +54,7 @@ A setup fee, then a monthly fee, quoted per job.
 
 [AI agent skills](https://get-lumic.com/ai-agent-skills/)
 
-What the monthly fee covers
-
-### Running and supporting your agents.
+### What the monthly fee covers: running and supporting your agents.
 
 Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
