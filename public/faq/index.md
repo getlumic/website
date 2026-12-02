@@ -2,7 +2,7 @@
 title: "FAQ: FDEs, AI agents and approvals | lumic"
 description: "What an FDE is, where the agent runs, what it can touch, who approves its work, how long it takes to go live, and how lumic prices a job."
 canonical: https://get-lumic.com/faq/
-last_updated: 2026-11-24
+last_updated: 2026-12-02
 ---
 
 # FAQ: FDEs, AI agents and approvals | lumic
@@ -14,8 +14,6 @@ Source: https://get-lumic.com/faq/ | Contact: hello@get-lumic.com or (618) 979-6
 # Common questions about lumic.
 
 What an FDE is, where the agent runs, what it can touch, who approves its work, how long it takes to go live, and how lumic prices a job.
-
-Questions
 
 ## Plain answers.
 

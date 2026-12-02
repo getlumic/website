@@ -89,8 +89,6 @@ The team starts beside yours and watches the job done by hand: the screens, the 
 
 [See one agent, step by step: AP automation](https://get-lumic.com/services/ap-automation/)
 
-Approval, access and data
-
 ## Gated by the people who know the work.
 
 ### The final post stays with your team.
@@ -118,8 +116,6 @@ lumic builds it, and keeps it working.
 - Exporting the same reports every morning → Live dashboards, no export
 - Build-and-ghost consultants → A team that stays on
 
-Why lumic
-
 ## Forward Deployed Engineers who’ve closed the books.
 
 lumic’s FDEs have finance backgrounds. They don’t just deploy agents; they know which back-office jobs are worth automating because they’ve done them.
@@ -133,8 +129,6 @@ Most FDE teams are engineers who learn finance on the job. lumic’s team knows 
 ### Where lumic fits, and where it does not.
 
 lumic fits a business with people doing repetitive work by hand, that wants it done inside the systems the team already uses, with a person approving what matters. lumic may not be the right fit for buyers who want a self-serve software license to set up themselves, or an agent that acts with no person approving.
-
-Leadership
 
 ### Finance first. Engineers second.
 

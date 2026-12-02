@@ -91,10 +91,10 @@ PRICING_BLOCK = f"""<article class="keep rv" id="pricing">
 _STEP_LINK = 'style="margin-top:14px"'
 FOUR_STEPS = f"""<ol class="steps s4 rv">
       <li class="track" aria-hidden="true"><i></i></li>
-      <li class="step"><span class="n" aria-hidden="true">01</span><h3>Free consultation.</h3><p>A 20&#8209;minute call.<span class="ph-x"> You walk the team through the work your people do by hand.</span></p><a class="founder-link" {_STEP_LINK} href="{CAL}" target="_blank" rel="noopener">Book a call →</a></li>
-      <li class="step"><span class="n" aria-hidden="true">02</span><h3>On-site day or recorded sessions, then a written proposal.</h3><p>In Greater St.&nbsp;Louis, lumic&rsquo;s FDEs work beside your team for a day. Everywhere else, your team records the work on screen.<span class="ph-x"> The proposal says what lumic would build, the timeline and the cost.</span></p><p style="margin-top:10px"><strong>{PRICE_ONSITE}</strong></p><a class="founder-link" {_STEP_LINK} href="/ai-consulting/">AI consulting →</a></li>
-      <li class="step"><span class="n" aria-hidden="true">03</span><h3>Build.</h3><p>The team builds the agents, automations and dashboards inside your systems and sets up the approval step.<span class="ph-x"> Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.</span></p><p style="margin-top:10px"><strong>Priced in the written proposal.</strong></p><a class="founder-link" {_STEP_LINK} href="/ai-implementation/">AI implementation →</a></li>
-      <li class="step"><span class="n" aria-hidden="true">04</span><h3>Managed AI.</h3><p>lumic watches it, tests it every month, fixes what breaks, and upgrades it as AI improves. A person on your team approves what matters.</p><p style="margin-top:10px"><strong>{PRICE_AGENTS}</strong></p><a class="founder-link" {_STEP_LINK} href="/managed-ai/">Managed AI →</a></li>
+      <li class="step"><h3>Free consultation.</h3><p>A 20&#8209;minute call.<span class="ph-x"> You walk the team through the work your people do by hand.</span></p><a class="founder-link" {_STEP_LINK} href="{CAL}" target="_blank" rel="noopener">Book a call →</a></li>
+      <li class="step"><h3>On-site day or recorded sessions, then a written proposal.</h3><p>In Greater St.&nbsp;Louis, lumic&rsquo;s FDEs work beside your team for a day. Everywhere else, your team records the work on screen.<span class="ph-x"> The proposal says what lumic would build, the timeline and the cost.</span></p><p style="margin-top:10px"><strong>{PRICE_ONSITE}</strong></p><a class="founder-link" {_STEP_LINK} href="/ai-consulting/">AI consulting →</a></li>
+      <li class="step"><h3>Build.</h3><p>The team builds the agents, automations and dashboards inside your systems and sets up the approval step.<span class="ph-x"> Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.</span></p><p style="margin-top:10px"><strong>Priced in the written proposal.</strong></p><a class="founder-link" {_STEP_LINK} href="/ai-implementation/">AI implementation →</a></li>
+      <li class="step"><h3>Managed AI.</h3><p>lumic watches it, tests it every month, fixes what breaks, and upgrades it as AI improves. A person on your team approves what matters.</p><p style="margin-top:10px"><strong>{PRICE_AGENTS}</strong></p><a class="founder-link" {_STEP_LINK} href="/managed-ai/">Managed AI →</a></li>
     </ol>"""
 # The same four steps with their price lines taken out, for a page that shows the prices in one other place
 # (/how-lumic-works/: its "lumic at a glance" block carries all four price lines). {{four_steps_plain}}
@@ -113,7 +113,6 @@ def glance_items():
 PRICING_SECTION = f"""<!-- ============ PRICING ============ -->
 <section id="plans" aria-label="Pricing">
   <div class="wrap">
-    <div class="thread" aria-hidden="true"><i></i></div>
     {PRICING_BLOCK}
   </div>
 </section>"""
@@ -216,7 +215,6 @@ def footer(home=False):
 CONTACT = f"""<!-- ============ CONTACT ============ -->
 <section class="contact" id="contact" aria-labelledby="contact-h" style="padding-top:clamp(40px,5vw,64px);padding-bottom:clamp(56px,6vw,88px)">
   <div class="wrap">
-    <div class="thread d3" aria-hidden="true" style="top:calc(-1 * clamp(40px,5vw,64px) + 8px);height:calc(2 * clamp(40px,5vw,64px) - 16px)"><i></i></div>
     <div class="cc rv">
       <div class="cc-l">
         <h2 id="contact-h">Based in St.&nbsp;Louis. Start with a <em class="s">conversation.</em></h2>

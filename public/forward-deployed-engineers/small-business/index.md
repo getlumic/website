@@ -2,7 +2,7 @@
 title: "FDEs for small and mid-size businesses | lumic"
 description: "lumic's FDEs work on site, build custom AI, one process at a time inside the systems a business already runs, and stay to keep it working."
 canonical: https://get-lumic.com/forward-deployed-engineers/small-business/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # FDEs for small and mid-size businesses | lumic
@@ -53,8 +53,6 @@ Three ways to get the work done, side by side.
 - A new hire to train on the job → An agent built around how the work is really done
 - A software license to set up yourself → Built inside the systems you already run
 - Build-and-ghost consultants → A team that stays on
-
-One job at a time
 
 ## Pick the job that takes the most hours.
 

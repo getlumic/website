@@ -2,7 +2,7 @@
 title: "Managed AI services: monitored and supported | lumic"
 description: "Night releases that roll back, a watchdog on every app, a support desk and monthly tests. Managed AI from $250 to $5,000 a month, depending on scope."
 canonical: https://get-lumic.com/managed-ai/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Managed AI services: monitored and supported | lumic

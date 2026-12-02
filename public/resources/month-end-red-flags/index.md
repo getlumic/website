@@ -2,7 +2,7 @@
 title: "Month-End Red Flags Service Firms Usually Miss | lumic"
 description: "Ten month-end mistakes in AP, billing, payroll and the close, on one page: a free checklist from lumic, with a PDF download."
 canonical: https://get-lumic.com/resources/month-end-red-flags/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Month-End Red Flags Service Firms Usually Miss | lumic
@@ -63,7 +63,7 @@ If revenue, margin and receivables come from a weekly export, the numbers are al
 
 Every one of these is a job an agent can take on. lumic builds AI agents that prepare bills, receipts, payroll entries and month-end entries in the systems a firm already runs, and a person approves each entry before anything posts.
 
-Book a 20-minute call: [cal.com/lumic/20-minute-call](https://cal.com/lumic/20-minute-call) · [hello@get-lumic.com](mailto:hello@get-lumic.com) · [get-lumic.com](https://get-lumic.com/)
+Book a 20-minute call: [cal.com/lumic/20-minute-call](https://cal.com/lumic/20-minute-call) [hello@get-lumic.com](mailto:hello@get-lumic.com) · [get-lumic.com](https://get-lumic.com/)
 
 ## Based in St. Louis. Start with a conversation.
 

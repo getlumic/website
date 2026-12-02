@@ -2,7 +2,7 @@
 title: "AI for ERP: agents for the ERP you already run | lumic"
 description: "AI for ERP without replacing it. lumic builds AI agents that work with QuickBooks, NetSuite, Sage 100, Sage Intacct and more. A person approves each entry."
 canonical: https://get-lumic.com/systems/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # AI for ERP: agents for the ERP you already run | lumic

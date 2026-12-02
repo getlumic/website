@@ -2,7 +2,7 @@
 title: "Forward Deployed Engineers (FDEs) in St. Louis | lumic"
 description: "What a Forward Deployed Engineer does for a business, and how lumic's St. Louis FDEs work on site, build inside your systems and stay after launch."
 canonical: https://get-lumic.com/forward-deployed-engineers/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Forward Deployed Engineers (FDEs) in St. Louis | lumic
@@ -64,8 +64,6 @@ The team builds an agent for one job, connects it to your systems, and sets up t
 ### Managed and kept working.
 
 lumic watches it, tests it, fixes it, and upgrades it, for a monthly fee. You run the business.
-
-Questions
 
 ## Forward Deployed Engineers, in plain answers.
 

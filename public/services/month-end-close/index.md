@@ -2,7 +2,7 @@
 title: "Month-end close automation | lumic"
 description: "An agent reads the month from your ERP, prepares the recurring entries and runs the tie-outs. Every entry lands unposted until the controller posts it."
 canonical: https://get-lumic.com/services/month-end-close/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Month-end close automation | lumic
@@ -32,8 +32,6 @@ It prepares the recurring entries and runs the tie-outs before anything is appro
 ### The controller posts.
 
 Every entry lands unposted. The controller reviews each one and posts it. Posting stays a human action, every month.
-
-What it prepares
 
 ## The entries a controller builds by hand every month.
 
