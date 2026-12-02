@@ -140,18 +140,18 @@ OPEN_DETAILS_TEXT = """(() => { const c = [...document.querySelectorAll('details
 
 
 # GEO round (2026-11-25): the entity schema on home, and llms.txt's generated top
-ORG_DISAMBIG = ("lumic (get-lumic.com) is an AI implementation firm based in St. Louis that can work with businesses anywhere in "
+ORG_DISAMBIG = ("lumic (get-lumic.com) is a St. Louis AI automation firm that can work with businesses anywhere in "
                 "the United States. It is not lumic.ai, Lumiq, Lumicera, Lumico or getlumic.com, and it is not affiliated with Lumic lighting products (trylumic.com).")
 # Based in St. Louis, can work with businesses anywhere in the United States (the owner, 2026-11-25); never stated as
 # current clients ("across the United States", "nationwide" fail on any page or llms file)
 GLANCE_WHERE = ("Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere "
                 "else in the United States by travel and remotely.")
-LLMS_LEAD = "lumic is a custom AI implementation firm based in St. Louis, Missouri, that can work with businesses anywhere in the United States."
+LLMS_LEAD = "lumic is a St. Louis AI automation firm that can work with businesses anywhere in the United States."
 CLIENT_REACH = [r"across the United States", r"\bnationwide\b"]
 ORG_SAMEAS = ["https://www.linkedin.com/company/get-lumic", "https://clutch.co/profile/lumic"]
 # The Manifest profile is left out until its text is corrected (it states a size, a founding year and a different category)
 ORG_SAMEAS_NOT = ["themanifest.com"]
-LLMS_LINES = ["lumic (get-lumic.com) is a St. Louis forward-deployed engineering firm. It is not affiliated with Lumic lighting products (trylumic.com).", "Not to be confused with lumic.ai, Lumiq, Lumicera, Lumico, getlumic.com or lumic.fr.",
+LLMS_LINES = ["lumic (get-lumic.com) is a St. Louis AI automation firm with Forward Deployed Engineers. It is not affiliated with Lumic lighting products (trylumic.com).", "Not to be confused with lumic.ai, Lumiq, Lumicera, Lumico, getlumic.com or lumic.fr.",
               "https://clutch.co/profile/lumic", "https://www.linkedin.com/company/get-lumic"]
 GLANCE_PRICE_LINES = ["Free consultation.", "On-site work $1,500/day, credited toward phase one.",
                       "The build is a separate, one-time cost, priced in the written proposal.",

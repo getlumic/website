@@ -132,13 +132,13 @@ Leadership
 
 ### Finance first. Engineers second.
 
-lumic’s leadership includes a controller and a CFP®, based in St. Louis. They have done these back-office jobs by hand, so they know which ones are worth automating. Senior people lead every engagement, on site, from scoping to support.
+lumic’s leadership is finance trained and based in St. Louis. They have done these back-office jobs by hand, so they know which ones are worth automating. Senior people lead every engagement, on site, from scoping to support.
 
 CG
 
 ### Christian Gonzenbach
 
-Co-founder. Controller. Designed the AP, payroll and month-end agents lumic deploys, and signs off on their work as a controller.
+Forward Deployed Engineer. Finance trained. Designed the AP, payroll and month-end agents lumic builds, and reviews their work before it goes live.
 
 [LinkedIn](https://www.linkedin.com/in/christian-gonzenbach/)
 
@@ -146,7 +146,7 @@ JW
 
 ### Joshua Wittenauer, CFP®
 
-Co-founder. CFP®, corporate-finance trained, with Power BI and SQL by trade. Leads lumic’s AI-agent work and how each agent handles your data.
+Forward Deployed Engineer. CFP®, corporate-finance trained, with Power BI and SQL by trade. Leads lumic’s AI-agent work and how each agent handles client data.
 
 [LinkedIn](https://www.linkedin.com/in/joshua-wittenauer-890339191/)
 

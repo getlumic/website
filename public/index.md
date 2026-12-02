@@ -1,13 +1,13 @@
 ---
 title: "lumic | St. Louis AI company: custom AI and FDEs"
-description: "lumic (get-lumic.com) is a St. Louis AI company. Its FDEs build custom AI agents, automations and dashboards into the systems a business runs."
+description: "lumic (get-lumic.com) is a St. Louis AI automation firm. Its FDEs build custom AI agents, automations and dashboards into the systems a business runs."
 canonical: https://get-lumic.com/
 last_updated: 2026-12-01
 ---
 
 # lumic | St. Louis AI company: custom AI and FDEs
 
-> lumic (get-lumic.com) is a St. Louis AI company. Its FDEs build custom AI agents, automations and dashboards into the systems a business runs.
+> lumic (get-lumic.com) is a St. Louis AI automation firm. Its FDEs build custom AI agents, automations and dashboards into the systems a business runs.
 
 Source: https://get-lumic.com/ | Contact: hello@get-lumic.com or (618) 979-6837
 
@@ -233,7 +233,7 @@ Leadership
 
 ### Finance first. Engineers second.
 
-lumic’s leadership includes a controller and a CFP®, based in St. Louis. Senior people lead every engagement, on site, from scoping to support.
+lumic’s leadership is finance trained and based in St. Louis. Senior people lead every engagement, on site, from scoping to support.
 
 [Meet the leadership](https://get-lumic.com/how-lumic-works/#leadership)
 

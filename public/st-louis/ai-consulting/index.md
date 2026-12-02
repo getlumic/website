@@ -13,7 +13,7 @@ Source: https://get-lumic.com/st-louis/ai-consulting/ | Contact: hello@get-lumic
 
 # AI consultant in St. Louis: consulting and automation
 
-lumic is an AI consulting and automation company based in St. Louis. Its Forward Deployed Engineers have finance backgrounds. They come on site, find the back-office work your team does by hand, build an AI agent for one job at a time inside the systems you already run, and keep it working. A person on your team approves every entry before it posts. For St. Louis AI or STL AI work on the back office, lumic sends Forward Deployed Engineers, not a slide deck.
+lumic is a St. Louis AI automation and consulting firm. Its Forward Deployed Engineers have finance backgrounds. They come on site, find the back-office work your team does by hand, build an AI agent for one job at a time inside the systems you already run, and keep it working. A person on your team approves every entry before it posts. For St. Louis AI or STL AI work on the back office, lumic sends Forward Deployed Engineers, not a slide deck.
 
 [Book a call](https://cal.com/lumic/20-minute-call) Questions
 
@@ -161,8 +161,8 @@ Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jeffers
 ## Related
 
 - [AI automation in St. Louis](https://get-lumic.com/st-louis/ai-automation/)
+- [How to choose an AI consultant in St. Louis](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/)
 - [St. Louis](https://get-lumic.com/st-louis/)
-- [How to choose an AI implementation partner](https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/)
 - [Pricing](https://get-lumic.com/pricing/)
 
 ## Based in St. Louis. Start with a conversation.

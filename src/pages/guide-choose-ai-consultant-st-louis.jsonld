@@ -1,0 +1,9 @@
+[
+ {"@type": "Article", "@id": "https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/#article",
+  "headline": "How to choose an AI consultant in St. Louis",
+  "description": "How to choose an AI consultant in St. Louis: five questions about who builds it, where it runs, who approves it and who keeps it working.",
+  "author": {"@id": "https://get-lumic.com/#org"}, "publisher": {"@id": "https://get-lumic.com/#org"},
+  "mainEntityOfPage": {"@id": "https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/#webpage"},
+  "about": {"@type": "Thing", "name": "AI consulting"}, "mentions": {"@id": "https://get-lumic.com/#org"},
+  "datePublished": "2026-12-02", "inLanguage": "en"}
+]

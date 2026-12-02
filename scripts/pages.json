@@ -515,7 +515,7 @@
       "path": "/st-louis/",
       "crumb": "St. Louis",
       "purpose": "on-site Forward Deployed Engineers in Greater St. Louis, Missouri and Illinois; area served; an AI company in St. Louis that builds on site",
-      "title": "St. Louis AI company: custom AI implementation | lumic",
+      "title": "St. Louis AI automation firm: custom AI, on site | lumic",
       "description": "lumic's St. Louis AI team works on site beside your people and builds custom AI into any process, in any system you run. lumic travels for the right fit.",
       "type": "WebPage",
       "films": [],
@@ -911,12 +911,37 @@
       "type": "WebPage",
       "films": [],
       "h1": "How to choose an AI implementation partner."
+    },
+    {
+      "id": "guide-choose-ai-consultant-st-louis",
+      "path": "/resources/how-to-choose-an-ai-consultant-in-st-louis/",
+      "crumb": "How to choose an AI consultant in St. Louis",
+      "purpose": "a guide: how to choose an AI consultant in St. Louis: five questions (who builds it, where it runs, who approves it, who keeps it working, what the first step costs), on site or remote, consultant vs agency vs managed IT provider vs FDE",
+      "title": "How to choose an AI consultant in St. Louis | lumic",
+      "description": "How to choose an AI consultant in St. Louis: five questions about who builds it, where it runs, who approves it and who keeps it working.",
+      "type": "WebPage",
+      "films": [],
+      "h1": "How to choose an AI consultant in St. Louis",
+      "faq": [
+        {
+          "q": "Does an AI consultant in St. Louis need to be local?",
+          "a": "Not always, but an on-site day is where the screens, checks and exceptions show up. lumic is based in St. Louis and comes to businesses across Greater St. Louis."
+        },
+        {
+          "q": "What is the difference between an AI consultant and an FDE?",
+          "a": "A consultant stops at the recommendation. An FDE continues into the build and the monthly care, in the systems the team already uses."
+        },
+        {
+          "q": "What does the first conversation with lumic cover?",
+          "a": "A 20-minute call about one job your people do by hand. It is free."
+        }
+      ]
     }
   ],
   "glance": [
     {
       "q": "What it is",
-      "a": "A custom AI implementation firm. Its Forward Deployed Engineers (FDEs) build AI into the processes and systems a business already runs, then keep it working on a monthly retainer."
+      "a": "A St. Louis AI automation firm. Its Forward Deployed Engineers (FDEs) build AI into the processes and systems a business already runs, then keep it working on a monthly retainer."
     },
     {
       "q": "Where",

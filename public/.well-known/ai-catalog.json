@@ -211,7 +211,7 @@
    "type": "text/markdown",
    "url": "https://get-lumic.com/st-louis/index.md",
    "representativeQueries": [
-    "St. Louis AI company: custom AI implementation"
+    "St. Louis AI automation firm: custom AI, on site"
    ]
   },
   {
@@ -365,6 +365,15 @@
    "url": "https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/index.md",
    "representativeQueries": [
     "How to choose an AI implementation partner"
+   ]
+  },
+  {
+   "identifier": "urn:air:get-lumic.com:docs:guide-choose-ai-consultant-st-louis-markdown",
+   "displayName": "How to choose an AI consultant in St. Louis as markdown",
+   "type": "text/markdown",
+   "url": "https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/index.md",
+   "representativeQueries": [
+    "How to choose an AI consultant in St. Louis"
    ]
   },
   {

@@ -13,7 +13,7 @@ Source: https://get-lumic.com/st-louis/ai-automation/ | Contact: hello@get-lumic
 
 # AI automation in St. Louis, built on site
 
-lumic is a St. Louis AI company that automates back-office work. Its Forward Deployed Engineers come on site, watch one job done by hand, build an AI agent for it inside the systems the business already runs, and keep it working. A person on the client’s team approves what matters before anything posts, and every action is logged.
+lumic is a St. Louis AI automation firm for back-office work. Its Forward Deployed Engineers come on site, watch one job done by hand, build an AI agent for it inside the systems the business already runs, and keep it working. A person on the client’s team approves what matters before anything posts, and every action is logged.
 
 [Book a call](https://cal.com/lumic/20-minute-call) What it can take over
 
@@ -119,7 +119,7 @@ With a 20-minute call that costs nothing. After that comes a day on site and a w
 
 - [St. Louis](https://get-lumic.com/st-louis/)
 - [AI consulting in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
-- [Services](https://get-lumic.com/services/)
+- [How to choose an AI consultant in St. Louis](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/)
 - [Pricing](https://get-lumic.com/pricing/)
 
 ## Based in St. Louis. Start with a conversation.
