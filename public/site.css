@@ -1,10 +1,10 @@
 /* Font fallbacks matched to Instrument Sans and Instrument Serif (fix for layout shift when the web fonts arrive).
    size-adjust = the real font's width over the fallback's, measured on page text; ascent/descent from the real fonts
    (0.97/0.25 em sans, 0.99/0.31 em serif, no line gap), divided by size-adjust. Measured 2026-12-02 in Chrome. */
-@font-face{font-family:"Instrument Sans Fallback";src:local("Arial"),local("ArialMT");font-weight:400;font-style:normal;size-adjust:101.47%;ascent-override:95.6%;descent-override:24.64%;line-gap-override:0%}
-@font-face{font-family:"Instrument Sans Fallback";src:local("Arial"),local("ArialMT");font-weight:500;font-style:normal;size-adjust:102.82%;ascent-override:94.34%;descent-override:24.31%;line-gap-override:0%}
-@font-face{font-family:"Instrument Sans Fallback";src:local("Arial Bold"),local("Arial-BoldMT");font-weight:600 700;font-style:normal;size-adjust:96.9%;ascent-override:100.1%;descent-override:25.8%;line-gap-override:0%}
-@font-face{font-family:"Instrument Serif Fallback";src:local("Times New Roman Italic"),local("TimesNewRomanPS-ItalicMT");font-weight:400;font-style:italic;size-adjust:87.15%;ascent-override:113.59%;descent-override:35.57%;line-gap-override:0%}
+@font-face{font-family:"Instrument Sans Fallback";src:local("Arial"),local("ArialMT");font-weight:400;font-style:normal;size-adjust:101.83%;ascent-override:95.27%;descent-override:24.55%;line-gap-override:0%}
+@font-face{font-family:"Instrument Sans Fallback";src:local("Arial"),local("ArialMT");font-weight:500;font-style:normal;size-adjust:103.32%;ascent-override:93.88%;descent-override:24.19%;line-gap-override:0%}
+@font-face{font-family:"Instrument Sans Fallback";src:local("Arial Bold"),local("Arial-BoldMT");font-weight:600 700;font-style:normal;size-adjust:97.45%;ascent-override:99.53%;descent-override:25.65%;line-gap-override:0%}
+@font-face{font-family:"Instrument Serif Fallback";src:local("Times New Roman Italic"),local("TimesNewRomanPS-ItalicMT");font-weight:400;font-style:italic;size-adjust:89.66%;ascent-override:110.41%;descent-override:34.57%;line-gap-override:0%}
 :root{
   --primary:#5e5ce6; --primary-d:#4845c2; --primary-l:#7a78f0; --wash:#eeedfd;
   --bg:#f6f7fb; --bg2:#eef1f8; --card:#ffffff;
@@ -33,9 +33,9 @@ ul,ol{list-style:none}
 .skip{position:absolute;left:-999px;top:10px;background:var(--text-strong);color:#ffffff;padding:10px 14px;border-radius:8px;z-index:100}
 .skip:focus{left:10px}
 h1,h2,h3{color:var(--text-strong);font-weight:500;letter-spacing:-.03em}
-h2{font-size:clamp(32px,4vw,50px);line-height:1.06;max-width:19ch;text-wrap:balance}
+h2{font-size:clamp(32px,4vw,50px);line-height:1.06;max-width:12.749em;text-wrap:balance}
 h3,.pf h2{font-size:18px;line-height:1.3;letter-spacing:-.012em;font-weight:600}
-.lead{font-size:clamp(17px,1.4vw,18.5px);color:var(--muted);max-width:56ch;margin-top:20px}
+.lead{font-size:clamp(17px,1.4vw,18.5px);color:var(--muted);max-width:37.296em;margin-top:20px}
 em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.005em;color:var(--primary-d)}
 section{padding:var(--pad) 0;position:relative}
 
@@ -110,9 +110,9 @@ header.nav{position:sticky;top:0;z-index:50;background:var(--paper);border-botto
   @keyframes spin{to{transform:rotate(360deg)}}
 }
 .hero-grid{display:grid;grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr);gap:clamp(40px,5vw,72px);align-items:center}
-.hero h1{font-size:clamp(42px,5vw,72px);line-height:1.02;letter-spacing:-.045em;font-weight:500;max-width:13ch;text-wrap:balance}
+.hero h1{font-size:clamp(42px,5vw,72px);line-height:1.02;letter-spacing:-.045em;font-weight:500;max-width:8.723em;text-wrap:balance}
 .hero h1 em.s{letter-spacing:-.02em}
-.hero .lead{color:var(--text);opacity:.82;margin-top:28px;max-width:46ch;text-wrap:pretty}
+.hero .lead{color:var(--text);opacity:.82;margin-top:28px;max-width:30.636em;text-wrap:pretty}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:38px}
 
 /* hero film: the "Why lumic" film in a clean 16:9 card; the orbit turns slowly behind it */
@@ -145,7 +145,7 @@ header.nav{position:sticky;top:0;z-index:50;background:var(--paper);border-botto
 .keep{margin-top:28px;border-radius:24px;background:var(--bg);border:1px solid rgba(94,92,230,.18);padding:clamp(28px,4.5vw,56px);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
 .keep .tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--primary-d);margin-bottom:16px}
 .keep h3{font-size:clamp(28px,3.1vw,40px);font-weight:500;letter-spacing:-.035em;line-height:1.08;margin-bottom:18px}
-.keep p{color:var(--text);opacity:.85;max-width:56ch}
+.keep p{color:var(--text);opacity:.85;max-width:37.296em}
 .keep p+p{margin-top:12px}
 .keep strong{color:var(--text-strong);font-weight:600;opacity:1}
 .ledger{background:#ffffff;border:1px solid var(--line);border-radius:16px;padding:6px 20px;box-shadow:var(--sh)}
@@ -192,7 +192,7 @@ header.nav{position:sticky;top:0;z-index:50;background:var(--paper);border-botto
 .track{position:absolute;left:0;right:0;top:20px;height:1px;background:linear-gradient(90deg,rgba(94,92,230,.35),rgba(94,92,230,.2));z-index:0}
 .step{position:relative;z-index:1}
 .step h3{font-size:21px;margin-bottom:10px}
-.step p{font-size:15.5px;color:var(--muted);max-width:34ch}
+.step p{font-size:15.5px;color:var(--muted);max-width:22.644em}
 
 
 /* ---------- why ---------- */
@@ -215,7 +215,7 @@ header.nav{position:sticky;top:0;z-index:50;background:var(--paper);border-botto
 
 /* ---------- founders (original site layout) ---------- */
 .founders{margin-top:clamp(72px,8vw,112px);padding-top:clamp(56px,6vw,88px);border-top:1px solid var(--line2)}
-.founders .sub-h{font-size:clamp(26px,2.8vw,36px);font-weight:500;letter-spacing:-.03em;line-height:1.1;max-width:22ch;text-wrap:balance}
+.founders .sub-h{font-size:clamp(26px,2.8vw,36px);font-weight:500;letter-spacing:-.03em;line-height:1.1;max-width:14.762em;text-wrap:balance}
 .section-head{max-width:720px}
 .founder-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:56px}
 .founder-card{display:flex;gap:22px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:var(--sh);transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
@@ -231,11 +231,11 @@ header.nav{position:sticky;top:0;z-index:50;background:var(--paper);border-botto
 .founder-tagline{text-align:center;margin:44px auto 0;font-family:var(--serif);font-style:italic;font-size:clamp(21px,2vw,26px);line-height:1.3;color:var(--text-strong);max-width:700px;text-wrap:balance}
 
 /* ---------- contact ---------- */
-.contact h2{max-width:18ch}
+.contact h2{max-width:12.078em}
 /* ---------- footer ---------- */
 footer{padding:56px 0 44px}
 .f-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px;align-items:flex-start}
-.f-top p{margin-top:7px;color:var(--muted);font-size:14.5px;max-width:40ch}
+.f-top p{margin-top:7px;color:var(--muted);font-size:14.5px;max-width:26.64em}
 .f-links{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14px}
 .f-links a{text-decoration:none;color:var(--text)}
 .f-links a:hover{color:var(--primary)}
@@ -252,7 +252,7 @@ footer{padding:56px 0 44px}
 /* ---------- responsive ---------- */
 @media (max-width:1060px){
   .hero-grid{grid-template-columns:minmax(0,1fr)}
-  .hero h1{max-width:15ch}
+  .hero h1{max-width:10.065em}
   .hero-fig{max-width:760px;width:100%}
   .why-grid{grid-template-columns:minmax(0,1fr)}
   .alts{position:static}
@@ -289,8 +289,8 @@ footer{padding:56px 0 44px}
 /* contact: combined card (A structure + B email + C founders), light only */
 .cc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);background:var(--card);border:var(--hair);border-radius:24px;box-shadow:var(--sh-lg);overflow:hidden}
 .cc-l{padding:clamp(28px,3.6vw,48px);display:flex;flex-direction:column;gap:26px}
-.cc-l h2{max-width:14ch}
-.cc-l .lead{margin-top:-8px;max-width:44ch}
+.cc-l h2{max-width:9.394em}
+.cc-l .lead{margin-top:-8px;max-width:29.304em}
 .cc-act{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
 .ce-mail{display:inline-flex;align-items:center;gap:12px;font-size:clamp(22px,2.4vw,30px);font-weight:500;letter-spacing:-.015em;color:var(--text-strong);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:8px;transition:color .25s,border-color .25s}
 .ce-mail svg{width:.66em;height:.66em;color:var(--primary);transition:transform .3s var(--ease)}
@@ -302,7 +302,7 @@ footer{padding:56px 0 44px}
 .faces{display:flex;flex:none}
 .faces img{width:56px;height:56px;border-radius:50%;object-fit:cover;border:3px solid #ffffff;box-shadow:0 0 0 1px var(--line)}
 .faces img+img{margin-left:-12px}
-.who p{font-size:15.5px;color:var(--text);margin:0;max-width:26ch}
+.who p{font-size:15.5px;color:var(--text);margin:0;max-width:17.316em}
 .who b{color:var(--text-strong);font-weight:600}
 .cc-r .cc-k{margin-bottom:16px}
 .nx{list-style:none;margin:0;padding:0;position:relative}
@@ -355,7 +355,7 @@ html.lb-open{overflow:hidden}
 .pfilms a:hover{border-color:rgba(94,92,230,.45);color:var(--primary-d)}
 .pfilms a:hover .ic{background:var(--primary);color:#ffffff}
 .pfilms-note{margin-top:14px;font-size:13.5px;color:var(--faint)}
-.more-h{font-size:clamp(24px,2.6vw,32px);font-weight:500;letter-spacing:-.03em;line-height:1.1;max-width:22ch;text-wrap:balance}
+.more-h{font-size:clamp(24px,2.6vw,32px);font-weight:500;letter-spacing:-.03em;line-height:1.1;max-width:14.762em;text-wrap:balance}
 /* sound toggle on a film player */
 .snd{position:absolute;right:clamp(10px,1.6vw,20px);bottom:clamp(10px,1.6vw,20px);z-index:2;pointer-events:auto;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:var(--text-strong);display:grid;place-items:center;cursor:pointer;box-shadow:0 1px 2px rgba(15,23,42,.06),0 10px 24px -12px rgba(15,23,42,.35);transition:background .2s,color .2s,border-color .2s,transform .25s var(--ease)}
 .snd[hidden]{display:none}
@@ -461,9 +461,9 @@ html.lb-open{overflow:hidden}
 
 /* ---------- inner pages (shared header, footer and sections; added for the multi-page site) ---------- */
 .page-hero{padding-bottom:clamp(36px,4vw,56px)}
-.page-hero h1{max-width:20ch}
+.page-hero h1{max-width:13.42em}
 .page-hero .hero-grid.solo{grid-template-columns:minmax(0,1fr)}
-.page-hero .solo .lead{max-width:60ch}
+.page-hero .solo .lead{max-width:39.96em}
 .crumbs{font-size:13.5px;color:var(--faint);margin-bottom:22px}
 .crumbs ol{display:flex;flex-wrap:wrap;gap:6px}
 .crumbs li+li::before{content:"/";margin-right:6px;color:var(--line)}
@@ -480,7 +480,7 @@ html.lb-open{overflow:hidden}
 /* P2-20: a split hero (text beside a film) gives its h1 about 18ch */
 @media (min-width:1061px){
   .page-hero .hero-grid:not(.solo){grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}
-  .page-hero .hero-grid:not(.solo) h1{max-width:18ch;font-size:clamp(40px,4.1vw,60px)}
+  .page-hero .hero-grid:not(.solo) h1{max-width:12.078em;font-size:clamp(40px,4.1vw,60px)}
 }
 /* P2-4: questions carry no tick icon */
 .wl li.q{grid-template-columns:minmax(0,1fr)}
@@ -557,7 +557,7 @@ section:has(+ .related-s){padding-bottom:clamp(56px,6vw,80px) !important}
 @media (max-width:720px){.dt-wrap{overflow:visible}.dt,.dt tbody,.dt tr,.dt th,.dt td{display:block;width:auto;min-width:0}.dt{font-size:14px}.dt thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}.dt tr{padding:14px 0;border-bottom:var(--hair)}.dt tbody th,.dt td{border-bottom:0;padding:4px 0}.dt tbody th{font-size:15px;padding-bottom:6px}.dt td[data-label]::before{content:attr(data-label);display:block;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin:6px 0 2px}}
 .two-head.top{align-items:start}
 section.tight{padding-top:clamp(24px,3vw,48px)}
-.runs .runs-note{margin:10px 0 18px;max-width:62ch;font-size:15px;line-height:1.55;color:var(--text)}
+.runs .runs-note{margin:10px 0 18px;max-width:41.292em;font-size:15px;line-height:1.55;color:var(--text)}
 .runs .runs-note a{color:var(--primary-d);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 .page-hero .pf-meta{margin-top:14px;font-size:13px;font-weight:500;color:var(--muted)}
 .page-hero .pf-meta a{color:inherit}
