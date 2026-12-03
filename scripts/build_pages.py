@@ -34,9 +34,8 @@ def dashboards(text):
     return _DASH.sub(lambda m: (dashboard_count.WORD.capitalize() if m.group(1)[0].isupper() else dashboard_count.WORD) + m.group(2), text)
 CAL = "https://cal.com/lumic/20-minute-call"
 # Google Fonts: loaded without blocking render (a preload that turns into the stylesheet once it arrives; noscript fallback).
-FONTS = "https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap"
-FONTS_LINKS = (f'<link rel="preload" as="style" href="{FONTS}" onload="this.onload=null;this.rel=\'stylesheet\'">\n'
-               f'<noscript><link rel="stylesheet" href="{FONTS}"></noscript>')
+# Instrument fonts are served from /fonts/ (self-hosted, hashed, a year immutable); preload the two latin files
+FONTS_LINKS = '<link rel="preload" as="font" type="font/woff2" href="/fonts/instrument-sans-latin.2ee17598a9.woff2" crossorigin>\n<link rel="preload" as="font" type="font/woff2" href="/fonts/instrument-serif-italic-latin.5a51946dff.woff2" crossorigin>'
 
 CK = ('<span class="ck" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" '
       'stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5l3 3 6-7"/></svg></span>')
@@ -516,8 +515,6 @@ def build_page(p):
 <meta name="twitter:description" content="{d}">
 <meta name="twitter:image" content="{SITE}/og-image.png">
 <script type="application/ld+json">{ld}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 {FONTS_LINKS}
 <link rel="stylesheet" href="/site.css">
 </head>
