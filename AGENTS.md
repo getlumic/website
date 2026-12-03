@@ -29,6 +29,8 @@ node ~/claude-config/skills/taste-audit/scripts/audit.mjs <preview-url> pages.tx
 node ~/claude-config/skills/fix-layout-shift/scripts/shifts.mjs run <preview-url> pages.txt release --scroll --fail-over 0.1
 npx wrangler deploy
 ```
+Every `versions upload` and `deploy` adds `--compatibility-flags fetch_redirect_error` (LO-43, 2026-12-03). It stays out of `wrangler.jsonc` because local wrangler 4.170 does not know it. Every `env.ASSETS.fetch` in `src/worker.js` passes `redirect: "manual"`, because the worker turns asset 307/302 into 301 itself.
+
 `pages.txt` is the sitemap paths, one per line. A shift gate failure is fixed at its cause; never hide, fade or delay content to mask it.
 
 Known exceptions to `--fail-over 0.1` (Chief Executive, 2026-12-02), until the woff2 files are self-hosted and preloaded (Board item `s-site-fonts-download`): `/services/` at 390 (0.145) and `/systems/sage-intacct/` at 1440 (0.192), each a heading that fits its line in one font and not the other. Any other page over 0.1, or either known page getting worse, blocks the release (TASTE rule 69).
