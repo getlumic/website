@@ -15,7 +15,7 @@ Source: https://get-lumic.com/privacy/ | Contact: hello@get-lumic.com or (618) 9
 
 # Privacy, in plain words.
 
-Last updated 1 December 2026
+Last updated 3 December 2026
 
 This page explains what information lumic LLC ("lumic") collects through get-lumic.com and when you contact lumic, and what lumic does with it.
 
