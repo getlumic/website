@@ -22,6 +22,15 @@ Marketing message and channel doctrine: `11-marketing.md`.
 - `wrangler.jsonc` — Cloudflare Workers config.
 
 ## Deploy
+Preview first (`npx wrangler versions upload --preview-alias <name>`), then these release gates on the preview, then deploy:
 ```
+py -3.11 scripts/qa.py <preview-url>
+node ~/claude-config/skills/taste-audit/scripts/audit.mjs <preview-url> pages.txt 1440 out.json --lumic
+node ~/claude-config/skills/fix-layout-shift/scripts/shifts.mjs run <preview-url> pages.txt release --scroll --fail-over 0.1
 npx wrangler deploy
 ```
+`pages.txt` is the sitemap paths, one per line. A shift gate failure is fixed at its cause; never hide, fade or delay content to mask it.
+
+## Fonts and layout shift
+- Web fonts load from Google Fonts with `display=swap`. Metric-matched fallbacks (`Instrument Sans Fallback`, `Instrument Serif Fallback`, top of `site.css`, also inline in `404.html` and `privacy/index.html`) keep the swap from moving text. Their values were measured in Chrome against the real fonts; re-measure if the fonts or weights change.
+- Do not size text boxes in `ch`: `ch` follows the loaded font, so a `ch` width grows about 17% when Instrument Sans replaces Arial and the text re-wraps. Use `em` (Instrument Sans zero: 400 = .666em, 500 = .671em).
