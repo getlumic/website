@@ -2959,7 +2959,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/st-louis/ai-automation/#breadcrumb"
    },
-   "dateModified": "2026-12-02",
+   "dateModified": "2026-12-03",
    "mainEntity": {
     "@id": "https://get-lumic.com/st-louis/ai-automation/#service"
    }
@@ -4733,10 +4733,13 @@
    "publisher": {
     "@id": "https://get-lumic.com/#org"
    },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
    "breadcrumb": {
     "@id": "https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/#breadcrumb"
    },
-   "dateModified": "2026-12-01"
+   "dateModified": "2026-12-03"
   },
   {
    "@type": "BreadcrumbList",
@@ -4776,7 +4779,7 @@
    },
    "datePublished": "2026-12-08",
    "inLanguage": "en",
-   "dateModified": "2026-12-01"
+   "dateModified": "2026-12-03"
   },
   {
    "@type": "FAQPage",
@@ -4827,7 +4830,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-03"
   },
   {
    "@type": "BreadcrumbList",
@@ -4870,7 +4873,7 @@
    },
    "datePublished": "2026-12-01",
    "inLanguage": "en",
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-03"
   },
   {
    "@type": "FAQPage",
@@ -4915,10 +4918,13 @@
    "publisher": {
     "@id": "https://get-lumic.com/#org"
    },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
    "breadcrumb": {
     "@id": "https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/#breadcrumb"
    },
-   "dateModified": "2026-12-01"
+   "dateModified": "2026-12-03"
   },
   {
    "@type": "BreadcrumbList",
@@ -4958,7 +4964,7 @@
    },
    "datePublished": "2026-12-05",
    "inLanguage": "en",
-   "dateModified": "2026-12-01"
+   "dateModified": "2026-12-03"
   }
  ]
 }
