@@ -29,7 +29,7 @@ It prepares the cash receipt in Sage 100, the cash application a clerk would key
 
 ### A person approves it before it posts.
 
-A person on your team checks the receipt and approves it. Nothing posts without that approval.
+A person on your team checks the receipt and approves it. By default, nothing posts without that approval.
 
 ## Collections drafted from live aging.
 

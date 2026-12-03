@@ -106,7 +106,7 @@ It is the same job either way. lumic runs it on a dedicated computer and keeps i
 
 ## Can AI invoice processing post directly into your ERP?
 
-It can, and a lumic agent stops one step short on purpose. The agent reads the invoice, matches it to the purchase order and prepares the entry inside the ERP itself, for example in an unposted batch. A person on your team approves, and the final post stays with that person. Nothing is keyed twice, and nothing posts without approval.
+It can, and a lumic agent stops one step short on purpose. The agent reads the invoice, matches it to the purchase order and prepares the entry inside the ERP itself, for example in an unposted batch. A person on your team approves, and the final post stays with that person. Nothing is keyed twice, and by default nothing posts without approval.
 
 - The system → Where the agent prepares the bill → Details
 - An ERP with batch entry → In an unposted batch, with the PO receipt → [AI for ERP](https://get-lumic.com/systems/)

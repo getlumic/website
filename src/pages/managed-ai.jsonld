@@ -23,7 +23,7 @@
     "minPrice": 250,
     "maxPrice": 5000,
     "priceCurrency": "USD",
-    "unitText": "MONTH"
+    "unitCode": "MON"
    }
   }
  }

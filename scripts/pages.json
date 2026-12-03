@@ -801,7 +801,7 @@
         },
         {
           "q": "Can an AI agent post entries to the ERP by itself?",
-          "a": "A lumic agent does not. It prepares each entry, and a person on your team approves it before anything posts. Every action the agent takes is logged."
+          "a": "By default, a lumic agent does not. It prepares each entry, and a person on your team approves it before anything posts. Every action the agent takes is logged."
         },
         {
           "q": "Which ERP systems does lumic work with?",
@@ -874,7 +874,7 @@
         },
         {
           "q": "Does the agent post to Sage 100 on its own?",
-          "a": "No. The agent prepares the batch and leaves it unposted. A person on your team reviews it and posts it. Flagged items wait for a person's approval."
+          "a": "By default, no. The agent prepares the batch and leaves it unposted. A person on your team reviews it and posts it. Flagged items wait for a person's approval."
         },
         {
           "q": "Does Sage 100 have to be replaced?",
@@ -1004,7 +1004,7 @@
         },
         {
           "q": "Does the agent post entries by itself?",
-          "a": "A lumic agent does not. It prepares the entry and a person on your team approves it. The final post stays with that person, and every action is logged."
+          "a": "By default, a lumic agent does not. It prepares the entry and a person on your team approves it. The final post stays with that person, and every action is logged."
         },
         {
           "q": "Can this be done remotely?",

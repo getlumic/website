@@ -24,7 +24,7 @@ Profiles: https://www.linkedin.com/company/get-lumic | https://github.com/getlum
 
 ## How an engagement runs
 - A 20-minute call.
-- An on-site day beside the team in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States. AI consulting, on site: https://get-lumic.com/ai-consulting/ Remote AI automation: https://get-lumic.com/remote-ai-automation/
+- An on-site day beside the team in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States. AI consulting, on site: https://get-lumic.com/ai-consulting/ ; Remote AI automation: https://get-lumic.com/remote-ai-automation/
 - The build, priced in the written proposal. AI implementation: https://get-lumic.com/ai-implementation/
 - Managed AI services on a monthly retainer. Managed AI services: https://get-lumic.com/managed-ai/
 - The prices are in "lumic at a glance" above and at https://get-lumic.com/pricing/
@@ -321,9 +321,11 @@ A 20‑minute call. You walk the team through the work your people do by hand.
 
 ### On-site day or recorded sessions, then a written proposal.
 
-In Greater St. Louis, lumic’s FDEs work beside your team for a day. Everywhere else, your team records the work on screen. The proposal says what lumic would build, the timeline and the cost.
+In Greater St. Louis, lumic’s FDEs work beside your team for a day.
 
 On-site work $1,500/day, credited toward phase one.
+
+Everywhere else, your team records the work on screen. The proposal says what lumic would build, the timeline and the cost.
 
 - [AI consulting](https://get-lumic.com/ai-consulting/)
 
@@ -541,9 +543,11 @@ A 20‑minute call. You walk the team through the work your people do by hand.
 
 ### On-site day or recorded sessions, then a written proposal.
 
-In Greater St. Louis, lumic’s FDEs work beside your team for a day. Everywhere else, your team records the work on screen. The proposal says what lumic would build, the timeline and the cost.
+In Greater St. Louis, lumic’s FDEs work beside your team for a day.
 
 On-site work $1,500/day, credited toward phase one.
+
+Everywhere else, your team records the work on screen. The proposal says what lumic would build, the timeline and the cost.
 
 - [AI consulting](https://get-lumic.com/ai-consulting/)
 
@@ -1338,7 +1342,7 @@ It is the same job either way. lumic runs it on a dedicated computer and keeps i
 
 ## Can AI invoice processing post directly into your ERP?
 
-It can, and a lumic agent stops one step short on purpose. The agent reads the invoice, matches it to the purchase order and prepares the entry inside the ERP itself, for example in an unposted batch. A person on your team approves, and the final post stays with that person. Nothing is keyed twice, and nothing posts without approval.
+It can, and a lumic agent stops one step short on purpose. The agent reads the invoice, matches it to the purchase order and prepares the entry inside the ERP itself, for example in an unposted batch. A person on your team approves, and the final post stays with that person. Nothing is keyed twice, and by default nothing posts without approval.
 
 - The system → Where the agent prepares the bill → Details
 - An ERP with batch entry → In an unposted batch, with the PO receipt → [AI for ERP](https://get-lumic.com/systems/)
@@ -2538,7 +2542,9 @@ A 20‑minute call. You walk the team through the work your people do by hand.
 
 ### On-site day or recorded sessions, then a written proposal.
 
-In Greater St. Louis, lumic’s FDEs work beside your team for a day. Everywhere else, your team records the work on screen. The proposal says what lumic would build, the timeline and the cost.
+In Greater St. Louis, lumic’s FDEs work beside your team for a day.
+
+Everywhere else, your team records the work on screen. The proposal says what lumic would build, the timeline and the cost.
 
 - [AI consulting](https://get-lumic.com/ai-consulting/)
 
@@ -3546,9 +3552,11 @@ A 20‑minute call. You walk the team through the work your people do by hand.
 
 ### On-site day or recorded sessions, then a written proposal.
 
-In Greater St. Louis, lumic’s FDEs work beside your team for a day. Everywhere else, your team records the work on screen. The proposal says what lumic would build, the timeline and the cost.
+In Greater St. Louis, lumic’s FDEs work beside your team for a day.
 
 On-site work $1,500/day, credited toward phase one.
+
+Everywhere else, your team records the work on screen. The proposal says what lumic would build, the timeline and the cost.
 
 - [AI consulting](https://get-lumic.com/ai-consulting/)
 
@@ -4645,7 +4653,7 @@ No. A lumic agent works inside the ERP your team already runs. There is no migra
 
 ### Can an AI agent post entries to the ERP by itself?
 
-A lumic agent does not. It prepares each entry, and a person on your team approves it before anything posts. Every action the agent takes is logged.
+By default, a lumic agent does not. It prepares each entry, and a person on your team approves it before anything posts. Every action the agent takes is logged.
 
 ### Which ERP systems does lumic work with?
 
@@ -4888,7 +4896,7 @@ lumic builds it, and keeps it working.
 
 ## Can an AI agent enter vendor bills into NetSuite?
 
-Yes. A lumic agent reads each vendor bill from email, finds the vendor and the purchase order in NetSuite, and prepares the bill under its own login and role. It flags a price or quantity that differs from the purchase order and an invoice number that already exists. A person on your team approves each bill. NetSuite’s own bill capture fits a standard flow. A custom agent fits when the bill also has to be matched or entered in a second system, or when your approval rule is specific to your business.
+Yes. A lumic agent can read each vendor bill from email, find the vendor and the purchase order in NetSuite, and prepare the bill under its own login and role. It flags a price or quantity that differs from the purchase order and an invoice number that already exists. By default, a person on your team approves each bill. A custom agent fits when the bill also has to be matched or entered in a second system, or when your approval rule is specific to your business.
 
 ### Free consultation.
 
@@ -5040,7 +5048,7 @@ Yes. A lumic agent prepares AP invoices, PO receipts, cash receipts and journal 
 
 ### Does the agent post to Sage 100 on its own?
 
-No. The agent prepares the batch and leaves it unposted. A person on your team reviews it and posts it. Flagged items wait for a person’s approval.
+By default, no. The agent prepares the batch and leaves it unposted. A person on your team reviews it and posts it. Flagged items wait for a person’s approval.
 
 ### Does Sage 100 have to be replaced?
 
@@ -5250,7 +5258,7 @@ It prepares the cash receipt in Sage 100, the cash application a clerk would key
 
 ### A person approves it before it posts.
 
-A person on your team checks the receipt and approves it. Nothing posts without that approval.
+A person on your team checks the receipt and approves it. By default, nothing posts without that approval.
 
 ## Collections drafted from live aging.
 
@@ -5512,11 +5520,11 @@ Your team tests the agent on real documents before it goes live. The practices a
 
 ### Desktop accounting software.
 
-For example [QuickBooks Desktop](https://get-lumic.com/systems/quickbooks/).
+For example [QuickBooks Desktop](https://get-lumic.com/systems/quickbooks/): no web API, and an older interface that does not cover every job.
 
 ### On-premises ERP editions.
 
-For example [Sage 100](https://get-lumic.com/systems/sage-100/).
+For example [Sage 100](https://get-lumic.com/systems/sage-100/): no web API, and an older interface that does not cover every job.
 
 ### In-house databases and custom order systems.
 
@@ -5548,7 +5556,7 @@ No. The agent works inside the system your team already runs. There is no new sy
 
 ### Does the agent post entries by itself?
 
-A lumic agent does not. It prepares the entry and a person on your team approves it. The final post stays with that person, and every action is logged.
+By default, a lumic agent does not. It prepares the entry and a person on your team approves it. The final post stays with that person, and every action is logged.
 
 ### Can this be done remotely?
 
@@ -5731,9 +5739,11 @@ A 20‑minute call. You walk the team through the work your people do by hand.
 
 ### On-site day or recorded sessions, then a written proposal.
 
-In Greater St. Louis, lumic’s FDEs work beside your team for a day. Everywhere else, your team records the work on screen. The proposal says what lumic would build, the timeline and the cost.
+In Greater St. Louis, lumic’s FDEs work beside your team for a day.
 
 On-site work $1,500/day, credited toward phase one.
+
+Everywhere else, your team records the work on screen. The proposal says what lumic would build, the timeline and the cost.
 
 - [AI consulting](https://get-lumic.com/ai-consulting/)
 

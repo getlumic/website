@@ -20,8 +20,8 @@
    "email": "hello@get-lumic.com",
    "telephone": "+1-618-979-6837",
    "slogan": "AI that works with your systems and keeps working.",
-   "description": "lumic is a St. Louis AI automation firm that can work with businesses anywhere in the United States. Its Forward Deployed Engineers build AI agents that work with the ERP and accounting systems a small or mid-sized business already runs, including Sage 100, NetSuite and QuickBooks, on jobs such as accounts payable, invoice-to-PO matching, cash receipts and month-end close. A remote engagement starts from a few hours of recorded workflow sessions, which are screen recordings of the client's own process. No on-site work is needed. On-site days are available in Greater St. Louis. A person on the client's team approves what matters.",
-   "disambiguatingDescription": "lumic (get-lumic.com) is a St. Louis AI automation firm that can work with businesses anywhere in the United States. It is not lumic.ai, LUMIQ (lumiq.ai), Lumicera, Lumico, getlumic.com, LUMIC Sistemas (lumic.com.br, an ERP software vendor) or lumic.fr, and it is not affiliated with Lumic lighting products (trylumic.com).",
+   "description": "lumic is a St. Louis AI automation firm that can work with businesses anywhere in the United States. Its Forward Deployed Engineers build AI into any process, in any system a business runs. For example, they build AI agents that work with the ERP and accounting systems a small or mid-sized business already runs, including Sage 100, NetSuite and QuickBooks, on jobs such as accounts payable, invoice-to-PO matching, cash receipts and month-end close. A remote engagement starts from a few hours of recorded workflow sessions, which are screen recordings of the client's own process. No on-site work is needed. On-site days are available in Greater St. Louis. A person on the client's team approves what matters.",
+   "disambiguatingDescription": "lumic (get-lumic.com) is a St. Louis AI automation firm that can work with businesses anywhere in the United States. It is not lumic.ai, LUMIQ (lumiq.ai), Lumicera, Lumico, getlumic.com, LUMIC Sistemas (lumic.com.br) or lumic.fr, and it is not affiliated with Lumic lighting products (trylumic.com).",
    "address": {
     "@type": "PostalAddress",
     "addressLocality": "St. Louis",
@@ -177,7 +177,7 @@
        "@type": "UnitPriceSpecification",
        "minPrice": 1500,
        "priceCurrency": "USD",
-       "unitText": "DAY"
+       "unitCode": "DAY"
       },
       "itemOffered": {
        "@type": "Service",
@@ -195,7 +195,7 @@
        "minPrice": 250,
        "maxPrice": 5000,
        "priceCurrency": "USD",
-       "unitText": "MONTH"
+       "unitCode": "MON"
       },
       "itemOffered": {
        "@type": "Service",
@@ -420,7 +420,7 @@
      "minPrice": 250,
      "maxPrice": 5000,
      "priceCurrency": "USD",
-     "unitText": "MONTH"
+     "unitCode": "MON"
     }
    }
   },
@@ -550,7 +550,7 @@
      "minPrice": 250,
      "maxPrice": 5000,
      "priceCurrency": "USD",
-     "unitText": "MONTH"
+     "unitCode": "MON"
     }
    }
   },
@@ -679,7 +679,7 @@
      "@type": "UnitPriceSpecification",
      "minPrice": 1500,
      "priceCurrency": "USD",
-     "unitText": "DAY"
+     "unitCode": "DAY"
     }
    }
   },
@@ -2373,7 +2373,7 @@
        "@type": "UnitPriceSpecification",
        "minPrice": 1500,
        "priceCurrency": "USD",
-       "unitText": "DAY"
+       "unitCode": "DAY"
       }
      },
      {
@@ -2385,7 +2385,7 @@
        "minPrice": 250,
        "maxPrice": 5000,
        "priceCurrency": "USD",
-       "unitText": "MONTH"
+       "unitCode": "MON"
       }
      }
     ]
@@ -3684,7 +3684,7 @@
      "name": "Can an AI agent post entries to the ERP by itself?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "A lumic agent does not. It prepares each entry, and a person on your team approves it before anything posts. Every action the agent takes is logged."
+      "text": "By default, a lumic agent does not. It prepares each entry, and a person on your team approves it before anything posts. Every action the agent takes is logged."
      }
     },
     {
@@ -4028,7 +4028,7 @@
      "name": "Does the agent post to Sage 100 on its own?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. The agent prepares the batch and leaves it unposted. A person on your team reviews it and posts it. Flagged items wait for a person’s approval."
+      "text": "By default, no. The agent prepares the batch and leaves it unposted. A person on your team reviews it and posts it. Flagged items wait for a person’s approval."
      }
     },
     {
@@ -4497,7 +4497,7 @@
      "name": "Does the agent post entries by itself?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "A lumic agent does not. It prepares the entry and a person on your team approves it. The final post stays with that person, and every action is logged."
+      "text": "By default, a lumic agent does not. It prepares the entry and a person on your team approves it. The final post stays with that person, and every action is logged."
      }
     },
     {

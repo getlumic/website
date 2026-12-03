@@ -102,7 +102,7 @@ Yes. A lumic agent prepares AP invoices, PO receipts, cash receipts and journal 
 
 ### Does the agent post to Sage 100 on its own?
 
-No. The agent prepares the batch and leaves it unposted. A person on your team reviews it and posts it. Flagged items wait for a person’s approval.
+By default, no. The agent prepares the batch and leaves it unposted. A person on your team reviews it and posts it. Flagged items wait for a person’s approval.
 
 ### Does Sage 100 have to be replaced?
 
