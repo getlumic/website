@@ -1143,7 +1143,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/ap-automation/po-matching/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-03"
   },
   {
    "@type": "BreadcrumbList",
@@ -1249,7 +1249,7 @@
      "name": "Who approves each bill?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "The person on your team who approves bills today. The agent only prepares each bill, and any agent can be paused, or its access revoked, at any time."
+      "text": "The person on your team who approves bills today. By default, the agent only prepares each bill, and any agent can be paused, or its access revoked, at any time."
      }
     }
    ]
@@ -1273,7 +1273,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/cash-receipts-and-collections/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-03"
   },
   {
    "@type": "BreadcrumbList",
@@ -1357,7 +1357,7 @@
      "name": "Can an agent handle dunning?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes, in draft. Dunning means the reminder emails and statements that go to past-due customers. The agent writes them and never sends one; a person on your team sends each."
+      "text": "Yes, in draft. Dunning means the reminder emails and statements that go to past-due customers. The agent writes them; by default, a person on your team sends each one."
      }
     }
    ]
@@ -1381,7 +1381,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/payroll/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-03"
   },
   {
    "@type": "BreadcrumbList",
@@ -1685,7 +1685,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/order-desk-and-customer-service/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-03"
   },
   {
    "@type": "BreadcrumbList",
@@ -1769,7 +1769,7 @@
      "name": "Does the agent send replies to customers on its own?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. The agent drafts the sales order and the reply. A person on your team checks each one and sends it."
+      "text": "By default, no. The agent drafts the sales order and the reply. A person on your team checks each one and sends it."
      }
     },
     {
@@ -2247,7 +2247,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/guardrails/#breadcrumb"
    },
-   "dateModified": "2026-11-25"
+   "dateModified": "2026-12-03"
   },
   {
    "@type": "BreadcrumbList",
@@ -4198,7 +4198,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/sage-100/ar-automation/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-03"
   },
   {
    "@type": "BreadcrumbList",
@@ -4296,7 +4296,7 @@
      "name": "Does the agent send collections emails on its own?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. A person on your team sends every one. Any agent can be paused, or its access revoked, at any time."
+      "text": "By default, no. A person on your team sends every one. Any agent can be paused, or its access revoked, at any time."
      }
     }
    ]

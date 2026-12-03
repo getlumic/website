@@ -2,7 +2,7 @@
 title: "Guardrails: approval, audit log, access and upkeep | lumic"
 description: "A person approves every entry before it posts, every action is logged, and each agent reaches only what its job needs. The practices on every lumic agent."
 canonical: https://get-lumic.com/guardrails/
-last_updated: 2026-11-25
+last_updated: 2026-12-03
 ---
 
 # Guardrails: approval, audit log, access and upkeep | lumic
@@ -21,7 +21,7 @@ The practices lumic follows on every agent, in one place. A person approves ever
 
 ### A person approves every entry.
 
-The agent prepares each entry. A person on your team checks it and approves it before anything posts, and the final post stays in your hands. A person sends every collections email.
+The agent prepares each entry. A person on your team checks it and approves it before anything posts, and the final post stays in your hands. A person sends every collections email. A person approving each entry is the default on every lumic agent, and it changes only when the client asks for that in writing.
 
 ### Everything is logged.
 

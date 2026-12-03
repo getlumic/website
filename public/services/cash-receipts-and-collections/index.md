@@ -2,7 +2,7 @@
 title: "AR automation: cash application and collections | lumic"
 description: "An AI agent for accounts receivable reads remittances and ACH detail, applies cash in your ERP and drafts collections emails. A person approves each."
 canonical: https://get-lumic.com/services/cash-receipts-and-collections/
-last_updated: 2026-12-02
+last_updated: 2026-12-03
 ---
 
 # AR automation: cash application and collections | lumic
@@ -101,7 +101,7 @@ lumic builds it, and keeps it working.
 
 ### Can an agent handle dunning?
 
-Yes, in draft. Dunning means the reminder emails and statements that go to past-due customers. The agent writes them and never sends one; a person on your team sends each.
+Yes, in draft. Dunning means the reminder emails and statements that go to past-due customers. The agent writes them; by default, a person on your team sends each one.
 
 ### Free consultation.
 

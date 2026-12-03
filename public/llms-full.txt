@@ -1429,7 +1429,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "AI invoice-to-PO matching for accounts payable | lumic"
 description: "An AI agent matches each vendor bill to its PO, flags price, quantity and duplicate-invoice issues, and a person approves before anything posts."
 canonical: https://get-lumic.com/services/ap-automation/po-matching/
-last_updated: 2026-12-02
+last_updated: 2026-12-03
 ---
 
 # AI invoice-to-PO matching for accounts payable | lumic
@@ -1524,7 +1524,7 @@ The accounting software or ERP, the inbox the bills arrive in, and the system th
 
 ### Who approves each bill?
 
-The person on your team who approves bills today. The agent only prepares each bill, and any agent can be paused, or its access revoked, at any time.
+The person on your team who approves bills today. By default, the agent only prepares each bill, and any agent can be paused, or its access revoked, at any time.
 
 ### Free consultation.
 
@@ -1575,7 +1575,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "AR automation: cash application and collections | lumic"
 description: "An AI agent for accounts receivable reads remittances and ACH detail, applies cash in your ERP and drafts collections emails. A person approves each."
 canonical: https://get-lumic.com/services/cash-receipts-and-collections/
-last_updated: 2026-12-02
+last_updated: 2026-12-03
 ---
 
 # AR automation: cash application and collections | lumic
@@ -1674,7 +1674,7 @@ lumic builds it, and keeps it working.
 
 ### Can an agent handle dunning?
 
-Yes, in draft. Dunning means the reminder emails and statements that go to past-due customers. The agent writes them and never sends one; a person on your team sends each.
+Yes, in draft. Dunning means the reminder emails and statements that go to past-due customers. The agent writes them; by default, a person on your team sends each one.
 
 ### Free consultation.
 
@@ -1724,7 +1724,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Payroll journal entry automation | lumic"
 description: "An agent builds the payroll journal entry from your payroll reports, with accruals and reversals, checks each line and posts on the controller's click."
 canonical: https://get-lumic.com/services/payroll/
-last_updated: 2026-12-02
+last_updated: 2026-12-03
 ---
 
 # Payroll journal entry automation | lumic
@@ -1753,7 +1753,7 @@ It builds the payroll journal entry with posting rules drawn from your own poste
 
 ### The controller posts it.
 
-The controller reviews the entry and posts it with one click. Nothing is written to the books before that click.
+The controller reviews the entry and posts it with one click. By default, nothing is written to the books before that click.
 
 ## Every line checked before anyone posts.
 
@@ -2175,7 +2175,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "AI order entry and sales order automation | lumic"
 description: "AI order entry: an agent reads each purchase order and customer email, drafts the sales order and the reply, and a person checks and sends each one."
 canonical: https://get-lumic.com/services/order-desk-and-customer-service/
-last_updated: 2026-12-02
+last_updated: 2026-12-03
 ---
 
 # AI order entry and sales order automation | lumic
@@ -2204,7 +2204,7 @@ It drafts the sales order in your systems and a reply to the customer, and flags
 
 ### A person checks and sends.
 
-A person on your team checks each order and each reply, fixes what needs fixing, and sends it. Nothing goes to a customer without that person.
+A person on your team checks each order and each reply, fixes what needs fixing, and sends it. By default, nothing goes to a customer without that person.
 
 ## AI order entry and sales order automation.
 
@@ -2224,7 +2224,7 @@ The agent looks up the order and drafts the answer. A person sends it.
 
 ### Changes and exceptions.
 
-A changed quantity, a new ship-to, a price that does not match: flagged for a person, never changed on its own.
+A changed quantity, a new ship-to, a price that does not match: by default, flagged for a person and not changed on its own.
 
 ### It touches only its job.
 
@@ -2244,7 +2244,7 @@ It is the same job either way. lumic runs it on a dedicated computer and keeps i
 
 ### Does the agent send replies to customers on its own?
 
-No. The agent drafts the sales order and the reply. A person on your team checks each one and sends it.
+By default, no. The agent drafts the sales order and the reply. A person on your team checks each one and sends it.
 
 ### Where do the orders come from?
 
@@ -2859,7 +2859,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Guardrails: approval, audit log, access and upkeep | lumic"
 description: "A person approves every entry before it posts, every action is logged, and each agent reaches only what its job needs. The practices on every lumic agent."
 canonical: https://get-lumic.com/guardrails/
-last_updated: 2026-11-25
+last_updated: 2026-12-03
 ---
 
 # Guardrails: approval, audit log, access and upkeep | lumic
@@ -2878,7 +2878,7 @@ The practices lumic follows on every agent, in one place. A person approves ever
 
 ### A person approves every entry.
 
-The agent prepares each entry. A person on your team checks it and approves it before anything posts, and the final post stays in your hands. A person sends every collections email.
+The agent prepares each entry. A person on your team checks it and approves it before anything posts, and the final post stays in your hands. A person sends every collections email. A person approving each entry is the default on every lumic agent, and it changes only when the client asks for that in writing.
 
 ### Everything is logged.
 
@@ -5235,7 +5235,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Sage 100 AR automation with an AI agent | lumic"
 description: "An agent reads remittances and ACH detail, prepares Sage 100 cash receipts for approval and drafts collections emails. A person approves and sends."
 canonical: https://get-lumic.com/systems/sage-100/ar-automation/
-last_updated: 2026-12-02
+last_updated: 2026-12-03
 ---
 
 # Sage 100 AR automation with an AI agent | lumic
@@ -5300,7 +5300,7 @@ Yes. The agent reads each remittance with a cloud AI model, keys the cash receip
 
 ### Does the agent send collections emails on its own?
 
-No. A person on your team sends every one. Any agent can be paused, or its access revoked, at any time.
+By default, no. A person on your team sends every one. Any agent can be paused, or its access revoked, at any time.
 
 ## Related
 

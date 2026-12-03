@@ -2,7 +2,7 @@
 title: "AI order entry and sales order automation | lumic"
 description: "AI order entry: an agent reads each purchase order and customer email, drafts the sales order and the reply, and a person checks and sends each one."
 canonical: https://get-lumic.com/services/order-desk-and-customer-service/
-last_updated: 2026-12-02
+last_updated: 2026-12-03
 ---
 
 # AI order entry and sales order automation | lumic
@@ -31,7 +31,7 @@ It drafts the sales order in your systems and a reply to the customer, and flags
 
 ### A person checks and sends.
 
-A person on your team checks each order and each reply, fixes what needs fixing, and sends it. Nothing goes to a customer without that person.
+A person on your team checks each order and each reply, fixes what needs fixing, and sends it. By default, nothing goes to a customer without that person.
 
 ## AI order entry and sales order automation.
 
@@ -51,7 +51,7 @@ The agent looks up the order and drafts the answer. A person sends it.
 
 ### Changes and exceptions.
 
-A changed quantity, a new ship-to, a price that does not match: flagged for a person, never changed on its own.
+A changed quantity, a new ship-to, a price that does not match: by default, flagged for a person and not changed on its own.
 
 ### It touches only its job.
 
@@ -71,7 +71,7 @@ It is the same job either way. lumic runs it on a dedicated computer and keeps i
 
 ### Does the agent send replies to customers on its own?
 
-No. The agent drafts the sales order and the reply. A person on your team checks each one and sends it.
+By default, no. The agent drafts the sales order and the reply. A person on your team checks each one and sends it.
 
 ### Where do the orders come from?
 
