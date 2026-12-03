@@ -2,7 +2,7 @@
 title: "AI automation for an ERP with no API | lumic"
 description: "Who can automate an ERP with no API? lumic builds AI agents that work through the screens your team uses. A person approves each entry before it posts."
 canonical: https://get-lumic.com/systems/no-api/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # AI automation for an ERP with no API | lumic
@@ -78,11 +78,11 @@ Your team tests the agent on real documents before it goes live. The practices a
 
 ### Desktop accounting software.
 
-For example [QuickBooks Desktop](https://get-lumic.com/systems/quickbooks/).
+For example [QuickBooks Desktop](https://get-lumic.com/systems/quickbooks/): no web API, and an older interface that does not cover every job.
 
 ### On-premises ERP editions.
 
-For example [Sage 100](https://get-lumic.com/systems/sage-100/).
+For example [Sage 100](https://get-lumic.com/systems/sage-100/): no web API, and an older interface that does not cover every job.
 
 ### In-house databases and custom order systems.
 
@@ -114,7 +114,7 @@ No. The agent works inside the system your team already runs. There is no new sy
 
 ### Does the agent post entries by itself?
 
-A lumic agent does not. It prepares the entry and a person on your team approves it. The final post stays with that person, and every action is logged.
+By default, a lumic agent does not. It prepares the entry and a person on your team approves it. The final post stays with that person, and every action is logged.
 
 ### Can this be done remotely?
 

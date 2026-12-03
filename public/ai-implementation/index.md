@@ -2,7 +2,7 @@
 title: "Custom AI implementation for small and mid-size businesses"
 description: "lumic's FDEs build custom AI into any process and any system, through an API or the screen, check every document's math and keep it all working."
 canonical: https://get-lumic.com/ai-implementation/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Custom AI implementation for small and mid-size businesses
@@ -83,9 +83,11 @@ A 20‑minute call. You walk the team through the work your people do by hand.
 
 ### On-site day or recorded sessions, then a written proposal.
 
-In Greater St. Louis, lumic’s FDEs work beside your team for a day. Everywhere else, your team records the work on screen. The proposal says what lumic would build, the timeline and the cost.
+In Greater St. Louis, lumic’s FDEs work beside your team for a day.
 
 On-site work $1,500/day, credited toward phase one.
+
+Everywhere else, your team records the work on screen. The proposal says what lumic would build, the timeline and the cost.
 
 - [AI consulting](https://get-lumic.com/ai-consulting/)
 

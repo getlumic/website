@@ -2,7 +2,7 @@
 title: "AI for Sage 100: agents for AP, AR and month-end | lumic"
 description: "lumic's AI agents work with Sage 100: vendor bills, PO receipts, cash receipts and month-end entries prepared in unposted batches. A person posts each."
 canonical: https://get-lumic.com/systems/sage-100/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # AI for Sage 100: agents for AP, AR and month-end | lumic
@@ -102,7 +102,7 @@ Yes. A lumic agent prepares AP invoices, PO receipts, cash receipts and journal 
 
 ### Does the agent post to Sage 100 on its own?
 
-No. The agent prepares the batch and leaves it unposted. A person on your team reviews it and posts it. Flagged items wait for a person’s approval.
+By default, no. The agent prepares the batch and leaves it unposted. A person on your team reviews it and posts it. Flagged items wait for a person’s approval.
 
 ### Does Sage 100 have to be replaced?
 

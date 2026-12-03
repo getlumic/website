@@ -33,7 +33,7 @@
       "@type": "UnitPriceSpecification",
       "minPrice": 1500,
       "priceCurrency": "USD",
-      "unitText": "DAY"
+      "unitCode": "DAY"
      }
     },
     {
@@ -45,7 +45,7 @@
       "minPrice": 250,
       "maxPrice": 5000,
       "priceCurrency": "USD",
-      "unitText": "MONTH"
+      "unitCode": "MON"
      }
     }
    ]

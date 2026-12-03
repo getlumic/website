@@ -2,7 +2,7 @@
 title: "Sage 100 AR automation with an AI agent | lumic"
 description: "An agent reads remittances and ACH detail, prepares Sage 100 cash receipts for approval and drafts collections emails. A person approves and sends."
 canonical: https://get-lumic.com/systems/sage-100/ar-automation/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Sage 100 AR automation with an AI agent | lumic
@@ -29,7 +29,7 @@ It prepares the cash receipt in Sage 100, the cash application a clerk would key
 
 ### A person approves it before it posts.
 
-A person on your team checks the receipt and approves it. Nothing posts without that approval.
+A person on your team checks the receipt and approves it. By default, nothing posts without that approval.
 
 ## Collections drafted from live aging.
 
