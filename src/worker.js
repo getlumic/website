@@ -93,7 +93,7 @@ async function serveVideo(req, env) {
   const range = req.headers.get("Range");
   const plain = new Headers(req.headers);
   plain.delete("Range");
-  const res = await env.ASSETS.fetch(new Request(req.url, { method: "GET", headers: plain }));
+  const res = await env.ASSETS.fetch(new Request(req.url, { method: "GET", headers: plain, redirect: "manual" }));
   if (!res.ok) return finish(res);
   const h = new Headers(res.headers);
   h.set("Accept-Ranges", "bytes");
@@ -202,7 +202,7 @@ export default {
     }
     // Search engine ownership files: served at their exact .html path (the assets would redirect "x.html" to "x").
     if (get && /^\/google[0-9a-f]+\.html$/.test(url.pathname)) {
-      const f = await env.ASSETS.fetch(new Request(new URL(url.pathname.replace(/\.html$/, ""), url), req));
+      const f = await env.ASSETS.fetch(new Request(new URL(url.pathname.replace(/\.html$/, ""), url), req), { redirect: "manual" });
       if (f.ok) return finish(f, { "Content-Type": "text/html; charset=utf-8" });
     }
     if (get && url.pathname.startsWith("/video/")) return serveVideo(req, env);
@@ -210,10 +210,10 @@ export default {
     const md = get && wantsMarkdown(req, url);
     const mdPath = mdFor(url.pathname);
     if (md && mdPath) {
-      const res = await env.ASSETS.fetch(new Request(new URL(mdPath, url), req));
+      const res = await env.ASSETS.fetch(new Request(new URL(mdPath, url), req), { redirect: "manual" });
       if (res.ok) return finish(res, { "Content-Type": "text/markdown; charset=utf-8", "Vary": "Accept", "Link": link(mdPath) });
     }
-    const res = await env.ASSETS.fetch(req);
+    const res = await env.ASSETS.fetch(req, { redirect: "manual" });
     if (res.status === 307 || res.status === 302) {          // the assets' trailing-slash and /index.html redirects
       const loc = res.headers.get("Location");
       if (loc) return new Response(null, { status: 301, headers: { Location: new URL(loc, url).toString(), "Strict-Transport-Security": HSTS } });
