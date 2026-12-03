@@ -67,7 +67,7 @@ lumic builds it, and keeps it working.
 
 ## Can an AI agent enter vendor bills into NetSuite?
 
-Yes. A lumic agent reads each vendor bill from email, finds the vendor and the purchase order in NetSuite, and prepares the bill under its own login and role. It flags a price or quantity that differs from the purchase order and an invoice number that already exists. A person on your team approves each bill. NetSuite’s own bill capture fits a standard flow. A custom agent fits when the bill also has to be matched or entered in a second system, or when your approval rule is specific to your business.
+Yes. A lumic agent can read each vendor bill from email, find the vendor and the purchase order in NetSuite, and prepare the bill under its own login and role. It flags a price or quantity that differs from the purchase order and an invoice number that already exists. By default, a person on your team approves each bill. A custom agent fits when the bill also has to be matched or entered in a second system, or when your approval rule is specific to your business.
 
 ### Free consultation.
 

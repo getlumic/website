@@ -145,7 +145,7 @@ No. A lumic agent works inside the ERP your team already runs. There is no migra
 
 ### Can an AI agent post entries to the ERP by itself?
 
-A lumic agent does not. It prepares each entry, and a person on your team approves it before anything posts. Every action the agent takes is logged.
+By default, a lumic agent does not. It prepares each entry, and a person on your team approves it before anything posts. Every action the agent takes is logged.
 
 ### Which ERP systems does lumic work with?
 

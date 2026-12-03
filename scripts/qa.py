@@ -141,7 +141,7 @@ OPEN_DETAILS_TEXT = """(() => { const c = [...document.querySelectorAll('details
 
 # GEO round (2026-11-25): the entity schema on home, and llms.txt's generated top
 ORG_DISAMBIG = ("lumic (get-lumic.com) is a St. Louis AI automation firm that can work with businesses anywhere in "
-                "the United States. It is not lumic.ai, LUMIQ (lumiq.ai), Lumicera, Lumico, getlumic.com, LUMIC Sistemas (lumic.com.br, an ERP software vendor) or lumic.fr, and it is not affiliated with Lumic lighting products (trylumic.com).")
+                "the United States. It is not lumic.ai, LUMIQ (lumiq.ai), Lumicera, Lumico, getlumic.com, LUMIC Sistemas (lumic.com.br) or lumic.fr, and it is not affiliated with Lumic lighting products (trylumic.com).")
 # Based in St. Louis, can work with businesses anywhere in the United States (the owner, 2026-11-25); never stated as
 # current clients ("across the United States", "nationwide" fail on any page or llms file)
 GLANCE_WHERE = ("Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere "
@@ -579,10 +579,10 @@ def check_pages(b):
                             fails.append(f"{where}: proof or client detail {m.group(0)!r} on a general-process page")
                     if re.search(r'href="/portfolio/#', html):
                         fails.append(f"{where}: links to a portfolio card (general-process pages link the portfolio page only)")
-                # the hub is the systems page: every listed product may be named on it; a page with a list of families (e.g. /systems/no-api/) gets each
+                # the hub is the systems page: the listed products (LIST_ITEMS) and the family names may be named on it, never a bare "Sage"; a page with a list of families (e.g. /systems/no-api/) gets each
                 fams = p.get("system") or []
                 fams = fams if isinstance(fams, list) else [fams]
-                allow = PRODUCT_PATTERNS + [x for f in FAMILIES.values() for x in f] if p.get("systems_hub") else [x for f in fams for x in FAMILIES.get(f, ())]
+                allow = [rf"\b{re.escape(x)}\b" for x in LIST_ITEMS if x[0].isalnum()] + [x for f in FAMILIES.values() for x in f] if p.get("systems_hub") else [x for f in fams for x in FAMILIES.get(f, ())]
                 fails += content_checks(where, ptext, html, allow=allow)
                 # internal links answer 200 (fragments dropped), media answers 200
                 links = pg.evaluate("[...document.querySelectorAll('a[href^=\"/\"]')].map(a => a.href.split('#')[0])")

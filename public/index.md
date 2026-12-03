@@ -137,9 +137,11 @@ A 20‑minute call. You walk the team through the work your people do by hand.
 
 ### On-site day or recorded sessions, then a written proposal.
 
-In Greater St. Louis, lumic’s FDEs work beside your team for a day. Everywhere else, your team records the work on screen. The proposal says what lumic would build, the timeline and the cost.
+In Greater St. Louis, lumic’s FDEs work beside your team for a day.
 
 On-site work $1,500/day, credited toward phase one.
+
+Everywhere else, your team records the work on screen. The proposal says what lumic would build, the timeline and the cost.
 
 - [AI consulting](https://get-lumic.com/ai-consulting/)
 

@@ -24,7 +24,7 @@ Profiles: https://www.linkedin.com/company/get-lumic | https://github.com/getlum
 
 ## How an engagement runs
 - A 20-minute call.
-- An on-site day beside the team in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States. AI consulting, on site: https://get-lumic.com/ai-consulting/ Remote AI automation: https://get-lumic.com/remote-ai-automation/
+- An on-site day beside the team in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States. AI consulting, on site: https://get-lumic.com/ai-consulting/ ; Remote AI automation: https://get-lumic.com/remote-ai-automation/
 - The build, priced in the written proposal. AI implementation: https://get-lumic.com/ai-implementation/
 - Managed AI services on a monthly retainer. Managed AI services: https://get-lumic.com/managed-ai/
 - The prices are in "lumic at a glance" above and at https://get-lumic.com/pricing/
