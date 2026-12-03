@@ -29,7 +29,7 @@ node ~/claude-config/skills/taste-audit/scripts/audit.mjs <preview-url> pages.tx
 node ~/claude-config/skills/fix-layout-shift/scripts/shifts.mjs run <preview-url> pages.txt release --scroll --fail-over 0.1
 npx wrangler deploy
 ```
-Every `versions upload` and `deploy` adds `--compatibility-flags fetch_redirect_error` (LO-43, 2026-12-03). It stays out of `wrangler.jsonc` because local wrangler 4.170 does not know it. Every `env.ASSETS.fetch` in `src/worker.js` passes `redirect: "manual"`, because the worker turns asset 307/302 into 301 itself.
+Every `env.ASSETS.fetch` in `src/worker.js` passes `redirect: "manual"`, because the worker turns asset 307/302 into 301 itself.
 
 `pages.txt` is the sitemap paths, one per line. A shift gate failure is fixed at its cause; never hide, fade or delay content to mask it.
 
