@@ -2,7 +2,7 @@
 title: "St. Louis AI automation firm: custom AI, on site | lumic"
 description: "lumic's St. Louis AI team works on site beside your people and builds custom AI into any process, in any system you run. lumic travels for the right fit."
 canonical: https://get-lumic.com/st-louis/
-last_updated: 2026-12-02
+last_updated: 2026-12-03
 ---
 
 # St. Louis AI automation firm: custom AI, on site | lumic
@@ -103,7 +103,7 @@ Watch the AP agent read, match and enter a vendor bill on the [AP automation](ht
 - [AI consulting in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
 - [AI automation in St. Louis](https://get-lumic.com/st-louis/ai-automation/)
 - [Forward Deployed Engineers](https://get-lumic.com/forward-deployed-engineers/)
-- [Pricing](https://get-lumic.com/pricing/)
+- [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/)
 
 ## Based in St. Louis. Start with a conversation.
 

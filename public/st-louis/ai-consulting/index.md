@@ -2,7 +2,7 @@
 title: "AI consultant in St. Louis: AI consulting firm | lumic"
 description: "AI consultant in St. Louis: lumic's FDEs come on site, build AI automation into the systems a business runs, and keep it working. Free consultation."
 canonical: https://get-lumic.com/st-louis/ai-consulting/
-last_updated: 2026-12-02
+last_updated: 2026-12-03
 ---
 
 # AI consultant in St. Louis: AI consulting firm | lumic
@@ -160,8 +160,8 @@ Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jeffers
 
 - [AI automation in St. Louis](https://get-lumic.com/st-louis/ai-automation/)
 - [How to choose an AI consultant in St. Louis](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/)
+- [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/)
 - [St. Louis](https://get-lumic.com/st-louis/)
-- [Pricing](https://get-lumic.com/pricing/)
 
 ## Based in St. Louis. Start with a conversation.
 

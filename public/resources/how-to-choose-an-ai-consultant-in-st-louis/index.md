@@ -2,7 +2,7 @@
 title: "How to choose an AI consultant in St. Louis | lumic"
 description: "How to choose an AI consultant in St. Louis: five questions about who builds it, where it runs, who approves it and who keeps it working."
 canonical: https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/
-last_updated: 2026-12-02
+last_updated: 2026-12-03
 ---
 
 # How to choose an AI consultant in St. Louis | lumic
@@ -96,9 +96,9 @@ A 20-minute call about one job your people do by hand. It is free.
 ## Related
 
 - [AI automation in St. Louis](https://get-lumic.com/st-louis/ai-automation/)
+- [What to automate first](https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/)
+- [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/)
 - [AI consulting in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
-- [St. Louis](https://get-lumic.com/st-louis/)
-- [Pricing](https://get-lumic.com/pricing/)
 
 ## Based in St. Louis. Start with a conversation.
 

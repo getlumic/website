@@ -2,7 +2,7 @@
 title: "AI automation in St. Louis: built on site | lumic"
 description: "AI automation in St. Louis: lumic's FDEs come on site, build agents into the systems a business runs, and keep them working. A person approves each step."
 canonical: https://get-lumic.com/st-louis/ai-automation/
-last_updated: 2026-12-02
+last_updated: 2026-12-03
 ---
 
 # AI automation in St. Louis: built on site | lumic
@@ -23,25 +23,25 @@ One agent for each back-office job, built inside the systems your team already r
 
 ### Vendor bills and PO matching
 
-The agent reads each vendor bill from email, matches it to the purchase order, and flags a price difference before anyone pays. A person approves it.
+The agent reads each vendor bill from email, matches it to the purchase order, and flags a price difference before anyone pays. By default, a person approves it.
 
 [AP automation](https://get-lumic.com/services/ap-automation/)
 
 ### Cash receipts and collections
 
-Remittances and ACH detail, read and keyed into the ERP. Collections emails drafted from live aging, and a person sends every one.
+Remittances and ACH detail, read and keyed into the ERP. Collections emails drafted from live aging, and by default a person sends each one.
 
 [Cash receipts and collections](https://get-lumic.com/services/cash-receipts-and-collections/)
 
 ### Payroll entries
 
-The agent builds the payroll journal entry from your payroll reports and checks every line. The controller reviews it and posts it.
+The agent builds the payroll journal entry from your payroll reports and checks every line. By default, the controller reviews it and posts it.
 
 [Payroll](https://get-lumic.com/services/payroll/)
 
 ### Month-end close
 
-An agent prepares the recurring month-end entries and runs the tie-outs. Every entry waits unposted until the controller posts it.
+An agent prepares the recurring month-end entries and runs the tie-outs. By default, each entry waits unposted until the controller posts it.
 
 [Month-end close](https://get-lumic.com/services/month-end-close/)
 
@@ -53,7 +53,7 @@ Sales, margin, receivables and purchasing, read live from your ERP. No more morn
 
 ### Order desk and customer email
 
-The agent reads each purchase order and customer email and drafts the sales order and the reply. A person checks and sends each one.
+The agent reads each purchase order and customer email and drafts the sales order and the reply. By default, a person checks and sends each one.
 
 [Order desk and customer service](https://get-lumic.com/services/order-desk-and-customer-service/)
 
@@ -101,7 +101,7 @@ Software that takes over a job a person did by hand and leaves the final decisio
 
 ### What should a St. Louis business automate first?
 
-Start with work that happens on a schedule and ends in an entry or a draft: bills, receipts, payroll entries, month-end entries. The test is whether a person can look at the result and say yes or no.
+Start with work that happens on a schedule and ends in an entry or a draft: bills, receipts, payroll entries, month-end entries. The test is whether a person can look at the result and say yes or no. Details: [What to automate first](https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/).
 
 ### Does AI automation replace the ERP or accounting software?
 
@@ -120,7 +120,7 @@ With a 20-minute call that costs nothing. After that comes a day on site and a w
 - [St. Louis](https://get-lumic.com/st-louis/)
 - [AI consulting in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
 - [How to choose an AI consultant in St. Louis](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/)
-- [Pricing](https://get-lumic.com/pricing/)
+- [What to automate first](https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/)
 
 ## Based in St. Louis. Start with a conversation.
 

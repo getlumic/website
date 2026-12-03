@@ -1,0 +1,121 @@
+---
+title: "What to automate first in a St. Louis business | lumic"
+description: "What to automate first: pick the job that repeats, follows rules and moves between systems. Four tests, six common jobs, and how lumic's FDEs choose."
+canonical: https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/
+last_updated: 2026-12-03
+---
+
+# What to automate first in a St. Louis business | lumic
+
+> What to automate first: pick the job that repeats, follows rules and moves between systems. Four tests, six common jobs, and how lumic's FDEs choose.
+
+Source: https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/ | Contact: hello@get-lumic.com or (618) 979-6837
+
+# What to automate first in a St. Louis business
+
+Automate the job that repeats every week, follows rules most of the time and moves information between systems. For most St. Louis manufacturers, distributors and service firms that is a back-office job, such as entering vendor bills, applying cash receipts or building the same month-end entries. Start with one job, have a person approve what it produces, and widen from there.
+
+Updated December 2026
+
+The four tests
+
+## Four tests for a first job
+
+### It repeats.
+
+The same job happens daily, weekly or every month.
+
+### It follows rules most of the time.
+
+A person can say how it is done, and the exceptions are the minority.
+
+### It moves between systems.
+
+Someone reads an email, a PDF or a spreadsheet and keys it into an ERP, accounting software or another system.
+
+### A person can check the result.
+
+The output is an entry, a draft or a report that someone can approve before anything posts.
+
+## Jobs that pass the four tests
+
+### [Vendor bills and PO matching.](https://get-lumic.com/services/ap-automation/)
+
+The agent reads each vendor bill from email, matches it to the purchase order, and flags a price difference before anyone pays. By default, a person approves it.
+
+### [Cash receipts and collections.](https://get-lumic.com/services/cash-receipts-and-collections/)
+
+Remittances and ACH detail, read and keyed into the ERP. Collections emails drafted from live aging, and by default a person sends each one.
+
+### [Payroll entries.](https://get-lumic.com/services/payroll/)
+
+The agent builds the payroll journal entry from your payroll reports and checks every line. By default, the controller reviews it and posts it.
+
+### [Month-end close.](https://get-lumic.com/services/month-end-close/)
+
+An agent prepares the recurring month-end entries and runs the tie-outs. By default, each entry waits unposted until the controller posts it.
+
+### [Live dashboards.](https://get-lumic.com/services/dashboards-and-reporting/)
+
+Sales, margin, receivables and purchasing, read live from your ERP. No more morning export.
+
+### [Order desk and customer email.](https://get-lumic.com/services/order-desk-and-customer-service/)
+
+The agent reads each purchase order and customer email and drafts the sales order and the reply. By default, a person checks and sends each one.
+
+## Jobs to leave for later
+
+Work with no clear right answer, and work where nobody can check the output, is not a good first job. lumic builds each agent with a person approving by default, so it may not be the right fit for a buyer who wants an agent that acts with no approval at all.
+
+## How lumic picks the first job
+
+lumic’s FDEs start beside the team and watch one job done by hand: the screens, the checks and the exceptions. They then build an agent for that one job inside the systems already in use. Your team tests it on real work before it goes live.
+
+In Greater St. Louis that first look happens on site, at your place of business, on either side of the river: St. Louis City and County, St. Charles, Jefferson and Franklin counties in Missouri, and [Madison and St. Clair counties in Illinois](https://get-lumic.com/st-louis/metro-east/). Anywhere else in the United States it starts from a few hours of recorded workflow sessions.
+
+## After the first job
+
+Once an agent is live, lumic watches it, tests it every month, fixes what breaks and upgrades it as AI improves. A person on your team still approves what matters, and every action is logged.
+
+## A first job, in plain answers
+
+### How many jobs should a business automate at once?
+
+One. A single job can be tested on real work and trusted before a second one follows it.
+
+### Does the first job need new software?
+
+No. The agent works inside the ERP, accounting software, email and spreadsheets already in use.
+
+### Can an agent post entries without approval?
+
+By default, no. Each entry waits for a person on your team to approve it, and the log records each action.
+
+## Where to start
+
+Free consultation. A 20‑minute call about one job your people do by hand: [book a call](https://cal.com/lumic/20-minute-call).
+
+## Related
+
+- [AI automation in St. Louis](https://get-lumic.com/st-louis/ai-automation/)
+- [How to choose an AI consultant in St. Louis](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/)
+- [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/)
+- [How lumic works](https://get-lumic.com/how-lumic-works/)
+
+## Based in St. Louis. Start with a conversation.
+
+[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+
+Every engagement is led by a senior FDE.
+
+How to start
+
+A 20‑minute call. You walk the team through the work your people do by hand.
+
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+
+A written proposal. What lumic would build, the timeline, and the cost.
+
+---
+
+© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy

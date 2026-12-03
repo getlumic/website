@@ -660,7 +660,8 @@
         },
         {
           "q": "What should a St. Louis business automate first?",
-          "a": "Start with work that happens on a schedule and ends in an entry or a draft: bills, receipts, payroll entries, month-end entries. The test is whether a person can look at the result and say yes or no."
+          "a": "Start with work that happens on a schedule and ends in an entry or a draft: bills, receipts, payroll entries, month-end entries. The test is whether a person can look at the result and say yes or no.",
+          "html": "Start with work that happens on a schedule and ends in an entry or a draft: bills, receipts, payroll entries, month-end entries. The test is whether a person can look at the result and say yes or no. Details: <a href=\"/resources/what-to-automate-first-in-a-st-louis-business/\">What to automate first</a>."
         },
         {
           "q": "Does AI automation replace the ERP or accounting software?",
@@ -1057,6 +1058,31 @@
       "h1": "How to choose an AI implementation partner."
     },
     {
+      "id": "guide-what-to-automate-first",
+      "path": "/resources/what-to-automate-first-in-a-st-louis-business/",
+      "crumb": "What to automate first",
+      "purpose": "a guide: what to automate first in a St. Louis business: four tests for a first job (repeats, follows rules, moves between systems, a person can check it), the jobs that pass, jobs to leave for later, how lumic picks the first job",
+      "title": "What to automate first in a St. Louis business | lumic",
+      "description": "What to automate first: pick the job that repeats, follows rules and moves between systems. Four tests, six common jobs, and how lumic's FDEs choose.",
+      "type": "WebPage",
+      "films": [],
+      "h1": "What to automate first in a St. Louis business",
+      "faq": [
+        {
+          "q": "How many jobs should a business automate at once?",
+          "a": "One. A single job can be tested on real work and trusted before a second one follows it."
+        },
+        {
+          "q": "Does the first job need new software?",
+          "a": "No. The agent works inside the ERP, accounting software, email and spreadsheets already in use."
+        },
+        {
+          "q": "Can an agent post entries without approval?",
+          "a": "By default, no. Each entry waits for a person on your team to approve it, and the log records each action."
+        }
+      ]
+    },
+    {
       "id": "guide-choose-ai-consultant-st-louis",
       "path": "/resources/how-to-choose-an-ai-consultant-in-st-louis/",
       "crumb": "How to choose an AI consultant in St. Louis",
@@ -1078,6 +1104,31 @@
         {
           "q": "What does the first conversation with lumic cover?",
           "a": "A 20-minute call about one job your people do by hand. It is free."
+        }
+      ]
+    },
+    {
+      "id": "guide-ai-consulting-cost-st-louis",
+      "path": "/resources/how-much-does-ai-consulting-cost-in-st-louis/",
+      "crumb": "What AI consulting costs in St. Louis",
+      "purpose": "a guide: how much AI consulting costs in St. Louis: the starting prices word for word (free consultation, on-site day rate, the build priced in the proposal, managed AI as one monthly range), what each step buys, how to compare quotes",
+      "title": "How much does AI consulting cost in St. Louis? | lumic",
+      "description": "AI consulting in St. Louis: Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope.",
+      "type": "WebPage",
+      "films": [],
+      "h1": "How much does AI consulting cost in St. Louis?",
+      "faq": [
+        {
+          "q": "Who comes for the on-site day?",
+          "a": "Senior people. They lead every engagement on site, from scoping to support."
+        },
+        {
+          "q": "Which Metro East towns does the on-site day cover?",
+          "a": "Belleville, Edwardsville, Collinsville, O'Fallon and Alton, among others. These are places lumic serves, not office locations; lumic is based in St. Louis."
+        },
+        {
+          "q": "What should a business have ready for the on-site day?",
+          "a": "One job that people do by hand, and someone who can say what a correct result looks like. lumic's FDEs learn the rest by watching the job done."
         }
       ]
     }
