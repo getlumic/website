@@ -38,3 +38,5 @@ Known exceptions to `--fail-over 0.1` (Chief Executive, 2026-12-02), until the w
 ## Fonts and layout shift
 - Web fonts load from Google Fonts with `display=swap`. Metric-matched fallbacks (`Instrument Sans Fallback`, `Instrument Serif Fallback`, top of `site.css`, also inline in `404.html` and `privacy/index.html`) keep the swap from moving text. Their values were measured in Chrome against the real fonts; re-measure if the fonts or weights change.
 - Do not size text boxes in `ch`: `ch` follows the loaded font, so a `ch` width grows about 17% when Instrument Sans replaces Arial and the text re-wraps. Use `em` (Instrument Sans zero: 400 = .666em, 500 = .671em).
+
+<!-- LO-43 no-op, 2026-12-03: Workers Builds versions-upload test. Harmless; may be deleted. -->
