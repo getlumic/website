@@ -27,9 +27,17 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@1&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@1&display=swap"></noscript>
 <style>
+/* Font fallbacks matched to Instrument Sans and Instrument Serif (fix for layout shift when the web fonts arrive).
+   size-adjust = the real font's width over the fallback's, measured on page text; ascent/descent from the real fonts
+   (0.97/0.25 em sans, 0.99/0.31 em serif, no line gap), divided by size-adjust. Measured 2026-12-02 in Chrome. */
+@font-face{font-family:"Instrument Sans Fallback";src:local("Arial"),local("ArialMT");font-weight:400;font-style:normal;size-adjust:101.47%;ascent-override:95.6%;descent-override:24.64%;line-gap-override:0%}
+@font-face{font-family:"Instrument Sans Fallback";src:local("Arial"),local("ArialMT");font-weight:500;font-style:normal;size-adjust:102.82%;ascent-override:94.34%;descent-override:24.31%;line-gap-override:0%}
+@font-face{font-family:"Instrument Sans Fallback";src:local("Arial Bold"),local("Arial-BoldMT");font-weight:600 700;font-style:normal;size-adjust:96.9%;ascent-override:100.1%;descent-override:25.8%;line-gap-override:0%}
+@font-face{font-family:"Instrument Serif Fallback";src:local("Times New Roman Italic"),local("TimesNewRomanPS-ItalicMT");font-weight:400;font-style:italic;size-adjust:87.15%;ascent-override:113.59%;descent-override:35.57%;line-gap-override:0%}
+
 :root{--primary:#5e5ce6;--text-strong:#0f172a;--text:#334155;--muted:#64748b;--line:#e2e8f0;
-  --sans:"Instrument Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  --serif:"Instrument Serif",ui-serif,Georgia,serif;--gut:clamp(16px,4vw,40px)}
+  --sans:"Instrument Sans","Instrument Sans Fallback",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --serif:"Instrument Serif","Instrument Serif Fallback",ui-serif,Georgia,serif;--gut:clamp(16px,4vw,40px)}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#ffffff;color:var(--text);font-family:var(--sans);-webkit-font-smoothing:antialiased;padding:40px var(--gut) 64px}
 main{max-width:720px;margin:0 auto}
