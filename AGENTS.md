@@ -22,13 +22,17 @@ Marketing message and channel doctrine: `11-marketing.md`.
 - `wrangler.jsonc` — Cloudflare Workers config.
 
 ## Deploy
-Preview first (`npx wrangler versions upload --preview-alias <name>`), then these release gates on the preview, then deploy:
+Only Head of Web deploys get-lumic.com (CEO standing rule, 2026-12-03). Preview first, then these release gates on the preview, then SEO & AEO QA and the Chief Executive gate, then promote that exact tested version:
 ```
+npx wrangler versions upload --preview-alias <name>
 py -3.11 scripts/qa.py <preview-url>
 node ~/claude-config/skills/taste-audit/scripts/audit.mjs <preview-url> pages.txt 1440 out.json --lumic
 node ~/claude-config/skills/fix-layout-shift/scripts/shifts.mjs run <preview-url> pages.txt release --scroll --fail-over 0.1
-npx wrangler deploy
+npx wrangler deployments status
+npx wrangler versions deploy <version-id>@100% --yes
+npx wrangler deployments status
 ```
+Never run a plain `npx wrangler deploy`. Cloudflare Workers Builds is connected to this repo: a push to `main` and a push to any other branch both run `npx wrangler versions upload`, which only makes a version and never deploys it (changed from `npx wrangler deploy` on 2026-12-03). Rollback is `versions deploy <previous-id>@100% --yes`; tag the live commit `pre-deploy-<date>-<name>` before each promote.
 Every `env.ASSETS.fetch` in `src/worker.js` passes `redirect: "manual"`, because the worker turns asset 307/302 into 301 itself.
 
 `pages.txt` is the sitemap paths, one per line. A shift gate failure is fixed at its cause; never hide, fade or delay content to mask it.
