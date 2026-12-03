@@ -23,25 +23,25 @@ One agent for each back-office job, built inside the systems your team already r
 
 ### Vendor bills and PO matching
 
-The agent reads each vendor bill from email, matches it to the purchase order, and flags a price difference before anyone pays. A person approves it.
+The agent reads each vendor bill from email, matches it to the purchase order, and flags a price difference before anyone pays. By default, a person approves it.
 
 [AP automation](https://get-lumic.com/services/ap-automation/)
 
 ### Cash receipts and collections
 
-Remittances and ACH detail, read and keyed into the ERP. Collections emails drafted from live aging, and a person sends every one.
+Remittances and ACH detail, read and keyed into the ERP. Collections emails drafted from live aging, and by default a person sends each one.
 
 [Cash receipts and collections](https://get-lumic.com/services/cash-receipts-and-collections/)
 
 ### Payroll entries
 
-The agent builds the payroll journal entry from your payroll reports and checks every line. The controller reviews it and posts it.
+The agent builds the payroll journal entry from your payroll reports and checks every line. By default, the controller reviews it and posts it.
 
 [Payroll](https://get-lumic.com/services/payroll/)
 
 ### Month-end close
 
-An agent prepares the recurring month-end entries and runs the tie-outs. Every entry waits unposted until the controller posts it.
+An agent prepares the recurring month-end entries and runs the tie-outs. By default, each entry waits unposted until the controller posts it.
 
 [Month-end close](https://get-lumic.com/services/month-end-close/)
 
@@ -53,7 +53,7 @@ Sales, margin, receivables and purchasing, read live from your ERP. No more morn
 
 ### Order desk and customer email
 
-The agent reads each purchase order and customer email and drafts the sales order and the reply. A person checks and sends each one.
+The agent reads each purchase order and customer email and drafts the sales order and the reply. By default, a person checks and sends each one.
 
 [Order desk and customer service](https://get-lumic.com/services/order-desk-and-customer-service/)
 

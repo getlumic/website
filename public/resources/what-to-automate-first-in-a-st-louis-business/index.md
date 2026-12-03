@@ -41,19 +41,19 @@ The output is an entry, a draft or a report that someone can approve before anyt
 
 ### [Vendor bills and PO matching.](https://get-lumic.com/services/ap-automation/)
 
-The agent reads each vendor bill from email, matches it to the purchase order, and flags a price difference before anyone pays. A person approves it.
+The agent reads each vendor bill from email, matches it to the purchase order, and flags a price difference before anyone pays. By default, a person approves it.
 
 ### [Cash receipts and collections.](https://get-lumic.com/services/cash-receipts-and-collections/)
 
-Remittances and ACH detail, read and keyed into the ERP. Collections emails drafted from live aging, and a person sends every one.
+Remittances and ACH detail, read and keyed into the ERP. Collections emails drafted from live aging, and by default a person sends each one.
 
 ### [Payroll entries.](https://get-lumic.com/services/payroll/)
 
-The agent builds the payroll journal entry from your payroll reports and checks every line. The controller reviews it and posts it.
+The agent builds the payroll journal entry from your payroll reports and checks every line. By default, the controller reviews it and posts it.
 
 ### [Month-end close.](https://get-lumic.com/services/month-end-close/)
 
-An agent prepares the recurring month-end entries and runs the tie-outs. Every entry waits unposted until the controller posts it.
+An agent prepares the recurring month-end entries and runs the tie-outs. By default, each entry waits unposted until the controller posts it.
 
 ### [Live dashboards.](https://get-lumic.com/services/dashboards-and-reporting/)
 
@@ -61,15 +61,17 @@ Sales, margin, receivables and purchasing, read live from your ERP. No more morn
 
 ### [Order desk and customer email.](https://get-lumic.com/services/order-desk-and-customer-service/)
 
-The agent reads each purchase order and customer email and drafts the sales order and the reply. A person checks and sends each one.
+The agent reads each purchase order and customer email and drafts the sales order and the reply. By default, a person checks and sends each one.
 
 ## Jobs to leave for later
 
-Work with no clear right answer, and work where nobody can check the output, is not a good first job. lumic may not be the right fit for a buyer who wants an agent that acts with no person approving.
+Work with no clear right answer, and work where nobody can check the output, is not a good first job. lumic builds each agent with a person approving by default, so it may not be the right fit for a buyer who wants an agent that acts with no approval at all.
 
 ## How lumic picks the first job
 
 lumic’s FDEs start beside the team and watch one job done by hand: the screens, the checks and the exceptions. They then build an agent for that one job inside the systems already in use. Your team tests it on real work before it goes live.
+
+In Greater St. Louis that first look happens on site, at your place of business, on either side of the river: St. Louis City and County, St. Charles, Jefferson and Franklin counties in Missouri, and [Madison and St. Clair counties in Illinois](https://get-lumic.com/st-louis/metro-east/). Anywhere else in the United States it starts from a few hours of recorded workflow sessions.
 
 ## After the first job
 
@@ -81,13 +83,13 @@ Once an agent is live, lumic watches it, tests it every month, fixes what breaks
 
 One. A single job can be tested on real work and trusted before a second one follows it.
 
-### Do I need to replace my ERP first?
+### Does the first job need new software?
 
 No. The agent works inside the ERP, accounting software, email and spreadsheets already in use.
 
 ### Can an agent post entries without approval?
 
-Not at lumic. Every entry waits for a person on your team to approve it, and the log records each action.
+By default, no. Each entry waits for a person on your team to approve it, and the log records each action.
 
 ## Where to start
 

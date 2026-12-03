@@ -1073,12 +1073,12 @@
           "a": "One. A single job can be tested on real work and trusted before a second one follows it."
         },
         {
-          "q": "Do I need to replace my ERP first?",
+          "q": "Does the first job need new software?",
           "a": "No. The agent works inside the ERP, accounting software, email and spreadsheets already in use."
         },
         {
           "q": "Can an agent post entries without approval?",
-          "a": "Not at lumic. Every entry waits for a person on your team to approve it, and the log records each action."
+          "a": "By default, no. Each entry waits for a person on your team to approve it, and the log records each action."
         }
       ]
     },
@@ -1113,10 +1113,24 @@
       "crumb": "What AI consulting costs in St. Louis",
       "purpose": "a guide: how much AI consulting costs in St. Louis: the starting prices word for word (free consultation, on-site day rate, the build priced in the proposal, managed AI as one monthly range), what each step buys, how to compare quotes",
       "title": "How much does AI consulting cost in St. Louis? | lumic",
-      "description": "Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope.",
+      "description": "AI consulting in St. Louis: Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope.",
       "type": "WebPage",
       "films": [],
-      "h1": "How much does AI consulting cost in St. Louis?"
+      "h1": "How much does AI consulting cost in St. Louis?",
+      "faq": [
+        {
+          "q": "Who comes for the on-site day?",
+          "a": "Senior people. They lead every engagement on site, from scoping to support."
+        },
+        {
+          "q": "Which Metro East towns does the on-site day cover?",
+          "a": "Belleville, Edwardsville, Collinsville, O'Fallon and Alton, among others. These are places lumic serves, not office locations; lumic is based in St. Louis."
+        },
+        {
+          "q": "What should a business have ready for the on-site day?",
+          "a": "One job that people do by hand, and someone who can say what a correct result looks like. lumic's FDEs learn the rest by watching the job done."
+        }
+      ]
     }
   ],
   "glance": [
