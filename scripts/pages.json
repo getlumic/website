@@ -332,7 +332,7 @@
         },
         {
           "q": "Who approves each bill?",
-          "a": "The person on your team who approves bills today. The agent only prepares each bill, and any agent can be paused, or its access revoked, at any time."
+          "a": "The person on your team who approves bills today. By default, the agent only prepares each bill, and any agent can be paused, or its access revoked, at any time."
         }
       ]
     },
@@ -352,7 +352,7 @@
       "faq": [
         {
           "q": "Can an agent handle dunning?",
-          "a": "Yes, in draft. Dunning means the reminder emails and statements that go to past-due customers. The agent writes them and never sends one; a person on your team sends each."
+          "a": "Yes, in draft. Dunning means the reminder emails and statements that go to past-due customers. The agent writes them; by default, a person on your team sends each one."
         }
       ]
     },
@@ -426,7 +426,7 @@
       "faq": [
         {
           "q": "Does the agent send replies to customers on its own?",
-          "a": "No. The agent drafts the sales order and the reply. A person on your team checks each one and sends it."
+          "a": "By default, no. The agent drafts the sales order and the reply. A person on your team checks each one and sends it."
         },
         {
           "q": "Where do the orders come from?",
@@ -952,7 +952,7 @@
         },
         {
           "q": "Does the agent send collections emails on its own?",
-          "a": "No. A person on your team sends every one. Any agent can be paused, or its access revoked, at any time."
+          "a": "By default, no. A person on your team sends every one. Any agent can be paused, or its access revoked, at any time."
         }
       ]
     },
