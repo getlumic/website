@@ -4683,7 +4683,7 @@
     },
     {
      "@type": "Question",
-     "name": "How does a Acumatica project start?",
+     "name": "How does an Acumatica project start?",
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "It starts with a 20-minute call. Then comes a day on site in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States, and after that a written proposal."

@@ -91,7 +91,7 @@ Any job a person repeats by hand in Acumatica and can check. Most businesses sta
 
 No. The agent works inside the Acumatica you run. Acumatica’s built-in features fit when they already cover the job in your edition; a custom agent fits when the job crosses two systems or follows a rule your business made.
 
-### How does a Acumatica project start?
+### How does an Acumatica project start?
 
 It starts with a 20-minute call. Then comes a day on site in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States, and after that a written proposal.
 
