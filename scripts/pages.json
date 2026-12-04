@@ -972,6 +972,111 @@
       "films": []
     },
     {
+      "id": "business-central",
+      "path": "/systems/business-central/",
+      "crumb": "Business Central",
+      "parent": {
+        "label": "Systems",
+        "href": "/systems/"
+      },
+      "system": "business-central",
+      "purpose": "capability page: lumic works with Microsoft Dynamics 365 Business Central; the jobs an agent can do there, scoped per job; how the agent gets in (API or screens); approval",
+      "title": "Business Central automation with AI agents | lumic",
+      "description": "lumic works with Microsoft Dynamics 365 Business Central. An agent does one job in it, and a person approves before anything posts.",
+      "type": "WebPage",
+      "films": [],
+      "h1": "AI agents that work in Business Central.",
+      "about_software": "Microsoft Dynamics 365 Business Central",
+      "faq": [
+        {
+          "q": "Can an AI agent work inside Business Central?",
+          "a": "Yes. The agent signs in to Business Central as its own user, so its access can be limited to the job, and it can be paused or revoked at any time. By default, a person approves each entry before it posts."
+        },
+        {
+          "q": "Which Business Central jobs can an agent take over?",
+          "a": "Any job a person repeats by hand in Business Central and can check. Most businesses start with the one that takes the most hours each week, picked on site with the person who does it today."
+        },
+        {
+          "q": "Does it replace Business Central or Microsoft's own AI features?",
+          "a": "No. The agent works inside the Business Central you run. Microsoft's built-in features fit when they already cover the job in your edition; a custom agent fits when the job crosses two systems or follows a rule your business made."
+        },
+        {
+          "q": "How does a Business Central project start?",
+          "a": "It starts with a 20-minute call. Then comes a day on site in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States, and after that a written proposal."
+        }
+      ]
+    },
+    {
+      "id": "acumatica",
+      "path": "/systems/acumatica/",
+      "crumb": "Acumatica",
+      "parent": {
+        "label": "Systems",
+        "href": "/systems/"
+      },
+      "system": "acumatica",
+      "purpose": "capability page: lumic works with Acumatica; the jobs an agent can do there, scoped per job; how the agent gets in (API or screens); approval",
+      "title": "Acumatica automation with AI agents | lumic",
+      "description": "lumic works with Acumatica. An agent does one job in it, and a person approves before anything posts.",
+      "type": "WebPage",
+      "films": [],
+      "h1": "AI agents that work in Acumatica.",
+      "about_software": "Acumatica",
+      "faq": [
+        {
+          "q": "Can an AI agent work inside Acumatica?",
+          "a": "Yes. The agent signs in to Acumatica as its own user, so its access can be limited to the job, and it can be paused or revoked at any time. By default, a person approves each entry before it posts."
+        },
+        {
+          "q": "Which Acumatica jobs can an agent take over?",
+          "a": "Any job a person repeats by hand in Acumatica and can check. Most businesses start with the one that takes the most hours each week, picked on site with the person who does it today."
+        },
+        {
+          "q": "Does it replace Acumatica or Acumatica's own AI features?",
+          "a": "No. The agent works inside the Acumatica you run. Acumatica's built-in features fit when they already cover the job in your edition; a custom agent fits when the job crosses two systems or follows a rule your business made."
+        },
+        {
+          "q": "How does a Acumatica project start?",
+          "a": "It starts with a 20-minute call. Then comes a day on site in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States, and after that a written proposal."
+        }
+      ]
+    },
+    {
+      "id": "xero",
+      "path": "/systems/xero/",
+      "crumb": "Xero",
+      "parent": {
+        "label": "Systems",
+        "href": "/systems/"
+      },
+      "system": "xero",
+      "purpose": "capability page: lumic works with Xero; the jobs an agent can do there, scoped per job; how the agent gets in (API or screens); approval",
+      "title": "Xero automation with AI agents | lumic",
+      "description": "lumic works with Xero. An agent does one job in it, and a person approves before anything posts.",
+      "type": "WebPage",
+      "films": [],
+      "h1": "AI agents that work in Xero.",
+      "about_software": "Xero",
+      "faq": [
+        {
+          "q": "Can an AI agent work inside Xero?",
+          "a": "Yes. The agent signs in to Xero as its own user, so its access can be limited to the job, and it can be paused or revoked at any time. By default, a person approves each entry before it posts."
+        },
+        {
+          "q": "Which Xero jobs can an agent take over?",
+          "a": "Any job a person repeats by hand in Xero and can check. Most businesses start with the one that takes the most hours each week, picked on site with the person who does it today."
+        },
+        {
+          "q": "Does it replace Xero or Xero's own AI features?",
+          "a": "No. The agent works inside the Xero you run. Xero's built-in features fit when they already cover the job on your plan; a custom agent fits when the job crosses two systems or follows a rule your business made."
+        },
+        {
+          "q": "How does a Xero project start?",
+          "a": "It starts with a 20-minute call. Then comes a day on site in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States, and after that a written proposal."
+        }
+      ]
+    },
+    {
       "id": "systems-no-api",
       "path": "/systems/no-api/",
       "crumb": "ERP with no API",
@@ -1129,6 +1234,36 @@
         {
           "q": "What should a business have ready for the on-site day?",
           "a": "One job that people do by hand, and someone who can say what a correct result looks like. lumic's FDEs learn the rest by watching the job done."
+        }
+      ]
+    },
+    {
+      "id": "guide-claude-chatgpt-or-agent",
+      "path": "/resources/claude-or-chatgpt-or-a-custom-ai-agent/",
+      "crumb": "Claude or ChatGPT, or a custom AI agent",
+      "purpose": "a guide: Claude or ChatGPT for business, or a custom AI agent: three ways to use AI at work (a chat plan, packaged automation software, a custom agent), four questions to ask before choosing, where a chat plan stops",
+      "title": "Claude or ChatGPT for business, or a custom AI agent | lumic",
+      "description": "A Claude or ChatGPT plan helps people think and write. A custom AI agent does a job inside your ERP. How to tell which one your business needs.",
+      "type": "WebPage",
+      "films": [],
+      "h1": "Claude or ChatGPT for business, or a custom AI agent?",
+      "faq": [
+        {
+          "q": "Is Claude or ChatGPT enough for a small business?",
+          "a": "For writing, research and summaries, often yes. For a job that has to land in the ERP every week, the work usually needs an agent built into the system, with a person approving each entry."
+        },
+        {
+          "q": "Can an AI agent use Claude or ChatGPT inside it?",
+          "a": "Yes. An agent can use an AI model to read documents and draft replies. What makes it an agent is that it also does the job in your systems, and by default it stops for a person's approval."
+        },
+        {
+          "q": "Who builds and keeps an AI agent running?",
+          "a": "At lumic, Forward Deployed Engineers build it inside the systems a business already runs, then keep it working for a monthly fee.",
+          "html": "At lumic, <a href=\"/forward-deployed-engineers/\">Forward Deployed Engineers</a> build it inside the systems a business already runs, then keep it working for a monthly fee."
+        },
+        {
+          "q": "How does an AI agent project start?",
+          "a": "It starts with a 20-minute call. Then comes a day on site in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States, and after that a written proposal."
         }
       ]
     }

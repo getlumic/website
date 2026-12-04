@@ -45,6 +45,10 @@ lumic builds AI agents that work inside the ERP and accounting systems a busines
 - NetSuite: https://get-lumic.com/systems/netsuite/
 - QuickBooks Online and QuickBooks Desktop: https://get-lumic.com/systems/quickbooks/
 - Sage Intacct: https://get-lumic.com/systems/sage-intacct/
+- Microsoft Dynamics 365 Business Central: https://get-lumic.com/systems/business-central/
+- Acumatica: https://get-lumic.com/systems/acumatica/
+- Xero: https://get-lumic.com/systems/xero/
+- Claude or ChatGPT, or a custom AI agent: https://get-lumic.com/resources/claude-or-chatgpt-or-a-custom-ai-agent/
 - An ERP with no API: https://get-lumic.com/systems/no-api/
 
 ## Remote delivery

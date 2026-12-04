@@ -1,0 +1,98 @@
+<!-- ============ HERO ============ -->
+<section class="hero page-hero" id="top">
+  <div class="wrap hero-grid solo">
+    <div>
+      {{crumbs}}
+      <h1>AI agents that work <em class="s">in Xero.</em></h1>
+      <p class="lead">lumic works with Xero. An agent takes one job a person does by hand, like keying vendor bills or preparing month-end entries. A person on your team approves each entry before it posts. lumic builds it on site and keeps it working.</p>
+      {{reviewed}}
+      <div class="cta">
+        {{book}}
+        <a class="btn btn-g" href="#jobs">See the jobs <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BUILT AROUND YOUR ACCOUNT ============ -->
+<section id="how-it-works" aria-labelledby="hiw-h" style="padding-top:clamp(24px,3vw,48px)">
+  <div class="wrap">
+    <div class="two-head rv">
+      <h2 id="hiw-h">Built around your Xero, <em class="s">not a template.</em></h2>
+      <p class="lead">No two Xero companies look alike. Each has its own chart of accounts, tracking categories, bank rules and the spreadsheets kept beside it. lumic&rsquo;s FDEs sit beside the person who does the job today and build the agent around your company, not a template.</p>
+    </div>
+    <div class="pgrid rv">
+      <article class="pf"><h3>Its own login</h3>
+        <p>The agent works in Xero under its own login, with access to the records its job needs and nothing more.</p>
+        <ul><li>Access scoped to the job</li><li>Every action logged</li></ul></article>
+      <article class="pf"><h3>Your approval step</h3>
+        <p>The agent prepares each entry, and a person on your team approves it before anything posts. The final post stays in your hands.</p>
+        <ul><li>A person approves each entry</li><li>The final post stays with you</li></ul></article>
+      <article class="pf"><h3>Across the tools around it</h3>
+        <p>Bills arrive by email, remittances come from the bank, and someone keeps a spreadsheet on the side. The agent works across all of it, not just inside Xero.</p>
+        <ul><li>Email, bank detail, spreadsheets</li><li>One job, end to end</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOBS ============ -->
+<section id="jobs" aria-labelledby="jobs-h">
+  <div class="wrap">
+    <h2 id="jobs-h" class="rv">What an agent can do <em class="s">in Xero.</em></h2>
+    <div class="why-grid">
+      <ul class="wl rv">
+        <li>{{ck}}<div><h3>Vendor bills.</h3><p>The agent reads each vendor bill from email, matches it to the purchase order, and prepares the bill in Xero for a person to approve. <a href="/services/ap-automation/">AP automation</a></p></div></li>
+        <li>{{ck}}<div><h3>Cash receipts and collections.</h3><p>Remittances and ACH detail read and keyed as receipts for approval, and collections emails drafted from live aging for a person to send. <a href="/services/cash-receipts-and-collections/">Cash receipts and collections</a></p></div></li>
+        <li>{{ck}}<div><h3>Month-end entries.</h3><p>The recurring entries prepared and the tie-outs run, each entry left for the controller to post. <a href="/services/month-end-close/">Month-end close</a></p></div></li>
+        <li>{{ck}}<div><h3>Live reports.</h3><p>Sales, margin and receivables read live, so nobody rebuilds the same report every week. <a href="/services/dashboards-and-reporting/">Dashboards and reporting</a></p></div></li>
+      </ul>
+      <div class="alts rv">
+        <p class="st2">Scoped per job, and <em class="s">kept working.</em></p>
+        <table>
+          <thead><tr><th scope="col">Instead of</th><th aria-hidden="true"></th><th scope="col">With lumic</th></tr></thead>
+          <tbody>
+            <tr><td class="o">Keying every bill by hand</td><td class="ar" aria-hidden="true">{{ar}}</td><td class="nw">An agent prepares it; you approve</td></tr>
+            <tr><td class="o">A long reimplementation project</td><td class="ar" aria-hidden="true">{{ar}}</td><td class="nw">One job at a time, live in weeks</td></tr>
+            <tr><td class="o">Build-and-ghost consultants</td><td class="ar" aria-hidden="true">{{ar}}</td><td class="nw">A team that stays on</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW THE AGENT GETS IN ============ -->
+<section id="access" aria-labelledby="access-h">
+  <div class="wrap">
+    <div class="two-head rv">
+      <h2 id="access-h">How the agent <em class="s">gets in.</em></h2>
+      <p class="lead">Through the Xero API where the job allows, and through the screens your team uses where it does not. The agent works under its own login, with access to what its job needs. Every action is logged. More on screen work: <a href="/systems/no-api/">ERP with no API</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VENDOR BILLS ============ -->
+<section id="bills" aria-labelledby="bills-h">
+  <div class="wrap">
+    <div class="two-head rv">
+      <h2 id="bills-h">Can an AI agent enter vendor bills <em class="s">into Xero?</em></h2>
+      <p class="lead">Yes. A lumic agent can read each vendor bill from email, find the vendor and the purchase order in Xero, and prepare the bill under its own login. It flags a price or quantity that differs from the purchase order and an invoice number that already exists. By default, a person on your team approves each bill. A custom agent fits when the bill also has to be matched or entered in a second system, or when your approval rule is specific to your business.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUESTIONS ============ -->
+<section id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <h2 id="faq-h" class="rv">Xero, <em class="s">in plain answers.</em></h2>
+    <div class="page-narrow">
+      <ul class="wl rv" style="margin-top:40px">
+{{page_faq}}
+      </ul>
+    </div>
+  </div>
+</section>
+
+{{pricing_section}}
+
+{{related /systems/ /systems/no-api/ /services/ap-automation/ /how-lumic-works/}}
