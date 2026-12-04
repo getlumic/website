@@ -21,11 +21,11 @@ Last reviewed: December 2026
 
 ## Built around your Business Central, not a template.
 
-Business Central companies differ in their dimensions, approval workflows and extensions. A company can use two global dimensions and eight shortcut dimensions, with defaults on each account. lumic’s FDEs sit beside the person who does the job today and build the agent around those rules, not a template.
+Business Central companies differ in their dimensions, approval workflows and extensions. A company can use up to eight shortcut dimensions, two of them global, with defaults on each account. lumic’s FDEs sit beside the person who does the job today and build the agent around those rules, not a template.
 
 ### An application account, not a person’s login
 
-The agent signs in to Business Central through Microsoft Entra as an application account, with permissions that cover its job and nothing more.
+For API work, the agent signs in to Business Central through Microsoft Entra as an application account, with permissions that cover its job and nothing more. Screen work uses a named user of its own.
 
 - Its own permissions
 - Every action logged
@@ -85,7 +85,7 @@ Yes. A dimension set to Code Mandatory stops any posting that lacks it, and a bl
 
 ### Does the agent need a staff member’s Business Central login?
 
-No. Microsoft documents service-to-service sign-in, which uses an application account that needs no user license. Its access can be paused or revoked at any time.
+No. For API work, Microsoft documents service-to-service sign-in, which uses an application account that needs no user license. Work on screens uses a user of its own, never a staff member’s. Its access can be paused or revoked at any time.
 
 ### Does it replace Business Central or Microsoft’s own AI features?
 

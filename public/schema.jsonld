@@ -4531,7 +4531,7 @@
      "name": "Does the agent need a staff member’s Business Central login?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. Microsoft documents service-to-service sign-in, which uses an application account that needs no user license. Its access can be paused or revoked at any time."
+      "text": "No. For API work, Microsoft documents service-to-service sign-in, which uses an application account that needs no user license. Work on screens uses a user of its own, never a staff member’s. Its access can be paused or revoked at any time."
      }
     },
     {
