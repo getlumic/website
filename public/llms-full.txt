@@ -5616,7 +5616,7 @@ Last reviewed: December 2026
 
 ## Built around how your Acumatica is set up.
 
-Acumatica companies differ in their branches, account and subaccount segments, approval maps and customizations. The segmented keys are chosen during the initial setup and stay fixed after that, so the agent codes to your structure. lumic’s FDEs sit beside the person who does the job today and build the agent around it.
+Acumatica companies differ in their branches, account and subaccount segments, approval maps and customizations. The segmented keys are chosen during the initial setup and stay fixed after that. The agent codes to your structure. lumic’s FDEs sit beside the person who does the job today and build the agent around it.
 
 ### Its own Acumatica user
 
