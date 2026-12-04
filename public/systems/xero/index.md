@@ -25,7 +25,7 @@ No two Xero organizations share the same chart of accounts, tracking categories,
 
 ### Connected, not logged in as you
 
-Your organization connects the agent through an OAuth 2.0 app, so nobody has to hand over a password. An administrator can disconnect that app at any time.
+Your organization connects the agent through an OAuth 2.0 app, so nobody has to hand over a password. You can disconnect that app at any time.
 
 - Access scoped to the job
 - Every action logged

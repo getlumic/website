@@ -5375,7 +5375,7 @@ The agent prepares each entry, and a person on your team approves it before anyt
 
 ### Live dashboards on the same data
 
-While you look at the dashboards, they read sales, margin, receivables and purchasing straight from Sage Intacct. Nobody has to export the same report every morning.
+The dashboards read sales, margin, receivables and purchasing straight from Sage Intacct each time you open them. Nobody has to export the same report every morning.
 
 - Dashboards only read
 - Current the moment you open it
@@ -5763,7 +5763,7 @@ No two Xero organizations share the same chart of accounts, tracking categories,
 
 ### Connected, not logged in as you
 
-Your organization connects the agent through an OAuth 2.0 app, so nobody has to hand over a password. An administrator can disconnect that app at any time.
+Your organization connects the agent through an OAuth 2.0 app, so nobody has to hand over a password. You can disconnect that app at any time.
 
 - Access scoped to the job
 - Every action logged

@@ -37,7 +37,7 @@ The agent prepares each entry, and a person on your team approves it before anyt
 
 ### Live dashboards on the same data
 
-While you look at the dashboards, they read sales, margin, receivables and purchasing straight from Sage Intacct. Nobody has to export the same report every morning.
+The dashboards read sales, margin, receivables and purchasing straight from Sage Intacct each time you open them. Nobody has to export the same report every morning.
 
 - Dashboards only read
 - Current the moment you open it
