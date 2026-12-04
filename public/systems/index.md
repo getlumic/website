@@ -2,7 +2,7 @@
 title: "AI for ERP: agents for the ERP you already run | lumic"
 description: "AI for ERP without replacing it. lumic builds AI agents that work with QuickBooks, NetSuite, Sage 100, Sage Intacct and more. A person approves each entry."
 canonical: https://get-lumic.com/systems/
-last_updated: 2026-12-02
+last_updated: 2026-12-04
 ---
 
 # AI for ERP: agents for the ERP you already run | lumic
@@ -25,7 +25,7 @@ Software that carries out one job inside the ERP from start to finish, the way a
 
 ## What are the ways to add AI to an ERP?
 
-There are three, and many businesses end up using more than one. lumic builds the third kind and keeps it working.
+There are three, and many businesses end up using more than one. lumic builds the third kind and keeps it working. Where a chat plan fits beside them: [Claude or ChatGPT, or a custom AI agent](https://get-lumic.com/resources/claude-or-chatgpt-or-a-custom-ai-agent/).
 
 - Option → What it is → Fits when → Check before choosing
 - AI built into the ERP → Features the ERP vendor ships inside its own product → The job is one the vendor already covers, and your edition includes it → Whether your version and edition have the feature

@@ -413,6 +413,15 @@
    ]
   },
   {
+   "identifier": "urn:air:get-lumic.com:docs:guide-claude-chatgpt-or-agent-markdown",
+   "displayName": "Claude or ChatGPT, or a custom AI agent as markdown",
+   "type": "text/markdown",
+   "url": "https://get-lumic.com/resources/claude-or-chatgpt-or-a-custom-ai-agent/index.md",
+   "representativeQueries": [
+    "Claude or ChatGPT for business, or a custom AI agent"
+   ]
+  },
+  {
    "identifier": "urn:air:get-lumic.com:docs:schema",
    "displayName": "Organization, services, pages and FAQ (schema.org)",
    "type": "application/ld+json",
