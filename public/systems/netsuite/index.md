@@ -2,7 +2,7 @@
 title: "NetSuite automation with AI agents | lumic"
 description: "lumic works with NetSuite. An agent prepares vendor bills, cash receipts and close entries in NetSuite, and a person approves before anything posts."
 canonical: https://get-lumic.com/systems/netsuite/
-last_updated: 2026-12-02
+last_updated: 2026-12-04
 ---
 
 # NetSuite automation with AI agents | lumic
@@ -19,13 +19,13 @@ Last reviewed: December 2026
 
 [Book a call](https://cal.com/lumic/20-minute-call) See the jobs
 
-## Built around your NetSuite, not a template.
+## Built around how your NetSuite is set up.
 
 Every NetSuite account is set up differently: its own subsidiaries, approval routing, custom fields and saved searches. lumic’s FDEs start beside the person who does the job today and build the agent around how your account really works.
 
 ### Its own role and login
 
-The agent works in NetSuite under its own login, with access to the records its job needs and nothing more.
+The agent signs in to NetSuite with a login and a role of its own. The role opens the records its job needs and nothing more, and each step the agent takes goes into the log.
 
 - Access scoped to the job
 - Every action logged
@@ -39,7 +39,7 @@ The agent prepares each entry, and a person on your team approves it before anyt
 
 ### Across the tools around it
 
-Bills arrive by email, remittances come from the bank, and someone keeps a spreadsheet on the side. The agent works across all of it, not just inside NetSuite.
+The bills come in by email and the remittances come from the bank. Somebody also keeps a spreadsheet on the side. The agent picks up the work in each of those places and finishes it in NetSuite.
 
 - Email, bank detail, spreadsheets
 - One job, end to end

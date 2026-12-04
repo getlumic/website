@@ -19,27 +19,27 @@ Last reviewed: December 2026
 
 [Book a call](https://cal.com/lumic/20-minute-call) See the jobs
 
-## Built around your Xero, not a template.
+## Built around how your Xero is set up.
 
-Xero organizations differ in their chart of accounts, tracking categories, bank rules and user roles. Xero allows up to four tracking categories, two of them active at a time, and the agent codes to the ones you use. lumic’s FDEs sit beside the person who does the job today and build the agent around how your organization works, not a template.
+No two Xero organizations share the same chart of accounts, tracking categories, bank rules and user roles. Xero allows up to four tracking categories, with two of them active at a time. The agent codes to the ones you use. lumic’s FDEs sit beside the person who does the job today and build the agent around how your organization works.
 
 ### Connected, not logged in as you
 
-The agent connects through an OAuth 2.0 app tied to your organization, so it never uses a staff member’s password, and the connection can be removed at any time.
+Your organization connects the agent through an OAuth 2.0 app, so nobody has to hand over a password. An administrator can disconnect that app at any time.
 
 - Access scoped to the job
 - Every action logged
 
 ### Draft, then awaiting approval
 
-The agent leaves each bill as a draft or submits it for approval. A person whose Xero role can approve bills makes it final.
+A bill the agent prepares is saved as a draft or submitted for approval. It becomes final only when someone whose Xero role allows it approves the bill.
 
 - Draft or Awaiting approval
 - Approval stays with your team
 
 ### Wherever the bill lands
 
-The bills inbox, a shared mailbox, or a spreadsheet kept beside Xero: the agent picks up the work where it arrives and finishes it in Xero.
+Some bills reach the bills inbox, some land in a shared mailbox, and some sit in a spreadsheet beside Xero. The agent collects them from each place and finishes the work in Xero.
 
 - Bills inbox, email, spreadsheets
 - One job, end to end

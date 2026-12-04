@@ -19,27 +19,27 @@ Last reviewed: December 2026
 
 [Book a call](https://cal.com/lumic/20-minute-call) See the jobs
 
-## Built around your Business Central, not a template.
+## Built around how your Business Central is set up.
 
-Business Central companies differ in their dimensions, approval workflows and extensions. A company can use up to eight shortcut dimensions, two of them global, with defaults on each account. lumic’s FDEs sit beside the person who does the job today and build the agent around those rules, not a template.
+No two Business Central companies share the same dimensions, approval workflows and extensions. A company can use up to eight shortcut dimensions, two of them global, with defaults on each account. lumic’s FDEs sit beside the person who does the job today and build the agent around those rules.
 
 ### An application account, not a person’s login
 
-For API work, the agent signs in to Business Central through Microsoft Entra as an application account, with permissions that cover its job and nothing more. Screen work uses a named user of its own.
+For API work, the agent signs in through Microsoft Entra as an application account, with permissions that cover its job and nothing more. For work on screens, it has a named user of its own.
 
 - Its own permissions
 - Every action logged
 
 ### Your approval workflow
 
-The agent can send each purchase invoice for approval, as a clerk would. It waits at Pending Approval until an approver releases it.
+The agent can send each purchase invoice for approval, the same way a clerk does. The invoice then waits at Pending Approval until an approver releases it.
 
 - Approvers use Requests to Approve
 - The final post stays with you
 
 ### Dimensions filled in, not guessed
 
-The agent fills in each line’s dimensions from your defaults and the rules your team gives it. A line it cannot code goes to a person.
+The agent takes each line’s dimensions from your defaults and from the rules your team gives it. When it cannot tell how to code a line, it hands that line to a person.
 
 - Default dimensions kept
 - Unclear lines go to a person

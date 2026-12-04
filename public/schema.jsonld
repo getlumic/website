@@ -3850,7 +3850,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/netsuite/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-04"
   },
   {
    "@type": "BreadcrumbList",
@@ -3951,7 +3951,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/sage-100/#breadcrumb"
    },
-   "dateModified": "2026-12-02",
+   "dateModified": "2026-12-04",
    "mainEntity": {
     "@id": "https://get-lumic.com/systems/sage-100/#service"
    }
@@ -4338,7 +4338,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/sage-intacct/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-04"
   },
   {
    "@type": "BreadcrumbList",

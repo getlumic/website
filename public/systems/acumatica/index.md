@@ -19,27 +19,27 @@ Last reviewed: December 2026
 
 [Book a call](https://cal.com/lumic/20-minute-call) See the jobs
 
-## Built around your Acumatica, not a template.
+## Built around how your Acumatica is set up.
 
-Acumatica companies differ in their branches, account and subaccount segments, approval maps and customizations. The segmented keys are set when the system is first configured and stay fixed, so the agent codes to your structure. lumic’s FDEs sit beside the person who does the job today and build the agent around it, not a template.
+Acumatica companies differ in their branches, account and subaccount segments, approval maps and customizations. The segmented keys are chosen during the initial setup and stay fixed after that, so the agent codes to your structure. lumic’s FDEs sit beside the person who does the job today and build the agent around it.
 
 ### Its own Acumatica user
 
-The agent signs in as its own user, with only the roles its job needs. Acumatica licenses a set number of API connections, so the agent signs out when a run ends and frees its slot.
+The agent gets its own Acumatica user, set up with only the roles the job needs. Acumatica licenses a set number of API connections, so at the end of each run the agent signs out and hands the connection back.
 
 - Roles scoped to the job
 - Every action logged
 
 ### Your approval maps
 
-Bills the agent prepares follow the approval map set in AP preferences, so the people who approve a clerk’s bills approve the agent’s too.
+A bill the agent prepares goes through the approval map in AP preferences. Whoever approves a clerk’s bills today approves the agent’s as well.
 
 - Same approvers as today
 - Release stays with your team
 
 ### Branch and subaccount on every line
 
-Bills arrive by email and remittances from the bank. The agent works across them and codes each line to the right branch and subaccount.
+Bills come in by email and remittances come from the bank. The agent works through both, putting the right branch and subaccount on each line it codes.
 
 - Email, bank detail, spreadsheets
 - Coded to your segments

@@ -4841,7 +4841,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "NetSuite automation with AI agents | lumic"
 description: "lumic works with NetSuite. An agent prepares vendor bills, cash receipts and close entries in NetSuite, and a person approves before anything posts."
 canonical: https://get-lumic.com/systems/netsuite/
-last_updated: 2026-12-02
+last_updated: 2026-12-04
 ---
 
 # NetSuite automation with AI agents | lumic
@@ -4858,13 +4858,13 @@ Last reviewed: December 2026
 
 [Book a call](https://cal.com/lumic/20-minute-call) See the jobs
 
-## Built around your NetSuite, not a template.
+## Built around how your NetSuite is set up.
 
 Every NetSuite account is set up differently: its own subsidiaries, approval routing, custom fields and saved searches. lumic’s FDEs start beside the person who does the job today and build the agent around how your account really works.
 
 ### Its own role and login
 
-The agent works in NetSuite under its own login, with access to the records its job needs and nothing more.
+The agent signs in to NetSuite with a login and a role of its own. The role opens the records its job needs and nothing more, and each step the agent takes goes into the log.
 
 - Access scoped to the job
 - Every action logged
@@ -4878,7 +4878,7 @@ The agent prepares each entry, and a person on your team approves it before anyt
 
 ### Across the tools around it
 
-Bills arrive by email, remittances come from the bank, and someone keeps a spreadsheet on the side. The agent works across all of it, not just inside NetSuite.
+The bills come in by email and the remittances come from the bank. Somebody also keeps a spreadsheet on the side. The agent picks up the work in each of those places and finishes it in NetSuite.
 
 - Email, bank detail, spreadsheets
 - One job, end to end
@@ -4958,7 +4958,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "AI for Sage 100: agents for AP, AR and month-end | lumic"
 description: "lumic's AI agents work with Sage 100: vendor bills, PO receipts, cash receipts and month-end entries prepared in unposted batches. A person posts each."
 canonical: https://get-lumic.com/systems/sage-100/
-last_updated: 2026-12-02
+last_updated: 2026-12-04
 ---
 
 # AI for Sage 100: agents for AP, AR and month-end | lumic
@@ -5020,7 +5020,7 @@ lumic builds the third option and keeps it working.
 - AP automation software with a Sage 100 integration → Your bills and approvals follow a standard path, and you want a product your team configures and runs
 - A custom AI agent that works inside Sage 100 → The job has many exceptions, touches a second system, or needs the entry prepared in Sage 100 itself, in a batch your team posts
 
-## Built around your Sage 100, not a template.
+## Built around how your Sage 100 is set up.
 
 Every Sage 100 company is set up its own way, with its own modules, fields and month-end habits. lumic’s Forward Deployed Engineers (FDEs) learn how the person who does the job today really does it, then build the agent around how your system works. An FDE is an engineer who builds inside the systems a business already runs and stays to keep the work running.
 
@@ -5340,7 +5340,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Sage Intacct automation with AI agents | lumic"
 description: "lumic works with Sage Intacct. An agent prepares bills, cash receipts and close entries in Intacct, and a person approves before anything posts."
 canonical: https://get-lumic.com/systems/sage-intacct/
-last_updated: 2026-12-02
+last_updated: 2026-12-04
 ---
 
 # Sage Intacct automation with AI agents | lumic
@@ -5355,13 +5355,13 @@ lumic works with Sage Intacct. An agent prepares bills, receipts and entries in 
 
 [Book a call](https://cal.com/lumic/20-minute-call) See the jobs
 
-## Built around your Sage Intacct, not a template.
+## Built around how your Sage Intacct is set up.
 
 Every Sage Intacct account is set up its own way, with its own entities, dimensions, approval steps and month-end habits. lumic’s FDEs start beside the person who does the job today and build the agent around how your system really works.
 
 ### Its own login
 
-The agent works in Sage Intacct under its own login, with access to the records its job needs and nothing more.
+The agent gets a Sage Intacct login of its own and signs in with it. The login opens the records its job needs and nothing more, and each step the agent takes goes into the log.
 
 - Access scoped to the job
 - Every action logged
@@ -5375,7 +5375,7 @@ The agent prepares each entry, and a person on your team approves it before anyt
 
 ### Live dashboards on the same data
 
-Sales, margin, receivables and purchasing read live from Sage Intacct, so nobody exports the same report every morning.
+While you look at the dashboards, they read sales, margin, receivables and purchasing straight from Sage Intacct. Nobody has to export the same report every morning.
 
 - Dashboards only read
 - Current the moment you open it
@@ -5471,27 +5471,27 @@ Last reviewed: December 2026
 
 [Book a call](https://cal.com/lumic/20-minute-call) See the jobs
 
-## Built around your Business Central, not a template.
+## Built around how your Business Central is set up.
 
-Business Central companies differ in their dimensions, approval workflows and extensions. A company can use up to eight shortcut dimensions, two of them global, with defaults on each account. lumic’s FDEs sit beside the person who does the job today and build the agent around those rules, not a template.
+No two Business Central companies share the same dimensions, approval workflows and extensions. A company can use up to eight shortcut dimensions, two of them global, with defaults on each account. lumic’s FDEs sit beside the person who does the job today and build the agent around those rules.
 
 ### An application account, not a person’s login
 
-For API work, the agent signs in to Business Central through Microsoft Entra as an application account, with permissions that cover its job and nothing more. Screen work uses a named user of its own.
+For API work, the agent signs in through Microsoft Entra as an application account, with permissions that cover its job and nothing more. For work on screens, it has a named user of its own.
 
 - Its own permissions
 - Every action logged
 
 ### Your approval workflow
 
-The agent can send each purchase invoice for approval, as a clerk would. It waits at Pending Approval until an approver releases it.
+The agent can send each purchase invoice for approval, the same way a clerk does. The invoice then waits at Pending Approval until an approver releases it.
 
 - Approvers use Requests to Approve
 - The final post stays with you
 
 ### Dimensions filled in, not guessed
 
-The agent fills in each line’s dimensions from your defaults and the rules your team gives it. A line it cannot code goes to a person.
+The agent takes each line’s dimensions from your defaults and from the rules your team gives it. When it cannot tell how to code a line, it hands that line to a person.
 
 - Default dimensions kept
 - Unclear lines go to a person
@@ -5614,27 +5614,27 @@ Last reviewed: December 2026
 
 [Book a call](https://cal.com/lumic/20-minute-call) See the jobs
 
-## Built around your Acumatica, not a template.
+## Built around how your Acumatica is set up.
 
-Acumatica companies differ in their branches, account and subaccount segments, approval maps and customizations. The segmented keys are set when the system is first configured and stay fixed, so the agent codes to your structure. lumic’s FDEs sit beside the person who does the job today and build the agent around it, not a template.
+Acumatica companies differ in their branches, account and subaccount segments, approval maps and customizations. The segmented keys are chosen during the initial setup and stay fixed after that, so the agent codes to your structure. lumic’s FDEs sit beside the person who does the job today and build the agent around it.
 
 ### Its own Acumatica user
 
-The agent signs in as its own user, with only the roles its job needs. Acumatica licenses a set number of API connections, so the agent signs out when a run ends and frees its slot.
+The agent gets its own Acumatica user, set up with only the roles the job needs. Acumatica licenses a set number of API connections, so at the end of each run the agent signs out and hands the connection back.
 
 - Roles scoped to the job
 - Every action logged
 
 ### Your approval maps
 
-Bills the agent prepares follow the approval map set in AP preferences, so the people who approve a clerk’s bills approve the agent’s too.
+A bill the agent prepares goes through the approval map in AP preferences. Whoever approves a clerk’s bills today approves the agent’s as well.
 
 - Same approvers as today
 - Release stays with your team
 
 ### Branch and subaccount on every line
 
-Bills arrive by email and remittances from the bank. The agent works across them and codes each line to the right branch and subaccount.
+Bills come in by email and remittances come from the bank. The agent works through both, putting the right branch and subaccount on each line it codes.
 
 - Email, bank detail, spreadsheets
 - Coded to your segments
@@ -5757,27 +5757,27 @@ Last reviewed: December 2026
 
 [Book a call](https://cal.com/lumic/20-minute-call) See the jobs
 
-## Built around your Xero, not a template.
+## Built around how your Xero is set up.
 
-Xero organizations differ in their chart of accounts, tracking categories, bank rules and user roles. Xero allows up to four tracking categories, two of them active at a time, and the agent codes to the ones you use. lumic’s FDEs sit beside the person who does the job today and build the agent around how your organization works, not a template.
+No two Xero organizations share the same chart of accounts, tracking categories, bank rules and user roles. Xero allows up to four tracking categories, with two of them active at a time. The agent codes to the ones you use. lumic’s FDEs sit beside the person who does the job today and build the agent around how your organization works.
 
 ### Connected, not logged in as you
 
-The agent connects through an OAuth 2.0 app tied to your organization, so it never uses a staff member’s password, and the connection can be removed at any time.
+Your organization connects the agent through an OAuth 2.0 app, so nobody has to hand over a password. An administrator can disconnect that app at any time.
 
 - Access scoped to the job
 - Every action logged
 
 ### Draft, then awaiting approval
 
-The agent leaves each bill as a draft or submits it for approval. A person whose Xero role can approve bills makes it final.
+A bill the agent prepares is saved as a draft or submitted for approval. It becomes final only when someone whose Xero role allows it approves the bill.
 
 - Draft or Awaiting approval
 - Approval stays with your team
 
 ### Wherever the bill lands
 
-The bills inbox, a shared mailbox, or a spreadsheet kept beside Xero: the agent picks up the work where it arrives and finishes it in Xero.
+Some bills reach the bills inbox, some land in a shared mailbox, and some sit in a spreadsheet beside Xero. The agent collects them from each place and finishes the work in Xero.
 
 - Bills inbox, email, spreadsheets
 - One job, end to end

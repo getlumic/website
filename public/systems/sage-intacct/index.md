@@ -2,7 +2,7 @@
 title: "Sage Intacct automation with AI agents | lumic"
 description: "lumic works with Sage Intacct. An agent prepares bills, cash receipts and close entries in Intacct, and a person approves before anything posts."
 canonical: https://get-lumic.com/systems/sage-intacct/
-last_updated: 2026-12-02
+last_updated: 2026-12-04
 ---
 
 # Sage Intacct automation with AI agents | lumic
@@ -17,13 +17,13 @@ lumic works with Sage Intacct. An agent prepares bills, receipts and entries in 
 
 [Book a call](https://cal.com/lumic/20-minute-call) See the jobs
 
-## Built around your Sage Intacct, not a template.
+## Built around how your Sage Intacct is set up.
 
 Every Sage Intacct account is set up its own way, with its own entities, dimensions, approval steps and month-end habits. lumic’s FDEs start beside the person who does the job today and build the agent around how your system really works.
 
 ### Its own login
 
-The agent works in Sage Intacct under its own login, with access to the records its job needs and nothing more.
+The agent gets a Sage Intacct login of its own and signs in with it. The login opens the records its job needs and nothing more, and each step the agent takes goes into the log.
 
 - Access scoped to the job
 - Every action logged
@@ -37,7 +37,7 @@ The agent prepares each entry, and a person on your team approves it before anyt
 
 ### Live dashboards on the same data
 
-Sales, margin, receivables and purchasing read live from Sage Intacct, so nobody exports the same report every morning.
+While you look at the dashboards, they read sales, margin, receivables and purchasing straight from Sage Intacct. Nobody has to export the same report every morning.
 
 - Dashboards only read
 - Current the moment you open it
