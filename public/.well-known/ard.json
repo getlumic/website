@@ -341,6 +341,33 @@
    ]
   },
   {
+   "identifier": "urn:air:get-lumic.com:docs:business-central-markdown",
+   "displayName": "Business Central as markdown",
+   "type": "text/markdown",
+   "url": "https://get-lumic.com/systems/business-central/index.md",
+   "representativeQueries": [
+    "Business Central automation with AI agents"
+   ]
+  },
+  {
+   "identifier": "urn:air:get-lumic.com:docs:acumatica-markdown",
+   "displayName": "Acumatica as markdown",
+   "type": "text/markdown",
+   "url": "https://get-lumic.com/systems/acumatica/index.md",
+   "representativeQueries": [
+    "Acumatica automation with AI agents"
+   ]
+  },
+  {
+   "identifier": "urn:air:get-lumic.com:docs:xero-markdown",
+   "displayName": "Xero as markdown",
+   "type": "text/markdown",
+   "url": "https://get-lumic.com/systems/xero/index.md",
+   "representativeQueries": [
+    "Xero automation with AI agents"
+   ]
+  },
+  {
    "identifier": "urn:air:get-lumic.com:docs:systems-no-api-markdown",
    "displayName": "ERP with no API as markdown",
    "type": "text/markdown",

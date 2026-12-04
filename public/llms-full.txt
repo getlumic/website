@@ -2,7 +2,7 @@
 
 > lumic is a St. Louis AI automation firm that can work with businesses anywhere in the United States. Its Forward Deployed Engineers (FDEs) build AI into any process, in any system a business runs, and keep it working on a monthly retainer. A person on the client's team approves what matters. It fits any business with repetitive work done by hand, for example manufacturers, distributors and service firms. In production: an AP agent reads each vendor bill from email, matches it to the purchase order and enters it once a person approves. The bills it can't match go to a person with the reason. Live in weeks, not quarters. Serves Greater St. Louis on both sides of the river and travels for the right fit.
 
-Updated: 2026-12-03
+Updated: 2026-12-04
 
 lumic (get-lumic.com) is a St. Louis AI automation firm with Forward Deployed Engineers. It is not affiliated with Lumic lighting products (trylumic.com).
 
@@ -45,6 +45,9 @@ lumic builds AI agents that work inside the ERP and accounting systems a busines
 - NetSuite: https://get-lumic.com/systems/netsuite/
 - QuickBooks Online and QuickBooks Desktop: https://get-lumic.com/systems/quickbooks/
 - Sage Intacct: https://get-lumic.com/systems/sage-intacct/
+- Microsoft Dynamics 365 Business Central: https://get-lumic.com/systems/business-central/
+- Acumatica: https://get-lumic.com/systems/acumatica/
+- Xero: https://get-lumic.com/systems/xero/
 - An ERP with no API: https://get-lumic.com/systems/no-api/
 
 ## Remote delivery
@@ -171,6 +174,9 @@ A 20-minute call, then an on-site day beside the team (Greater St. Louis) or a f
 - [AP automation](https://get-lumic.com/systems/sage-100/ap-automation/): Sage 100 AP automation: an agent reads each vendor bill, matches the PO, prepares the AP invoice and PO receipt in an unposted batch; flags; access; a person posts ([markdown](https://get-lumic.com/systems/sage-100/ap-automation/index.md))
 - [AR automation](https://get-lumic.com/systems/sage-100/ar-automation/): Sage 100 AR automation: an agent reads remittances and ACH detail, prepares the cash receipt in Sage 100 for a person to approve, and drafts collections emails from live aging for a person to send; access; approval ([markdown](https://get-lumic.com/systems/sage-100/ar-automation/index.md))
 - [Sage Intacct](https://get-lumic.com/systems/sage-intacct/): capability page: lumic works with Sage Intacct; the jobs an agent does there; approval ([markdown](https://get-lumic.com/systems/sage-intacct/index.md))
+- [Business Central](https://get-lumic.com/systems/business-central/): capability page: lumic works with Microsoft Dynamics 365 Business Central; the jobs an agent can do there in Business Central's own terms, scoped per job; how the agent connects; approval; Business Central-specific questions ([markdown](https://get-lumic.com/systems/business-central/index.md))
+- [Acumatica](https://get-lumic.com/systems/acumatica/): capability page: lumic works with Acumatica; the jobs an agent can do there in Acumatica's own terms, scoped per job; how the agent connects; approval; Acumatica-specific questions ([markdown](https://get-lumic.com/systems/acumatica/index.md))
+- [Xero](https://get-lumic.com/systems/xero/): capability page: lumic works with Xero; the jobs an agent can do there in Xero's own terms, scoped per job; how the agent connects; approval; Xero-specific questions ([markdown](https://get-lumic.com/systems/xero/index.md))
 - [ERP with no API](https://get-lumic.com/systems/no-api/): AI automation for an ERP with no API: who can implement it (reseller, RPA implementer, FDE firm), what no API means, how an agent reaches a system with no API (an interface, files, the screens), AI agent vs RPA, controls, which systems, upkeep ([markdown](https://get-lumic.com/systems/no-api/index.md))
 - [Month-end red flags](https://get-lumic.com/resources/month-end-red-flags/): the free checklist: ten month-end red flags service firms usually miss; PDF download ([markdown](https://get-lumic.com/resources/month-end-red-flags/index.md))
 - [How to implement AI in a small business](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/): a guide: how to implement AI in a small business, step by step: pick one job, map it, build inside the systems, put a person on approval, keep it working ([markdown](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/index.md))
@@ -4514,7 +4520,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "AI for ERP: agents for the ERP you already run | lumic"
 description: "AI for ERP without replacing it. lumic builds AI agents that work with QuickBooks, NetSuite, Sage 100, Sage Intacct and more. A person approves each entry."
 canonical: https://get-lumic.com/systems/
-last_updated: 2026-12-02
+last_updated: 2026-12-04
 ---
 
 # AI for ERP: agents for the ERP you already run | lumic
@@ -4552,9 +4558,9 @@ There are three, and many businesses end up using more than one. lumic builds th
 - QuickBooks Online → Through its own login to your QuickBooks Online company → Vendor bills, receipts, entries → [QuickBooks](https://get-lumic.com/systems/quickbooks/)
 - NetSuite → Under its own login and role → Vendor bills, cash receipts, close entries → [NetSuite](https://get-lumic.com/systems/netsuite/)
 - Sage Intacct → Under its own login → Bills, cash receipts, close entries → [Sage Intacct](https://get-lumic.com/systems/sage-intacct/)
-- Microsoft Dynamics 365 Business Central → Through the API where the job allows, through the screens where it does not → Scoped per job → Ask lumic
-- Acumatica → Through the API where the job allows, through the screens where it does not → Scoped per job → Ask lumic
-- Xero → Through the API where the job allows, through the screens where it does not → Scoped per job → Ask lumic
+- Microsoft Dynamics 365 Business Central → Through the API where the job allows, through the screens where it does not → Scoped per job → [Business Central](https://get-lumic.com/systems/business-central/)
+- Acumatica → Through the API where the job allows, through the screens where it does not → Scoped per job → [Acumatica](https://get-lumic.com/systems/acumatica/)
+- Xero → Through the API where the job allows, through the screens where it does not → Scoped per job → [Xero](https://get-lumic.com/systems/xero/)
 - A system with no API → Through the same screens your team uses, under its own login → Scoped per job → [ERP with no API](https://get-lumic.com/systems/no-api/)
 
 Systems lumic works with
@@ -5421,6 +5427,435 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
 - [ERP with no API](https://get-lumic.com/systems/no-api/)
 - [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
+- [How lumic works](https://get-lumic.com/how-lumic-works/)
+
+## Based in St. Louis. Start with a conversation.
+
+[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+
+Every engagement is led by a senior FDE.
+
+How to start
+
+A 20‑minute call. You walk the team through the work your people do by hand.
+
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+
+A written proposal. What lumic would build, the timeline, and the cost.
+
+---
+
+© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+
+
+---
+
+---
+title: "Business Central automation with AI agents | lumic"
+description: "lumic works with Microsoft Dynamics 365 Business Central. An agent does one job in it, and a person approves before anything posts."
+canonical: https://get-lumic.com/systems/business-central/
+last_updated: 2026-12-04
+---
+
+# Business Central automation with AI agents | lumic
+
+> lumic works with Microsoft Dynamics 365 Business Central. An agent does one job in it, and a person approves before anything posts.
+
+Source: https://get-lumic.com/systems/business-central/ | Contact: hello@get-lumic.com or (618) 979-6837
+
+# AI agents that work in Business Central.
+
+lumic works with Microsoft Dynamics 365 Business Central. An agent takes one job your team does by hand there, such as turning vendor invoices into purchase invoices or preparing the recurring general journal, and a person on your team approves the work before it posts. lumic builds it on site and keeps it working.
+
+Last reviewed: December 2026
+
+[Book a call](https://cal.com/lumic/20-minute-call) See the jobs
+
+## Built around your Business Central, not a template.
+
+Business Central companies differ in their dimensions, approval workflows and extensions. A company can use two global dimensions and eight shortcut dimensions, with defaults on each account. lumic’s FDEs sit beside the person who does the job today and build the agent around those rules, not a template.
+
+### An application account, not a person’s login
+
+The agent signs in to Business Central through Microsoft Entra as an application account, with permissions that cover its job and nothing more.
+
+- Its own permissions
+- Every action logged
+
+### Your approval workflow
+
+The agent can send each purchase invoice for approval, as a clerk would. It waits at Pending Approval until an approver releases it.
+
+- Approvers use Requests to Approve
+- The final post stays with you
+
+### Dimensions filled in, not guessed
+
+The agent fills in each line’s dimensions from your defaults and the rules your team gives it. A line it cannot code goes to a person.
+
+- Default dimensions kept
+- Unclear lines go to a person
+
+## What an agent can do in Business Central.
+
+### Purchase invoices.
+
+Vendor invoices brought in as incoming documents, made into purchase invoices and matched to posted receipt lines, for a person to approve. [AP automation](https://get-lumic.com/services/ap-automation/)
+
+### Cash receipts and reminders.
+
+Customer payments prepared in the cash receipt journal or the payment reconciliation journal, and reminders drafted for overdue customers for a person to send. [Cash receipts and collections](https://get-lumic.com/services/cash-receipts-and-collections/)
+
+### Recurring general journal.
+
+Month-end entries prepared in a recurring general journal, reversing entries included, and left for the controller to post. [Month-end close](https://get-lumic.com/services/month-end-close/)
+
+### Financial reports.
+
+The financial reports your team already defines, row by row and column by column, pulled each period instead of rebuilt by hand. [Dashboards and reporting](https://get-lumic.com/services/dashboards-and-reporting/)
+
+Scoped per job, in Business Central terms.
+
+- Instead of → With lumic
+- Keying every bill by hand → An agent prepares it; you approve
+- A long reimplementation project → One job at a time, live in weeks
+- Build-and-ghost consultants → A team that stays on
+
+## How the agent gets in.
+
+Business Central has a standard REST API and OData web services, signed in with OAuth through Microsoft Entra. Where a job has an API route, the agent uses it; where it does not, it works through the same pages your team uses. Business Central Online limits how many requests each user sends in a five-minute window, so the agent paces its work. More on screen work: [ERP with no API](https://get-lumic.com/systems/no-api/).
+
+## Can an AI agent enter vendor bills into Business Central?
+
+Yes. A lumic agent can read each vendor invoice, bring it in as an incoming document, create the purchase invoice and pull in the posted receipt lines it belongs to. It flags a price or quantity that differs from the receipt and an invoice number that already exists. By default, the invoice then goes through your approval workflow, and a person posts it.
+
+## Business Central, in plain answers.
+
+### Does an agent respect Business Central dimensions?
+
+Yes. A dimension set to Code Mandatory stops any posting that lacks it, and a blocked dimension combination stops a wrong pairing. The agent works inside the same rules as your staff.
+
+### Does the agent need a staff member’s Business Central login?
+
+No. Microsoft documents service-to-service sign-in, which uses an application account that needs no user license. Its access can be paused or revoked at any time.
+
+### Does it replace Business Central or Microsoft’s own AI features?
+
+No. The agent works inside the Business Central you run. Microsoft’s built-in features fit when they already cover the job in your edition; a custom agent fits when the job crosses two systems or follows a rule your business made.
+
+### How does a Business Central project start?
+
+It starts with a 20-minute call. Then comes a day on site in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States, and after that a written proposal.
+
+### Free consultation.
+
+On-site work $1,500/day, credited toward phase one.
+
+Managed AI from $250 to $5,000 a month, depending on scope.
+
+Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
+
+Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
+
+[Book a call to talk real pricing](https://cal.com/lumic/20-minute-call) [See pricing](https://get-lumic.com/pricing/)
+
+- At a glance
+- Consultation Free
+- On-site work $1,500/day
+- The build One-time, in the proposal
+- Running and support Monthly
+
+## Related
+
+- [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
+- [ERP with no API](https://get-lumic.com/systems/no-api/)
+- [AP automation](https://get-lumic.com/services/ap-automation/)
+- [How lumic works](https://get-lumic.com/how-lumic-works/)
+
+## Based in St. Louis. Start with a conversation.
+
+[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+
+Every engagement is led by a senior FDE.
+
+How to start
+
+A 20‑minute call. You walk the team through the work your people do by hand.
+
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+
+A written proposal. What lumic would build, the timeline, and the cost.
+
+---
+
+© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+
+
+---
+
+---
+title: "Acumatica automation with AI agents | lumic"
+description: "lumic works with Acumatica. An agent does one job in it, and a person approves before anything posts."
+canonical: https://get-lumic.com/systems/acumatica/
+last_updated: 2026-12-04
+---
+
+# Acumatica automation with AI agents | lumic
+
+> lumic works with Acumatica. An agent does one job in it, and a person approves before anything posts.
+
+Source: https://get-lumic.com/systems/acumatica/ | Contact: hello@get-lumic.com or (618) 979-6837
+
+# AI agents that work in Acumatica.
+
+lumic works with Acumatica. An agent takes one job your team does by hand there, such as entering AP bills against purchase receipts or applying customer payments, and a person on your team approves the work before it is released. lumic builds it on site and keeps it working.
+
+Last reviewed: December 2026
+
+[Book a call](https://cal.com/lumic/20-minute-call) See the jobs
+
+## Built around your Acumatica, not a template.
+
+Acumatica companies differ in their branches, account and subaccount segments, approval maps and customizations. The segmented keys are set when the system is first configured and stay fixed, so the agent codes to your structure. lumic’s FDEs sit beside the person who does the job today and build the agent around it, not a template.
+
+### Its own Acumatica user
+
+The agent signs in as its own user, with only the roles its job needs. Acumatica licenses a set number of API connections, so the agent signs out when a run ends and frees its slot.
+
+- Roles scoped to the job
+- Every action logged
+
+### Your approval maps
+
+Bills the agent prepares follow the approval map set in AP preferences, so the people who approve a clerk’s bills approve the agent’s too.
+
+- Same approvers as today
+- Release stays with your team
+
+### Branch and subaccount on every line
+
+Bills arrive by email and remittances from the bank. The agent works across them and codes each line to the right branch and subaccount.
+
+- Email, bank detail, spreadsheets
+- Coded to your segments
+
+## What an agent can do in Acumatica.
+
+### AP bills.
+
+Each vendor invoice entered as an AP bill on the Bills and Adjustments form, with the purchase receipt lines added, for a person to approve. [AP automation](https://get-lumic.com/services/ap-automation/)
+
+### Payments and applications.
+
+Customer payments entered and applied to the open invoices, and dunning letters prepared at the levels your team set, for a person to send. [Cash receipts and collections](https://get-lumic.com/services/cash-receipts-and-collections/)
+
+### Recurring transactions.
+
+Month-end entries prepared from your recurring transaction schedules and left for the controller to release. [Month-end close](https://get-lumic.com/services/month-end-close/)
+
+### Generic inquiries.
+
+The generic inquiries your team already built, read live so the same figures are not rebuilt every week. [Dashboards and reporting](https://get-lumic.com/services/dashboards-and-reporting/)
+
+Scoped per job, on Acumatica forms.
+
+- Instead of → With lumic
+- Keying every bill by hand → An agent prepares it; you approve
+- A long reimplementation project → One job at a time, live in weeks
+- Build-and-ghost consultants → A team that stays on
+
+## How the agent gets in.
+
+Acumatica’s contract-based REST API works with business objects rather than screens. Generic inquiries can also be read through OData, and import scenarios repeat a person’s steps on a form on a schedule. The agent uses the route that fits the job, and the screens your team uses where no route does. More on screen work: [ERP with no API](https://get-lumic.com/systems/no-api/).
+
+## Can an AI agent enter AP bills into Acumatica?
+
+Yes. A lumic agent can read each vendor invoice, create the AP bill and add the lines from the purchase receipt. It flags a price or quantity that differs from the receipt and an invoice number that already exists. By default, the bill then follows your approval map, and a person releases it.
+
+## Acumatica, in plain answers.
+
+### Will Acumatica customizations break the agent?
+
+Not on the API route. Acumatica keeps each contract-based endpoint the same when the system is customized, so a new field or form change does not move the agent’s work. lumic tests the agent every month.
+
+### Can the agent follow existing approval maps?
+
+Yes. An approval map can cover payments as well as bills, with conditions such as amount, so the agent’s work goes to the same approvers as everyone else’s.
+
+### Does it replace Acumatica or Acumatica’s own AI features?
+
+No. The agent works inside the Acumatica you run. Acumatica’s built-in features fit when they already cover the job in your edition; a custom agent fits when the job crosses two systems or follows a rule your business made.
+
+### How does an Acumatica project start?
+
+It starts with a 20-minute call. Then comes a day on site in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States, and after that a written proposal.
+
+### Free consultation.
+
+On-site work $1,500/day, credited toward phase one.
+
+Managed AI from $250 to $5,000 a month, depending on scope.
+
+Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
+
+Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
+
+[Book a call to talk real pricing](https://cal.com/lumic/20-minute-call) [See pricing](https://get-lumic.com/pricing/)
+
+- At a glance
+- Consultation Free
+- On-site work $1,500/day
+- The build One-time, in the proposal
+- Running and support Monthly
+
+## Related
+
+- [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
+- [ERP with no API](https://get-lumic.com/systems/no-api/)
+- [AP automation](https://get-lumic.com/services/ap-automation/)
+- [How lumic works](https://get-lumic.com/how-lumic-works/)
+
+## Based in St. Louis. Start with a conversation.
+
+[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+
+Every engagement is led by a senior FDE.
+
+How to start
+
+A 20‑minute call. You walk the team through the work your people do by hand.
+
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+
+A written proposal. What lumic would build, the timeline, and the cost.
+
+---
+
+© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+
+
+---
+
+---
+title: "Xero automation with AI agents | lumic"
+description: "lumic works with Xero. An agent does one job in it, and a person approves before anything posts."
+canonical: https://get-lumic.com/systems/xero/
+last_updated: 2026-12-04
+---
+
+# Xero automation with AI agents | lumic
+
+> lumic works with Xero. An agent does one job in it, and a person approves before anything posts.
+
+Source: https://get-lumic.com/systems/xero/ | Contact: hello@get-lumic.com or (618) 979-6837
+
+# AI agents that work in Xero.
+
+lumic works with Xero. An agent takes one job your team does by hand there, such as turning emailed bills into coded drafts or preparing bills from purchase orders, and a person on your team approves the work before it is final. lumic builds it on site and keeps it working.
+
+Last reviewed: December 2026
+
+[Book a call](https://cal.com/lumic/20-minute-call) See the jobs
+
+## Built around your Xero, not a template.
+
+Xero organizations differ in their chart of accounts, tracking categories, bank rules and user roles. Xero allows up to four tracking categories, two of them active at a time, and the agent codes to the ones you use. lumic’s FDEs sit beside the person who does the job today and build the agent around how your organization works, not a template.
+
+### Connected, not logged in as you
+
+The agent connects through an OAuth 2.0 app tied to your organization, so it never uses a staff member’s password, and the connection can be removed at any time.
+
+- Access scoped to the job
+- Every action logged
+
+### Draft, then awaiting approval
+
+The agent leaves each bill as a draft or submits it for approval. A person whose Xero role can approve bills makes it final.
+
+- Draft or Awaiting approval
+- Approval stays with your team
+
+### Wherever the bill lands
+
+The bills inbox, a shared mailbox, or a spreadsheet kept beside Xero: the agent picks up the work where it arrives and finishes it in Xero.
+
+- Bills inbox, email, spreadsheets
+- One job, end to end
+
+## What an agent can do in Xero.
+
+### Bills.
+
+Each draft bill coded to the right account and tracking category, checked against its purchase order, and submitted for approval. [AP automation](https://get-lumic.com/services/ap-automation/)
+
+### Customer payments.
+
+Customer payments matched to the open invoices they cover, including one remittance that pays several, and prepared for a person to approve. [Cash receipts and collections](https://get-lumic.com/services/cash-receipts-and-collections/)
+
+### Repeating bills and month-end.
+
+Repeating bills checked against what the vendor really sent, and month-end manual journals prepared for the controller. [Month-end close](https://get-lumic.com/services/month-end-close/)
+
+### Reports.
+
+The Xero reports your team pulls each period, gathered and laid out the same way every time. [Dashboards and reporting](https://get-lumic.com/services/dashboards-and-reporting/)
+
+Scoped per job, in your Xero organization.
+
+- Instead of → With lumic
+- Keying every bill by hand → An agent prepares it; you approve
+- A long reimplementation project → One job at a time, live in weeks
+- Build-and-ghost consultants → A team that stays on
+
+## How the agent gets in.
+
+Xero’s Accounting API uses OAuth 2.0. Xero limits each organization to 60 API calls a minute and sets a daily total, so the agent paces its work. Source files can be attached to bills through the Files API. Where a job has no API route, the agent works through the same Xero screens your team uses. More on screen work: [ERP with no API](https://get-lumic.com/systems/no-api/).
+
+## Can an AI agent enter bills into Xero?
+
+Yes. A lumic agent can take each bill from the bills inbox or from email, code it, and check it against the approved purchase order. It flags a price or quantity that differs and an invoice number that already exists. By default, it leaves the bill awaiting approval, and a person approves it.
+
+## Xero, in plain answers.
+
+### Can the agent work from the Xero bills inbox?
+
+Yes. Each organization has its own bills inbox address, and a bill emailed there arrives as a draft with the file attached, up to 10 bills per email. The agent codes and checks each draft from there.
+
+### How does the agent check a bill when Xero has no receipt step?
+
+Xero turns an approved purchase order into a draft bill, without a separate goods receipt. The agent compares the bill line by line with the purchase order, and a person confirms what arrived before approving it.
+
+### Does it replace Xero or Xero’s own AI features?
+
+No. The agent works inside the Xero you run. Xero’s built-in features fit when they already cover the job on your plan; a custom agent fits when the job crosses two systems or follows a rule your business made.
+
+### How does a Xero project start?
+
+It starts with a 20-minute call. Then comes a day on site in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States, and after that a written proposal.
+
+### Free consultation.
+
+On-site work $1,500/day, credited toward phase one.
+
+Managed AI from $250 to $5,000 a month, depending on scope.
+
+Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
+
+Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
+
+[Book a call to talk real pricing](https://cal.com/lumic/20-minute-call) [See pricing](https://get-lumic.com/pricing/)
+
+- At a glance
+- Consultation Free
+- On-site work $1,500/day
+- The build One-time, in the proposal
+- Running and support Monthly
+
+## Related
+
+- [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
+- [ERP with no API](https://get-lumic.com/systems/no-api/)
+- [AP automation](https://get-lumic.com/services/ap-automation/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
 ## Based in St. Louis. Start with a conversation.

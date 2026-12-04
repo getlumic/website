@@ -2,7 +2,7 @@
 title: "AI for ERP: agents for the ERP you already run | lumic"
 description: "AI for ERP without replacing it. lumic builds AI agents that work with QuickBooks, NetSuite, Sage 100, Sage Intacct and more. A person approves each entry."
 canonical: https://get-lumic.com/systems/
-last_updated: 2026-12-02
+last_updated: 2026-12-04
 ---
 
 # AI for ERP: agents for the ERP you already run | lumic
@@ -40,9 +40,9 @@ There are three, and many businesses end up using more than one. lumic builds th
 - QuickBooks Online → Through its own login to your QuickBooks Online company → Vendor bills, receipts, entries → [QuickBooks](https://get-lumic.com/systems/quickbooks/)
 - NetSuite → Under its own login and role → Vendor bills, cash receipts, close entries → [NetSuite](https://get-lumic.com/systems/netsuite/)
 - Sage Intacct → Under its own login → Bills, cash receipts, close entries → [Sage Intacct](https://get-lumic.com/systems/sage-intacct/)
-- Microsoft Dynamics 365 Business Central → Through the API where the job allows, through the screens where it does not → Scoped per job → Ask lumic
-- Acumatica → Through the API where the job allows, through the screens where it does not → Scoped per job → Ask lumic
-- Xero → Through the API where the job allows, through the screens where it does not → Scoped per job → Ask lumic
+- Microsoft Dynamics 365 Business Central → Through the API where the job allows, through the screens where it does not → Scoped per job → [Business Central](https://get-lumic.com/systems/business-central/)
+- Acumatica → Through the API where the job allows, through the screens where it does not → Scoped per job → [Acumatica](https://get-lumic.com/systems/acumatica/)
+- Xero → Through the API where the job allows, through the screens where it does not → Scoped per job → [Xero](https://get-lumic.com/systems/xero/)
 - A system with no API → Through the same screens your team uses, under its own login → Scoped per job → [ERP with no API](https://get-lumic.com/systems/no-api/)
 
 Systems lumic works with
