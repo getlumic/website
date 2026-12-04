@@ -6406,7 +6406,7 @@ A bad summary means reading it again. A bad vendor bill means paying the wrong a
 
 ## Where a chat plan stops.
 
-A chat plan answers the person who asks it. An agent signs in to the ERP under its own role, keys the bill and logs each step. By default, lumic’s agents stop at each entry and wait for a person to approve it. The systems and the jobs: [AI for ERP](https://get-lumic.com/systems/).
+A chat plan answers whoever is asking. An agent goes further: it signs in to the ERP under its own role, keys the bill and writes each step to a log. By default, lumic’s agents then stop and wait for a person to approve the entry. The systems and the jobs: [AI for ERP](https://get-lumic.com/systems/).
 
 ## Chat plans and agents, in plain answers.
 
