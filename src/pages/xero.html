@@ -1,0 +1,98 @@
+<!-- ============ HERO ============ -->
+<section class="hero page-hero" id="top">
+  <div class="wrap hero-grid solo">
+    <div>
+      {{crumbs}}
+      <h1>AI agents that work <em class="s">in Xero.</em></h1>
+      <p class="lead">lumic works with Xero. An agent takes one job your team does by hand there, such as turning emailed bills into coded drafts or preparing bills from purchase orders, and a person on your team approves the work before it is final. lumic builds it on site and keeps it working.</p>
+      {{reviewed}}
+      <div class="cta">
+        {{book}}
+        <a class="btn btn-g" href="#jobs">See the jobs <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BUILT AROUND YOUR SETUP ============ -->
+<section id="how-it-works" aria-labelledby="hiw-h" style="padding-top:clamp(24px,3vw,48px)">
+  <div class="wrap">
+    <div class="two-head rv">
+      <h2 id="hiw-h">Built around your Xero, <em class="s">not a template.</em></h2>
+      <p class="lead">Xero organizations differ in their chart of accounts, tracking categories, bank rules and user roles. Xero allows up to four tracking categories, two of them active at a time, and the agent codes to the ones you use. lumic&rsquo;s FDEs sit beside the person who does the job today and build the agent around how your organization works, not a template.</p>
+    </div>
+    <div class="pgrid rv">
+      <article class="pf"><h3>Connected, not logged in as you</h3>
+        <p>The agent connects through an OAuth 2.0 app tied to your organization, so it never uses a staff member&rsquo;s password, and the connection can be removed at any time.</p>
+        <ul><li>Access scoped to the job</li><li>Every action logged</li></ul></article>
+      <article class="pf"><h3>Draft, then awaiting approval</h3>
+        <p>The agent leaves each bill as a draft or submits it for approval. A person whose Xero role can approve bills makes it final.</p>
+        <ul><li>Draft or Awaiting approval</li><li>Approval stays with your team</li></ul></article>
+      <article class="pf"><h3>Wherever the bill lands</h3>
+        <p>The bills inbox, a shared mailbox, or a spreadsheet kept beside Xero: the agent picks up the work where it arrives and finishes it in Xero.</p>
+        <ul><li>Bills inbox, email, spreadsheets</li><li>One job, end to end</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOBS ============ -->
+<section id="jobs" aria-labelledby="jobs-h">
+  <div class="wrap">
+    <h2 id="jobs-h" class="rv">What an agent can do <em class="s">in Xero.</em></h2>
+    <div class="why-grid">
+      <ul class="wl rv">
+        <li>{{ck}}<div><h3>Bills.</h3><p>Each draft bill coded to the right account and tracking category, checked against its purchase order, and submitted for approval. <a href="/services/ap-automation/">AP automation</a></p></div></li>
+        <li>{{ck}}<div><h3>Customer payments.</h3><p>Customer payments matched to the open invoices they cover, including one remittance that pays several, and prepared for a person to approve. <a href="/services/cash-receipts-and-collections/">Cash receipts and collections</a></p></div></li>
+        <li>{{ck}}<div><h3>Repeating bills and month-end.</h3><p>Repeating bills checked against what the vendor really sent, and month-end manual journals prepared for the controller. <a href="/services/month-end-close/">Month-end close</a></p></div></li>
+        <li>{{ck}}<div><h3>Reports.</h3><p>The Xero reports your team pulls each period, gathered and laid out the same way every time. <a href="/services/dashboards-and-reporting/">Dashboards and reporting</a></p></div></li>
+      </ul>
+      <div class="alts rv">
+        <p class="st2">Scoped per job, in <em class="s">your Xero organization.</em></p>
+        <table>
+          <thead><tr><th scope="col">Instead of</th><th aria-hidden="true"></th><th scope="col">With lumic</th></tr></thead>
+          <tbody>
+            <tr><td class="o">Keying every bill by hand</td><td class="ar" aria-hidden="true">{{ar}}</td><td class="nw">An agent prepares it; you approve</td></tr>
+            <tr><td class="o">A long reimplementation project</td><td class="ar" aria-hidden="true">{{ar}}</td><td class="nw">One job at a time, live in weeks</td></tr>
+            <tr><td class="o">Build-and-ghost consultants</td><td class="ar" aria-hidden="true">{{ar}}</td><td class="nw">A team that stays on</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW THE AGENT GETS IN ============ -->
+<section id="access" aria-labelledby="access-h">
+  <div class="wrap">
+    <div class="two-head rv">
+      <h2 id="access-h">How the agent <em class="s">gets in.</em></h2>
+      <p class="lead">Xero&rsquo;s Accounting API uses OAuth 2.0. Xero limits each organization to 60 API calls a minute and sets a daily total, so the agent paces its work. Source files can be attached to bills through the Files API. Where a job has no API route, the agent works through the same Xero screens your team uses. More on screen work: <a href="/systems/no-api/">ERP with no API</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VENDOR BILLS ============ -->
+<section id="bills" aria-labelledby="bills-h">
+  <div class="wrap">
+    <div class="two-head rv">
+      <h2 id="bills-h">Can an AI agent enter bills <em class="s">into Xero?</em></h2>
+      <p class="lead">Yes. A lumic agent can take each bill from the bills inbox or from email, code it, and check it against the approved purchase order. It flags a price or quantity that differs and an invoice number that already exists. By default, it leaves the bill awaiting approval, and a person approves it.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUESTIONS ============ -->
+<section id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <h2 id="faq-h" class="rv">Xero, <em class="s">in plain answers.</em></h2>
+    <div class="page-narrow">
+      <ul class="wl rv" style="margin-top:40px">
+{{page_faq}}
+      </ul>
+    </div>
+  </div>
+</section>
+
+{{pricing_section}}
+
+{{related /systems/ /systems/no-api/ /services/ap-automation/ /how-lumic-works/}}

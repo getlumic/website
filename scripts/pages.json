@@ -972,6 +972,111 @@
       "films": []
     },
     {
+      "id": "business-central",
+      "path": "/systems/business-central/",
+      "crumb": "Business Central",
+      "parent": {
+        "label": "Systems",
+        "href": "/systems/"
+      },
+      "system": "business-central",
+      "purpose": "capability page: lumic works with Microsoft Dynamics 365 Business Central; the jobs an agent can do there in Business Central's own terms, scoped per job; how the agent connects; approval; Business Central-specific questions",
+      "title": "Business Central automation with AI agents | lumic",
+      "description": "lumic works with Microsoft Dynamics 365 Business Central. An agent does one job in it, and a person approves before anything posts.",
+      "type": "WebPage",
+      "films": [],
+      "h1": "AI agents that work in Business Central.",
+      "about_software": "Microsoft Dynamics 365 Business Central",
+      "faq": [
+        {
+          "q": "Does an agent respect Business Central dimensions?",
+          "a": "Yes. A dimension set to Code Mandatory stops any posting that lacks it, and a blocked dimension combination stops a wrong pairing. The agent works inside the same rules as your staff."
+        },
+        {
+          "q": "Does the agent need a staff member's Business Central login?",
+          "a": "No. Microsoft documents service-to-service sign-in, which uses an application account that needs no user license. Its access can be paused or revoked at any time."
+        },
+        {
+          "q": "Does it replace Business Central or Microsoft's own AI features?",
+          "a": "No. The agent works inside the Business Central you run. Microsoft's built-in features fit when they already cover the job in your edition; a custom agent fits when the job crosses two systems or follows a rule your business made."
+        },
+        {
+          "q": "How does a Business Central project start?",
+          "a": "It starts with a 20-minute call. Then comes a day on site in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States, and after that a written proposal."
+        }
+      ]
+    },
+    {
+      "id": "acumatica",
+      "path": "/systems/acumatica/",
+      "crumb": "Acumatica",
+      "parent": {
+        "label": "Systems",
+        "href": "/systems/"
+      },
+      "system": "acumatica",
+      "purpose": "capability page: lumic works with Acumatica; the jobs an agent can do there in Acumatica's own terms, scoped per job; how the agent connects; approval; Acumatica-specific questions",
+      "title": "Acumatica automation with AI agents | lumic",
+      "description": "lumic works with Acumatica. An agent does one job in it, and a person approves before anything posts.",
+      "type": "WebPage",
+      "films": [],
+      "h1": "AI agents that work in Acumatica.",
+      "about_software": "Acumatica",
+      "faq": [
+        {
+          "q": "Will Acumatica customizations break the agent?",
+          "a": "Not on the API route. Acumatica keeps each contract-based endpoint the same when the system is customized, so a new field or form change does not move the agent's work. lumic tests the agent every month."
+        },
+        {
+          "q": "Can the agent follow existing approval maps?",
+          "a": "Yes. An approval map can cover payments as well as bills, with conditions such as amount, so the agent's work goes to the same approvers as everyone else's."
+        },
+        {
+          "q": "Does it replace Acumatica or Acumatica's own AI features?",
+          "a": "No. The agent works inside the Acumatica you run. Acumatica's built-in features fit when they already cover the job in your edition; a custom agent fits when the job crosses two systems or follows a rule your business made."
+        },
+        {
+          "q": "How does an Acumatica project start?",
+          "a": "It starts with a 20-minute call. Then comes a day on site in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States, and after that a written proposal."
+        }
+      ]
+    },
+    {
+      "id": "xero",
+      "path": "/systems/xero/",
+      "crumb": "Xero",
+      "parent": {
+        "label": "Systems",
+        "href": "/systems/"
+      },
+      "system": "xero",
+      "purpose": "capability page: lumic works with Xero; the jobs an agent can do there in Xero's own terms, scoped per job; how the agent connects; approval; Xero-specific questions",
+      "title": "Xero automation with AI agents | lumic",
+      "description": "lumic works with Xero. An agent does one job in it, and a person approves before anything posts.",
+      "type": "WebPage",
+      "films": [],
+      "h1": "AI agents that work in Xero.",
+      "about_software": "Xero",
+      "faq": [
+        {
+          "q": "Can the agent work from the Xero bills inbox?",
+          "a": "Yes. Each organization has its own bills inbox address, and a bill emailed there arrives as a draft with the file attached, up to 10 bills per email. The agent codes and checks each draft from there."
+        },
+        {
+          "q": "How does the agent check a bill when Xero has no receipt step?",
+          "a": "Xero turns an approved purchase order into a draft bill, without a separate goods receipt. The agent compares the bill line by line with the purchase order, and a person confirms what arrived before approving it."
+        },
+        {
+          "q": "Does it replace Xero or Xero's own AI features?",
+          "a": "No. The agent works inside the Xero you run. Xero's built-in features fit when they already cover the job on your plan; a custom agent fits when the job crosses two systems or follows a rule your business made."
+        },
+        {
+          "q": "How does a Xero project start?",
+          "a": "It starts with a 20-minute call. Then comes a day on site in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States, and after that a written proposal."
+        }
+      ]
+    },
+    {
       "id": "systems-no-api",
       "path": "/systems/no-api/",
       "crumb": "ERP with no API",

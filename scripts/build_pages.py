@@ -293,7 +293,8 @@ LABELS = {"/services/": "Services", "/ai-implementation/": "AI implementation", 
           "/st-louis/ai-automation/": "AI automation in St.\u00a0Louis",
           "/resources/what-to-automate-first-in-a-st-louis-business/": "What to automate first",
           "/resources/how-to-choose-an-ai-consultant-in-st-louis/": "How to choose an AI consultant in St.\u00a0Louis",
-          "/resources/how-much-does-ai-consulting-cost-in-st-louis/": "What AI consulting costs in St.\u00a0Louis"}
+          "/resources/how-much-does-ai-consulting-cost-in-st-louis/": "What AI consulting costs in St.\u00a0Louis",
+          "/systems/business-central/": "Business Central", "/systems/acumatica/": "Acumatica", "/systems/xero/": "Xero"}
 
 
 def related(hrefs):

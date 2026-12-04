@@ -2,7 +2,7 @@
 
 > lumic is a St. Louis AI automation firm that can work with businesses anywhere in the United States. Its Forward Deployed Engineers (FDEs) build AI into any process, in any system a business runs, and keep it working on a monthly retainer. A person on the client's team approves what matters. It fits any business with repetitive work done by hand, for example manufacturers, distributors and service firms. In production: an AP agent reads each vendor bill from email, matches it to the purchase order and enters it once a person approves. The bills it can't match go to a person with the reason. Live in weeks, not quarters. Serves Greater St. Louis on both sides of the river and travels for the right fit.
 
-Updated: 2026-12-03
+Updated: 2026-12-04
 
 lumic (get-lumic.com) is a St. Louis AI automation firm with Forward Deployed Engineers. It is not affiliated with Lumic lighting products (trylumic.com).
 
@@ -45,6 +45,9 @@ lumic builds AI agents that work inside the ERP and accounting systems a busines
 - NetSuite: https://get-lumic.com/systems/netsuite/
 - QuickBooks Online and QuickBooks Desktop: https://get-lumic.com/systems/quickbooks/
 - Sage Intacct: https://get-lumic.com/systems/sage-intacct/
+- Microsoft Dynamics 365 Business Central: https://get-lumic.com/systems/business-central/
+- Acumatica: https://get-lumic.com/systems/acumatica/
+- Xero: https://get-lumic.com/systems/xero/
 - An ERP with no API: https://get-lumic.com/systems/no-api/
 
 ## Remote delivery
@@ -171,6 +174,9 @@ A 20-minute call, then an on-site day beside the team (Greater St. Louis) or a f
 - [AP automation](https://get-lumic.com/systems/sage-100/ap-automation/): Sage 100 AP automation: an agent reads each vendor bill, matches the PO, prepares the AP invoice and PO receipt in an unposted batch; flags; access; a person posts ([markdown](https://get-lumic.com/systems/sage-100/ap-automation/index.md))
 - [AR automation](https://get-lumic.com/systems/sage-100/ar-automation/): Sage 100 AR automation: an agent reads remittances and ACH detail, prepares the cash receipt in Sage 100 for a person to approve, and drafts collections emails from live aging for a person to send; access; approval ([markdown](https://get-lumic.com/systems/sage-100/ar-automation/index.md))
 - [Sage Intacct](https://get-lumic.com/systems/sage-intacct/): capability page: lumic works with Sage Intacct; the jobs an agent does there; approval ([markdown](https://get-lumic.com/systems/sage-intacct/index.md))
+- [Business Central](https://get-lumic.com/systems/business-central/): capability page: lumic works with Microsoft Dynamics 365 Business Central; the jobs an agent can do there in Business Central's own terms, scoped per job; how the agent connects; approval; Business Central-specific questions ([markdown](https://get-lumic.com/systems/business-central/index.md))
+- [Acumatica](https://get-lumic.com/systems/acumatica/): capability page: lumic works with Acumatica; the jobs an agent can do there in Acumatica's own terms, scoped per job; how the agent connects; approval; Acumatica-specific questions ([markdown](https://get-lumic.com/systems/acumatica/index.md))
+- [Xero](https://get-lumic.com/systems/xero/): capability page: lumic works with Xero; the jobs an agent can do there in Xero's own terms, scoped per job; how the agent connects; approval; Xero-specific questions ([markdown](https://get-lumic.com/systems/xero/index.md))
 - [ERP with no API](https://get-lumic.com/systems/no-api/): AI automation for an ERP with no API: who can implement it (reseller, RPA implementer, FDE firm), what no API means, how an agent reaches a system with no API (an interface, files, the screens), AI agent vs RPA, controls, which systems, upkeep ([markdown](https://get-lumic.com/systems/no-api/index.md))
 - [Month-end red flags](https://get-lumic.com/resources/month-end-red-flags/): the free checklist: ten month-end red flags service firms usually miss; PDF download ([markdown](https://get-lumic.com/resources/month-end-red-flags/index.md))
 - [How to implement AI in a small business](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/): a guide: how to implement AI in a small business, step by step: pick one job, map it, build inside the systems, put a person on approval, keep it working ([markdown](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/index.md))

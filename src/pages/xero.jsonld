@@ -1,0 +1,18 @@
+[
+ {
+  "@type": "Service",
+  "@id": "https://get-lumic.com/systems/xero/#service",
+  "name": "AI agents for Xero",
+  "serviceType": "AI automation for Xero",
+  "provider": {
+   "@id": "https://get-lumic.com/#org"
+  },
+  "areaServed": "@AREA",
+  "audience": {
+   "@type": "BusinessAudience",
+   "name": "Small and mid-sized businesses"
+  },
+  "url": "https://get-lumic.com/systems/xero/",
+  "description": "lumic works with Xero. An agent does one job in it, and a person approves before anything posts."
+ }
+]
