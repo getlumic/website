@@ -1,0 +1,19 @@
+[
+ {
+  "@type": "Article",
+  "@id": "https://get-lumic.com/resources/claude-or-chatgpt-or-a-custom-ai-agent/#article",
+  "headline": "Claude or ChatGPT for business, or a custom AI agent",
+  "description": "A Claude or ChatGPT plan helps people think and write. A custom AI agent does a job inside your ERP. How to tell which one your business needs.",
+  "author": {
+   "@id": "https://get-lumic.com/#org"
+  },
+  "publisher": {
+   "@id": "https://get-lumic.com/#org"
+  },
+  "mainEntityOfPage": {
+   "@id": "https://get-lumic.com/resources/claude-or-chatgpt-or-a-custom-ai-agent/#webpage"
+  },
+  "datePublished": "2026-12-04",
+  "inLanguage": "en"
+ }
+]

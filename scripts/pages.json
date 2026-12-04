@@ -1131,6 +1131,36 @@
           "a": "One job that people do by hand, and someone who can say what a correct result looks like. lumic's FDEs learn the rest by watching the job done."
         }
       ]
+    },
+    {
+      "id": "guide-claude-chatgpt-or-agent",
+      "path": "/resources/claude-or-chatgpt-or-a-custom-ai-agent/",
+      "crumb": "Claude or ChatGPT, or a custom AI agent",
+      "purpose": "a guide: Claude or ChatGPT for business, or a custom AI agent: three ways to use AI at work (a chat plan, packaged automation software, a custom agent), four questions to ask before choosing, where a chat plan stops",
+      "title": "Claude or ChatGPT for business, or a custom AI agent | lumic",
+      "description": "A Claude or ChatGPT plan helps people think and write. A custom AI agent does a job inside your ERP. How to tell which one your business needs.",
+      "type": "WebPage",
+      "films": [],
+      "h1": "Claude or ChatGPT for business, or a custom AI agent?",
+      "faq": [
+        {
+          "q": "Is Claude or ChatGPT enough for a small business?",
+          "a": "For writing, research and summaries, often yes. For a job that has to land in the ERP every week, the work usually needs an agent built into the system, with a person approving each entry."
+        },
+        {
+          "q": "Can an AI agent use Claude or ChatGPT inside it?",
+          "a": "Yes. An agent can use an AI model to read documents and draft replies. What makes it an agent is that it also does the job in your systems, and by default it stops for a person's approval."
+        },
+        {
+          "q": "Who builds and keeps an AI agent running?",
+          "a": "At lumic, Forward Deployed Engineers build it inside the systems a business already runs, then keep it working for a monthly fee.",
+          "html": "At lumic, <a href=\"/forward-deployed-engineers/\">Forward Deployed Engineers</a> build it inside the systems a business already runs, then keep it working for a monthly fee."
+        },
+        {
+          "q": "How does an AI agent project start?",
+          "a": "It starts with a 20-minute call. Then comes a day on site in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States, and after that a written proposal."
+        }
+      ]
     }
   ],
   "glance": [

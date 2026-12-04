@@ -46,6 +46,7 @@ lumic builds AI agents that work inside the ERP and accounting systems a busines
 - QuickBooks Online and QuickBooks Desktop: https://get-lumic.com/systems/quickbooks/
 - Sage Intacct: https://get-lumic.com/systems/sage-intacct/
 - An ERP with no API: https://get-lumic.com/systems/no-api/
+- Claude or ChatGPT, or a custom AI agent: https://get-lumic.com/resources/claude-or-chatgpt-or-a-custom-ai-agent/
 
 ## Remote delivery
 A remote engagement starts from a few hours of recorded workflow sessions, which are screen recordings of the client's own process. No on-site work is needed. On-site days are available in Greater St. Louis.
