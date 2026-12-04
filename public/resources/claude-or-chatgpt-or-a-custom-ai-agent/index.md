@@ -32,19 +32,19 @@ Each one fits a different kind of work. The names in the first row are examples;
 
 ### Does a person do this job the same way every week?
 
-A job that repeats on a schedule, with the same checks each time, can be built into an agent. Work that is different every time is usually better done by a person, with a chat plan to help.
+If the job comes round on a schedule and gets the same checks each time, an agent can take it on. If it is different every time, a person usually does it better, with a chat plan to help.
 
 ### Does the result land in a system, or in a draft?
 
-If the output is a draft that a person reads and uses, a chat plan may be enough. If it has to be keyed into the ERP, the accounting software or a shared spreadsheet, the work needs something that signs in to that system.
+When a person reads the output and uses it, a chat plan may be all you need. When it has to be keyed into the ERP, the accounting software or a shared spreadsheet, something has to sign in to that system and do it.
 
 ### Who checks it before it counts?
 
-Name the person who says yes or no to the result. An agent prepares the work for that person; it does not take away the check.
+Name the person who says yes or no. The agent gets the work ready for them; the check is still theirs.
 
 ### What breaks if it is wrong?
 
-A wrong summary costs a second read. A wrong vendor bill costs money. The higher the cost of a mistake, the more the job needs an approval step and a log of every action.
+A bad summary means reading it again. A bad vendor bill means paying the wrong amount. The more a mistake costs, the more the job needs someone to approve it and a log of what was done.
 
 ## Where a chat plan stops.
 
