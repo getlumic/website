@@ -5473,7 +5473,7 @@ Last reviewed: December 2026
 
 ## Built around how your Business Central is set up.
 
-No two Business Central companies share the same dimensions, approval workflows and extensions. A company can use up to eight shortcut dimensions, two of them global, with defaults on each account. lumic’s FDEs sit beside the person who does the job today and build the agent around those rules.
+No two Business Central companies share the same dimensions, approval workflows and extensions. A company can use up to eight shortcut dimensions, two of them global, and each account can carry its own defaults. lumic’s FDEs sit beside the person who does the job today and build the agent around those rules.
 
 ### An application account, not a person’s login
 
