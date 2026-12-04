@@ -341,6 +341,33 @@
    ]
   },
   {
+   "identifier": "urn:air:get-lumic.com:docs:business-central-markdown",
+   "displayName": "Business Central as markdown",
+   "type": "text/markdown",
+   "url": "https://get-lumic.com/systems/business-central/index.md",
+   "representativeQueries": [
+    "Business Central automation with AI agents"
+   ]
+  },
+  {
+   "identifier": "urn:air:get-lumic.com:docs:acumatica-markdown",
+   "displayName": "Acumatica as markdown",
+   "type": "text/markdown",
+   "url": "https://get-lumic.com/systems/acumatica/index.md",
+   "representativeQueries": [
+    "Acumatica automation with AI agents"
+   ]
+  },
+  {
+   "identifier": "urn:air:get-lumic.com:docs:xero-markdown",
+   "displayName": "Xero as markdown",
+   "type": "text/markdown",
+   "url": "https://get-lumic.com/systems/xero/index.md",
+   "representativeQueries": [
+    "Xero automation with AI agents"
+   ]
+  },
+  {
    "identifier": "urn:air:get-lumic.com:docs:systems-no-api-markdown",
    "displayName": "ERP with no API as markdown",
    "type": "text/markdown",
@@ -410,6 +437,15 @@
    "url": "https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/index.md",
    "representativeQueries": [
     "How much does AI consulting cost in St. Louis?"
+   ]
+  },
+  {
+   "identifier": "urn:air:get-lumic.com:docs:guide-claude-chatgpt-or-agent-markdown",
+   "displayName": "Claude or ChatGPT, or a custom AI agent as markdown",
+   "type": "text/markdown",
+   "url": "https://get-lumic.com/resources/claude-or-chatgpt-or-a-custom-ai-agent/index.md",
+   "representativeQueries": [
+    "Claude or ChatGPT for business, or a custom AI agent"
    ]
   },
   {

@@ -3577,7 +3577,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/#breadcrumb"
    },
-   "dateModified": "2026-12-02",
+   "dateModified": "2026-12-04",
    "mainEntity": {
     "@id": "https://get-lumic.com/systems/#service"
    }
@@ -3625,7 +3625,7 @@
    "@type": "ItemList",
    "@id": "https://get-lumic.com/systems/#systems",
    "name": "Systems pages",
-   "numberOfItems": 5,
+   "numberOfItems": 8,
    "itemListElement": [
     {
      "@type": "ListItem",
@@ -3654,6 +3654,24 @@
     {
      "@type": "ListItem",
      "position": 5,
+     "name": "Business Central",
+     "url": "https://get-lumic.com/systems/business-central/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "Acumatica",
+     "url": "https://get-lumic.com/systems/acumatica/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "Xero",
+     "url": "https://get-lumic.com/systems/xero/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
      "name": "ERP with no API",
      "url": "https://get-lumic.com/systems/no-api/"
     }
@@ -4397,6 +4415,423 @@
   },
   {
    "@type": "WebPage",
+   "@id": "https://get-lumic.com/systems/business-central/#webpage",
+   "url": "https://get-lumic.com/systems/business-central/",
+   "name": "Business Central automation with AI agents | lumic",
+   "description": "lumic works with Microsoft Dynamics 365 Business Central. An agent does one job in it, and a person approves before anything posts.",
+   "inLanguage": "en",
+   "about": [
+    {
+     "@id": "https://get-lumic.com/#org"
+    },
+    {
+     "@type": "SoftwareApplication",
+     "name": "Microsoft Dynamics 365 Business Central",
+     "applicationCategory": "BusinessApplication"
+    }
+   ],
+   "publisher": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
+   "breadcrumb": {
+    "@id": "https://get-lumic.com/systems/business-central/#breadcrumb"
+   },
+   "dateModified": "2026-12-04"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://get-lumic.com/systems/business-central/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://get-lumic.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Systems",
+     "item": "https://get-lumic.com/systems/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Business Central",
+     "item": "https://get-lumic.com/systems/business-central/"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://get-lumic.com/systems/business-central/#service",
+   "name": "AI agents for Microsoft Dynamics 365 Business Central",
+   "serviceType": "AI automation for Microsoft Dynamics 365 Business Central",
+   "provider": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "United States"
+    },
+    {
+     "@type": "City",
+     "name": "St. Louis, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "St. Louis County, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "St. Charles County, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Jefferson County, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Franklin County, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Madison County, Illinois"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "St. Clair County, Illinois"
+    }
+   ],
+   "audience": {
+    "@type": "BusinessAudience",
+    "name": "Small and mid-sized businesses"
+   },
+   "url": "https://get-lumic.com/systems/business-central/",
+   "description": "lumic works with Microsoft Dynamics 365 Business Central. An agent does one job in it, and a person approves before anything posts."
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://get-lumic.com/systems/business-central/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can an AI agent work inside Business Central?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The agent signs in to Business Central as its own user, so its access can be limited to the job, and it can be paused or revoked at any time. By default, a person approves each entry before it posts."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which Business Central jobs can an agent take over?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Any job a person repeats by hand in Business Central and can check. Most businesses start with the one that takes the most hours each week, picked on site with the person who does it today."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it replace Business Central or Microsoft’s own AI features?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The agent works inside the Business Central you run. Microsoft’s built-in features fit when they already cover the job in your edition; a custom agent fits when the job crosses two systems or follows a rule your business made."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does a Business Central project start?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It starts with a 20-minute call. Then comes a day on site in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States, and after that a written proposal."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://get-lumic.com/systems/acumatica/#webpage",
+   "url": "https://get-lumic.com/systems/acumatica/",
+   "name": "Acumatica automation with AI agents | lumic",
+   "description": "lumic works with Acumatica. An agent does one job in it, and a person approves before anything posts.",
+   "inLanguage": "en",
+   "about": [
+    {
+     "@id": "https://get-lumic.com/#org"
+    },
+    {
+     "@type": "SoftwareApplication",
+     "name": "Acumatica",
+     "applicationCategory": "BusinessApplication"
+    }
+   ],
+   "publisher": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
+   "breadcrumb": {
+    "@id": "https://get-lumic.com/systems/acumatica/#breadcrumb"
+   },
+   "dateModified": "2026-12-04"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://get-lumic.com/systems/acumatica/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://get-lumic.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Systems",
+     "item": "https://get-lumic.com/systems/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Acumatica",
+     "item": "https://get-lumic.com/systems/acumatica/"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://get-lumic.com/systems/acumatica/#service",
+   "name": "AI agents for Acumatica",
+   "serviceType": "AI automation for Acumatica",
+   "provider": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "United States"
+    },
+    {
+     "@type": "City",
+     "name": "St. Louis, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "St. Louis County, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "St. Charles County, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Jefferson County, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Franklin County, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Madison County, Illinois"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "St. Clair County, Illinois"
+    }
+   ],
+   "audience": {
+    "@type": "BusinessAudience",
+    "name": "Small and mid-sized businesses"
+   },
+   "url": "https://get-lumic.com/systems/acumatica/",
+   "description": "lumic works with Acumatica. An agent does one job in it, and a person approves before anything posts."
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://get-lumic.com/systems/acumatica/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can an AI agent work inside Acumatica?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The agent signs in to Acumatica as its own user, so its access can be limited to the job, and it can be paused or revoked at any time. By default, a person approves each entry before it posts."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which Acumatica jobs can an agent take over?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Any job a person repeats by hand in Acumatica and can check. Most businesses start with the one that takes the most hours each week, picked on site with the person who does it today."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it replace Acumatica or Acumatica’s own AI features?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The agent works inside the Acumatica you run. Acumatica’s built-in features fit when they already cover the job in your edition; a custom agent fits when the job crosses two systems or follows a rule your business made."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does a Acumatica project start?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It starts with a 20-minute call. Then comes a day on site in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States, and after that a written proposal."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://get-lumic.com/systems/xero/#webpage",
+   "url": "https://get-lumic.com/systems/xero/",
+   "name": "Xero automation with AI agents | lumic",
+   "description": "lumic works with Xero. An agent does one job in it, and a person approves before anything posts.",
+   "inLanguage": "en",
+   "about": [
+    {
+     "@id": "https://get-lumic.com/#org"
+    },
+    {
+     "@type": "SoftwareApplication",
+     "name": "Xero",
+     "applicationCategory": "BusinessApplication"
+    }
+   ],
+   "publisher": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
+   "breadcrumb": {
+    "@id": "https://get-lumic.com/systems/xero/#breadcrumb"
+   },
+   "dateModified": "2026-12-04"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://get-lumic.com/systems/xero/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://get-lumic.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Systems",
+     "item": "https://get-lumic.com/systems/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Xero",
+     "item": "https://get-lumic.com/systems/xero/"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://get-lumic.com/systems/xero/#service",
+   "name": "AI agents for Xero",
+   "serviceType": "AI automation for Xero",
+   "provider": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "United States"
+    },
+    {
+     "@type": "City",
+     "name": "St. Louis, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "St. Louis County, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "St. Charles County, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Jefferson County, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Franklin County, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Madison County, Illinois"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "St. Clair County, Illinois"
+    }
+   ],
+   "audience": {
+    "@type": "BusinessAudience",
+    "name": "Small and mid-sized businesses"
+   },
+   "url": "https://get-lumic.com/systems/xero/",
+   "description": "lumic works with Xero. An agent does one job in it, and a person approves before anything posts."
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://get-lumic.com/systems/xero/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can an AI agent work inside Xero?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The agent signs in to Xero as its own user, so its access can be limited to the job, and it can be paused or revoked at any time. By default, a person approves each entry before it posts."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which Xero jobs can an agent take over?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Any job a person repeats by hand in Xero and can check. Most businesses start with the one that takes the most hours each week, picked on site with the person who does it today."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it replace Xero or Xero’s own AI features?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The agent works inside the Xero you run. Xero’s built-in features fit when they already cover the job on your plan; a custom agent fits when the job crosses two systems or follows a rule your business made."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does a Xero project start?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It starts with a 20-minute call. Then comes a day on site in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States, and after that a written proposal."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "WebPage",
    "@id": "https://get-lumic.com/systems/no-api/#webpage",
    "url": "https://get-lumic.com/systems/no-api/",
    "name": "AI automation for an ERP with no API | lumic",
@@ -4992,6 +5427,101 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "One job that people do by hand, and someone who can say what a correct result looks like. lumic’s FDEs learn the rest by watching the job done."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://get-lumic.com/resources/claude-or-chatgpt-or-a-custom-ai-agent/#webpage",
+   "url": "https://get-lumic.com/resources/claude-or-chatgpt-or-a-custom-ai-agent/",
+   "name": "Claude or ChatGPT for business, or a custom AI agent | lumic",
+   "description": "A Claude or ChatGPT plan helps people think and write. A custom AI agent does a job inside your ERP. How to tell which one your business needs.",
+   "inLanguage": "en",
+   "about": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "publisher": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
+   "breadcrumb": {
+    "@id": "https://get-lumic.com/resources/claude-or-chatgpt-or-a-custom-ai-agent/#breadcrumb"
+   },
+   "dateModified": "2026-12-04"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://get-lumic.com/resources/claude-or-chatgpt-or-a-custom-ai-agent/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://get-lumic.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Claude or ChatGPT, or a custom AI agent",
+     "item": "https://get-lumic.com/resources/claude-or-chatgpt-or-a-custom-ai-agent/"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://get-lumic.com/resources/claude-or-chatgpt-or-a-custom-ai-agent/#article",
+   "headline": "Claude or ChatGPT for business, or a custom AI agent",
+   "description": "A Claude or ChatGPT plan helps people think and write. A custom AI agent does a job inside your ERP. How to tell which one your business needs.",
+   "author": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "publisher": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "mainEntityOfPage": {
+    "@id": "https://get-lumic.com/resources/claude-or-chatgpt-or-a-custom-ai-agent/#webpage"
+   },
+   "datePublished": "2026-12-04",
+   "inLanguage": "en",
+   "dateModified": "2026-12-04"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://get-lumic.com/resources/claude-or-chatgpt-or-a-custom-ai-agent/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is Claude or ChatGPT enough for a small business?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For writing, research and summaries, often yes. For a job that has to land in the ERP every week, the work usually needs an agent built into the system, with a person approving each entry."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can an AI agent use Claude or ChatGPT inside it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. An agent can use an AI model to read documents and draft replies. What makes it an agent is that it also does the job in your systems, and by default it stops for a person’s approval."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who builds and keeps an AI agent running?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "At lumic, Forward Deployed Engineers build it inside the systems a business already runs, then keep it working for a monthly fee."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does an AI agent project start?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It starts with a 20-minute call. Then comes a day on site in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States, and after that a written proposal."
      }
     }
    ]
