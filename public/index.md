@@ -2,7 +2,7 @@
 title: "lumic | AI agents for ERP and accounting systems, St. Louis"
 description: "lumic (get-lumic.com) is a St. Louis AI automation firm. Its AI agents work with the ERP and accounting systems you run, on site or remotely."
 canonical: https://get-lumic.com/
-last_updated: 2026-12-02
+last_updated: 2026-12-05
 ---
 
 # lumic | AI agents for ERP and accounting systems, St. Louis

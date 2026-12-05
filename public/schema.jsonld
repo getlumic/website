@@ -85,41 +85,216 @@
     "Custom AI agents",
     "AI automation for business",
     "Workflow automation",
-    "System integration",
+    {
+     "@type": "Thing",
+     "name": "System integration",
+     "sameAs": [
+      "https://en.wikipedia.org/wiki/System_integration",
+      "https://www.wikidata.org/wiki/Q1665453"
+     ]
+    },
     "Managed AI services",
     "Forward deployed engineering",
     "Live dashboards",
     "Computer use",
-    "Document processing",
+    {
+     "@type": "Thing",
+     "name": "Document processing",
+     "sameAs": [
+      "https://en.wikipedia.org/wiki/Document_processing",
+      "https://www.wikidata.org/wiki/Q5287646"
+     ]
+    },
     "Uptime monitoring",
-    "Release management",
-    "AI agents",
-    "Business process automation",
+    {
+     "@type": "Thing",
+     "name": "Release management",
+     "sameAs": [
+      "https://en.wikipedia.org/wiki/Release_management",
+      "https://www.wikidata.org/wiki/Q1795585"
+     ]
+    },
+    {
+     "@type": "Thing",
+     "name": "AI agents",
+     "sameAs": [
+      "https://en.wikipedia.org/wiki/AI_agent",
+      "https://www.wikidata.org/wiki/Q132451509"
+     ]
+    },
+    {
+     "@type": "Thing",
+     "name": "Business process automation",
+     "sameAs": [
+      "https://en.wikipedia.org/wiki/Business_process_automation",
+      "https://www.wikidata.org/wiki/Q5001911"
+     ]
+    },
     "Accounts payable automation",
     "Cash receipts",
     "Month-end close",
-    "QuickBooks Online",
-    "QuickBooks Desktop",
-    "NetSuite",
-    "Sage Intacct",
-    "Sage 100",
+    {
+     "@type": "Thing",
+     "name": "QuickBooks Online",
+     "sameAs": [
+      "https://en.wikipedia.org/wiki/QuickBooks",
+      "https://www.wikidata.org/wiki/Q7271951"
+     ]
+    },
+    {
+     "@type": "Thing",
+     "name": "QuickBooks Desktop",
+     "sameAs": [
+      "https://en.wikipedia.org/wiki/QuickBooks",
+      "https://www.wikidata.org/wiki/Q7271951"
+     ]
+    },
+    {
+     "@type": "Thing",
+     "name": "NetSuite",
+     "sameAs": [
+      "https://en.wikipedia.org/wiki/NetSuite",
+      "https://www.wikidata.org/wiki/Q4045248"
+     ]
+    },
+    {
+     "@type": "Thing",
+     "name": "Sage Intacct",
+     "sameAs": [
+      "https://en.wikipedia.org/wiki/Sage_Intacct",
+      "https://www.wikidata.org/wiki/Q54818220"
+     ]
+    },
+    {
+     "@type": "Thing",
+     "name": "Sage 100",
+     "sameAs": [
+      "https://en.wikipedia.org/wiki/Sage_100",
+      "https://www.wikidata.org/wiki/Q6714539"
+     ]
+    },
     "Microsoft Dynamics 365 Business Central",
-    "Xero",
-    "Acumatica",
-    "Bill.com",
-    "Ramp",
-    "Expensify",
-    "ADP",
-    "Paychex",
-    "Gusto",
-    "Salesforce",
-    "HubSpot",
+    {
+     "@type": "Thing",
+     "name": "Xero",
+     "sameAs": [
+      "https://en.wikipedia.org/wiki/Xero",
+      "https://www.wikidata.org/wiki/Q8043794"
+     ]
+    },
+    {
+     "@type": "Thing",
+     "name": "Acumatica",
+     "sameAs": [
+      "https://en.wikipedia.org/wiki/Acumatica",
+      "https://www.wikidata.org/wiki/Q2823803"
+     ]
+    },
+    {
+     "@type": "Thing",
+     "name": "Bill.com",
+     "sameAs": [
+      "https://en.wikipedia.org/wiki/Bill.com",
+      "https://www.wikidata.org/wiki/Q18205529"
+     ]
+    },
+    {
+     "@type": "Thing",
+     "name": "Ramp",
+     "sameAs": [
+      "https://en.wikipedia.org/wiki/Ramp_(company)",
+      "https://www.wikidata.org/wiki/Q123190361"
+     ]
+    },
+    {
+     "@type": "Thing",
+     "name": "Expensify",
+     "sameAs": [
+      "https://en.wikipedia.org/wiki/Expensify",
+      "https://www.wikidata.org/wiki/Q21178592"
+     ]
+    },
+    {
+     "@type": "Thing",
+     "name": "ADP",
+     "sameAs": [
+      "https://en.wikipedia.org/wiki/ADP_(company)",
+      "https://www.wikidata.org/wiki/Q489080"
+     ]
+    },
+    {
+     "@type": "Thing",
+     "name": "Paychex",
+     "sameAs": [
+      "https://en.wikipedia.org/wiki/Paychex",
+      "https://www.wikidata.org/wiki/Q946080"
+     ]
+    },
+    {
+     "@type": "Thing",
+     "name": "Gusto",
+     "sameAs": [
+      "https://en.wikipedia.org/wiki/Gusto,_Inc.",
+      "https://www.wikidata.org/wiki/Q20540697"
+     ]
+    },
+    {
+     "@type": "Thing",
+     "name": "Salesforce",
+     "sameAs": [
+      "https://en.wikipedia.org/wiki/Salesforce",
+      "https://www.wikidata.org/wiki/Q941127"
+     ]
+    },
+    {
+     "@type": "Thing",
+     "name": "HubSpot",
+     "sameAs": [
+      "https://en.wikipedia.org/wiki/HubSpot",
+      "https://www.wikidata.org/wiki/Q5926631"
+     ]
+    },
     "Microsoft 365 / Outlook",
-    "Excel",
-    "Power BI",
-    "SQL Server",
-    "Google Workspace",
-    "Shopify",
+    {
+     "@type": "Thing",
+     "name": "Excel",
+     "sameAs": [
+      "https://en.wikipedia.org/wiki/Microsoft_Excel",
+      "https://www.wikidata.org/wiki/Q11272"
+     ]
+    },
+    {
+     "@type": "Thing",
+     "name": "Power BI",
+     "sameAs": [
+      "https://en.wikipedia.org/wiki/Microsoft_Power_BI",
+      "https://www.wikidata.org/wiki/Q23542287"
+     ]
+    },
+    {
+     "@type": "Thing",
+     "name": "SQL Server",
+     "sameAs": [
+      "https://en.wikipedia.org/wiki/Microsoft_SQL_Server",
+      "https://www.wikidata.org/wiki/Q215819"
+     ]
+    },
+    {
+     "@type": "Thing",
+     "name": "Google Workspace",
+     "sameAs": [
+      "https://en.wikipedia.org/wiki/Google_Workspace",
+      "https://www.wikidata.org/wiki/Q509284"
+     ]
+    },
+    {
+     "@type": "Thing",
+     "name": "Shopify",
+     "sameAs": [
+      "https://en.wikipedia.org/wiki/Shopify",
+      "https://www.wikidata.org/wiki/Q7501150"
+     ]
+    },
     "AI agents for ERP",
     "AI for ERP",
     "ERP automation",
@@ -322,7 +497,7 @@
    "isPartOf": {
     "@id": "https://get-lumic.com/#website"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-05"
   },
   {
    "@type": "WebPage",
