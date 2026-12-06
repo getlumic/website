@@ -7,7 +7,7 @@
   var still=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var apple=/Apple/.test(navigator.vendor||'');
   [].forEach.call(document.querySelectorAll('.fp'),function(f){
-    var v=f.querySelector('video'),snd=f.querySelector('.snd');
+    var v=f.querySelector('video'),snd=f.querySelector('.snd'),pp=null;
     if(!v) return;
     var name=f.getAttribute('data-voice')||f.id||'film';
     var want=false,visible=false,userPaused=false,src={},url='';
@@ -16,9 +16,16 @@
     (apple?['mp4','webm']:['webm','mp4']).forEach(function(x){ if(!url&&src[x]&&v.canPlayType('video/'+x)) url=src[x]; });
     if(url) v.setAttribute('src',url);
     if(still){ v.controls=true; if(snd) snd.hidden=true; }
+    else{
+      /* a real pause button for keyboard and screen-reader users (WCAG 2.2.2): moving content longer than 5 s needs one */
+      pp=document.createElement('button'); pp.type='button'; pp.className='snd pp'; pp.setAttribute('aria-pressed','false'); pp.setAttribute('aria-label','Pause the film'); pp.title='Pause the film';
+      pp.innerHTML='<svg class="off" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h3v14H7zM14 5h3v14h-3z"/></svg><svg class="on" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg>';
+      f.appendChild(pp);
+    }
     function ui(){
       f.classList.toggle('paused',userPaused&&!still);
       if(snd){ snd.setAttribute('aria-pressed',want?'true':'false'); snd.title=want?'Turn sound off':'Turn sound on'; }
+      if(pp){ pp.setAttribute('aria-pressed',userPaused?'true':'false'); pp.setAttribute('aria-label',userPaused?'Play the film':'Pause the film'); pp.title=userPaused?'Play the film':'Pause the film'; }
     }
     function play(){
       ui();
@@ -42,6 +49,10 @@
       document.dispatchEvent(new CustomEvent('lumic:voice',{detail:name}));
       ui();
       var pr=v.play(); if(pr&&pr.catch) pr.catch(function(){ mute(); });
+    });
+    if(pp) pp.addEventListener('click',function(e){
+      e.stopPropagation();
+      if(v.paused){ userPaused=false; play(); } else { userPaused=true; v.pause(); ui(); }
     });
     f.addEventListener('click',function(e){
       if(still||(e.target.closest&&e.target.closest('.snd'))) return;
@@ -106,17 +117,25 @@
     f.addEventListener('submit', function(e){
       e.preventDefault();
       var email = f.email.value.trim();
-      if (!EMAIL.test(email)) { msg.textContent = 'Enter a valid email address.'; f.email.focus(); return; }
-      var btn = f.querySelector('button'); btn.disabled = true;
+      if (!EMAIL.test(email)) { f.email.setAttribute('aria-invalid', 'true'); msg.textContent = 'Enter a valid email address.'; f.email.focus(); return; }
+      f.email.removeAttribute('aria-invalid');
+      var btn = f.querySelector('button'); btn.disabled = true; btn.setAttribute('aria-busy', 'true'); msg.textContent = 'Sending your checklist now.';
       fetch('/api/checklist', {method: 'POST', headers: {'Content-Type': 'application/json'},
         body: JSON.stringify({email: email, website: f.website.value, page: f.page.value})})
-        .then(function(r){ return r.json().then(function(j){ return {ok: r.ok, j: j}; }); })
+        .then(function(r){ return r.json().then(function(j){ return {ok: r.ok, status: r.status, j: j}; }); })
         .then(function(x){
-          if (!x.ok || !x.j.ok) { msg.textContent = 'Enter a valid email address.'; btn.disabled = false; return; }
+          btn.removeAttribute('aria-busy');
+          if (!x.ok || !x.j.ok) {
+            /* the Worker answers 400 for a bad address; anything else is a server problem, so do not blame the address */
+            var bad = x.status === 400;
+            if (bad) f.email.setAttribute('aria-invalid', 'true');
+            msg.textContent = bad ? 'Enter a valid email address.' : 'That didn\'t go through on our end. Try once more, or write to us at hello@get-lumic.com.';
+            btn.disabled = false; return;
+          }
           msg.innerHTML = 'Your checklist is ready: <a href="' + x.j.pdf + '" download>Download the PDF.</a>';
           var a = document.createElement('a'); a.href = x.j.pdf; a.download = ''; document.body.appendChild(a); a.click(); a.remove();
         })
-        .catch(function(){ btn.disabled = false; f.submit(); });
+        .catch(function(){ btn.removeAttribute('aria-busy'); btn.disabled = false; f.submit(); });
     });
   });
 })();
