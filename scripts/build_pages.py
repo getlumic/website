@@ -320,7 +320,13 @@ def page_lastmod(p):
     """The date a page last changed: the sitemap's lastmod and the JSON-LD dateModified, from the same git dates. A page's date
     moves with its own src files and its own pages.json entry only (SEO Scout 2026-12-01: real per-page dates, not one build date)."""
     files = [SRC / f'{p["id"]}.html'] + ([SRC / f'{p["id"]}.jsonld'] if (SRC / f'{p["id"]}.jsonld').exists() else [])
-    return max(lastmod(*files), entry_lastmod(p["id"]))
+    dates = [lastmod(*files), entry_lastmod(p["id"])]
+    # Shared pages.json lists a page renders (SEO & AEO 2026-12-06: /faq/ kept its old date after its FAQ changed)
+    if p["id"] == "faq":
+        dates.append(section_lastmod("faq", lambda items: items))
+    if p["id"] == "how-lumic-works":
+        dates.append(section_lastmod("glance", lambda items: [g for g in items if g.get("page")]))
+    return max(dates)
 
 
 _PJ_AT = {}
@@ -336,6 +342,31 @@ def _pages_at(sha):
         except ValueError:
             _PJ_AT[sha] = {}
     return _PJ_AT[sha]
+
+
+_SEC_AT = {}
+
+
+def section_lastmod(key, pick):
+    """The date of the last commit that changed pick(pages.json[key]), a shared list a page renders (today when the working copy differs)."""
+    def at(sha):
+        if (sha, key) not in _SEC_AT:
+            out = subprocess.run(["git", "-C", str(ROOT), "show", f"{sha}:scripts/pages.json"], capture_output=True).stdout.decode("utf-8")
+            try:
+                _SEC_AT[(sha, key)] = json.loads(out).get(key, [])
+            except ValueError:
+                _SEC_AT[(sha, key)] = []
+        return pick(_SEC_AT[(sha, key)])
+    entry_lastmod("")  # fills _PJ_LOG
+    today = datetime.date.today().isoformat()
+    cur = pick(json.loads(io.open(ROOT / "scripts" / "pages.json", encoding="utf-8").read()).get(key, []))
+    if not _PJ_LOG or at(_PJ_LOG[0][0]) != cur:
+        return today
+    for i, (sha, day) in enumerate(_PJ_LOG):
+        before = at(_PJ_LOG[i + 1][0]) if i + 1 < len(_PJ_LOG) else None
+        if at(sha) != before:
+            return day
+    return today
 
 
 def entry_lastmod(pid):
