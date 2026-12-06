@@ -2,7 +2,7 @@
 title: "How to choose an AI consultant in St. Louis | lumic"
 description: "How to choose an AI consultant in St. Louis: five questions about who builds it, where it runs, who approves it and who keeps it working."
 canonical: https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/
-last_updated: 2026-12-03
+last_updated: 2026-12-06
 ---
 
 # How to choose an AI consultant in St. Louis | lumic
@@ -53,7 +53,7 @@ Free consultation. On-site work $1,500/day, credited toward phase one.
 
 ## On site or remote?
 
-On-site days are in person across Greater St. Louis, including the Metro East in Illinois. Elsewhere in the United States, lumic travels for the right fit and runs the rest remotely. Being on site is how an FDE sees the screens, the checks and the exceptions that never reach a written procedure.
+On-site days are in person across Greater St. Louis, including the Metro East in Illinois. Elsewhere in the United States, lumic works remotely, from a few hours of recorded workflow sessions. Being on site is how an FDE sees the screens, the checks and the exceptions that never reach a written procedure.
 
 ## Consultant, agency, managed IT provider or FDE?
 

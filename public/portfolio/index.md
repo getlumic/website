@@ -2,7 +2,7 @@
 title: "Portfolio: AI agents and dashboards in production | lumic"
 description: "Agents and live dashboards lumic built, running every day in production. Clients are kept private; everything shown runs in production."
 canonical: https://get-lumic.com/portfolio/
-last_updated: 2026-12-02
+last_updated: 2026-12-06
 ---
 
 # Portfolio: AI agents and dashboards in production | lumic
@@ -13,7 +13,7 @@ Source: https://get-lumic.com/portfolio/ | Contact: hello@get-lumic.com or (618)
 
 # In production, every day.
 
-Eighteen live dashboards and the agents behind them run every day in production, on entirely different systems. A person approves each entry the agents make.
+Eighteen live dashboards and the agents behind them run in production every day, inside the accounting, ERP and order systems of the businesses they serve. By default, a person approves each entry the agents make.
 
 [Book a call](https://cal.com/lumic/20-minute-call) What runs today
 

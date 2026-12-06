@@ -63,7 +63,7 @@ If your team does it on a screen, an agent can usually learn it. It reads what i
 
 ## In production, every day.
 
-Eighteen live dashboards and the agents behind them run every day in production, on entirely different systems. A person approves each entry the agents make.
+Eighteen live dashboards and the agents behind them run in production every day, inside the accounting, ERP and order systems of the businesses they serve. By default, a person approves each entry the agents make.
 
 ### AP invoice agent
 

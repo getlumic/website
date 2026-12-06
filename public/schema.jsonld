@@ -656,7 +656,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/managed-ai/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-06"
   },
   {
    "@type": "BreadcrumbList",
@@ -786,7 +786,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/ai-consulting/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-06"
   },
   {
    "@type": "BreadcrumbList",
@@ -1992,7 +1992,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/portfolio/#breadcrumb"
    },
-   "dateModified": "2026-12-02",
+   "dateModified": "2026-12-06",
    "mainEntity": {
     "@id": "https://get-lumic.com/portfolio/#items"
    }
@@ -2843,7 +2843,7 @@
    "@id": "https://get-lumic.com/st-louis/#webpage",
    "url": "https://get-lumic.com/st-louis/",
    "name": "St. Louis AI automation firm: custom AI, on site | lumic",
-   "description": "lumic's St. Louis AI team works on site beside your people and builds custom AI into any process, in any system you run. lumic travels for the right fit.",
+   "description": "lumic's St. Louis AI team works on site beside your people and builds custom AI into any process, in any system you run. Outside Greater St. Louis, lumic works remotely.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"
@@ -2857,7 +2857,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/st-louis/#breadcrumb"
    },
-   "dateModified": "2026-12-03"
+   "dateModified": "2026-12-06"
   },
   {
    "@type": "BreadcrumbList",
@@ -2974,7 +2974,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/st-louis/ai-consulting/#breadcrumb"
    },
-   "dateModified": "2026-12-03"
+   "dateModified": "2026-12-06"
   },
   {
    "@type": "BreadcrumbList",
@@ -3118,7 +3118,7 @@
      "name": "Which areas does lumic serve?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. lumic travels for the right fit. The area in full: St. Louis."
+      "text": "Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. Outside Greater St. Louis, lumic works remotely and no on-site visit is needed. The area in full: St. Louis."
      }
     }
    ]
@@ -3142,7 +3142,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/st-louis/ai-automation/#breadcrumb"
    },
-   "dateModified": "2026-12-03",
+   "dateModified": "2026-12-06",
    "mainEntity": {
     "@id": "https://get-lumic.com/st-louis/ai-automation/#service"
    }
@@ -3277,7 +3277,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/st-louis/metro-east/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-06"
   },
   {
    "@type": "BreadcrumbList",
@@ -3369,7 +3369,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/forward-deployed-engineers/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-06"
   },
   {
    "@type": "BreadcrumbList",
@@ -4041,7 +4041,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/netsuite/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-04"
   },
   {
    "@type": "BreadcrumbList",
@@ -4142,7 +4142,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/sage-100/#breadcrumb"
    },
-   "dateModified": "2026-12-02",
+   "dateModified": "2026-12-04",
    "mainEntity": {
     "@id": "https://get-lumic.com/systems/sage-100/#service"
    }
@@ -4285,7 +4285,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/sage-100/ap-automation/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-06"
   },
   {
    "@type": "BreadcrumbList",
@@ -4529,7 +4529,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/sage-intacct/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-04"
   },
   {
    "@type": "BreadcrumbList",
@@ -5308,7 +5308,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-06"
   },
   {
    "@type": "BreadcrumbList",
@@ -5344,7 +5344,7 @@
    },
    "datePublished": "2026-11-25",
    "inLanguage": "en",
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-06"
   },
   {
    "@type": "WebPage",
@@ -5456,7 +5456,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/#breadcrumb"
    },
-   "dateModified": "2026-12-03"
+   "dateModified": "2026-12-06"
   },
   {
    "@type": "BreadcrumbList",
@@ -5499,7 +5499,7 @@
    },
    "datePublished": "2026-12-01",
    "inLanguage": "en",
-   "dateModified": "2026-12-03"
+   "dateModified": "2026-12-06"
   },
   {
    "@type": "FAQPage",

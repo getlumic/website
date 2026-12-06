@@ -2,7 +2,7 @@
 title: "AI for Sage 100: agents for AP, AR and month-end | lumic"
 description: "lumic's AI agents work with Sage 100: vendor bills, PO receipts, cash receipts and month-end entries prepared in unposted batches. A person posts each."
 canonical: https://get-lumic.com/systems/sage-100/
-last_updated: 2026-12-02
+last_updated: 2026-12-04
 ---
 
 # AI for Sage 100: agents for AP, AR and month-end | lumic
@@ -64,7 +64,7 @@ lumic builds the third option and keeps it working.
 - AP automation software with a Sage 100 integration → Your bills and approvals follow a standard path, and you want a product your team configures and runs
 - A custom AI agent that works inside Sage 100 → The job has many exceptions, touches a second system, or needs the entry prepared in Sage 100 itself, in a batch your team posts
 
-## Built around your Sage 100, not a template.
+## Built around how your Sage 100 is set up.
 
 Every Sage 100 company is set up its own way, with its own modules, fields and month-end habits. lumic’s Forward Deployed Engineers (FDEs) learn how the person who does the job today really does it, then build the agent around how your system works. An FDE is an engineer who builds inside the systems a business already runs and stays to keep the work running.
 
