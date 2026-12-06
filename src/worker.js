@@ -29,7 +29,16 @@ const REDIRECTS = {
   "/installable-jobs": "/ai-agent-skills/", "/installable-jobs/": "/ai-agent-skills/",
   "/agent-skills": "/ai-agent-skills/", "/agent-skills/": "/ai-agent-skills/",
   "/services/order-desk": "/services/order-desk-and-customer-service/", "/services/order-desk/": "/services/order-desk-and-customer-service/",
+  "/team": "/how-lumic-works/#leadership", "/team/": "/how-lumic-works/#leadership",
+  "/leadership": "/how-lumic-works/#leadership", "/leadership/": "/how-lumic-works/#leadership",
+  "/contact": "/#contact", "/contact/": "/#contact",
 };
+// A target may carry a #fragment (/team -> /how-lumic-works/#leadership): the query goes before it, not into it.
+function redirectTo(target, url) {
+  const i = target.indexOf("#");
+  const path = i < 0 ? target : target.slice(0, i), hash = i < 0 ? "" : target.slice(i);
+  return new URL(path + url.search + hash, url).toString();
+}
 function mdFor(path) {
   if (path === "/index.html") return "/index.md";
   return MD_PAGES.has(path) ? path + "index.md" : null;
@@ -198,7 +207,7 @@ export default {
     if (url.pathname === "/api/checklist") return checklist(req, env, url, ctx);
     const get = req.method === "GET" || req.method === "HEAD";
     if (get && REDIRECTS[url.pathname]) {
-      return new Response(null, { status: 301, headers: { Location: new URL(REDIRECTS[url.pathname] + url.search, url).toString(), "Strict-Transport-Security": HSTS } });
+      return new Response(null, { status: 301, headers: { Location: redirectTo(REDIRECTS[url.pathname], url), "Strict-Transport-Security": HSTS } });
     }
     // Search engine ownership files: served at their exact .html path (the assets would redirect "x.html" to "x").
     if (get && /^\/google[0-9a-f]+\.html$/.test(url.pathname)) {

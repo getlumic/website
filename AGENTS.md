@@ -28,10 +28,12 @@ npx wrangler versions upload --preview-alias <name>
 py -3.11 scripts/qa.py <preview-url>
 node ~/claude-config/skills/taste-audit/scripts/audit.mjs <preview-url> pages.txt 1440 out.json --lumic
 node ~/claude-config/skills/fix-layout-shift/scripts/shifts.mjs run <preview-url> pages.txt release --scroll --fail-over 0.1
+py -3.14 scripts/gate_check.py <version-id>
 npx wrangler deployments status
 npx wrangler versions deploy <version-id>@100% --yes
 npx wrangler deployments status
 ```
+Promote guard (SEO & AEO ask, 2026-12-05): `scripts/gate_check.py` must print GO before any promote. It reads the CEO bus (getlumic/ceo-claude-bus PR #1) and needs a `[FROM: Chief Executive]` comment that names this exact version with PASS in the same clause. A gate sent only by doorbell does not count; ask the Chief Executive to post it on the bus. STOP means do not promote.
 Never run a plain `npx wrangler deploy`. Cloudflare Workers Builds is connected to this repo: a push to `main` and a push to any other branch both run `npx wrangler versions upload`, which only makes a version and never deploys it (changed from `npx wrangler deploy` on 2026-12-03). Rollback is `versions deploy <previous-id>@100% --yes`; tag the live commit `pre-deploy-<date>-<name>` before each promote.
 Every `env.ASSETS.fetch` in `src/worker.js` passes `redirect: "manual"`, because the worker turns asset 307/302 into 301 itself.
 

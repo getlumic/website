@@ -2,7 +2,7 @@
 title: "AI automation in St. Louis: built on site | lumic"
 description: "AI automation in St. Louis: lumic's FDEs come on site, build agents into the systems a business runs, and keep them working. A person approves each step."
 canonical: https://get-lumic.com/st-louis/ai-automation/
-last_updated: 2026-12-03
+last_updated: 2026-12-06
 ---
 
 # AI automation in St. Louis: built on site | lumic
@@ -83,7 +83,7 @@ Managed AI from $250 to $5,000 a month, depending on scope.
 
 ## Where lumic works
 
-On site across Greater St. Louis: St. Louis City and County, St. Charles, Jefferson and Franklin counties in Missouri, and Madison and St. Clair counties in Illinois. lumic can work with businesses anywhere in the United States and travels for the right fit.
+On site across Greater St. Louis: St. Louis City and County, St. Charles, Jefferson and Franklin counties in Missouri, and Madison and St. Clair counties in Illinois. lumic can work with businesses anywhere in the United States, remotely outside Greater St. Louis.
 
 The on-site day is in person on either side of the river. On the Illinois side, see [AI automation in the Metro East](https://get-lumic.com/st-louis/metro-east/); for who lumic is in St. Louis and the full area served, see [St. Louis](https://get-lumic.com/st-louis/).
 

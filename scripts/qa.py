@@ -637,7 +637,7 @@ def check_pages(b):
         op = urllib.request.build_opener(NoRedirect)
         # every entry in src/worker.js REDIRECTS (/about(/) included), with and without the trailing slash
         wjs = (Path(__file__).resolve().parent.parent / "src" / "worker.js").read_text(encoding="utf-8")
-        redirects = dict(re.findall(r'"(/[a-z0-9/-]*)": "(/[a-z0-9/-]*/)"', re.search(r"const REDIRECTS = \{(.*?)\};", wjs, re.S).group(1)))
+        redirects = dict(re.findall(r'"(/[a-z0-9/-]*)": "(/(?:[a-z0-9/-]*/)?(?:#[a-z0-9-]+)?)"', re.search(r"const REDIRECTS = \{(.*?)\};", wjs, re.S).group(1)))
         if redirects.get("/about/") != "/how-lumic-works/" or redirects.get("/about") != "/how-lumic-works/":
             fails.append("src/worker.js: /about(/) no longer redirects to /how-lumic-works/")
         for path, want in sorted(redirects.items()):
