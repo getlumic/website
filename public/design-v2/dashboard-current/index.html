@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Purchasing overview · Example Co · today's dashboard look</title>
+<meta name="robots" content="noindex, nofollow">
+ regions becomes the base layout template.
+    - Per-page markup lives inside the {% block content %} region.
+    - Reusable blocks are flagged with  comments.
+-->
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+
+
+
+<aside class="app-sidebar">
+
+  
+  <div class="sidebar-brand">
+    <svg class="sidebar-logo" width="30" height="30" viewBox="0 0 64 64" aria-label="lumic"><rect width="64" height="64" rx="14" fill="#5e5ce6"/><circle cx="32" cy="32" r="12" fill="#fff"/></svg>
+    <div>
+      <div class="b-name">Example Co</div>
+      <div class="b-sub">Purchasing</div>
+    </div>
+    <span class="b-switch" title="A dashboard switcher slots here later">⌄</span>
+  </div>
+
+  
+  
+  <nav class="nav">
+    <div class="sidebar-label" data-group="g1">Pages <span class="caret">▾</span></div>
+    <div class="nav-group" id="g1">
+      <a class="nav-item active" data-page="analytics">Overview</a>
+      <a class="nav-item" data-page="workflow">PO Queue <span class="nav-badge">6</span></a>
+      <a class="nav-item">Vendors</a>
+      <a class="nav-item">Items</a>
+      <a class="nav-item">History</a>
+    </div>
+
+    <div class="sidebar-label" data-group="g2">Saved views <span class="caret">▾</span></div>
+    <div class="nav-group" id="g2">
+      <a class="nav-item">Reorder watch</a>
+      <a class="nav-item">Top vendors</a>
+    </div>
+  </nav>
+
+  
+  <div class="sidebar-resizer" title="Drag to resize"></div>
+
+  
+  <div class="sidebar-foot">
+    <span class="conn"><span class="led"></span>Live</span>
+    <button class="foot-btn">Refresh</button>
+    <span class="sidebar-meta">Updated: 10:00 AM</span>
+    <form class="foot-signout"><button class="foot-btn" type="button">Sign Out</button></form>
+  </div>
+</aside>
+
+
+
+
+<div class="main">
+
+  
+  
+  <div class="topbar" id="tb-analytics">
+    <div>
+      <div class="crumb">Purchasing</div>
+      <div class="page-title">Overview</div>
+    </div>
+    <div class="right">
+      <div class="seg" id="co"><button class="on">Example Co</button><button>Example West</button></div>
+      <div class="seg"><button class="on">MTD</button><button>QTD</button><button>YTD</button></div>
+      <div class="field"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="flex:0 0 auto"><circle cx="11" cy="11" r="7.5"/><line x1="21" y1="21" x2="16.8" y2="16.8"/></svg><input placeholder="Search vendor or item"></div>
+    </div>
+  </div>
+
+  
+  <div class="topbar" id="tb-workflow" style="display:none">
+    <div>
+      <div class="crumb">Purchasing</div>
+      <div class="page-title">PO Queue</div>
+    </div>
+    <div class="right">
+      <div class="seg"><button class="on">Example Co</button><button>Example West</button></div>
+      <button class="pillbtn primary">Create POs</button>
+    </div>
+  </div>
+
+  
+  
+  
+  <div class="content">
+
+    
+    <section class="page show" id="analytics">
+
+      
+      <div class="kpi-row">
+        <div class="kpi-card good">
+          <div class="kpi-label">Spend</div>
+          <div class="kpi-value">$219,000</div>
+          <div class="kpi-sub"><span class="kpi-badge up"><span class="ar">▲</span>6%</span> vs last month</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Open POs</div>
+          <div class="kpi-value">37</div>
+          <div class="kpi-sub">$510,000 committed</div>
+        </div>
+        <div class="kpi-card bad">
+          <div class="kpi-label">Inventory on hand</div>
+          <div class="kpi-value">$1.8M</div>
+          <div class="kpi-sub"><span class="kpi-badge down"><span class="ar">▼</span>2%</span> vs last month</div>
+        </div>
+        <div class="kpi-card warn">
+          <div class="kpi-label">Items below reorder</div>
+          <div class="kpi-value">3</div>
+          <div class="kpi-sub">today</div>
+        </div>
+      </div>
+
+      
+      <div class="insight-strip">
+        <div class="insight-chip info"><span class="n">2</span> <b>POs awaiting send</b></div>
+        <div class="insight-chip warn"><b>Harbor Packaging</b> price up <span class="n">8%</span></div>
+        <div class="insight-chip bad"><span class="n">3</span> <b>items below reorder</b></div>
+        <div class="insight-chip info"><b>Bill import</b> ran clean · 40 lines</div>
+      </div>
+
+      
+      <div class="grid2">
+        <div class="card">
+          <div class="card-h"><span class="t">Spend trend</span><span class="s">last 12 months</span></div>
+          <div class="chart-wrap"><svg class="line" id="spark" viewBox="0 0 600 180" preserveAspectRatio="none"></svg></div>
+        </div>
+        <div class="card">
+          <div class="card-h"><span class="t">Top vendors</span><span class="s">MTD</span></div>
+          
+          <div class="mini-list">
+            <div class="mini-row"><span class="mn">Northline Supply</span><span class="bar"><i style="width:92%"></i></span><span class="mv">$64,000</span></div>
+            <div class="mini-row"><span class="mn">Harbor Packaging</span><span class="bar"><i style="width:71%"></i></span><span class="mv">$50,000</span></div>
+            <div class="mini-row"><span class="mn">Riverside Materials</span><span class="bar"><i style="width:58%"></i></span><span class="mv">$40,000</span></div>
+            <div class="mini-row"><span class="mn">Summit Chemical</span><span class="bar"><i style="width:39%"></i></span><span class="mv">$27,000</span></div>
+            <div class="mini-row"><span class="mn">Oakline Resins</span><span class="bar"><i style="width:24%"></i></span><span class="mv">$17,000</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-title">Spend by vendor — MTD vs budget</div>
+      
+      <div class="grid-card">
+        <table id="spendTable">
+          <thead>
+            <tr>
+              <th class="sticky-left">Vendor</th>
+              <th class="r">Spend<span class="sort">▾</span></th>
+              <th class="r">Budget<span class="sort">▾</span></th>
+              <th class="r">Variance<span class="sort">▾</span></th>
+              <th class="r">vs Last Yr<span class="sort">▾</span></th>
+              <th class="r">Open POs<span class="sort">▾</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="name sticky-left">Northline Supply</td><td class="num">64,000</td><td class="num">60,000</td><td class="num neg">(4,000)</td><td class="num"><span class="pct-pill up">+9%</span></td><td class="num">4</td></tr>
+            <tr><td class="name sticky-left">Harbor Packaging</td><td class="num">50,000</td><td class="num">52,000</td><td class="num">2,000</td><td class="num"><span class="pct-pill up">+14%</span></td><td class="num">6</td></tr>
+            <tr><td class="name sticky-left">Riverside Materials</td><td class="num">40,000</td><td class="num">38,000</td><td class="num neg">(2,000)</td><td class="num"><span class="pct-pill down">-3%</span></td><td class="num">5</td></tr>
+            <tr><td class="name sticky-left">Summit Chemical</td><td class="num">27,000</td><td class="num">30,000</td><td class="num">3,000</td><td class="num"><span class="pct-pill flat">+1%</span></td><td class="num">3</td></tr>
+            <tr><td class="name sticky-left">Oakline Resins</td><td class="num">17,000</td><td class="num">18,000</td><td class="num">1,000</td><td class="num"><span class="pct-pill down">-8%</span></td><td class="num">3</td></tr>
+            <tr><td class="name sticky-left">Cedar Labs</td><td class="num">12,000</td><td class="num">11,000</td><td class="num neg">(1,000)</td><td class="num"><span class="pct-pill up">+5%</span></td><td class="num">2</td></tr>
+            <tr><td class="name sticky-left">Pine Freight</td><td class="num">9,000</td><td class="num">12,000</td><td class="num">3,000</td><td class="num"><span class="pct-pill flat">0%</span></td><td class="num">1</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="hint">Negative variance shown in (parentheses) — over budget. Click a row to open the vendor's detail page.</div>
+
+    </section>
+
+    
+    <section class="page" id="workflow">
+      
+      <div class="wf-toolbar">
+        <div class="section-title" style="margin:0">6 draft POs ready for review</div>
+        <button class="pillbtn" style="margin-left:auto">Clear queue</button>
+      </div>
+      
+      <div class="grid-card">
+        <table>
+          <thead>
+            <tr>
+              <th class="sticky-left">Vendor</th><th>Item</th>
+              <th class="r">Qty</th><th class="r">Unit cost</th><th class="r">Line total</th>
+              <th>Required</th><th>Status</th><th></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="name sticky-left">Northline Supply</td><td>Pigment, white</td><td class="num">1,500</td><td class="num">1.50</td><td class="num">2,250</td><td>Dec 28</td><td><span class="status-pill ready">Ready</span></td><td></td></tr>
+            <tr><td class="name sticky-left">Harbor Packaging</td><td>Carton, medium</td><td class="num">4,000</td><td class="num">0.80</td><td class="num">3,200</td><td>Jan 2</td><td><span class="status-pill ready">Ready</span></td><td></td></tr>
+            <tr><td class="name sticky-left">Riverside Materials</td><td>Limestone, fine</td><td class="num">40,000</td><td class="num">0.05</td><td class="num">2,000</td><td>Dec 30</td><td><span class="status-pill draft">Draft</span></td><td></td></tr>
+            <tr><td class="name sticky-left">Summit Chemical</td><td>Clay, fine</td><td class="num">8,000</td><td class="num">0.30</td><td class="num">2,400</td><td>Jan 5</td><td><span class="status-pill draft">Draft</span></td><td></td></tr>
+            <tr><td class="name sticky-left">Oakline Resins</td><td>Resin, hot-melt</td><td class="num">3,000</td><td class="num">2.00</td><td class="num">6,000</td><td>Jan 1</td><td><span class="status-pill hold">On hold</span></td><td></td></tr>
+            <tr><td class="name sticky-left">Cedar Labs</td><td>UV stabilizer</td><td class="num">600</td><td class="num">8.50</td><td class="num">5,100</td><td>Jan 8</td><td><span class="status-pill sent">Sent</span></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="hint">Example data.</div>
+    </section>
+
+  </div>
+  
+</div>
+
+
+<div class="mock">Canonical UI mockup · sandbox · not live</div>
+
+<script>
+  // page switch
+  function showPage(p){
+    document.querySelectorAll('.page').forEach(s=>s.classList.toggle('show', s.id===p));
+    document.getElementById('tb-analytics').style.display = p==='analytics' ? '' : 'none';
+    document.getElementById('tb-workflow').style.display  = p==='workflow' ? '' : 'none';
+    document.querySelectorAll('.nav-item[data-page]').forEach(n=>n.classList.toggle('active', n.dataset.page===p));
+    window.scrollTo(0,0);
+  }
+  document.querySelectorAll('.nav-item[data-page]').forEach(n=>n.addEventListener('click',()=>showPage(n.dataset.page)));
+
+  // sidebar drag-resize — canonical behavior: clamp 200–360px, persist in localStorage('sidebarW'),
+  // apply via --sidebar-w so the fixed sidebar and .main margin reflow together.
+  (function(){
+    const MIN=200, MAX=360, KEY='sidebarW';
+    const saved=parseInt(localStorage.getItem(KEY),10);
+    if(saved>=MIN && saved<=MAX) document.documentElement.style.setProperty('--sidebar-w', saved+'px');
+    const handle=document.querySelector('.sidebar-resizer');
+    handle.addEventListener('mousedown', e=>{
+      e.preventDefault();
+      handle.classList.add('dragging'); document.body.classList.add('sidebar-dragging');
+      let w=parseInt(getComputedStyle(document.querySelector('.app-sidebar')).width,10);
+      const move=ev=>{
+        w=Math.min(MAX, Math.max(MIN, ev.clientX));
+        document.documentElement.style.setProperty('--sidebar-w', w+'px');
+      };
+      const up=()=>{
+        handle.classList.remove('dragging'); document.body.classList.remove('sidebar-dragging');
+        localStorage.setItem(KEY, w);
+        window.removeEventListener('mousemove',move); window.removeEventListener('mouseup',up);
+      };
+      window.addEventListener('mousemove',move); window.addEventListener('mouseup',up);
+    });
+  })();
+
+  // collapsible sidebar sections
+  document.querySelectorAll('.sidebar-label').forEach(l=>l.addEventListener('click',()=>{
+    l.classList.toggle('collapsed');
+    document.getElementById(l.dataset.group).classList.toggle('hidden');
+  }));
+
+  // company toggle visual
+  document.querySelectorAll('.seg').forEach(seg=>seg.addEventListener('click',e=>{
+    if(e.target.tagName!=='BUTTON')return;
+    seg.querySelectorAll('button').forEach(b=>b.classList.toggle('on', b===e.target));
+  }));
+
+  // minimal line chart (inline SVG, no deps)
+  (function(){
+    const data=[185,190,196,204,200,209,216,212,221,226,219,224];
+    const w=600,h=180,pad=10, max=Math.max(...data), min=Math.min(...data);
+    const x=i=>pad + i*(w-2*pad)/(data.length-1);
+    const y=v=>h-pad - (v-min)/(max-min)*(h-2*pad-14);
+    let d='', area='';
+    data.forEach((v,i)=>{ d+=(i?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)+' '; });
+    area = d + `L ${x(data.length-1)} ${h-pad} L ${x(0)} ${h-pad} Z`;
+    const svg=document.getElementById('spark');
+    svg.innerHTML=`
+      <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#5e5ce6" stop-opacity="0.16"/>
+        <stop offset="1" stop-color="#5e5ce6" stop-opacity="0"/></linearGradient></defs>
+      <line x1="${pad}" y1="${h-pad}" x2="${w-pad}" y2="${h-pad}" stroke="#eef1f5"/>
+      <line x1="${pad}" y1="${(h-pad+pad)/2}" x2="${w-pad}" y2="${(h-pad+pad)/2}" stroke="#f3f5f9"/>
+      <path d="${area}" fill="url(#g)"/>
+      <path d="${d}" fill="none" stroke="#5e5ce6" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="${x(data.length-1)}" cy="${y(data[data.length-1])}" r="3.5" fill="#5e5ce6" stroke="#fff" stroke-width="2"/>`;
+  })();
+</script>
+</body>
+</html>

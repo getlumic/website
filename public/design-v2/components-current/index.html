@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Components today · lumic design system v2 preview</title>
+<link rel="stylesheet" href="/design-v2/dashboard-current/dashboard.css">
+<style>
+  body{display:block}
+  .sheet{padding:32px 24px;max-width:1440px;margin:0 auto;display:flex;flex-direction:column;gap:32px}
+  .sheet h2{font-size:18px;margin:0 0 12px}
+  .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+  .navbox{width:260px;background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:12px}
+</style>
+</head>
+<body>
+<main class="sheet">
+  <div><div class="page-title">Components today (canonical dashboard look)</div><div class="crumb">The same example data, styled by today's canonical dashboard.css.</div></div>
+  <section>
+    <h2>KPI cards</h2>
+    <div class="kpi-row">
+      <div class="kpi-card good"><div class="kpi-label">Spend</div><div class="kpi-value">$219,000</div><div class="kpi-sub"><span class="kpi-badge up"><span class="ar">&#9650;</span>6%</span> vs last month</div></div>
+      <div class="kpi-card"><div class="kpi-label">Open POs</div><div class="kpi-value">24</div><div class="kpi-sub">$510,000 committed</div></div>
+      <div class="kpi-card warn"><div class="kpi-label">Items below reorder</div><div class="kpi-value">3</div><div class="kpi-sub">today</div></div>
+      <div class="kpi-card bad"><div class="kpi-label">Inventory on hand</div><div class="kpi-value">$1.8M</div><div class="kpi-sub"><span class="kpi-badge down"><span class="ar">&#9660;</span>2%</span> vs last month</div></div>
+    </div>
+  </section>
+  <section>
+    <h2>Table</h2>
+    <div class="grid-card">
+      <table>
+        <thead><tr><th class="sticky-left">Vendor</th><th class="r">Spend</th><th class="r">Budget</th><th class="r">Variance</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td class="name sticky-left">Northline Supply</td><td class="num">64,000</td><td class="num">60,000</td><td class="num neg">(4,000)</td><td><span class="status-pill hold">Over budget</span></td></tr>
+          <tr><td class="name sticky-left">Harbor Packaging</td><td class="num">50,000</td><td class="num">52,000</td><td class="num">2,000</td><td><span class="status-pill ready">On budget</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section>
+    <h2>Status and insight chips</h2>
+    <div class="row">
+      <span class="status-pill ready">Ready</span><span class="status-pill draft">Draft</span><span class="status-pill hold">On hold</span><span class="status-pill sent">Sent</span>
+    </div>
+    <div class="insight-strip" style="margin-top:12px">
+      <div class="insight-chip info"><span class="n">2</span> <b>POs awaiting send</b></div>
+      <div class="insight-chip bad"><span class="n">3</span> <b>items below reorder</b></div>
+    </div>
+  </section>
+  <section>
+    <h2>Buttons and controls</h2>
+    <div class="row">
+      <button class="pillbtn primary" type="button">Approve batch</button>
+      <button class="pillbtn" type="button">Export CSV</button>
+      <div class="seg"><button class="on" type="button">MTD</button><button type="button">QTD</button><button type="button">YTD</button></div>
+    </div>
+  </section>
+  <section>
+    <h2>Side navigation</h2>
+    <div class="navbox"><nav class="nav"><a class="nav-item active">Overview</a><a class="nav-item">PO Queue <span class="nav-badge">6</span></a><a class="nav-item">Vendors</a></nav></div>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design system v2, today and v2 side by side (preview) | lumic</title>
+<link rel="preload" href="/fonts/instrument-sans-latin.2ee17598a9.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/design-v2/tokens.css">
+<link rel="stylesheet" href="/design-v2/components.css">
+<style>
+  .cmp{max-width:var(--content-max);margin:0 auto;padding:var(--s-8) var(--s-6) var(--s-16);display:flex;flex-direction:column;gap:var(--s-12)}
+  .cmp-head{display:flex;flex-direction:column;gap:var(--s-3);max-width:64ch}
+  .cmp-head h1{font-size:var(--fs-h2);line-height:var(--lh-tight);letter-spacing:var(--tr-display);font-weight:var(--w-medium);color:var(--ink-strong);text-wrap:balance}
+  .cmp-head h1 em{font-family:var(--serif);font-style:italic;font-weight:var(--w-regular);color:var(--primary-d)}
+  .cmp-head p{font-size:var(--fs-lead);color:var(--ink-muted);text-wrap:pretty}
+  .cmp-sec{display:flex;flex-direction:column;gap:var(--s-4)}
+  .cmp-sec h2{font-size:var(--fs-18);font-weight:var(--w-semibold);letter-spacing:var(--tr-h3);color:var(--ink-strong)}
+  .cmp-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-5)}
+  .cmp-side{display:flex;flex-direction:column;gap:var(--s-2);min-width:0}
+  .cmp-label{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s-3);font-size:var(--fs-13)}
+  .cmp-label b{font-weight:var(--w-semibold);color:var(--ink-strong)}
+  .cmp-frame{position:relative;aspect-ratio:1440/900;overflow:hidden;border:var(--hair);border-radius:var(--r-3);background:var(--surface);box-shadow:var(--shadow);container-type:inline-size}
+  .cmp-frame iframe{position:absolute;left:0;top:0;width:1440px;height:900px;border:0;transform-origin:0 0;transform:scale(var(--k,.45))}
+  @media (max-width:860px){.cmp-pair{grid-template-columns:minmax(0,1fr)}.cmp{padding:var(--s-6) var(--s-4) var(--s-12)}}
+</style>
+</head>
+<body class="ds">
+<main class="cmp">
+  <header class="cmp-head">
+    <a class="ds-brand" href="/" aria-label="lumic home">lum<span class="idot">&#305;<span class="idot-dot"></span></span>c</a>
+    <h1>Design system v2, <em>side by side.</em></h1>
+    <p>Preview only. Today is on the left and v2 is on the right.</p>
+  </header>
+
+  <section class="cmp-sec" aria-labelledby="s-home">
+    <h2 id="s-home">1. Homepage</h2>
+    <div class="cmp-pair">
+      <div class="cmp-side"><div class="cmp-label"><b>Today</b><a href="/">Open full page</a></div><div class="cmp-frame"><iframe src="/" title="Homepage today" loading="lazy" tabindex="-1"></iframe></div></div>
+      <div class="cmp-side"><div class="cmp-label"><b>v2</b><a href="/design-v2/home/">Open full page</a></div><div class="cmp-frame"><iframe src="/design-v2/home/" title="Homepage on v2" loading="lazy" tabindex="-1"></iframe></div></div>
+    </div>
+  </section>
+
+  <section class="cmp-sec" aria-labelledby="s-dash">
+    <h2 id="s-dash">2. Sample dashboard, example data</h2>
+    <div class="cmp-pair">
+      <div class="cmp-side"><div class="cmp-label"><b>Today</b><a href="/design-v2/dashboard-current/">Open full page</a></div><div class="cmp-frame"><iframe src="/design-v2/dashboard-current/" title="Sample dashboard in today's look" loading="lazy" tabindex="-1"></iframe></div></div>
+      <div class="cmp-side"><div class="cmp-label"><b>v2</b><a href="/design-v2/dashboard/">Open full page</a></div><div class="cmp-frame"><iframe src="/design-v2/dashboard/" title="Sample dashboard on v2" loading="lazy" tabindex="-1"></iframe></div></div>
+    </div>
+  </section>
+
+  <section class="cmp-sec" aria-labelledby="s-comp">
+    <h2 id="s-comp">3. Components</h2>
+    <div class="cmp-pair">
+      <div class="cmp-side"><div class="cmp-label"><b>Today</b><a href="/design-v2/components-current/">Open full page</a></div><div class="cmp-frame"><iframe src="/design-v2/components-current/" title="Components in today's look" loading="lazy" tabindex="-1"></iframe></div></div>
+      <div class="cmp-side"><div class="cmp-label"><b>v2</b><a href="/design-v2/components/">Open full page</a></div><div class="cmp-frame"><iframe src="/design-v2/components/" title="Components on v2" loading="lazy" tabindex="-1"></iframe></div></div>
+    </div>
+  </section>
+</main>
+<script>
+(function(){
+  var ro=new ResizeObserver(function(es){es.forEach(function(e){e.target.style.setProperty("--k",(e.contentRect.width/1440).toFixed(4));});});
+  document.querySelectorAll(".cmp-frame").forEach(function(f){ro.observe(f);});
+})();
+</script>
+</body>
+</html>

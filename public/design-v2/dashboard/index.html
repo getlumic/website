@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Purchasing overview · Example Co · lumic design system v2 sample</title>
+<link rel="stylesheet" href="/design-v2/tokens.css">
+<link rel="stylesheet" href="/design-v2/components.css">
+</head>
+<body class="ds">
+<a class="ds-skip" href="#main">Skip to content</a>
+<div class="ds-shell">
+  <nav class="ds-nav" aria-label="Dashboard">
+    <div class="ds-nav-head">
+      <a class="ds-brand" href="#overview" aria-label="lumic">lum<span class="idot">&#305;<span class="idot-dot"></span></span>c</a>
+      <span class="ds-nav-org">Example Co · Purchasing</span>
+    </div>
+    <div class="ds-nav-group">
+      <span class="ds-nav-label">Pages</span>
+      <a class="ds-nav-item" href="#overview" data-view="overview" aria-current="page">Overview</a>
+      <a class="ds-nav-item" href="#queue" data-view="queue">PO queue <span class="ds-nav-count">6</span></a>
+      <span class="ds-nav-item" aria-disabled="true">Vendors</span>
+      <span class="ds-nav-item" aria-disabled="true">Items</span>
+      <span class="ds-nav-item" aria-disabled="true">History</span>
+    </div>
+    <div class="ds-nav-group">
+      <span class="ds-nav-label">Saved views</span>
+      <span class="ds-nav-item" aria-disabled="true">Reorder watch</span>
+      <span class="ds-nav-item" aria-disabled="true">Top vendors</span>
+    </div>
+    <div class="ds-nav-foot">
+      <span class="ds-live">Live</span>
+      <span>Updated 10:00 AM</span>
+    </div>
+  </nav>
+
+  <div class="ds-main">
+    <header class="ds-topbar">
+      <div>
+        <div class="ds-crumb">Purchasing</div>
+        <h1 class="ds-title" id="page-title">Overview</h1>
+      </div>
+      <div class="ds-actions">
+        <button class="ds-btn" type="button">Export CSV</button>
+        <a class="ds-btn ds-btn-primary" href="#queue">Review the queue</a>
+      </div>
+    </header>
+
+    <div class="ds-scope" role="group" aria-label="Scope">
+      <span class="ds-scope-label">Company</span>
+      <div class="ds-seg"><button type="button" aria-pressed="true">Example Co</button><button type="button" aria-pressed="false">Example West</button></div>
+      <span class="ds-scope-label">Period</span>
+      <div class="ds-seg"><button type="button" aria-pressed="true">Month</button><button type="button" aria-pressed="false">Quarter</button><button type="button" aria-pressed="false">Year</button></div>
+      <label class="ds-visually-hidden" for="q">Search vendors and items</label>
+      <input class="ds-input" id="q" type="search" name="q" placeholder="Search vendors and items" autocomplete="off" spellcheck="false">
+    </div>
+
+    <main class="ds-content" id="main">
+      <div class="ds-tabs" role="tablist" aria-label="View">
+        <button class="ds-tab" role="tab" id="tab-overview" aria-controls="overview" aria-selected="true" type="button" data-view="overview">Overview</button>
+        <button class="ds-tab" role="tab" id="tab-queue" aria-controls="queue" aria-selected="false" type="button" data-view="queue" tabindex="-1">PO queue</button>
+      </div>
+
+      <section id="overview" role="tabpanel" aria-labelledby="tab-overview" class="ds-grid">
+        <div class="ds-grid ds-grid-4">
+          <div class="ds-card">
+            <span class="ds-card-title">Spend</span>
+            <span class="ds-card-figure">$219,000</span>
+            <span class="ds-card-foot">Month to date <span class="ds-delta ds-delta-flat">&#9650; 6% vs last month</span></span>
+          </div>
+          <div class="ds-card">
+            <span class="ds-card-title">Open POs</span>
+            <span class="ds-card-figure">24</span>
+            <span class="ds-card-foot">Today <span class="ds-delta ds-delta-good">&#9660; 3 vs last week</span></span>
+          </div>
+          <div class="ds-card">
+            <span class="ds-card-title">Inventory on hand</span>
+            <span class="ds-card-figure">$1.8M</span>
+            <span class="ds-card-foot">End of day <span class="ds-delta ds-delta-flat">&#9660; 2% vs last month</span></span>
+          </div>
+          <div class="ds-card">
+            <span class="ds-card-title">Items below reorder point</span>
+            <span class="ds-card-figure">3</span>
+            <span class="ds-card-foot">Today <span class="ds-delta ds-delta-bad">&#9650; 1 vs yesterday</span></span>
+          </div>
+        </div>
+
+        <div class="ds-grid ds-grid-2">
+          <div class="ds-panel">
+            <div class="ds-panel-head"><h2 class="ds-panel-title">Spend trend</h2><span class="ds-panel-meta">Last 12 full months, $ thousands</span></div>
+            <div class="ds-panel-body">
+              <div class="ds-chart-box">
+                <div class="ds-chart-y" aria-hidden="true"><span style="top:10%">240</span><span style="top:47.5%">210</span><span style="top:85%">180</span></div>
+                <svg class="ds-chart" viewBox="0 0 600 200" preserveAspectRatio="none" role="img" aria-label="Monthly spend rose from about 185 thousand dollars to about 224 thousand dollars over the last 12 full months">
+                  <line class="grid" x1="0" x2="600" y1="20" y2="20" vector-effect="non-scaling-stroke"/>
+                  <line class="grid" x1="0" x2="600" y1="95" y2="95" vector-effect="non-scaling-stroke"/>
+                  <line class="grid" x1="0" x2="600" y1="170" y2="170" vector-effect="non-scaling-stroke"/>
+                  <path class="series" vector-effect="non-scaling-stroke" d="M10 157.5 L62.7 145 L115.5 130 L168.2 110 L220.9 120 L273.6 97.5 L326.4 80 L379.1 90 L431.8 67.5 L484.5 55 L537.3 72.5 L590 60"/>
+                </svg>
+                <div class="ds-chart-x" aria-hidden="true"><span>Dec</span><span>Mar</span><span>Jun</span><span>Sep</span><span>Nov</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="ds-panel">
+            <div class="ds-panel-head"><h2 class="ds-panel-title">Top vendors</h2><span class="ds-panel-meta">Month to date</span></div>
+            <div class="ds-panel-body">
+              <ul class="ds-bars">
+                <li><span>Northline Supply</span><span class="ds-bar"><i style="width:100%"></i></span><span class="ds-num">64,000</span></li>
+                <li><span>Harbor Packaging</span><span class="ds-bar"><i style="width:78%"></i></span><span class="ds-num">50,000</span></li>
+                <li><span>Riverside Materials</span><span class="ds-bar"><i style="width:63%"></i></span><span class="ds-num">40,000</span></li>
+                <li><span>Summit Chemical</span><span class="ds-bar"><i style="width:42%"></i></span><span class="ds-num">27,000</span></li>
+                <li><span>Oakline Resins</span><span class="ds-bar"><i style="width:27%"></i></span><span class="ds-num">17,000</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="ds-panel">
+          <div class="ds-panel-head"><h2 class="ds-panel-title">Spend by vendor against budget</h2><span class="ds-panel-meta">Month to date, $</span></div>
+          <div class="ds-table-wrap">
+            <table class="ds-table">
+              <thead><tr>
+                <th scope="col">Vendor</th>
+                <th scope="col" class="ds-num" aria-sort="descending"><button class="ds-sort" type="button">Spend &#9662;</button></th>
+                <th scope="col" class="ds-num">Budget</th>
+                <th scope="col" class="ds-num">Variance</th>
+                <th scope="col" class="ds-num">vs last year</th>
+                <th scope="col" class="ds-num">Open POs</th>
+              </tr></thead>
+              <tbody>
+                <tr><td>Northline Supply</td><td class="ds-num">64,000</td><td class="ds-num">60,000</td><td class="ds-num ds-neg">(4,000)</td><td class="ds-num"><span class="ds-delta ds-delta-flat">&#9650; 9%</span></td><td class="ds-num">4</td></tr>
+                <tr><td>Harbor Packaging</td><td class="ds-num">50,000</td><td class="ds-num">52,000</td><td class="ds-num">2,000</td><td class="ds-num"><span class="ds-delta ds-delta-flat">&#9650; 14%</span></td><td class="ds-num">6</td></tr>
+                <tr><td>Riverside Materials</td><td class="ds-num">40,000</td><td class="ds-num">38,000</td><td class="ds-num ds-neg">(2,000)</td><td class="ds-num"><span class="ds-delta ds-delta-flat">&#9660; 3%</span></td><td class="ds-num">5</td></tr>
+                <tr><td>Summit Chemical</td><td class="ds-num">27,000</td><td class="ds-num">30,000</td><td class="ds-num">3,000</td><td class="ds-num"><span class="ds-delta ds-delta-flat">&#9650; 1%</span></td><td class="ds-num">3</td></tr>
+                <tr><td>Oakline Resins</td><td class="ds-num">17,000</td><td class="ds-num">18,000</td><td class="ds-num">1,000</td><td class="ds-num"><span class="ds-delta ds-delta-flat">&#9660; 8%</span></td><td class="ds-num">3</td></tr>
+                <tr><td>Cedar Labs</td><td class="ds-num">12,000</td><td class="ds-num">11,000</td><td class="ds-num ds-neg">(1,000)</td><td class="ds-num"><span class="ds-delta ds-delta-flat">&#9650; 5%</span></td><td class="ds-num">2</td></tr>
+                <tr><td>Pine Freight</td><td class="ds-num">9,000</td><td class="ds-num">12,000</td><td class="ds-num">3,000</td><td class="ds-num"><span class="ds-delta ds-delta-flat">0%</span></td><td class="ds-num">1</td></tr>
+              </tbody>
+              <tfoot><tr><td>Total</td><td class="ds-num">219,000</td><td class="ds-num">221,000</td><td class="ds-num">2,000</td><td class="ds-num"></td><td class="ds-num">24</td></tr></tfoot>
+            </table>
+          </div>
+          <p class="ds-table-note">Over budget shows in parentheses. Example data.</p>
+        </div>
+      </section>
+
+      <section id="queue" role="tabpanel" aria-labelledby="tab-queue" class="ds-grid" hidden>
+        <div class="ds-panel">
+          <div class="ds-panel-head"><h2 class="ds-panel-title">Draft POs ready for review</h2><span class="ds-panel-meta">6 lines</span></div>
+          <div class="ds-table-wrap">
+            <table class="ds-table">
+              <thead><tr>
+                <th scope="col">Vendor</th><th scope="col">Item</th>
+                <th scope="col" class="ds-num">Qty</th><th scope="col" class="ds-num">Unit cost</th><th scope="col" class="ds-num">Line total</th>
+                <th scope="col">Needed by</th><th scope="col">Status</th>
+              </tr></thead>
+              <tbody>
+                <tr><td>Northline Supply</td><td>Pigment, white</td><td class="ds-num">1,500</td><td class="ds-num">1.50</td><td class="ds-num">2,250</td><td>Dec 28</td><td><span class="ds-chip ds-chip-pos">Ready</span></td></tr>
+                <tr><td>Harbor Packaging</td><td>Carton, medium</td><td class="ds-num">4,000</td><td class="ds-num">0.80</td><td class="ds-num">3,200</td><td>Jan 2</td><td><span class="ds-chip ds-chip-pos">Ready</span></td></tr>
+                <tr><td>Riverside Materials</td><td>Limestone, fine</td><td class="ds-num">40,000</td><td class="ds-num">0.05</td><td class="ds-num">2,000</td><td>Dec 30</td><td><span class="ds-chip">Draft</span></td></tr>
+                <tr><td>Summit Chemical</td><td>Clay, fine</td><td class="ds-num">8,000</td><td class="ds-num">0.30</td><td class="ds-num">2,400</td><td>Jan 5</td><td><span class="ds-chip">Draft</span></td></tr>
+                <tr><td>Oakline Resins</td><td>Resin, hot-melt</td><td class="ds-num">3,000</td><td class="ds-num">2.00</td><td class="ds-num">6,000</td><td>Jan 1</td><td><span class="ds-chip ds-chip-warn">On hold</span></td></tr>
+                <tr><td>Cedar Labs</td><td>UV stabilizer</td><td class="ds-num">600</td><td class="ds-num">8.50</td><td class="ds-num">5,100</td><td>Jan 8</td><td><span class="ds-chip ds-chip-info">Sent</span></td></tr>
+              </tbody>
+              <tfoot><tr><td>Total</td><td></td><td class="ds-num"></td><td class="ds-num"></td><td class="ds-num">20,950</td><td></td><td></td></tr></tfoot>
+            </table>
+          </div>
+        </div>
+        <div class="ds-panel">
+          <div class="ds-panel-head"><h2 class="ds-panel-title">Exceptions</h2><span class="ds-panel-meta">Today</span></div>
+          <div class="ds-empty">
+            <span class="ds-empty-title">No exceptions today</span>
+            <p>A line that fails a check shows here with the reason.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+<script>
+(function(){
+  var views=["overview","queue"], titles={overview:"Overview",queue:"PO queue"};
+  function show(v){
+    if(views.indexOf(v)<0) v="overview";
+    views.forEach(function(x){
+      document.getElementById(x).hidden=(x!==v);
+      var t=document.getElementById("tab-"+x); t.setAttribute("aria-selected",x===v?"true":"false"); t.tabIndex=x===v?0:-1;
+    });
+    document.querySelectorAll(".ds-nav-item[data-view]").forEach(function(a){
+      if(a.dataset.view===v) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current");
+    });
+    document.getElementById("page-title").textContent=titles[v];
+  }
+  document.querySelectorAll(".ds-tab").forEach(function(t){
+    t.addEventListener("click",function(){ history.replaceState(null,"","#"+t.dataset.view); show(t.dataset.view); });
+    t.addEventListener("keydown",function(e){
+      if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft") return;
+      var i=views.indexOf(t.dataset.view), n=views[(i+(e.key==="ArrowRight"?1:views.length-1))%views.length];
+      history.replaceState(null,"","#"+n); show(n); document.getElementById("tab-"+n).focus();
+    });
+  });
+  window.addEventListener("hashchange",function(){ show(location.hash.slice(1)); });
+  document.querySelectorAll(".ds-seg").forEach(function(seg){
+    seg.addEventListener("click",function(e){
+      var b=e.target.closest("button"); if(!b) return;
+      seg.querySelectorAll("button").forEach(function(x){ x.setAttribute("aria-pressed",x===b?"true":"false"); });
+    });
+  });
+  show(location.hash.slice(1));
+})();
+</script>
+</body>
+</html>

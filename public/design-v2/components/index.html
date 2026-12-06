@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Components · lumic design system v2</title>
+<link rel="stylesheet" href="/design-v2/tokens.css">
+<link rel="stylesheet" href="/design-v2/components.css">
+<style>
+  .sheet{display:flex;flex-direction:column;gap:var(--s-8);padding:var(--s-8) var(--s-6);max-width:var(--content-max);margin:0 auto}
+  .sheet-head{display:flex;flex-direction:column;gap:var(--s-2)}
+  .sheet-row{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s-3)}
+  .sheet h2{font-size:var(--fs-18);font-weight:var(--w-semibold);letter-spacing:var(--tr-h3);color:var(--ink-strong);margin-bottom:var(--s-3)}
+  .sheet-nav{width:var(--nav-w);border:var(--hair);border-radius:var(--r-3);background:var(--surface);padding:var(--s-3)}
+</style>
+</head>
+<body class="ds">
+<main class="sheet">
+  <div class="sheet-head">
+    <a class="ds-brand" href="/design-v2/" aria-label="lumic design system v2 preview">lum<span class="idot">&#305;<span class="idot-dot"></span></span>c</a>
+    <h1 class="ds-title">Components, design system v2</h1>
+    <p class="ds-muted">Example data only.</p>
+  </div>
+
+  <section>
+    <h2>Data cards</h2>
+    <div class="ds-grid ds-grid-4">
+      <div class="ds-card"><span class="ds-card-title">Spend</span><span class="ds-card-figure">$219,000</span><span class="ds-card-foot">Month to date <span class="ds-delta ds-delta-flat">&#9650; 6% vs last month</span></span></div>
+      <div class="ds-card"><span class="ds-card-title">Open POs</span><span class="ds-card-figure">24</span><span class="ds-card-foot">Today <span class="ds-delta ds-delta-good">&#9660; 3 vs last week</span></span></div>
+      <div class="ds-card"><span class="ds-card-title">Items below reorder point</span><span class="ds-card-figure">3</span><span class="ds-card-foot">Today <span class="ds-delta ds-delta-bad">&#9650; 1 vs yesterday</span></span></div>
+      <div class="ds-card" aria-busy="true"><span class="ds-card-title">Inventory on hand</span><span class="ds-skel ds-skel-figure" aria-hidden="true">$1.8M</span><span class="ds-card-foot">Loading</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Table</h2>
+    <div class="ds-panel">
+      <div class="ds-panel-head"><span class="ds-panel-title">Spend by vendor</span><span class="ds-panel-meta">Month to date, $</span></div>
+      <div class="ds-table-wrap">
+        <table class="ds-table">
+          <thead><tr><th scope="col">Vendor</th><th scope="col" class="ds-num">Spend</th><th scope="col" class="ds-num">Budget</th><th scope="col" class="ds-num">Variance</th><th scope="col">Status</th></tr></thead>
+          <tbody>
+            <tr><td>Northline Supply</td><td class="ds-num">64,000</td><td class="ds-num">60,000</td><td class="ds-num ds-neg">(4,000)</td><td><span class="ds-chip ds-chip-neg">Over budget</span></td></tr>
+            <tr><td>Harbor Packaging</td><td class="ds-num">50,000</td><td class="ds-num">52,000</td><td class="ds-num">2,000</td><td><span class="ds-chip ds-chip-pos">On budget</span></td></tr>
+            <tr aria-busy="true"><td><span class="ds-skel ds-skel-line" aria-hidden="true">Loading row</span></td><td><span class="ds-skel ds-skel-line" aria-hidden="true">00,000</span></td><td><span class="ds-skel ds-skel-line" aria-hidden="true">00,000</span></td><td><span class="ds-skel ds-skel-line" aria-hidden="true">0,000</span></td><td><span class="ds-skel ds-skel-line" aria-hidden="true">Status</span></td></tr>
+          </tbody>
+          <tfoot><tr><td>Total</td><td class="ds-num">114,000</td><td class="ds-num">112,000</td><td class="ds-num ds-neg">(2,000)</td><td></td></tr></tfoot>
+        </table>
+      </div>
+      <p class="ds-table-note">Rows are 32 px, figures are right-aligned, and the totals row sits in the footer.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Status chips</h2>
+    <div class="sheet-row">
+      <span class="ds-chip ds-chip-pos">Ready</span>
+      <span class="ds-chip">Draft</span>
+      <span class="ds-chip ds-chip-warn">On hold</span>
+      <span class="ds-chip ds-chip-neg">Failed check</span>
+      <span class="ds-chip ds-chip-info">Sent</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Buttons and inputs</h2>
+    <div class="sheet-row">
+      <button class="ds-btn ds-btn-primary" type="button">Approve batch</button>
+      <button class="ds-btn" type="button">Export CSV</button>
+      <button class="ds-btn ds-btn-ghost" type="button">Open vendor</button>
+      <button class="ds-btn" type="button" aria-busy="true">Export CSV</button>
+      <button class="ds-btn" type="button" disabled>Not available</button>
+      <a class="ds-btn ds-btn-primary ds-btn-lg" href="#">Book a call</a>
+    </div>
+    <div class="sheet-row" style="margin-top:var(--s-4);align-items:flex-start">
+      <label class="ds-field"><span>Vendor</span><input class="ds-input" type="text" name="vendor" value="Northline Supply" autocomplete="off"></label>
+      <label class="ds-field"><span>PO number</span><input class="ds-input" type="text" name="po" inputmode="numeric" value="10-4" aria-invalid="true" aria-describedby="po-err" autocomplete="off"><span class="ds-field-error" id="po-err">Use the full PO number, such as 104220.</span></label>
+    </div>
+  </section>
+
+  <section>
+    <h2>Tabs and segmented control</h2>
+    <div class="ds-tabs" role="tablist" aria-label="Sample tabs">
+      <button class="ds-tab" role="tab" aria-selected="true" type="button">Overview</button>
+      <button class="ds-tab" role="tab" aria-selected="false" type="button" tabindex="-1">PO queue</button>
+      <button class="ds-tab" role="tab" aria-selected="false" type="button" tabindex="-1">History</button>
+    </div>
+    <div class="sheet-row" style="margin-top:var(--s-4)">
+      <div class="ds-seg" role="group" aria-label="Period"><button type="button" aria-pressed="true">Month</button><button type="button" aria-pressed="false">Quarter</button><button type="button" aria-pressed="false">Year</button></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Side navigation</h2>
+    <nav class="sheet-nav" aria-label="Sample navigation">
+      <div class="ds-nav-group">
+        <span class="ds-nav-label">Pages</span>
+        <a class="ds-nav-item" href="#" aria-current="page">Overview</a>
+        <a class="ds-nav-item" href="#">PO queue <span class="ds-nav-count">6</span></a>
+        <a class="ds-nav-item" href="#">Vendors</a>
+      </div>
+    </nav>
+  </section>
+
+  <section>
+    <h2>Empty state</h2>
+    <div class="ds-panel">
+      <div class="ds-empty">
+        <span class="ds-empty-title">No exceptions today</span>
+        <p>A line that fails a check shows here with the reason.</p>
+        <button class="ds-btn" type="button">See yesterday</button>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>
