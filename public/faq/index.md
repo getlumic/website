@@ -33,6 +33,10 @@ Only what its job needs. lumic gives each agent access to the screens and record
 
 A person on your team. The agent makes the entry, and a person checks it and approves it before anything posts. The final post stays in your hands.
 
+### Does lumic replace employees?
+
+lumic’s aim isn’t to help a business run with a smaller team. The people already there can take on more work, and a person on that team still approves what the agent does.
+
 ### How long does it take to go live?
 
 Weeks, not quarters. After the on-site day, lumic builds and tests the agent in your systems, then it goes live and lumic keeps it working.

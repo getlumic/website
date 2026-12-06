@@ -2,7 +2,7 @@
 title: "lumic | AI agents for ERP and accounting systems, St. Louis"
 description: "lumic (get-lumic.com) is a St. Louis AI automation firm. Its AI agents work with the ERP and accounting systems you run, on site or remotely."
 canonical: https://get-lumic.com/
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 ---
 
 # lumic | AI agents for ERP and accounting systems, St. Louis
@@ -219,6 +219,10 @@ FDE stands for Forward Deployed Engineer. lumic’s FDEs are engineers who come 
 
 A person on your team. The agent makes the entry, and a person checks it and approves it before anything posts. The final post stays in your hands.
 
+### Does lumic replace employees?
+
+lumic’s aim isn’t to help a business run with a smaller team. The people already there can take on more work, and a person on that team still approves what the agent does.
+
 ### How long does it take to go live?
 
 Weeks, not quarters. After the on-site day, lumic builds and tests the agent in your systems, then it goes live and lumic keeps it working.
@@ -262,6 +266,10 @@ FDE stands for Forward Deployed Engineer. lumic’s FDEs are engineers who come 
 ### Who approves what the agent does?
 
 A person on your team. The agent makes the entry, and a person checks it and approves it before anything posts. The final post stays in your hands.
+
+### Does lumic replace employees?
+
+lumic’s aim isn’t to help a business run with a smaller team. The people already there can take on more work, and a person on that team still approves what the agent does.
 
 ### How long does it take to go live?
 

@@ -20,7 +20,7 @@
    "email": "hello@get-lumic.com",
    "telephone": "+1-618-979-6837",
    "slogan": "AI that works with your systems and keeps working.",
-   "description": "lumic is a St. Louis AI automation firm that can work with businesses anywhere in the United States. Its Forward Deployed Engineers build AI into any process, in any system a business runs. For example, they build AI agents that work with the ERP and accounting systems a small or mid-sized business already runs, including Sage 100, NetSuite and QuickBooks, on jobs such as accounts payable, invoice-to-PO matching, cash receipts and month-end close. A remote engagement starts from a few hours of recorded workflow sessions, which are screen recordings of the client's own process. No on-site work is needed. On-site days are available in Greater St. Louis. A person on the client's team approves what matters.",
+   "description": "lumic is a St. Louis AI automation firm that can work with businesses anywhere in the United States. Its Forward Deployed Engineers build AI into any process, in any system a business runs. For example, they build AI agents that work with the ERP and accounting systems a small or mid-sized business already runs, including Sage 100, NetSuite and QuickBooks, on jobs such as accounts payable, invoice-to-PO matching, cash receipts and month-end close. A remote engagement starts from a few hours of recorded workflow sessions, which are screen recordings of the client's own process. No on-site work is needed. On-site days are available in Greater St. Louis. A person on the client's team approves what matters. lumic helps a business grow with the team it already has.",
    "disambiguatingDescription": "lumic (get-lumic.com) is a St. Louis AI automation firm that can work with businesses anywhere in the United States. It is not lumic.ai, LUMIQ (lumiq.ai), Lumicera, Lumico, getlumic.com, LUMIC Sistemas (lumic.com.br) or lumic.fr, and it is not affiliated with Lumic lighting products (trylumic.com).",
    "address": {
     "@type": "PostalAddress",
@@ -463,6 +463,14 @@
     },
     {
      "@type": "Question",
+     "name": "Does lumic replace employees?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "lumic’s aim isn’t to help a business run with a smaller team. The people already there can take on more work, and a person on that team still approves what the agent does."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "How long does it take to go live?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -497,7 +505,7 @@
    "isPartOf": {
     "@id": "https://get-lumic.com/#website"
    },
-   "dateModified": "2026-12-05"
+   "dateModified": "2026-12-06"
   },
   {
    "@type": "WebPage",
@@ -2237,7 +2245,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/how-lumic-works/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-06"
   },
   {
    "@type": "BreadcrumbList",
@@ -3673,6 +3681,14 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "A person on your team. The agent makes the entry, and a person checks it and approves it before anything posts. The final post stays in your hands."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does lumic replace employees?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "lumic’s aim isn’t to help a business run with a smaller team. The people already there can take on more work, and a person on that team still approves what the agent does."
      }
     },
     {
