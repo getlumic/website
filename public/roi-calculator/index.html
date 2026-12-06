@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<!-- get-lumic.com: written by scripts/build_roi_page.py. Edit that script, roi.css and roi.js, not this file. NOINDEX PREVIEW (R3-5): remove the noindex meta and the worker header only on Christian's go-live words. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ROI calculator: hours and dollars saved by automating manual work | lumic</title>
+<meta name="description" content="Count the hours, people and costs on your side, then see what automating the work would save each year. The formulas are all on the page, and it&#x27;s an estimate rather than a quote.">
+<link rel="canonical" href="https://get-lumic.com/roi-calculator/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/instrument-sans-latin.2ee17598a9.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/instrument-serif-italic-latin.5a51946dff.woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/roi-calculator/roi.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/" aria-label="lumic home">lum<span class="idot">&#305;<span class="idot-dot"></span></span>c</a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="/services/">Services</a></li>
+        <li><a href="/managed-ai/">Managed AI</a></li>
+        <li class="nav-opt"><a href="/how-lumic-works/">How lumic works</a></li>
+        <li><a href="/pricing/">Pricing</a></li>
+        <li><a href="/st-louis/">St. Louis</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-p" href="https://cal.com/lumic/20-minute-call" target="_blank" rel="noopener">Book a call <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+  </div>
+</header>
+
+<main id="main">
+<!-- ============ HERO ============ -->
+<section class="hero page-hero" id="top">
+  <div class="wrap hero-grid solo">
+    <div>
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">ROI calculator</li></ol></nav>
+      <h1>The ROI of automating a job, <em class="s">with the arithmetic showing.</em></h1>
+      <p class="lead">Enter your own numbers. The page shows hours and dollars saved per year and the months a build takes to pay back, with every formula on the page. It runs in your browser, and nothing you type is sent anywhere.</p>
+    </div>
+  </div>
+</section>
+
+<div class="roi">
+<!-- ============ INPUTS ============ -->
+<section class="roi-sec" id="inputs" aria-labelledby="inputs-h">
+  <div class="wrap">
+    <div class="roi-card">
+      <div class="roi-head">
+        <h2 id="inputs-h">Your numbers</h2>
+        <a class="roi-jump" href="#estimate">Go to your estimate</a>
+      </div>
+      <p class="roi-sub">Put in what your team does by hand today. Amounts are in US dollars, and the estimate follows as you type.</p>
+      
+      <form class="roi-form" id="roi-form" novalidate>
+        <div class="roi-grid">
+      <div class="roi-field">
+        <label for="roi-hours">How many hours does one person spend on this each week?</label>
+        <div class="roi-ctl" id="roi-hours-ctl"><input id="roi-hours" name="hours" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="roi-hours-hint roi-hours-err" aria-required="true"><span class="roi-aff roi-suf" aria-hidden="true">hrs</span></div>
+        <p class="roi-hint" id="roi-hours-hint">Count a typical week.</p>
+        <p class="roi-err" id="roi-hours-err"></p>
+      </div>
+      <div class="roi-field">
+        <label for="roi-people">How many people do it?</label>
+        <div class="roi-ctl" id="roi-people-ctl"><input id="roi-people" name="people" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="roi-people-hint roi-people-err" aria-required="true"></div>
+        <p class="roi-hint" id="roi-people-hint">Use a decimal for part-time, such as 0.5.</p>
+        <p class="roi-err" id="roi-people-err"></p>
+      </div>
+      <div class="roi-field">
+        <label for="roi-cost">What does an hour of their time cost, with benefits and overhead?</label>
+        <div class="roi-ctl" id="roi-cost-ctl"><span class="roi-aff roi-pre" aria-hidden="true">$</span><input id="roi-cost" name="cost" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="roi-cost-hint roi-cost-err" aria-required="true"><span class="roi-aff roi-suf" aria-hidden="true">/hr</span></div>
+        <p class="roi-hint" id="roi-cost-hint">A fully loaded rate, not just pay.</p>
+        <p class="roi-err" id="roi-cost-err"></p>
+      </div>
+      <div class="roi-field">
+        <label for="roi-rework">What share of the work gets redone?</label>
+        <div class="roi-ctl" id="roi-rework-ctl"><input id="roi-rework" name="rework" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="roi-rework-hint roi-rework-err"><span class="roi-aff roi-suf" aria-hidden="true">%</span></div>
+        <p class="roi-hint" id="roi-rework-hint">Leave blank to count it as 0.</p>
+        <p class="roi-err" id="roi-rework-err"></p>
+      </div>
+      <div class="roi-field">
+        <label for="roi-share">What share could be automated?</label>
+        <div class="roi-ctl" id="roi-share-ctl"><input id="roi-share" name="share" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="roi-share-hint roi-share-err" aria-required="true"><span class="roi-aff roi-suf" aria-hidden="true">%</span></div>
+        <p class="roi-hint" id="roi-share-hint">Only this share counts toward savings.</p>
+        <p class="roi-err" id="roi-share-err"></p>
+      </div>
+      <div class="roi-field">
+        <label for="roi-build">What would a build cost, one time?</label>
+        <div class="roi-ctl" id="roi-build-ctl"><span class="roi-aff roi-pre" aria-hidden="true">$</span><input id="roi-build" name="build" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="roi-build-hint roi-build-err"></div>
+        <p class="roi-hint" id="roi-build-hint">Your own figure, since a proposal sets the real cost.</p>
+        <p class="roi-err" id="roi-build-err"></p>
+      </div>
+      <div class="roi-field">
+        <label for="roi-run">What would it cost to run each month?</label>
+        <div class="roi-ctl" id="roi-run-ctl"><span class="roi-aff roi-pre" aria-hidden="true">$</span><input id="roi-run" name="run" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="roi-run-hint roi-run-err"><span class="roi-aff roi-suf" aria-hidden="true">/mo</span></div>
+        <p class="roi-hint" id="roi-run-hint">Optional, and it comes off the savings.</p>
+        <p class="roi-err" id="roi-run-err"></p>
+      </div>
+      <div class="roi-field">
+        <label for="roi-weeks">How many weeks a year do they work?</label>
+        <div class="roi-ctl" id="roi-weeks-ctl"><input id="roi-weeks" name="weeks" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="roi-weeks-hint roi-weeks-err" aria-required="true" value="48"><span class="roi-aff roi-suf" aria-hidden="true">wks</span></div>
+        <p class="roi-hint" id="roi-weeks-hint">48 allows for time off, so change it if yours differs.</p>
+        <p class="roi-err" id="roi-weeks-err"></p>
+      </div>
+        </div>
+        <div class="roi-act">
+          <button class="roi-btn" type="button" id="roi-example" aria-describedby="roi-note">Use example numbers</button>
+          <button class="roi-btn" type="button" id="roi-clear">Clear all</button>
+          <p class="roi-note" id="roi-note">The example is 10 hours a week each for 3 people at $45 an hour, with 10% rework, half of it automated, a $20,000 build and $500 a month to run. It isn't a benchmark.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ESTIMATE ============ -->
+<section class="roi-sec" id="estimate" aria-labelledby="estimate-h">
+  <div class="wrap">
+    <div class="roi-card">
+      <div class="roi-head">
+        <h2 id="estimate-h">Your estimate</h2>
+        <span class="roi-chip"><span aria-hidden="true">≈</span> Estimate only</span>
+      </div>
+      <p class="roi-sum" id="roi-sum" role="status" aria-atomic="true">Fill in the numbers above and your estimate shows up here.</p>
+      <div class="roi-tablewrap">
+        <table class="roi-table" aria-labelledby="table-h">
+          <caption id="table-h">The arithmetic, using your numbers</caption>
+          <colgroup><col class="col-step"><col class="col-calc"><col class="col-val"></colgroup>
+          <thead><tr><th scope="col">Step</th><th scope="col" class="calc">Calculation</th><th scope="col" class="v">Result</th></tr></thead>
+          <tbody>
+          <tr><th scope="row">Manual hours per week<span class="calc-m">Hours per person × people</span></th><td class="calc">Hours per person × people</td><td class="v" data-k="manual" data-empty>Not yet</td></tr>
+          <tr><th scope="row">Rework hours per week<span class="calc-m">Manual hours × rework rate</span></th><td class="calc">Manual hours × rework rate</td><td class="v" data-k="rework" data-empty>Not yet</td></tr>
+          <tr><th scope="row">Hours per week now<span class="calc-m">Manual hours + rework hours</span></th><td class="calc">Manual hours + rework hours</td><td class="v" data-k="now" data-empty>Not yet</td></tr>
+          <tr><th scope="row">Hours saved per week<span class="calc-m">Hours per week now × share automated</span></th><td class="calc">Hours per week now × share automated</td><td class="v" data-k="saved-wk" data-empty>Not yet</td></tr>
+          <tr class="tot"><th scope="row">Hours saved per year<span class="calc-m">Hours saved per week × working weeks</span></th><td class="calc">Hours saved per week × working weeks</td><td class="v" data-k="saved-yr" data-empty>Not yet</td></tr>
+          <tr><th scope="row">Savings per year<span class="calc-m">Hours saved per year × loaded hourly cost</span></th><td class="calc">Hours saved per year × loaded hourly cost</td><td class="v" data-k="gross" data-empty>Not yet</td></tr>
+          <tr><th scope="row">Running cost per year<span class="calc-m">Monthly running cost × 12</span></th><td class="calc">Monthly running cost × 12</td><td class="v" data-k="runyr" data-empty>Not yet</td></tr>
+          <tr class="tot"><th scope="row">Net savings per year<span class="calc-m">Savings per year − running cost per year</span></th><td class="calc">Savings per year − running cost per year</td><td class="v" data-k="net" data-empty>Not yet</td></tr>
+          <tr><th scope="row">Build cost, one time<span class="calc-m">The figure you entered</span></th><td class="calc">The figure you entered</td><td class="v" data-k="buildrow" data-empty>Not yet</td></tr>
+          <tr class="tot"><th scope="row">Payback<span class="calc-m">Build cost ÷ (net savings per year ÷ 12)</span></th><td class="calc">Build cost ÷ (net savings per year ÷ 12)</td><td class="v" data-k="payback" data-empty>Not yet</td></tr>
+          </tbody>
+          <tbody>
+          <tr class="grp"><th scope="colgroup" colspan="3">Cautious case: only half of the automatable share works out</th></tr>
+          <tr><th scope="row">Net savings per year<span class="calc-m">Savings per year ÷ 2 − running cost per year</span></th><td class="calc">Savings per year ÷ 2 − running cost per year</td><td class="v" data-k="net-half" data-empty>Not yet</td></tr>
+          <tr><th scope="row">Payback<span class="calc-m">Build cost ÷ (net savings, cautious case ÷ 12)</span></th><td class="calc">Build cost ÷ (net savings, cautious case ÷ 12)</td><td class="v" data-k="payback-half" data-empty>Not yet</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="roi-disc">That's an estimate, not a quote. It's built only from the numbers you typed in, and it doesn't promise any savings. For real scope and cost you'd want a written proposal.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT IS BUILT ============ -->
+<section class="roi-sec" id="how" aria-labelledby="how-h" style="padding-bottom:clamp(40px,5vw,72px)">
+  <div class="wrap">
+    <h2 id="how-h">How the estimate is built</h2>
+    <div class="roi-how" style="margin-top:var(--s-6)">
+      <div class="col">
+        <h3>The steps</h3>
+        <ol>
+          <li>Manual hours per week = hours per person × people.</li>
+          <li>Rework hours per week = manual hours × rework rate. A redo takes as long as the original pass.</li>
+          <li>Hours per week now = manual hours + rework hours.</li>
+          <li>Hours saved per week = hours per week now × the share that can be automated.</li>
+          <li>Hours saved per year = hours saved per week × working weeks.</li>
+          <li>Savings per year = hours saved per year × loaded hourly cost.</li>
+          <li>Net savings per year = savings per year − (monthly running cost × 12).</li>
+          <li>Payback in months = build cost ÷ (net savings per year ÷ 12).</li>
+        </ol>
+        <p class="roi-sub">Hours show rounded, but the math keeps the decimals.</p>
+      </div>
+      <div class="col">
+        <h3>Why it leans cautious</h3>
+        <ul>
+          <li>Only the share you say can be automated counts.</li>
+          <li>Working weeks start at 48, not 52.</li>
+          <li>Running cost comes off the savings.</li>
+          <li>The cautious case halves the automatable share, so you can see how much the answer depends on it.</li>
+          <li>No growth, no raises and no discounting.</li>
+        </ul>
+        <h3>What it does not cover</h3>
+        <ul>
+          <li>Savings are assumed to start the day the automation goes live. Real projects take time to settle.</li>
+          <li>Freed hours are valued at the loaded hourly cost, whether they become overtime saved, a hire avoided or time spent on other work. Only you know which.</li>
+          <li>Faster closes, fewer late fees and better data are real, and they are not priced here.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact" aria-labelledby="contact-h" style="padding-top:clamp(40px,5vw,64px);padding-bottom:clamp(56px,6vw,88px)">
+  <div class="wrap">
+    <div class="cc rv">
+      <div class="cc-l">
+        <h2 id="contact-h">Based in St.&nbsp;Louis. Start with a <em class="s">conversation.</em></h2>
+        <div class="cc-act">
+          <a class="btn btn-p" href="https://cal.com/lumic/20-minute-call" target="_blank" rel="noopener">Book a call <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          <span class="or">or write to lumic</span>
+          <a class="ce-mail" href="mailto:hello@get-lumic.com?subject=lumic%20intro%20call">hello@get-lumic.com <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        </div>
+      </div>
+      <div class="cc-r">
+        <div class="who">
+          <div class="faces"><img src="/img/founders/christian.jpg" alt="Christian Gonzenbach" width="56" height="56" loading="lazy" decoding="async"><img src="/img/founders/josh.jpg" alt="Joshua Wittenauer" width="56" height="56" loading="lazy" decoding="async"></div>
+          <p>Every engagement is led by <b>a senior FDE</b>.</p>
+        </div>
+        <div>
+          <p class="cc-k">How to start</p>
+          <ol class="nx">
+            <li><span class="n">1</span><div><b>A 20&#8209;minute call.</b><span>You walk the team through the work your people do by hand.</span></div></li>
+            <li><span class="n">2</span><div><b>An on-site day or recorded workflow sessions.</b><span>In Greater St.&nbsp;Louis, lumic&rsquo;s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.</span></div></li>
+            <li><span class="n">3</span><div><b>A written proposal.</b><span>What lumic would build, the timeline, and the cost.</span></div></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div>
+        <a class="brand" href="/" aria-label="lumic home">lum<span class="idot">&#305;<span class="idot-dot"></span></span>c</a>
+        <p>AI that works with your systems and keeps working.</p>
+        <p><a href="tel:+16189796837">(618) 979-6837</a></p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="f-links">
+          <li><a href="/#demo">Demo</a></li>
+          <li><a href="/services/">Services</a></li>
+          <li><a href="/ai-implementation/">AI implementation</a></li>
+          <li><a href="/managed-ai/">Managed AI</a></li>
+          <li><a href="/ai-consulting/">AI consulting</a></li>
+          <li><a href="/ai-agent-skills/">AI agent skills</a></li>
+          <li><a href="/services/ap-automation/">AP automation</a></li>
+          <li><a href="/services/cash-receipts-and-collections/">Cash receipts</a></li>
+          <li><a href="/services/payroll/">Payroll</a></li>
+          <li><a href="/services/month-end-close/">Month-end close</a></li>
+          <li><a href="/services/dashboards-and-reporting/">Dashboards</a></li>
+          <li><a href="/systems/">AI for ERP</a></li>
+          <li><a href="/remote-ai-automation/">Remote AI automation</a></li>
+          <li><a href="/industries/manufacturing/">Manufacturing</a></li>
+          <li><a href="/industries/distribution/">Distribution</a></li>
+          <li><a href="/industries/service-firms/">Service firms</a></li>
+          <li><a href="/portfolio/">Portfolio</a></li>
+          <li><a href="/how-lumic-works/">How lumic works</a></li>
+          <li><a href="/how-lumic-works/#leadership">Leadership</a></li>
+          <li><a href="/guardrails/">Guardrails</a></li>
+          <li><a href="/pricing/">Pricing</a></li>
+          <li><a href="/st-louis/">St. Louis</a></li>
+          <li><a href="/st-louis/ai-consulting/">AI consulting, St. Louis</a></li>
+          <li><a href="/st-louis/ai-automation/">AI automation, St. Louis</a></li>
+          <li><a href="/st-louis/metro-east/">Metro East</a></li>
+          <li><a href="/forward-deployed-engineers/">Forward Deployed Engineers</a></li>
+          <li><a href="/forward-deployed-engineers/small-business/">FDEs for small business</a></li>
+          <li><a href="/faq/">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="https://www.linkedin.com/company/get-lumic" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="f-bot"><span>© 2026 lumic</span><a href="/st-louis/">Serving Greater St. Louis, Missouri and Illinois</a><a href="/privacy/">Privacy</a></p>
+  </div>
+</footer>
+
+<script>window.ROI_ERR_ICON='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6.2"/><path d="M8 4.8v3.6M8 11.1v.1"/></svg>';</script>
+<script src="/site.js"></script>
+<script src="/roi-calculator/roi.js" defer></script>
+</body>
+</html>
