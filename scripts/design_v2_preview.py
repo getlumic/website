@@ -88,7 +88,7 @@ SUBS = [
     ("<title>Sealers — Canonical UI Mockup</title>", "<title>Purchasing overview · Example Co · today's dashboard look</title>\n" + NOINDEX),
     ("Sealers Inc.", "Example Co"),
     ("MTD Spend", "Spend"), ("$284,310", "$219,000"), ("6.2%", "6%"),
-    ("$512,400 committed", "$510,000 committed"), ("$1.84M", "$1.8M"), ("2.1%", "2%"),
+    ("$512,400 committed", "$510,000 committed"), ('<div class="kpi-value">37</div>', '<div class="kpi-value">24</div>'), ("$1.84M", "$1.8M"), ("2.1%", "2%"),
     ("Avg landed cost", "Items below reorder"), ('<div class="kpi-value">+1.4%</div>', '<div class="kpi-value">3</div>'), ("trailing 90 days", "today"),
     ("<b>Palmer Holland</b> price up <span class=\"n\">8%</span>", "<b>Harbor Packaging</b> price up <span class=\"n\">8%</span>"),
     ("<b>VI import</b> ran clean · 41 lines", "<b>Bill import</b> ran clean · 40 lines"),

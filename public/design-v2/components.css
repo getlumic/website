@@ -172,7 +172,7 @@
   .ds-nav{position:static;height:auto;flex-direction:row;align-items:center;gap:var(--s-3);padding:var(--s-2) var(--s-4);border-right:0;border-bottom:var(--hair);overflow-x:auto}
   .ds-nav-head{flex-direction:row;align-items:baseline;gap:var(--s-2);padding:0}
   .ds-nav-group{flex-direction:row}
-  .ds-nav-label,.ds-nav-foot{display:none}
+  .ds-nav-label,.ds-nav-foot,.ds-nav-org{display:none}
   .ds-nav-item{white-space:nowrap;min-height:var(--ctl-h-lg)}
   .ds-topbar{position:static;flex-wrap:wrap;padding:var(--s-3) var(--s-4)}
   .ds-scope{padding:var(--s-2) var(--s-4)}
