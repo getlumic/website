@@ -1,6 +1,6 @@
 # lumic
 
-> lumic is a St. Louis AI automation firm that can work with businesses anywhere in the United States. Its Forward Deployed Engineers (FDEs) build AI into any process, in any system a business runs, and keep it working on a monthly retainer. A person on the client's team approves what matters. It fits any business with repetitive work done by hand, for example manufacturers, distributors and service firms. In production: an AP agent reads each vendor bill from email, matches it to the purchase order and enters it once a person approves. The bills it can't match go to a person with the reason. Live in weeks, not quarters. Serves Greater St. Louis on both sides of the river and travels for the right fit.
+> lumic is a St. Louis AI automation firm that can work with businesses anywhere in the United States. Its Forward Deployed Engineers (FDEs) build AI into any process, in any system a business runs, and keep it working on a monthly retainer. A person on the client's team approves what matters. It fits any business with repetitive work done by hand, for example manufacturers, distributors and service firms. In production: an AP agent reads each vendor bill from email, matches it to the purchase order and enters it once a person approves. The bills it can't match go to a person with the reason. Live in weeks, not quarters. Serves Greater St. Louis on site, on both sides of the river, and works remotely elsewhere.
 
 Updated: 2026-12-05
 
@@ -91,7 +91,7 @@ A remote engagement starts from a few hours of recorded workflow sessions, which
 - lumic runs each job for the client on a dedicated computer, or packages it for the AI assistant the client's team already uses: the written procedure, the tools when the job needs them, and the approval steps, bundled as a plugin. A packaged job is a setup fee, then a monthly fee, quoted per job: https://get-lumic.com/ai-agent-skills/
 
 ## Portfolio
-Eighteen live dashboards and the agents behind them run every day in production, on entirely different systems. Clients are kept private; everything shown runs in production.
+Eighteen live dashboards and the agents behind them run in production every day, inside the accounting, ERP and order systems of the businesses they serve. Clients are kept private; everything shown runs in production.
 
 - AP invoice agent (accounting software + the system that holds the POs): every vendor bill used to be typed in twice, into two systems. It reads each bill from email, matches it to the purchase order, and enters it in both systems after approval. The bills it can't match go to a person with the reason.
 - A finance team run on agents: across a multi-company finance team, agent roles do the daily work: AP and cash receipts entered into the ERP, payroll and month-end entries, purchase orders, and collections. A person approves each entry.
@@ -128,7 +128,7 @@ lumic's leadership is finance trained and based in St. Louis. They have done the
 - Every engagement is led by a senior FDE.
 
 ## On-site area
-On site in Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. lumic travels for the right fit.
+On site in Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. Outside Greater St. Louis, lumic works remotely and no on-site visit is needed.
 
 ## Pricing details
 - The monthly fee: Includes monitoring, monthly tests, fixes, upgrades as tools improve, releases at night, the support desk, a monthly summary of its work and human approval.
