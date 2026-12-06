@@ -1244,6 +1244,10 @@
       "a": "A St. Louis AI automation firm. Its Forward Deployed Engineers (FDEs) build AI into the processes and systems a business already runs, then keep it working on a monthly retainer."
     },
     {
+      "q": "Aim",
+      "a": "lumic builds agents for the repetitive work a team already does by hand, so those same people can take on more, and this isn't a tool for cutting the team."
+    },
+    {
       "q": "Where",
       "a": "Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere else in the United States remotely, from recorded workflow sessions.",
       "page": true
@@ -1296,6 +1300,11 @@
     {
       "q": "Who approves what the agent does?",
       "a": "A person on your team. The agent makes the entry, and a person checks it and approves it before anything posts. The final post stays in your hands.",
+      "home": true
+    },
+    {
+      "q": "Does lumic replace employees?",
+      "a": "lumic's aim isn't to help a business run with a smaller team. The people already there can take on more work, and a person on that team still approves what the agent does.",
       "home": true
     },
     {
