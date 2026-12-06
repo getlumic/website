@@ -483,7 +483,7 @@ All questions: https://get-lumic.com/faq/
 title: "Custom AI implementation for small and mid-size businesses"
 description: "lumic's FDEs build custom AI into any process and any system, through an API or the screen, check every document's math and keep it all working."
 canonical: https://get-lumic.com/ai-implementation/
-last_updated: 2026-12-02
+last_updated: 2026-12-06
 ---
 
 # Custom AI implementation for small and mid-size businesses
@@ -2971,7 +2971,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Pricing: custom AI implementation and managed AI | lumic"
 description: "Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope."
 canonical: https://get-lumic.com/pricing/
-last_updated: 2026-12-02
+last_updated: 2026-12-06
 ---
 
 # Pricing: custom AI implementation and managed AI | lumic

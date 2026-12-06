@@ -101,6 +101,10 @@ FOUR_STEPS = f"""<ol class="steps s4 rv">
 # The same four steps with their price lines taken out, for a page that shows the prices in one other place
 # (/how-lumic-works/: its "lumic at a glance" block carries all four price lines). {{four_steps_plain}}
 FOUR_STEPS_PLAIN = re.sub(r'<p style="margin-top:10px"><strong>.*?</strong></p>', "", FOUR_STEPS)
+# Shared blocks a page can render; a page's date moves when one it renders changes (shared_block_date).
+SHARED_BLOCKS = {"four_steps": FOUR_STEPS, "four_steps_plain": FOUR_STEPS_PLAIN, "fee_covers": FEE_COVERS, "fee_covers_line": FEE_COVERS_LINE,
+                 "fee_covers_short": FEE_COVERS_SHORT, "price_build": PRICE_BUILD, "price_agents": PRICE_AGENTS,
+                 "price_build_line": PRICE_BUILD_LINE, "price_final": PRICE_FINAL}
 assert FOUR_STEPS_PLAIN.count("$") == 0 and FOUR_STEPS_PLAIN.count('class="step"') == 4
 
 
@@ -329,7 +333,29 @@ def page_lastmod(p):
         dates.append(section_lastmod("faq", lambda items: items))
     if p["id"] == "how-lumic-works":
         dates.append(section_lastmod("glance", lambda items: [g for g in items if g.get("page")]))
+    # Shared blocks set in this script (SEO & AEO 2026-12-06: /pricing/ and /ai-implementation/ kept old dates after the
+    # Managed AI step and fee lines changed). A page that renders a block takes the date that block's text last changed.
+    src = files[0].read_text(encoding="utf-8")
+    dates += [shared_block_date(k) for k in SHARED_BLOCKS if "{{" + k + "}}" in src]
     return max(dates)
+
+
+SHARED_BLOCKS_FILE = ROOT / "scripts" / "shared-blocks.json"
+_SB = {}
+
+
+def shared_block_date(key):
+    """The date a shared block's text last changed, kept in scripts/shared-blocks.json by its sha256. A changed block gets
+    today's date and the file is rewritten; commit it with the build so the next build keeps the date."""
+    import hashlib
+    if not _SB:
+        _SB.update(json.loads(SHARED_BLOCKS_FILE.read_text(encoding="utf-8")) if SHARED_BLOCKS_FILE.exists() else {"_": {}})
+    sha = hashlib.sha256(SHARED_BLOCKS[key].encode("utf-8")).hexdigest()[:16]
+    rec = _SB.get(key)
+    if not rec or rec["sha"] != sha:
+        _SB[key] = rec = {"sha": sha, "date": datetime.date.today().isoformat()}
+        SHARED_BLOCKS_FILE.write_text(json.dumps({k: v for k, v in sorted(_SB.items()) if k != "_"}, indent=2) + "\n", encoding="utf-8", newline="\n")
+    return rec["date"]
 
 
 _PJ_AT = {}
