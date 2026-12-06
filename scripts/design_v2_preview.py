@@ -82,6 +82,7 @@ for src, rel in (("sample-dashboard.html", "dashboard/index.html"), ("components
 dcss = re.sub(r"/\*.*?\*/", "", (CANON / "dashboard.css").read_text(encoding="utf-8"), flags=re.S)   # comments name the client
 (OUT / "dashboard-current" / "dashboard.css").write_text(dcss, encoding="utf-8", newline="\n")
 d = (CANON / "index.html").read_text(encoding="utf-8")
+d = re.sub(r"<!--\s*CANONICAL UI MOCKUP.*?flagged with <!-- component: \.\.\. --> comments\.\s*-->", "", d, flags=re.S)  # header comment nests a comment
 d = re.sub(r"<!--.*?-->", "", d, flags=re.S)
 SUBS = [
     ("<title>Sealers — Canonical UI Mockup</title>", "<title>Purchasing overview · Example Co · today's dashboard look</title>\n" + NOINDEX),
