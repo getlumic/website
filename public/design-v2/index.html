@@ -22,6 +22,8 @@
   .cmp-label b{font-weight:var(--w-semibold);color:var(--ink-strong)}
   .cmp-frame{position:relative;aspect-ratio:1440/900;overflow:hidden;border:var(--hair);border-radius:var(--r-3);background:var(--surface);box-shadow:var(--shadow);container-type:inline-size}
   .cmp-frame iframe{position:absolute;left:0;top:0;width:1440px;height:900px;border:0;transform-origin:0 0;transform:scale(var(--k,.45))}
+  .cmp-frame.tall{aspect-ratio:1440/1560}
+  .cmp-frame.tall iframe{height:1560px}
   @media (max-width:860px){.cmp-pair{grid-template-columns:minmax(0,1fr)}.cmp{padding:var(--s-6) var(--s-4) var(--s-12)}}
 </style>
 </head>
@@ -44,16 +46,16 @@
   <section class="cmp-sec" aria-labelledby="s-dash">
     <h2 id="s-dash">2. Sample dashboard, example data</h2>
     <div class="cmp-pair">
-      <div class="cmp-side"><div class="cmp-label"><b>Today</b><a href="/design-v2/dashboard-current/">Open full page</a></div><div class="cmp-frame"><iframe src="/design-v2/dashboard-current/" title="Sample dashboard in today's look" loading="lazy" tabindex="-1"></iframe></div></div>
-      <div class="cmp-side"><div class="cmp-label"><b>v2</b><a href="/design-v2/dashboard/">Open full page</a></div><div class="cmp-frame"><iframe src="/design-v2/dashboard/" title="Sample dashboard on v2" loading="lazy" tabindex="-1"></iframe></div></div>
+      <div class="cmp-side"><div class="cmp-label"><b>Today</b><a href="/design-v2/dashboard-current/">Open full page</a></div><div class="cmp-frame tall"><iframe src="/design-v2/dashboard-current/" title="Sample dashboard in today's look" loading="lazy" tabindex="-1"></iframe></div></div>
+      <div class="cmp-side"><div class="cmp-label"><b>v2</b><a href="/design-v2/dashboard/">Open full page</a></div><div class="cmp-frame tall"><iframe src="/design-v2/dashboard/" title="Sample dashboard on v2" loading="lazy" tabindex="-1"></iframe></div></div>
     </div>
   </section>
 
   <section class="cmp-sec" aria-labelledby="s-comp">
     <h2 id="s-comp">3. Components</h2>
     <div class="cmp-pair">
-      <div class="cmp-side"><div class="cmp-label"><b>Today</b><a href="/design-v2/components-current/">Open full page</a></div><div class="cmp-frame"><iframe src="/design-v2/components-current/" title="Components in today's look" loading="lazy" tabindex="-1"></iframe></div></div>
-      <div class="cmp-side"><div class="cmp-label"><b>v2</b><a href="/design-v2/components/">Open full page</a></div><div class="cmp-frame"><iframe src="/design-v2/components/" title="Components on v2" loading="lazy" tabindex="-1"></iframe></div></div>
+      <div class="cmp-side"><div class="cmp-label"><b>Today</b><a href="/design-v2/components-current/">Open full page</a></div><div class="cmp-frame tall"><iframe src="/design-v2/components-current/" title="Components in today's look" loading="lazy" tabindex="-1"></iframe></div></div>
+      <div class="cmp-side"><div class="cmp-label"><b>v2</b><a href="/design-v2/components/">Open full page</a></div><div class="cmp-frame tall"><iframe src="/design-v2/components/" title="Components on v2" loading="lazy" tabindex="-1"></iframe></div></div>
     </div>
   </section>
 </main>

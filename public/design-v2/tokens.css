@@ -42,6 +42,9 @@
   --warn:#975a06; --warn-bg:#fdf3e2;   /* 5.1:1 */
   --info:var(--primary-d); --info-bg:var(--primary-wash);
 
+  /* Chart series: indigo and neutrals only, kept apart from status colors so a series never reads as good or bad */
+  --chart-1:#5e5ce6; --chart-2:#1e293b; --chart-3:#9b99f2; --chart-4:#7d889b; --chart-5:#c9c8f8;
+
   /* Type */
   --sans:"Instrument Sans","Instrument Sans Fallback",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --serif:"Instrument Serif","Instrument Serif Fallback",ui-serif,Georgia,serif;
@@ -83,7 +86,8 @@
   --dur-1:150ms; --dur-2:200ms; --dur-3:250ms;
 
   /* Density and shell */
-  --row-h:32px;                 /* table rows */
+  --row-h:32px;                 /* table rows, default */
+  --row-h-compact:28px;         /* table rows, compact (long ledgers) */
   --ctl-h:32px;                 /* dashboard buttons, inputs, tabs */
   --ctl-h-lg:44px;              /* site buttons and every touch target on a phone */
   --nav-w:248px;
@@ -91,7 +95,16 @@
   --content-max:1440px;
 
   /* Focus: one ring everywhere */
-  --focus:0 0 0 2px var(--surface),0 0 0 4px var(--primary);
+  --focus-ring:var(--primary);
+
+  /* Layering, states, strokes */
+  --z-sticky:1; --z-sticky-corner:2; --z-bar:5; --z-raised:6; --z-skip:10; --z-toast:20;
+  --opacity-disabled:.5;
+  --press:.97;                  /* button press scale */
+  --stroke-chart:2;
+  --skel-figure-w:60%;
+  --table-max-h:calc(100vh - 160px);   /* a table scrolls inside its panel, so its header and totals stay in view */
+  --focus:0 0 0 2px var(--surface),0 0 0 4px var(--focus-ring);
 }
 
 @media (prefers-reduced-motion:reduce){

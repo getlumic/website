@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Purchasing overview · Example Co · lumic design system v2 sample</title>
+<title>Purchasing · Example Co · lumic design system v2 sample</title>
 <link rel="stylesheet" href="/design-v2/tokens.css">
 <link rel="stylesheet" href="/design-v2/components.css">
 </head>
@@ -13,8 +13,8 @@
 <div class="ds-shell">
   <nav class="ds-nav" aria-label="Dashboard">
     <div class="ds-nav-head">
-      <a class="ds-brand" href="#overview" aria-label="lumic">lum<span class="idot">&#305;<span class="idot-dot"></span></span>c</a>
-      <span class="ds-nav-org">Example Co · Purchasing</span>
+      <a class="ds-brand" href="#overview" aria-label="lumic, Example Co purchasing overview">lum<span class="idot">&#305;<span class="idot-dot"></span></span>c</a>
+      <span class="ds-nav-org">Example Co</span>
     </div>
     <div class="ds-nav-group">
       <span class="ds-nav-label">Pages</span>
@@ -31,19 +31,17 @@
     </div>
     <div class="ds-nav-foot">
       <span class="ds-live">Live</span>
-      <span>Updated 10:00 AM</span>
+      <span>Updated <span class="js-updated">10:00 AM</span></span>
+      <div class="ds-actions"><button class="ds-btn js-refresh" type="button">Refresh</button><button class="ds-btn ds-btn-ghost" type="button" data-sample="Signing out is not part of the sample.">Sign out</button></div>
     </div>
   </nav>
 
   <div class="ds-main">
     <header class="ds-topbar">
-      <div>
-        <div class="ds-crumb">Purchasing</div>
-        <h1 class="ds-title" id="page-title">Overview</h1>
-      </div>
+      <h1 class="ds-title" id="page-title">Overview</h1>
       <div class="ds-actions">
-        <button class="ds-btn" type="button">Export CSV</button>
-        <a class="ds-btn ds-btn-primary" href="#queue">Review the queue</a>
+        <button class="ds-btn js-export" type="button">Export CSV</button>
+        <button class="ds-btn ds-btn-primary js-create" type="button" hidden>Create POs</button>
       </div>
     </header>
 
@@ -53,26 +51,22 @@
       <span class="ds-scope-label">Period</span>
       <div class="ds-seg"><button type="button" aria-pressed="true">Month</button><button type="button" aria-pressed="false">Quarter</button><button type="button" aria-pressed="false">Year</button></div>
       <label class="ds-visually-hidden" for="q">Search vendors and items</label>
-      <input class="ds-input" id="q" type="search" name="q" placeholder="Search vendors and items" autocomplete="off" spellcheck="false">
+      <input class="ds-input js-search" id="q" type="search" name="q" placeholder="Search vendors and items" autocomplete="off" spellcheck="false">
+      <span class="ds-scope-fresh">Updated <span class="js-updated">10:00 AM</span></span>
     </div>
 
     <main class="ds-content" id="main">
-      <div class="ds-tabs" role="tablist" aria-label="View">
-        <button class="ds-tab" role="tab" id="tab-overview" aria-controls="overview" aria-selected="true" type="button" data-view="overview">Overview</button>
-        <button class="ds-tab" role="tab" id="tab-queue" aria-controls="queue" aria-selected="false" type="button" data-view="queue" tabindex="-1">PO queue</button>
-      </div>
-
-      <section id="overview" role="tabpanel" aria-labelledby="tab-overview" class="ds-grid">
+      <section id="overview" class="ds-grid" aria-labelledby="page-title">
         <div class="ds-grid ds-grid-4">
           <div class="ds-card">
             <span class="ds-card-title">Spend</span>
             <span class="ds-card-figure">$219,000</span>
-            <span class="ds-card-foot">Month to date <span class="ds-delta ds-delta-flat">&#9650; 6% vs last month</span></span>
+            <span class="ds-card-foot">Month to date <span class="ds-delta ds-delta-flat">&#9650; 6% vs same days last month</span></span>
           </div>
           <div class="ds-card">
             <span class="ds-card-title">Open POs</span>
             <span class="ds-card-figure">24</span>
-            <span class="ds-card-foot">Today <span class="ds-delta ds-delta-good">&#9660; 3 vs last week</span></span>
+            <span class="ds-card-foot">$510,000 committed <span class="ds-delta ds-delta-good">&#9660; 3 vs last week</span></span>
           </div>
           <div class="ds-card">
             <span class="ds-card-title">Inventory on hand</span>
@@ -84,6 +78,13 @@
             <span class="ds-card-figure">3</span>
             <span class="ds-card-foot">Today <span class="ds-delta ds-delta-bad">&#9650; 1 vs yesterday</span></span>
           </div>
+        </div>
+
+        <div class="ds-insights" aria-label="Things to look at">
+          <a class="ds-chip ds-chip-info ds-row-link" href="#queue"><b>2</b>&nbsp;POs waiting to send</a>
+          <span class="ds-chip ds-chip-warn"><b>Harbor Packaging</b>&nbsp;price up 8%</span>
+          <span class="ds-chip ds-chip-neg"><b>3</b>&nbsp;items below reorder point</span>
+          <span class="ds-chip ds-chip-pos"><b>Bill import</b>&nbsp;ran clean, 40 lines</span>
         </div>
 
         <div class="ds-grid ds-grid-2">
@@ -98,12 +99,12 @@
                   <line class="grid" x1="0" x2="600" y1="170" y2="170" vector-effect="non-scaling-stroke"/>
                   <path class="series" vector-effect="non-scaling-stroke" d="M10 157.5 L62.7 145 L115.5 130 L168.2 110 L220.9 120 L273.6 97.5 L326.4 80 L379.1 90 L431.8 67.5 L484.5 55 L537.3 72.5 L590 60"/>
                 </svg>
-                <div class="ds-chart-x" aria-hidden="true"><span>Dec</span><span>Mar</span><span>Jun</span><span>Sep</span><span>Nov</span></div>
+                <div class="ds-chart-x" aria-hidden="true"><span style="left:1.67%">Dec</span><span style="left:28.03%">Mar</span><span style="left:54.4%">Jun</span><span style="left:80.75%">Sep</span><span style="left:98.33%">Nov</span></div>
               </div>
             </div>
           </div>
           <div class="ds-panel">
-            <div class="ds-panel-head"><h2 class="ds-panel-title">Top vendors</h2><span class="ds-panel-meta">Month to date</span></div>
+            <div class="ds-panel-head"><h2 class="ds-panel-title">Top vendors</h2><span class="ds-panel-meta">Month to date, $</span></div>
             <div class="ds-panel-body">
               <ul class="ds-bars">
                 <li><span>Northline Supply</span><span class="ds-bar"><i style="width:100%"></i></span><span class="ds-num">64,000</span></li>
@@ -117,38 +118,41 @@
         </div>
 
         <div class="ds-panel">
-          <div class="ds-panel-head"><h2 class="ds-panel-title">Spend by vendor against budget</h2><span class="ds-panel-meta">Month to date, $</span></div>
+          <div class="ds-panel-head"><h2 class="ds-panel-title" id="spend-title">Spend by vendor against budget</h2><span class="ds-panel-meta">Month to date, $</span></div>
           <div class="ds-table-wrap">
-            <table class="ds-table">
+            <table class="ds-table js-sortable" aria-labelledby="spend-title" data-export="spend-by-vendor">
               <thead><tr>
                 <th scope="col">Vendor</th>
-                <th scope="col" class="ds-num" aria-sort="descending"><button class="ds-sort" type="button">Spend &#9662;</button></th>
-                <th scope="col" class="ds-num">Budget</th>
-                <th scope="col" class="ds-num">Variance</th>
-                <th scope="col" class="ds-num">vs last year</th>
-                <th scope="col" class="ds-num">Open POs</th>
+                <th scope="col" class="ds-num" aria-sort="descending"><button class="ds-sort" type="button">Spend <span aria-hidden="true">&#9662;</span></button></th>
+                <th scope="col" class="ds-num"><button class="ds-sort" type="button">Budget</button></th>
+                <th scope="col" class="ds-num"><button class="ds-sort" type="button">Variance</button></th>
+                <th scope="col" class="ds-num"><button class="ds-sort" type="button">vs last year</button></th>
+                <th scope="col" class="ds-num"><button class="ds-sort" type="button">Open POs</button></th>
               </tr></thead>
               <tbody>
-                <tr><td>Northline Supply</td><td class="ds-num">64,000</td><td class="ds-num">60,000</td><td class="ds-num ds-neg">(4,000)</td><td class="ds-num"><span class="ds-delta ds-delta-flat">&#9650; 9%</span></td><td class="ds-num">4</td></tr>
-                <tr><td>Harbor Packaging</td><td class="ds-num">50,000</td><td class="ds-num">52,000</td><td class="ds-num">2,000</td><td class="ds-num"><span class="ds-delta ds-delta-flat">&#9650; 14%</span></td><td class="ds-num">6</td></tr>
-                <tr><td>Riverside Materials</td><td class="ds-num">40,000</td><td class="ds-num">38,000</td><td class="ds-num ds-neg">(2,000)</td><td class="ds-num"><span class="ds-delta ds-delta-flat">&#9660; 3%</span></td><td class="ds-num">5</td></tr>
-                <tr><td>Summit Chemical</td><td class="ds-num">27,000</td><td class="ds-num">30,000</td><td class="ds-num">3,000</td><td class="ds-num"><span class="ds-delta ds-delta-flat">&#9650; 1%</span></td><td class="ds-num">3</td></tr>
-                <tr><td>Oakline Resins</td><td class="ds-num">17,000</td><td class="ds-num">18,000</td><td class="ds-num">1,000</td><td class="ds-num"><span class="ds-delta ds-delta-flat">&#9660; 8%</span></td><td class="ds-num">3</td></tr>
-                <tr><td>Cedar Labs</td><td class="ds-num">12,000</td><td class="ds-num">11,000</td><td class="ds-num ds-neg">(1,000)</td><td class="ds-num"><span class="ds-delta ds-delta-flat">&#9650; 5%</span></td><td class="ds-num">2</td></tr>
-                <tr><td>Pine Freight</td><td class="ds-num">9,000</td><td class="ds-num">12,000</td><td class="ds-num">3,000</td><td class="ds-num"><span class="ds-delta ds-delta-flat">0%</span></td><td class="ds-num">1</td></tr>
+                <tr><td><a class="ds-row-link" href="#queue?vendor=Northline%20Supply">Northline Supply</a></td><td class="ds-num">64,000</td><td class="ds-num">60,000</td><td class="ds-num ds-neg">(4,000)</td><td class="ds-num"><span class="ds-delta ds-delta-flat">&#9650; 9%</span></td><td class="ds-num">4</td></tr>
+                <tr><td><a class="ds-row-link" href="#queue?vendor=Harbor%20Packaging">Harbor Packaging</a></td><td class="ds-num">50,000</td><td class="ds-num">52,000</td><td class="ds-num">2,000</td><td class="ds-num"><span class="ds-delta ds-delta-flat">&#9650; 14%</span></td><td class="ds-num">6</td></tr>
+                <tr><td><a class="ds-row-link" href="#queue?vendor=Riverside%20Materials">Riverside Materials</a></td><td class="ds-num">40,000</td><td class="ds-num">38,000</td><td class="ds-num ds-neg">(2,000)</td><td class="ds-num"><span class="ds-delta ds-delta-flat">&#9660; 3%</span></td><td class="ds-num">5</td></tr>
+                <tr><td><a class="ds-row-link" href="#queue?vendor=Summit%20Chemical">Summit Chemical</a></td><td class="ds-num">27,000</td><td class="ds-num">30,000</td><td class="ds-num">3,000</td><td class="ds-num"><span class="ds-delta ds-delta-flat">&#9650; 1%</span></td><td class="ds-num">3</td></tr>
+                <tr><td><a class="ds-row-link" href="#queue?vendor=Oakline%20Resins">Oakline Resins</a></td><td class="ds-num">17,000</td><td class="ds-num">18,000</td><td class="ds-num">1,000</td><td class="ds-num"><span class="ds-delta ds-delta-flat">&#9660; 8%</span></td><td class="ds-num">3</td></tr>
+                <tr><td><a class="ds-row-link" href="#queue?vendor=Cedar%20Labs">Cedar Labs</a></td><td class="ds-num">12,000</td><td class="ds-num">11,000</td><td class="ds-num ds-neg">(1,000)</td><td class="ds-num"><span class="ds-delta ds-delta-flat">&#9650; 5%</span></td><td class="ds-num">2</td></tr>
+                <tr><td><a class="ds-row-link" href="#queue?vendor=Pine%20Freight">Pine Freight</a></td><td class="ds-num">9,000</td><td class="ds-num">12,000</td><td class="ds-num">3,000</td><td class="ds-num"><span class="ds-delta ds-delta-flat">0%</span></td><td class="ds-num">1</td></tr>
               </tbody>
               <tfoot><tr><td>Total</td><td class="ds-num">219,000</td><td class="ds-num">221,000</td><td class="ds-num">2,000</td><td class="ds-num"></td><td class="ds-num">24</td></tr></tfoot>
             </table>
           </div>
-          <p class="ds-table-note">Over budget shows in parentheses. Example data.</p>
+          <p class="ds-table-note">Over budget shows in parentheses. A vendor name opens its lines in the PO queue. Example data.</p>
         </div>
       </section>
 
-      <section id="queue" role="tabpanel" aria-labelledby="tab-queue" class="ds-grid" hidden>
+      <section id="queue" class="ds-grid" aria-labelledby="page-title" hidden>
         <div class="ds-panel">
-          <div class="ds-panel-head"><h2 class="ds-panel-title">Draft POs ready for review</h2><span class="ds-panel-meta">6 lines</span></div>
+          <div class="ds-toolbar">
+            <span class="ds-toolbar-count js-qcount">6 lines</span>
+            <button class="ds-btn ds-btn-ghost js-qclear" type="button" hidden>Show all vendors</button>
+          </div>
           <div class="ds-table-wrap">
-            <table class="ds-table">
+            <table class="ds-table js-queue" aria-label="Draft POs ready for review" data-export="po-queue">
               <thead><tr>
                 <th scope="col">Vendor</th><th scope="col">Item</th>
                 <th scope="col" class="ds-num">Qty</th><th scope="col" class="ds-num">Unit cost</th><th scope="col" class="ds-num">Line total</th>
@@ -161,10 +165,12 @@
                 <tr><td>Summit Chemical</td><td>Clay, fine</td><td class="ds-num">8,000</td><td class="ds-num">0.30</td><td class="ds-num">2,400</td><td>Jan 5</td><td><span class="ds-chip">Draft</span></td></tr>
                 <tr><td>Oakline Resins</td><td>Resin, hot-melt</td><td class="ds-num">3,000</td><td class="ds-num">2.00</td><td class="ds-num">6,000</td><td>Jan 1</td><td><span class="ds-chip ds-chip-warn">On hold</span></td></tr>
                 <tr><td>Cedar Labs</td><td>UV stabilizer</td><td class="ds-num">600</td><td class="ds-num">8.50</td><td class="ds-num">5,100</td><td>Jan 8</td><td><span class="ds-chip ds-chip-info">Sent</span></td></tr>
+                <tr class="js-qempty" hidden><td colspan="7"><div class="ds-empty"><span class="ds-empty-title">No open lines for this vendor</span><p>Every PO for this vendor is already sent.</p></div></td></tr>
               </tbody>
-              <tfoot><tr><td>Total</td><td></td><td class="ds-num"></td><td class="ds-num"></td><td class="ds-num">20,950</td><td></td><td></td></tr></tfoot>
+              <tfoot><tr><td>Total</td><td></td><td class="ds-num"></td><td class="ds-num"></td><td class="ds-num js-qtotal">20,950</td><td></td><td></td></tr></tfoot>
             </table>
           </div>
+          <p class="ds-table-note">Create POs stays a person's click. Example data.</p>
         </div>
         <div class="ds-panel">
           <div class="ds-panel-head"><h2 class="ds-panel-title">Exceptions</h2><span class="ds-panel-meta">Today</span></div>
@@ -177,36 +183,69 @@
     </main>
   </div>
 </div>
+<div class="ds-toast" role="status" aria-live="polite" hidden></div>
 <script>
 (function(){
-  var views=["overview","queue"], titles={overview:"Overview",queue:"PO queue"};
-  function show(v){
-    if(views.indexOf(v)<0) v="overview";
-    views.forEach(function(x){
-      document.getElementById(x).hidden=(x!==v);
-      var t=document.getElementById("tab-"+x); t.setAttribute("aria-selected",x===v?"true":"false"); t.tabIndex=x===v?0:-1;
-    });
-    document.querySelectorAll(".ds-nav-item[data-view]").forEach(function(a){
-      if(a.dataset.view===v) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current");
-    });
-    document.getElementById("page-title").textContent=titles[v];
+  var titles={overview:"Overview",queue:"PO queue"};
+  var toastEl=document.querySelector(".ds-toast"), toastT;
+  function toast(msg){ toastEl.textContent=msg; toastEl.hidden=false; clearTimeout(toastT); toastT=setTimeout(function(){toastEl.hidden=true;},3200); }
+  function num(s){ s=s.replace(/[^0-9().%-]/g,""); var neg=/\(/.test(s); var n=parseFloat(s.replace(/[()%]/g,"")); return isNaN(n)?0:(neg?-n:n); }
+  function route(){
+    var h=decodeURIComponent(location.hash.slice(1)), view=h.split("?")[0], m=/vendor=([^&]+)/.exec(h), vendor=m?m[1]:"";
+    if(!titles[view]) view="overview";
+    Object.keys(titles).forEach(function(v){ document.getElementById(v).hidden=(v!==view); });
+    document.querySelectorAll(".ds-nav-item[data-view]").forEach(function(a){ if(a.dataset.view===view) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); });
+    document.getElementById("page-title").textContent=titles[view];
+    document.querySelector(".js-create").hidden=(view!=="queue");
+    if(view==="queue") filterQueue(vendor);
   }
-  document.querySelectorAll(".ds-tab").forEach(function(t){
-    t.addEventListener("click",function(){ history.replaceState(null,"","#"+t.dataset.view); show(t.dataset.view); });
-    t.addEventListener("keydown",function(e){
-      if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft") return;
-      var i=views.indexOf(t.dataset.view), n=views[(i+(e.key==="ArrowRight"?1:views.length-1))%views.length];
-      history.replaceState(null,"","#"+n); show(n); document.getElementById("tab-"+n).focus();
+  function filterQueue(vendor){
+    var rows=[].slice.call(document.querySelectorAll(".js-queue tbody tr:not(.js-qempty)")), shown=0, total=0;
+    rows.forEach(function(r){ var ok=!vendor||r.cells[0].textContent===vendor; r.hidden=!ok; if(ok){shown++; total+=num(r.cells[4].textContent);} });
+    document.querySelector(".js-qempty").hidden=shown>0;
+    document.querySelector(".js-qcount").textContent=(vendor?vendor+": ":"")+shown+(shown===1?" line":" lines");
+    document.querySelector(".js-qtotal").textContent=total.toLocaleString("en-US");
+    document.querySelector(".js-qclear").hidden=!vendor;
+  }
+  document.querySelector(".js-qclear").addEventListener("click",function(){ location.hash="queue"; });
+  window.addEventListener("hashchange",route);
+  document.querySelectorAll(".js-sortable").forEach(function(t){
+    t.querySelectorAll("th .ds-sort").forEach(function(b){
+      b.addEventListener("click",function(){
+        var th=b.closest("th"), idx=[].indexOf.call(th.parentNode.children,th), desc=th.getAttribute("aria-sort")!=="descending";
+        t.querySelectorAll("thead th").forEach(function(x){ x.removeAttribute("aria-sort"); var a=x.querySelector(".ds-sort span"); if(a) a.remove(); });
+        th.setAttribute("aria-sort",desc?"descending":"ascending");
+        b.insertAdjacentHTML("beforeend",' <span aria-hidden="true">'+(desc?"&#9662;":"&#9652;")+"</span>");
+        var body=t.tBodies[0], rows=[].slice.call(body.rows);
+        rows.sort(function(r1,r2){ var a=num(r1.cells[idx].textContent), c=num(r2.cells[idx].textContent); return desc?c-a:a-c; });
+        rows.forEach(function(r){ body.appendChild(r); });
+      });
     });
   });
-  window.addEventListener("hashchange",function(){ show(location.hash.slice(1)); });
+  document.querySelector(".js-export").addEventListener("click",function(){
+    var t=document.querySelector("section:not([hidden]) table[data-export]");
+    var csv=[].slice.call(t.rows).filter(function(r){return !r.hidden;}).map(function(r){ return [].slice.call(r.cells).map(function(c){ return '"'+c.textContent.trim().replace(/"/g,'""')+'"'; }).join(","); }).join("\r\n");
+    var a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"})); a.download="example-co-"+t.dataset.export+".csv"; a.click(); URL.revokeObjectURL(a.href);
+  });
+  document.querySelector(".js-create").addEventListener("click",function(){
+    var b=this; if(b.getAttribute("aria-busy")==="true") return; b.setAttribute("aria-busy","true");
+    setTimeout(function(){ b.removeAttribute("aria-busy"); toast("Sample only. No PO was created."); },1200);
+  });
+  document.querySelectorAll(".js-refresh").forEach(function(b){ b.addEventListener("click",function(){
+    var t=new Date().toLocaleTimeString("en-US",{hour:"numeric",minute:"2-digit"});
+    document.querySelectorAll(".js-updated").forEach(function(s){ s.textContent=t; }); toast("Figures refreshed.");
+  }); });
+  document.querySelectorAll("[data-sample]").forEach(function(b){ b.addEventListener("click",function(){ toast(b.dataset.sample); }); });
   document.querySelectorAll(".ds-seg").forEach(function(seg){
-    seg.addEventListener("click",function(e){
-      var b=e.target.closest("button"); if(!b) return;
-      seg.querySelectorAll("button").forEach(function(x){ x.setAttribute("aria-pressed",x===b?"true":"false"); });
-    });
+    seg.addEventListener("click",function(e){ var b=e.target.closest("button"); if(!b) return; seg.querySelectorAll("button").forEach(function(x){ x.setAttribute("aria-pressed",x===b?"true":"false"); });
+      if(b!==seg.querySelector("button")) toast("The sample has data for one company and one month only."); });
   });
-  show(location.hash.slice(1));
+  // search narrows the table on screen; totals stay for the full list
+  document.querySelector(".js-search").addEventListener("input",function(){
+    var q=this.value.trim().toLowerCase();
+    document.querySelectorAll("section:not([hidden]) table[data-export] tbody tr:not(.js-qempty)").forEach(function(r){ r.hidden=q&&r.textContent.toLowerCase().indexOf(q)<0; });
+  });
+  route();
 })();
 </script>
 </body>
