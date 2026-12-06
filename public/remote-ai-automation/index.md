@@ -2,7 +2,7 @@
 title: "Remote AI automation for small businesses | lumic"
 description: "lumic builds AI agents for businesses anywhere in the United States. Your team records the work on screen, and a person approves each entry."
 canonical: https://get-lumic.com/remote-ai-automation/
-last_updated: 2026-12-02
+last_updated: 2026-12-06
 ---
 
 # Remote AI automation for small businesses | lumic
@@ -41,7 +41,7 @@ lumic builds the agent inside your systems and sets up the approval step. Your t
 
 ### Managed AI.
 
-Once the agent is live, lumic watches it, tests it every month, fixes what breaks and upgrades it as AI improves.
+The managed part is simple. Once the agent is live, lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out, and you’ll get a report each month on how it went.
 
 ## What is a recorded workflow session?
 
@@ -58,7 +58,7 @@ lumic’s Forward Deployed Engineers (FDEs) work from those recordings instead o
 - Where the agent works → Inside the systems you already run, under its own login → The same
 - Who approves → A person on your team, before anything posts → The same
 - Record of the work → Every action is logged → The same
-- After go-live → Watched, tested monthly, fixed and upgraded by lumic → The same
+- After go-live → Watched daily, logged, fixed and upgraded by lumic → The same
 
 ## Which jobs fit remote delivery?
 
@@ -112,9 +112,9 @@ Every request gets a ticket number and an owner. A ticket closes when the fix is
 
 Changes are released at night and checked before the day starts.
 
-### A monthly summary.
+### A report each month on how it went.
 
-Each managed agent comes with a monthly summary of its work. Details: [Managed AI](https://get-lumic.com/managed-ai/).
+You’ll get a report each month on how it went, with more on the [Managed AI](https://get-lumic.com/managed-ai/) page.
 
 ## Based in St. Louis. Working with businesses anywhere in the United States.
 

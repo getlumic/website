@@ -132,7 +132,7 @@ lumic's leadership is finance trained and based in St. Louis. They have done the
 On site in Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. Outside Greater St. Louis, lumic works remotely and no on-site visit is needed.
 
 ## Pricing details
-- The monthly fee: Includes monitoring, monthly tests, fixes, upgrades as tools improve, releases at night, the support desk, a monthly summary of its work and human approval.
+- The monthly fee: The monthly fee covers the work after go-live, including the monthly tests. The managed part is simple. lumic checks the agent every day and keeps the logs, then uses what it sees to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You'll get a report each month on how it went.
 - Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 - Details: https://get-lumic.com/pricing/ | Book a call to talk real pricing: https://cal.com/lumic/20-minute-call
 

@@ -114,7 +114,7 @@ The team builds an agent for one job, connects it to your systems, and sets up t
 
 ### Managed and kept working.
 
-lumic watches it, tests it, fixes it, and upgrades it, for a monthly fee. You run the business.
+The managed part is simple. lumic checks the agent every day and keeps the logs, then uses what it sees to improve the agent. It fixes anything that breaks and upgrades it when better models come out, for a monthly fee. You’ll get a report each month on how it went. You run the business.
 
 The method in full: [How lumic works](https://get-lumic.com/how-lumic-works/). The practices on every agent: [Guardrails](https://get-lumic.com/guardrails/). Starting prices: [Pricing](https://get-lumic.com/pricing/). On site across the region: [St. Louis](https://get-lumic.com/st-louis/). What an FDE is: [Forward Deployed Engineers](https://get-lumic.com/forward-deployed-engineers/).
 

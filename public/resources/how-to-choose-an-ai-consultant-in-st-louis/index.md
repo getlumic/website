@@ -45,7 +45,7 @@ A person on your team approves what matters before anything posts, and every act
 
 ### Who keeps it working?
 
-lumic watches each agent, tests it every month, fixes what breaks and upgrades it as AI improves.
+The managed part is simple. lumic checks each agent every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out, and you’ll get a report each month on how it went.
 
 ### What does the first step cost?
 

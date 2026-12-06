@@ -642,7 +642,7 @@
    "@id": "https://get-lumic.com/managed-ai/#webpage",
    "url": "https://get-lumic.com/managed-ai/",
    "name": "Managed AI services: monitored and supported | lumic",
-   "description": "Night releases that roll back, a watchdog on every app, a support desk and monthly tests. Managed AI from $250 to $5,000 a month, depending on scope.",
+   "description": "The managed part is simple. lumic checks each agent every day and keeps the logs, then sends a report each month on how it went. Managed AI from $250 to $5,000 a month, depending on scope.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"
@@ -723,7 +723,7 @@
     "name": "Small and mid-sized businesses"
    },
    "url": "https://get-lumic.com/managed-ai/",
-   "description": "Once an agent is live, lumic watches it, tests it every month, fixes what breaks, and upgrades it as AI improves, with a monthly summary. A person on the client's team approves anything before it posts. Any agent can be paused, or its access revoked, at any time.",
+   "description": "Once an agent is live, lumic stays with it. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out, and the client gets a report each month on how it went. A person on the client's team approves anything before it posts. Any agent can be paused, or its access revoked, at any time.",
    "offers": {
     "@type": "Offer",
     "name": "Managed AI",
@@ -746,7 +746,7 @@
      "name": "What is a managed AI agent?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "An AI agent that lumic built for one job and runs for a monthly fee. The team watches it, tests it every month, fixes what breaks, and upgrades it as AI improves. A person on your team approves anything before it posts."
+      "text": "An AI agent that lumic built for one job and runs for a monthly fee. The managed part is simple. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves anything before it posts."
      }
     },
     {
@@ -1038,7 +1038,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-06"
   },
   {
    "@type": "BreadcrumbList",
@@ -2309,7 +2309,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/remote-ai-automation/#breadcrumb"
    },
-   "dateModified": "2026-12-02",
+   "dateModified": "2026-12-06",
    "mainEntity": {
     "@id": "https://get-lumic.com/remote-ai-automation/#service"
    }
@@ -2430,7 +2430,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/guardrails/#breadcrumb"
    },
-   "dateModified": "2026-12-03"
+   "dateModified": "2026-12-06"
   },
   {
    "@type": "BreadcrumbList",
@@ -3503,7 +3503,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/forward-deployed-engineers/small-business/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-06"
   },
   {
    "@type": "BreadcrumbList",
@@ -3728,7 +3728,7 @@
      "name": "What happens after an agent goes live?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "lumic runs it for a monthly fee. The team watches it, tests it every month, fixes what breaks, and upgrades it as AI improves. A person on your team approves anything before it posts."
+      "text": "lumic runs it for a monthly fee. The managed part is simple. lumic checks the agent every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves anything before it posts."
      }
     },
     {
@@ -4142,7 +4142,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/sage-100/#breadcrumb"
    },
-   "dateModified": "2026-12-04",
+   "dateModified": "2026-12-06",
    "mainEntity": {
     "@id": "https://get-lumic.com/systems/sage-100/#service"
    }
@@ -4253,7 +4253,7 @@
      "name": "Is this Sage 100 AP automation software?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. lumic does not sell software to configure yourself. Its FDEs build an agent around your AP process in Sage 100, and lumic watches it, tests it every month, fixes what breaks and upgrades it."
+      "text": "No. lumic does not sell software to configure yourself. Its FDEs build an agent around your AP process in Sage 100, and lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went."
      }
     },
     {
@@ -5040,7 +5040,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/no-api/#breadcrumb"
    },
-   "dateModified": "2026-12-02",
+   "dateModified": "2026-12-06",
    "mainEntity": {
     "@id": "https://get-lumic.com/systems/no-api/#service"
    }
@@ -5194,7 +5194,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-06"
   },
   {
    "@type": "BreadcrumbList",
@@ -5230,7 +5230,7 @@
    },
    "datePublished": "2026-11-24",
    "inLanguage": "en",
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-06"
   },
   {
    "@type": "WebPage",
@@ -5365,7 +5365,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/#breadcrumb"
    },
-   "dateModified": "2026-12-03"
+   "dateModified": "2026-12-06"
   },
   {
    "@type": "BreadcrumbList",
@@ -5405,7 +5405,7 @@
    },
    "datePublished": "2026-12-03",
    "inLanguage": "en",
-   "dateModified": "2026-12-03"
+   "dateModified": "2026-12-06"
   },
   {
    "@type": "FAQPage",
@@ -5550,7 +5550,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/#breadcrumb"
    },
-   "dateModified": "2026-12-03"
+   "dateModified": "2026-12-06"
   },
   {
    "@type": "BreadcrumbList",
@@ -5590,7 +5590,7 @@
    },
    "datePublished": "2026-12-03",
    "inLanguage": "en",
-   "dateModified": "2026-12-03"
+   "dateModified": "2026-12-06"
   },
   {
    "@type": "FAQPage",

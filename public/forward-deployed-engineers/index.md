@@ -37,7 +37,7 @@ Each agent works on its own dedicated computer, under its own login, inside the 
 
 ### Stays after launch.
 
-Once an agent is live, lumic runs it for a monthly fee. The team watches it, tests it every month, fixes what breaks, and upgrades it as AI improves.
+Once an agent is live, lumic runs it for a monthly fee. The managed part is simple. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out, and you’ll get a report each month on how it went.
 
 ### Finance people who code.
 
@@ -63,7 +63,7 @@ The team builds an agent for one job, connects it to your systems, and sets up t
 
 ### Managed and kept working.
 
-lumic watches it, tests it, fixes it, and upgrades it, for a monthly fee. You run the business.
+The managed part is simple. lumic checks the agent every day and keeps the logs, then uses what it sees to improve the agent. It fixes anything that breaks and upgrades it when better models come out, for a monthly fee. You’ll get a report each month on how it went. You run the business.
 
 ## Forward Deployed Engineers, in plain answers.
 

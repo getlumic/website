@@ -65,7 +65,7 @@ The team builds the agents, automations and dashboards inside your systems and s
 
 ### Managed AI.
 
-lumic watches it, tests it every month, fixes what breaks, and upgrades it as AI improves. A person on your team approves what matters.
+The managed part is simple. lumic checks the agent every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves what matters.
 
 - [Managed AI](https://get-lumic.com/managed-ai/)
 
@@ -75,7 +75,7 @@ Both follow the same path, and only the mapping step differs. The build, the app
 
 ## An agent on the job, and a team behind it.
 
-Each agent does one role, such as AP clerk, payroll or month-end entries, on its own dedicated computer. Once it is live, lumic runs it for a monthly fee: it watches it, tests it every month, fixes what breaks, and upgrades it as AI improves.
+Each agent does one role, such as AP clerk, payroll or month-end entries, on its own dedicated computer. Once it is live, lumic runs it for a monthly fee. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out, and you’ll get a report each month on how it went.
 
 ### One job at a time.
 
