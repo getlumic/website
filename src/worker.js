@@ -234,7 +234,6 @@ export default {
     if (mdPath || res.status === 404) extra.Vary = "Accept";
     if (/^text\/html/i.test(res.headers.get("Content-Type") || "")) extra.Link = link(mdPath);
     if ((url.pathname.startsWith("/img/") || url.pathname.startsWith("/fonts/")) && res.ok) extra["Cache-Control"] = mediaCache(url);   // never a long cache on an error
-    if (url.hostname !== APEX) extra["X-Robots-Tag"] = "noindex, nofollow";   // preview and workers.dev versions are never indexed
     return finish(res, extra);
   },
 };
