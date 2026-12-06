@@ -53,13 +53,16 @@ PRICE_BUILD = "Monthly pricing covers running and supporting your agents. " + PR
 PRICE_FINAL = "Final pricing depends on your workflow and systems. These figures are starting points, not quotes."
 # What the monthly fee covers: one list, the same on /managed-ai/ and /pricing/ ({{fee_covers}}), and one sentence for the
 # Managed AI price card and llms.txt ({{fee_covers_line}}).
-FEE_ROWS = [("Monitoring", "Ongoing", "monitoring"), ("Testing", "Monthly", "monthly tests"), ("Fixes", "Included", "fixes"),
+FEE_ROWS = [("Watching", "Every day", "watching every day"), ("Testing", "Monthly", "monthly tests"), ("Fixes", "Included", "fixes"),
             ("Upgrades as tools improve", "Included", "upgrades as tools improve"),
             ("Releases", "At night", "releases at night"),  # releases ship at night when there is a change (not "nightly")
-            ("Support desk", "Included", "the support desk"), ("A summary of its work", "Monthly", "a monthly summary of its work"),
+            ("Support desk", "Included", "the support desk"), ("A report each month on how it went", "Monthly", "a report each month on how it went"),
             ("Human approval", "Built in", "human approval")]
-FEE_COVERS_LINE = "Includes " + ", ".join(x[2] for x in FEE_ROWS[:-1]) + " and " + FEE_ROWS[-1][2] + "."
-FEE_COVERS_SHORT = "Includes monitoring, monthly tests, fixes and upgrades."  # the /pricing/ card; the ledger below it is hidden on phones, so the sentence must stand alone
+# Written sentence, not joined from FEE_ROWS: a comma list of the rows fails the voice gate.
+FEE_COVERS_LINE = ("The monthly fee covers the work after go-live, including the monthly tests. The managed part is simple. "
+                   "lumic checks the agent every day and keeps the logs, then uses what it sees to improve the agent. "
+                   "It fixes anything that breaks and upgrades it when better models come out. You'll get a report each month on how it went.")
+FEE_COVERS_SHORT = "Watched every day, with a report each month."  # the /pricing/ card; the ledger below it is hidden on phones, so the sentence must stand alone
 FEE_COVERS = ('<ul class="ledger" aria-label="Covered for each managed agent">\n'
               '        <li class="hd"><span>Each managed agent</span><span class="st">Covered</span></li>\n'
               + "\n".join(f'        <li><span>{a}</span><span class="st">{b}</span></li>' for a, b, _ in FEE_ROWS) + "\n      </ul>")
@@ -93,7 +96,7 @@ FOUR_STEPS = f"""<ol class="steps s4 rv">
       <li class="step"><h3>Free consultation.</h3><p>A 20&#8209;minute call.<span class="ph-x"> You walk the team through the work your people do by hand.</span></p><a class="founder-link" {_STEP_LINK} href="{CAL}" target="_blank" rel="noopener">Book a call →</a></li>
       <li class="step"><h3>On-site day or recorded sessions, then a written proposal.</h3><p>In Greater St.&nbsp;Louis, lumic&rsquo;s FDEs work beside your team for a day.</p><p style="margin-top:10px"><strong>{PRICE_ONSITE}</strong></p><p style="margin-top:10px">Everywhere else, your team records the work on screen.<span class="ph-x"> The proposal says what lumic would build, the timeline and the cost.</span></p><a class="founder-link" {_STEP_LINK} href="/ai-consulting/">AI consulting →</a></li>
       <li class="step"><h3>Build.</h3><p>The team builds the agents, automations and dashboards inside your systems and sets up the approval step.<span class="ph-x"> Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.</span></p><p style="margin-top:10px"><strong>Priced in the written proposal.</strong></p><a class="founder-link" {_STEP_LINK} href="/ai-implementation/">AI implementation →</a></li>
-      <li class="step"><h3>Managed AI.</h3><p>lumic watches it, tests it every month, fixes what breaks, and upgrades it as AI improves. A person on your team approves what matters.</p><p style="margin-top:10px"><strong>{PRICE_AGENTS}</strong></p><a class="founder-link" {_STEP_LINK} href="/managed-ai/">Managed AI →</a></li>
+      <li class="step"><h3>Managed AI.</h3><p>The managed part is simple. lumic checks the agent every day and keeps the logs, then uses what it sees to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves what matters.</p><p style="margin-top:10px"><strong>{PRICE_AGENTS}</strong></p><a class="founder-link" {_STEP_LINK} href="/managed-ai/">Managed AI →</a></li>
     </ol>"""
 # The same four steps with their price lines taken out, for a page that shows the prices in one other place
 # (/how-lumic-works/: its "lumic at a glance" block carries all four price lines). {{four_steps_plain}}
