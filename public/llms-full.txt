@@ -1,8 +1,8 @@
 # lumic
 
-> lumic is a St. Louis AI automation firm that can work with businesses anywhere in the United States. Its Forward Deployed Engineers (FDEs) build AI into any process, in any system a business runs, and keep it working on a monthly retainer. A person on the client's team approves what matters. It fits any business with repetitive work done by hand, for example manufacturers, distributors and service firms. In production: an AP agent reads each vendor bill from email, matches it to the purchase order and enters it once a person approves. The bills it can't match go to a person with the reason. Live in weeks, not quarters. Serves Greater St. Louis on both sides of the river and travels for the right fit.
+> lumic is a St. Louis AI automation firm that can work with businesses anywhere in the United States. Its Forward Deployed Engineers (FDEs) build AI into any process, in any system a business runs, and keep it working on a monthly retainer. A person on the client's team approves what matters. It fits any business with repetitive work done by hand, for example manufacturers, distributors and service firms. In production: an AP agent reads each vendor bill from email, matches it to the purchase order and enters it once a person approves. The bills it can't match go to a person with the reason. Live in weeks, not quarters. Serves Greater St. Louis on site, on both sides of the river, and works remotely elsewhere.
 
-Updated: 2026-12-05
+Updated: 2026-12-06
 
 lumic (get-lumic.com) is a St. Louis AI automation firm with Forward Deployed Engineers. It is not affiliated with Lumic lighting products (trylumic.com).
 
@@ -91,7 +91,7 @@ A remote engagement starts from a few hours of recorded workflow sessions, which
 - lumic runs each job for the client on a dedicated computer, or packages it for the AI assistant the client's team already uses: the written procedure, the tools when the job needs them, and the approval steps, bundled as a plugin. A packaged job is a setup fee, then a monthly fee, quoted per job: https://get-lumic.com/ai-agent-skills/
 
 ## Portfolio
-Eighteen live dashboards and the agents behind them run every day in production, on entirely different systems. Clients are kept private; everything shown runs in production.
+Eighteen live dashboards and the agents behind them run in production every day, inside the accounting, ERP and order systems of the businesses they serve. Clients are kept private; everything shown runs in production.
 
 - AP invoice agent (accounting software + the system that holds the POs): every vendor bill used to be typed in twice, into two systems. It reads each bill from email, matches it to the purchase order, and enters it in both systems after approval. The bills it can't match go to a person with the reason.
 - A finance team run on agents: across a multi-company finance team, agent roles do the daily work: AP and cash receipts entered into the ERP, payroll and month-end entries, purchase orders, and collections. A person approves each entry.
@@ -128,7 +128,7 @@ lumic's leadership is finance trained and based in St. Louis. They have done the
 - Every engagement is led by a senior FDE.
 
 ## On-site area
-On site in Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. lumic travels for the right fit.
+On site in Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. Outside Greater St. Louis, lumic works remotely and no on-site visit is needed.
 
 ## Pricing details
 - The monthly fee: Includes monitoring, monthly tests, fixes, upgrades as tools improve, releases at night, the support desk, a monthly summary of its work and human approval.
@@ -196,7 +196,7 @@ A 20-minute call, then an on-site day beside the team (Greater St. Louis) or a f
 title: "lumic | AI agents for ERP and accounting systems, St. Louis"
 description: "lumic (get-lumic.com) is a St. Louis AI automation firm. Its AI agents work with the ERP and accounting systems you run, on site or remotely."
 canonical: https://get-lumic.com/
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 ---
 
 # lumic | AI agents for ERP and accounting systems, St. Louis
@@ -257,7 +257,7 @@ If your team does it on a screen, an agent can usually learn it. It reads what i
 
 ## In production, every day.
 
-Eighteen live dashboards and the agents behind them run every day in production, on entirely different systems. A person approves each entry the agents make.
+Eighteen live dashboards and the agents behind them run in production every day, inside the accounting, ERP and order systems of the businesses they serve. By default, a person approves each entry the agents make.
 
 ### AP invoice agent
 
@@ -662,7 +662,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Managed AI services: monitored and supported | lumic"
 description: "Night releases that roll back, a watchdog on every app, a support desk and monthly tests. Managed AI from $250 to $5,000 a month, depending on scope."
 canonical: https://get-lumic.com/managed-ai/
-last_updated: 2026-12-02
+last_updated: 2026-12-06
 ---
 
 # Managed AI services: monitored and supported | lumic
@@ -758,7 +758,7 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 ## Managed AI services for St. Louis businesses.
 
-lumic is based in St. Louis. Its FDEs come on site across [Greater St. Louis](https://get-lumic.com/st-louis/), in Missouri and the Metro East, to build each agent, then keep it working every month: watched, tested, fixed and upgraded. lumic travels for the right fit.
+lumic is based in St. Louis. Its FDEs come on site across [Greater St. Louis](https://get-lumic.com/st-louis/), in Missouri and the Metro East, to build each agent, then keep it working every month: watched, tested, fixed and upgraded. Outside Greater St. Louis, lumic works remotely, and no on-site visit is needed.
 
 ## Managed AI, in plain answers.
 
@@ -806,7 +806,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "AI consulting for small businesses, on site | lumic"
 description: "lumic's FDEs spend a day on site, map where AI fits your business and write the proposal. On-site work $1,500/day, credited toward phase one."
 canonical: https://get-lumic.com/ai-consulting/
-last_updated: 2026-12-02
+last_updated: 2026-12-06
 ---
 
 # AI consulting for small businesses, on site | lumic
@@ -868,7 +868,7 @@ The build, the timeline, and the monthly fee to keep it working, in writing.
 
 ## Based in St. Louis. On site in person.
 
-lumic’s FDEs come on site across Greater St. Louis, Missouri and Illinois, and travel for the right fit.
+lumic’s FDEs come on site across Greater St. Louis, Missouri and Illinois. Outside Greater St. Louis, lumic works remotely, and no on-site visit is needed.
 
 - [AI consultant in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
 - [After the proposal: AI implementation](https://get-lumic.com/ai-implementation/)
@@ -2310,7 +2310,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Portfolio: AI agents and dashboards in production | lumic"
 description: "Agents and live dashboards lumic built, running every day in production. Clients are kept private; everything shown runs in production."
 canonical: https://get-lumic.com/portfolio/
-last_updated: 2026-12-02
+last_updated: 2026-12-06
 ---
 
 # Portfolio: AI agents and dashboards in production | lumic
@@ -2321,7 +2321,7 @@ Source: https://get-lumic.com/portfolio/ | Contact: hello@get-lumic.com or (618)
 
 # In production, every day.
 
-Eighteen live dashboards and the agents behind them run every day in production, on entirely different systems. A person approves each entry the agents make.
+Eighteen live dashboards and the agents behind them run in production every day, inside the accounting, ERP and order systems of the businesses they serve. By default, a person approves each entry the agents make.
 
 [Book a call](https://cal.com/lumic/20-minute-call) What runs today
 
@@ -3510,20 +3510,20 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 title: "St. Louis AI automation firm: custom AI, on site | lumic"
-description: "lumic's St. Louis AI team works on site beside your people and builds custom AI into any process, in any system you run. lumic travels for the right fit."
+description: "lumic's St. Louis AI team works on site beside your people and builds custom AI into any process, in any system you run. Outside Greater St. Louis, lumic works remotely."
 canonical: https://get-lumic.com/st-louis/
-last_updated: 2026-12-03
+last_updated: 2026-12-06
 ---
 
 # St. Louis AI automation firm: custom AI, on site | lumic
 
-> lumic's St. Louis AI team works on site beside your people and builds custom AI into any process, in any system you run. lumic travels for the right fit.
+> lumic's St. Louis AI team works on site beside your people and builds custom AI into any process, in any system you run. Outside Greater St. Louis, lumic works remotely.
 
 Source: https://get-lumic.com/st-louis/ | Contact: hello@get-lumic.com or (618) 979-6837
 
 # Forward Deployed Engineers in St. Louis. Custom AI, built on site.
 
-lumic is a St. Louis AI automation firm. Its Forward Deployed Engineers have finance backgrounds. They work beside your team at your place of business, build custom AI into one job at a time, and keep it working. The team travels for the right fit.
+lumic is a St. Louis AI automation firm. Its Forward Deployed Engineers have finance backgrounds. They work beside your team at your place of business, build custom AI into one job at a time, and keep it working. Outside Greater St. Louis, the team works remotely.
 
 [Book a call](https://cal.com/lumic/20-minute-call) Area served
 
@@ -3640,7 +3640,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "AI consultant in St. Louis: AI consulting firm | lumic"
 description: "AI consultant in St. Louis: lumic's FDEs come on site, build AI automation into the systems a business runs, and keep it working. Free consultation."
 canonical: https://get-lumic.com/st-louis/ai-consulting/
-last_updated: 2026-12-03
+last_updated: 2026-12-06
 ---
 
 # AI consultant in St. Louis: AI consulting firm | lumic
@@ -3742,9 +3742,9 @@ Sales, margin, receivables and purchasing, read live from the systems the busine
 
 ## lumic starts where the work happens. Live in weeks, not quarters.
 
-### On-site diagnostic.
+### On-site day or recorded sessions.
 
-lumic’s FDEs work beside your team where the work happens. They map your systems, your data, and the manual steps that take the most time.
+In Greater St. Louis, lumic’s FDEs sit with your team for a day, right where the work gets done, and map the systems, the data and the manual steps that take the most time. Outside Greater St. Louis, your team records the same work on screen.
 
 ### Build the agent.
 
@@ -3792,7 +3792,7 @@ A person on your team. The agent makes the entry, and a person checks it and app
 
 ### Which areas does lumic serve?
 
-Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. lumic travels for the right fit. The area in full: [St. Louis](https://get-lumic.com/st-louis/).
+Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. Outside Greater St. Louis, lumic works remotely and no on-site visit is needed. The area in full: [St. Louis](https://get-lumic.com/st-louis/).
 
 ## Related
 
@@ -3826,7 +3826,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "AI automation in St. Louis: built on site | lumic"
 description: "AI automation in St. Louis: lumic's FDEs come on site, build agents into the systems a business runs, and keep them working. A person approves each step."
 canonical: https://get-lumic.com/st-louis/ai-automation/
-last_updated: 2026-12-03
+last_updated: 2026-12-06
 ---
 
 # AI automation in St. Louis: built on site | lumic
@@ -3907,7 +3907,7 @@ Managed AI from $250 to $5,000 a month, depending on scope.
 
 ## Where lumic works
 
-On site across Greater St. Louis: St. Louis City and County, St. Charles, Jefferson and Franklin counties in Missouri, and Madison and St. Clair counties in Illinois. lumic can work with businesses anywhere in the United States and travels for the right fit.
+On site across Greater St. Louis: St. Louis City and County, St. Charles, Jefferson and Franklin counties in Missouri, and Madison and St. Clair counties in Illinois. lumic can work with businesses anywhere in the United States, remotely outside Greater St. Louis.
 
 The on-site day is in person on either side of the river. On the Illinois side, see [AI automation in the Metro East](https://get-lumic.com/st-louis/metro-east/); for who lumic is in St. Louis and the full area served, see [St. Louis](https://get-lumic.com/st-louis/).
 
@@ -3971,7 +3971,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "AI automation for Metro East businesses, on site | lumic"
 description: "lumic's FDEs work on site across the Metro East, in Madison and St. Clair counties, building custom AI one process at a time. A person approves each entry."
 canonical: https://get-lumic.com/st-louis/metro-east/
-last_updated: 2026-12-02
+last_updated: 2026-12-06
 ---
 
 # AI automation for Metro East businesses, on site | lumic
@@ -4066,9 +4066,9 @@ Clients are kept private; everything shown runs in production.
 
 ## lumic starts where the work happens. Live in weeks, not quarters.
 
-### On-site diagnostic.
+### On-site day or recorded sessions.
 
-lumic’s FDEs work beside your team where the work happens. They map your systems, your data, and the manual steps that take the most time.
+In Greater St. Louis, lumic’s FDEs sit with your team for a day, right where the work gets done, and map the systems, the data and the manual steps that take the most time. Outside Greater St. Louis, your team records the same work on screen.
 
 ### Build the agent.
 
@@ -4122,7 +4122,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Forward Deployed Engineers (FDEs) in St. Louis | lumic"
 description: "What a Forward Deployed Engineer does for a business, and how lumic's St. Louis FDEs work on site, build inside your systems and stay after launch."
 canonical: https://get-lumic.com/forward-deployed-engineers/
-last_updated: 2026-12-02
+last_updated: 2026-12-06
 ---
 
 # Forward Deployed Engineers (FDEs) in St. Louis | lumic
@@ -4133,7 +4133,7 @@ Source: https://get-lumic.com/forward-deployed-engineers/ | Contact: hello@get-l
 
 # Forward Deployed Engineers (FDEs) in St. Louis
 
-A Forward Deployed Engineer (FDE) works on site, builds inside your own systems, and stays to run what was built after launch. A consultant advises and leaves. lumic’s FDEs are based in St. Louis and can work with businesses anywhere in the United States: on site across Greater St. Louis, and by travel and remotely elsewhere. They have finance backgrounds and build AI into one back-office job at a time.
+A Forward Deployed Engineer (FDE) works on site, builds inside your own systems, and stays to run what was built after launch. A consultant advises and leaves. lumic’s FDEs are based in St. Louis and can work with businesses anywhere in the United States: on site across Greater St. Louis, and remotely elsewhere. They have finance backgrounds and build AI into one back-office job at a time.
 
 [Book a call](https://cal.com/lumic/20-minute-call) FDE or consultant
 
@@ -4173,9 +4173,9 @@ A consultant and an FDE, side by side.
 
 ## lumic starts where the work happens. Live in weeks, not quarters.
 
-### On-site diagnostic.
+### On-site day or recorded sessions.
 
-lumic’s FDEs work beside your team where the work happens. They map your systems, your data, and the manual steps that take the most time.
+In Greater St. Louis, lumic’s FDEs sit with your team for a day, right where the work gets done, and map the systems, the data and the manual steps that take the most time. Outside Greater St. Louis, your team records the same work on screen.
 
 ### Build the agent.
 
@@ -5122,7 +5122,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Sage 100 AP automation with an AI agent | lumic"
 description: "An agent reads each vendor bill, matches it to the PO and prepares the invoice and receipt in Sage 100. A person reviews and posts."
 canonical: https://get-lumic.com/systems/sage-100/ap-automation/
-last_updated: 2026-12-02
+last_updated: 2026-12-06
 ---
 
 # Sage 100 AP automation with an AI agent | lumic
@@ -5133,7 +5133,7 @@ Source: https://get-lumic.com/systems/sage-100/ap-automation/ | Contact: hello@g
 
 # Sage 100 AP automation, with a person posting every batch.
 
-lumic builds AI agents for Sage 100 AP automation: vendor bill entry, PO matching and approvals. An agent reads each vendor bill, matches it to the purchase order, and prepares the AP invoice and the PO receipt in an unposted Sage 100 batch; a person on your team approves and posts it. lumic is based in St. Louis, builds on site across Greater St. Louis, works with businesses anywhere else in the United States by travel and remotely, and keeps the agent working.
+lumic builds AI agents for Sage 100 AP automation: vendor bill entry, PO matching and approvals. An agent reads each vendor bill, matches it to the purchase order, and prepares the AP invoice and the PO receipt in an unposted Sage 100 batch; a person on your team approves and posts it. lumic is based in St. Louis, builds on site across Greater St. Louis, works remotely with businesses elsewhere in the United States, and keeps the agent working.
 
 [Book a call](https://cal.com/lumic/20-minute-call) See the job
 
@@ -6357,7 +6357,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "How to choose an AI implementation partner | lumic"
 description: "A buyer's checklist for an AI implementation partner: on site or remote, who approves, what upkeep covers, published prices, ownership and the proposal."
 canonical: https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/
-last_updated: 2026-12-02
+last_updated: 2026-12-06
 ---
 
 # How to choose an AI implementation partner | lumic
@@ -6410,9 +6410,9 @@ The proposal should name the one job to automate, the systems it will touch, who
 
 ## Local or remote.
 
-A partner close by can spend a day beside the team, come back when a job changes, and meet the people who approve the work. That matters most for owner-run firms, where the know-how sits with a few people rather than in a manual. A partner further away can do the same work remotely once the job is mapped, and travel for the days that need a person in the room.
+A partner close by can spend a day beside the team, come back when a job changes, and meet the people who approve the work. That matters most for owner-run firms, where the know-how sits with a few people rather than in a manual. A partner further away can do the same work remotely, once the job is mapped from recorded sessions.
 
-lumic, based in St. Louis, is one such partner. Its Forward Deployed Engineers can work with businesses anywhere in the United States: on site across Greater St. Louis, and by travel and remotely elsewhere. They build inside the systems a business already runs, and keep the work running on a monthly retainer. Compare its [AI implementation](https://get-lumic.com/ai-implementation/) and [managed AI](https://get-lumic.com/managed-ai/) pages, and its [pricing](https://get-lumic.com/pricing/), against the checklist above.
+lumic, based in St. Louis, is one such partner. Its Forward Deployed Engineers can work with businesses anywhere in the United States: on site across Greater St. Louis, and remotely elsewhere. They build inside the systems a business already runs, and keep the work running on a monthly retainer. Compare its [AI implementation](https://get-lumic.com/ai-implementation/) and [managed AI](https://get-lumic.com/managed-ai/) pages, and its [pricing](https://get-lumic.com/pricing/), against the checklist above.
 
 ## Related
 
@@ -6571,7 +6571,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "How to choose an AI consultant in St. Louis | lumic"
 description: "How to choose an AI consultant in St. Louis: five questions about who builds it, where it runs, who approves it and who keeps it working."
 canonical: https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/
-last_updated: 2026-12-03
+last_updated: 2026-12-06
 ---
 
 # How to choose an AI consultant in St. Louis | lumic
@@ -6622,7 +6622,7 @@ Free consultation. On-site work $1,500/day, credited toward phase one.
 
 ## On site or remote?
 
-On-site days are in person across Greater St. Louis, including the Metro East in Illinois. Elsewhere in the United States, lumic travels for the right fit and runs the rest remotely. Being on site is how an FDE sees the screens, the checks and the exceptions that never reach a written procedure.
+On-site days are in person across Greater St. Louis, including the Metro East in Illinois. Elsewhere in the United States, lumic works remotely, from a few hours of recorded workflow sessions. Being on site is how an FDE sees the screens, the checks and the exceptions that never reach a written procedure.
 
 ## Consultant, agency, managed IT provider or FDE?
 

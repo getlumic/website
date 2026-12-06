@@ -2,7 +2,7 @@
 title: "AI consultant in St. Louis: AI consulting firm | lumic"
 description: "AI consultant in St. Louis: lumic's FDEs come on site, build AI automation into the systems a business runs, and keep it working. Free consultation."
 canonical: https://get-lumic.com/st-louis/ai-consulting/
-last_updated: 2026-12-03
+last_updated: 2026-12-06
 ---
 
 # AI consultant in St. Louis: AI consulting firm | lumic
@@ -104,9 +104,9 @@ Sales, margin, receivables and purchasing, read live from the systems the busine
 
 ## lumic starts where the work happens. Live in weeks, not quarters.
 
-### On-site diagnostic.
+### On-site day or recorded sessions.
 
-lumic’s FDEs work beside your team where the work happens. They map your systems, your data, and the manual steps that take the most time.
+In Greater St. Louis, lumic’s FDEs sit with your team for a day, right where the work gets done, and map the systems, the data and the manual steps that take the most time. Outside Greater St. Louis, your team records the same work on screen.
 
 ### Build the agent.
 
@@ -154,7 +154,7 @@ A person on your team. The agent makes the entry, and a person checks it and app
 
 ### Which areas does lumic serve?
 
-Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. lumic travels for the right fit. The area in full: [St. Louis](https://get-lumic.com/st-louis/).
+Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. Outside Greater St. Louis, lumic works remotely and no on-site visit is needed. The area in full: [St. Louis](https://get-lumic.com/st-louis/).
 
 ## Related
 
