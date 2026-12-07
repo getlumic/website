@@ -129,7 +129,7 @@
             /* the Worker answers 400 for a bad address; anything else is a server problem, so do not blame the address */
             var bad = x.status === 400;
             if (bad) f.email.setAttribute('aria-invalid', 'true');
-            msg.textContent = bad ? 'Enter a valid email address.' : 'That didn\'t go through on our end. Try once more, or write to us at hello@get-lumic.com.';
+            msg.textContent = bad ? 'Enter a valid email address.' : 'That didn’t go through on lumic’s end. Try once more, or use the email link at the bottom of this page.';
             btn.disabled = false; return;
           }
           msg.innerHTML = 'Your checklist is ready: <a href="' + x.j.pdf + '" download>Download the PDF.</a>';

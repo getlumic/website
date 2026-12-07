@@ -13,7 +13,7 @@
 :root{
   --primary:#5e5ce6; --primary-d:#4845c2; --primary-l:#7a78f0; --wash:#eeedfd;
   --bg:#f6f7fb; --bg2:#eef1f8; --card:#ffffff;
-  --text-strong:#0f172a; --text:#1e293b; --muted:#5b6476; --faint:#5b6476; --line:#e2e8f0; --line2:#eef1f6; --line-ctl:#878fa1;
+  --text-strong:#0f172a; --text:#1e293b; --muted:#5b6476; --faint:#5b6476; --line:#e2e8f0; --line2:#eef1f6; --line-ctl:#7d889b;
   --dk:#0e1525; --dk2:#131b32; --dk3:#18213a; --dk-wash:#1f1d3a; --dk-text:#e8edf7; --dk-muted:#8a9ab8;
   --up:#16a34a; --down:#dc2626; --warn:#ea580c;
   --paper:#ffffff;
@@ -29,6 +29,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 [id]{scroll-margin-top:96px}
+@media (max-width:960px){[id]{scroll-margin-top:106px}} /* the two-row header is 105px here */
 body{background:var(--paper);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit}
 img{max-width:100%;display:block}
@@ -379,7 +380,7 @@ html.lb-open{overflow:hidden}
 /* checklist email field: a 3:1 border (WCAG 1.4.11) */
 .ck-form input[type=email]{font:inherit;font-size:16px;padding:12px 16px;border:1px solid var(--line-ctl);border-radius:999px;min-width:0;flex:1 1 240px;max-width:360px;background:#ffffff;color:inherit}
 .ck-form input[type=email][aria-invalid="true"]{border-color:var(--down)}
-@media (max-width:620px){.f-top p a[href^="tel:"]{display:inline-flex;align-items:center;min-height:44px}}
+@media (max-width:960px){.f-top p a[href^="tel:"]{display:inline-flex;align-items:center;min-height:44px}}
 
 /* ---------- sources: "How the data flows", behind a click under the overview film ---------- */
 .sources{overflow-x:clip}
