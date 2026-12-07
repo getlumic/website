@@ -2,7 +2,7 @@
 title: "AI invoice-to-PO matching for accounts payable | lumic"
 description: "An AI agent matches each vendor bill to its PO, flags price, quantity and duplicate-invoice issues, and a person approves before anything posts."
 canonical: https://get-lumic.com/services/ap-automation/po-matching/
-last_updated: 2026-12-01
+last_updated: 2026-12-03
 ---
 
 # AI invoice-to-PO matching for accounts payable | lumic
@@ -97,7 +97,7 @@ The accounting software or ERP, the inbox the bills arrive in, and the system th
 
 ### Who approves each bill?
 
-The person on your team who approves bills today. The agent only prepares each bill, and any agent can be paused, or its access revoked, at any time.
+The person on your team who approves bills today. By default, the agent only prepares each bill, and any agent can be paused, or its access revoked, at any time.
 
 ### Free consultation.
 
@@ -127,13 +127,13 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

@@ -1,0 +1,98 @@
+<!-- ============ HERO ============ -->
+<section class="hero page-hero" id="top">
+  <div class="wrap hero-grid solo">
+    <div>
+      {{crumbs}}
+      <h1>AI agents that work <em class="s">in Business Central.</em></h1>
+      <p class="lead">lumic works with Microsoft Dynamics 365 Business Central. An agent takes one job your team does by hand there, such as turning vendor invoices into purchase invoices or preparing the recurring general journal, and a person on your team approves the work before it posts. lumic builds it on site and keeps it working.</p>
+      {{reviewed}}
+      <div class="cta">
+        {{book}}
+        <a class="btn btn-g" href="#jobs">See the jobs <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BUILT AROUND YOUR SETUP ============ -->
+<section id="how-it-works" aria-labelledby="hiw-h" style="padding-top:clamp(24px,3vw,48px)">
+  <div class="wrap">
+    <div class="two-head rv">
+      <h2 id="hiw-h">Built around how your Business Central <em class="s">is set up.</em></h2>
+      <p class="lead">No two Business Central companies share the same dimensions, approval workflows and extensions. A company can use up to eight shortcut dimensions, two of them global, and each account can carry its own defaults. lumic&rsquo;s FDEs sit beside the person who does the job today and build the agent around those rules.</p>
+    </div>
+    <div class="pgrid rv">
+      <article class="pf"><h3>An application account, not a person&rsquo;s login</h3>
+        <p>For API work, the agent signs in through Microsoft Entra as an application account, with permissions that cover its job and nothing more. For work on screens, it has a named user of its own.</p>
+        <ul><li>Its own permissions</li><li>Every action logged</li></ul></article>
+      <article class="pf"><h3>Your approval workflow</h3>
+        <p>The agent can send each purchase invoice for approval, the same way a clerk does. The invoice then waits at Pending Approval until an approver releases it.</p>
+        <ul><li>Approvers use Requests to Approve</li><li>The final post stays with you</li></ul></article>
+      <article class="pf"><h3>Dimensions filled in, not guessed</h3>
+        <p>The agent takes each line&rsquo;s dimensions from your defaults and from the rules your team gives it. When it cannot tell how to code a line, it hands that line to a person.</p>
+        <ul><li>Default dimensions kept</li><li>Unclear lines go to a person</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOBS ============ -->
+<section id="jobs" aria-labelledby="jobs-h">
+  <div class="wrap">
+    <h2 id="jobs-h" class="rv">What an agent can do <em class="s">in Business Central.</em></h2>
+    <div class="why-grid">
+      <ul class="wl rv">
+        <li>{{ck}}<div><h3>Purchase invoices.</h3><p>Vendor invoices brought in as incoming documents, made into purchase invoices and matched to posted receipt lines, for a person to approve. <a href="/services/ap-automation/">AP automation</a></p></div></li>
+        <li>{{ck}}<div><h3>Cash receipts and reminders.</h3><p>Customer payments prepared in the cash receipt journal or the payment reconciliation journal, and reminders drafted for overdue customers for a person to send. <a href="/services/cash-receipts-and-collections/">Cash receipts and collections</a></p></div></li>
+        <li>{{ck}}<div><h3>Recurring general journal.</h3><p>Month-end entries prepared in a recurring general journal, reversing entries included, and left for the controller to post. <a href="/services/month-end-close/">Month-end close</a></p></div></li>
+        <li>{{ck}}<div><h3>Financial reports.</h3><p>The financial reports your team already defines, row by row and column by column, pulled each period instead of rebuilt by hand. <a href="/services/dashboards-and-reporting/">Dashboards and reporting</a></p></div></li>
+      </ul>
+      <div class="alts rv">
+        <p class="st2">Scoped per job, in <em class="s">Business Central terms.</em></p>
+        <table>
+          <thead><tr><th scope="col">Instead of</th><th aria-hidden="true"></th><th scope="col">With lumic</th></tr></thead>
+          <tbody>
+            <tr><td class="o">Keying every bill by hand</td><td class="ar" aria-hidden="true">{{ar}}</td><td class="nw">An agent prepares it; you approve</td></tr>
+            <tr><td class="o">A long reimplementation project</td><td class="ar" aria-hidden="true">{{ar}}</td><td class="nw">One job at a time, live in weeks</td></tr>
+            <tr><td class="o">Build-and-ghost consultants</td><td class="ar" aria-hidden="true">{{ar}}</td><td class="nw">A team that stays on</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW THE AGENT GETS IN ============ -->
+<section id="access" aria-labelledby="access-h">
+  <div class="wrap">
+    <div class="two-head rv">
+      <h2 id="access-h">How the agent <em class="s">gets in.</em></h2>
+      <p class="lead">Business Central has a standard REST API and OData web services, signed in with OAuth through Microsoft Entra. Where a job has an API route, the agent uses it; where it does not, it works through the same pages your team uses. Business Central Online limits how many requests each user sends in a five-minute window, so the agent paces its work. More on screen work: <a href="/systems/no-api/">ERP with no API</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VENDOR BILLS ============ -->
+<section id="bills" aria-labelledby="bills-h">
+  <div class="wrap">
+    <div class="two-head rv">
+      <h2 id="bills-h">Can an AI agent enter vendor bills <em class="s">into Business Central?</em></h2>
+      <p class="lead">Yes. A lumic agent can read each vendor invoice, bring it in as an incoming document, create the purchase invoice and pull in the posted receipt lines it belongs to. It flags a price or quantity that differs from the receipt and an invoice number that already exists. By default, the invoice then goes through your approval workflow, and a person posts it.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUESTIONS ============ -->
+<section id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <h2 id="faq-h" class="rv">Business Central, <em class="s">in plain answers.</em></h2>
+    <div class="page-narrow">
+      <ul class="wl rv" style="margin-top:40px">
+{{page_faq}}
+      </ul>
+    </div>
+  </div>
+</section>
+
+{{pricing_section}}
+
+{{related /systems/ /systems/no-api/ /services/ap-automation/ /how-lumic-works/}}

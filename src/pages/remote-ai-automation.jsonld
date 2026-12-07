@@ -1,0 +1,27 @@
+[
+ {
+  "@type": "Service",
+  "@id": "https://get-lumic.com/remote-ai-automation/#service",
+  "name": "Remote AI automation",
+  "serviceType": "Remote AI implementation",
+  "provider": {
+   "@id": "https://get-lumic.com/#org"
+  },
+  "areaServed": [
+   {
+    "@type": "Country",
+    "name": "United States"
+   }
+  ],
+  "audience": {
+   "@type": "BusinessAudience",
+   "name": "Small and mid-sized businesses"
+  },
+  "url": "https://get-lumic.com/remote-ai-automation/",
+  "description": "lumic builds AI agents for small and mid-size businesses anywhere in the United States from a few hours of recorded workflow sessions, with no on-site visit needed. A person on the client's team approves before anything posts.",
+  "availableChannel": {
+   "@type": "ServiceChannel",
+   "name": "Remote delivery from recorded workflow sessions"
+  }
+ }
+]

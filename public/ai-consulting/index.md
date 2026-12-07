@@ -2,7 +2,7 @@
 title: "AI consulting for small businesses, on site | lumic"
 description: "lumic's FDEs spend a day on site, map where AI fits your business and write the proposal. On-site work $1,500/day, credited toward phase one."
 canonical: https://get-lumic.com/ai-consulting/
-last_updated: 2026-12-01
+last_updated: 2026-12-06
 ---
 
 # AI consulting for small businesses, on site | lumic
@@ -14,6 +14,8 @@ Source: https://get-lumic.com/ai-consulting/ | Contact: hello@get-lumic.com or (
 # AI consulting that ends in a working agent.
 
 lumic’s Forward Deployed Engineers spend a day on site, map where AI fits your business, and write a proposal: what to build, the timeline, and the cost. Then the same team builds it and keeps it working. On-site work $1,500/day, credited toward phase one.
+
+Last reviewed: December 2026
 
 [Book a call](https://cal.com/lumic/20-minute-call) The on-site day
 
@@ -62,12 +64,26 @@ The build, the timeline, and the monthly fee to keep it working, in writing.
 
 ## Based in St. Louis. On site in person.
 
-lumic’s FDEs come on site across Greater St. Louis, Missouri and Illinois, and travel for the right fit.
+lumic’s FDEs come on site across Greater St. Louis, Missouri and Illinois. Outside Greater St. Louis, lumic works remotely, and no on-site visit is needed.
 
 - [AI consultant in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
 - [After the proposal: AI implementation](https://get-lumic.com/ai-implementation/)
 - [How to implement AI in a small business](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/)
 - [How to choose an AI implementation partner](https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/)
+
+## Is lumic an AI consulting firm for ERP automation?
+
+Yes, with one difference: lumic builds what it recommends. lumic is a Forward Deployed Engineering firm for small and mid-size businesses. Its engineers map one job in your ERP or accounting system, build an AI agent for that job, and keep it working every month. The systems are listed on [AI for ERP: systems lumic works with](https://get-lumic.com/systems/). A person on your team approves before anything posts.
+
+- Question to ask any firm → lumic’s answer
+- Does the firm build, or only advise? → lumic builds the agent and runs it afterward.
+- Does the ERP have to be replaced or upgraded? → No. The agent works inside the system you already run.
+- What if the ERP has no API? → The agent works through the screens your team uses. See [ERP with no API](https://get-lumic.com/systems/no-api/).
+- Who approves the agent’s work? → A person on your team, before anything posts.
+- Who keeps it working? → lumic, under Managed AI. Managed AI from $250 to $5,000 a month, depending on scope.
+- Does the firm have to be local? → No. lumic is based in St. Louis and works remotely with businesses anywhere in the United States, from recorded workflow sessions. See [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+
+Use the AI built into your ERP where it covers the job. A custom agent fits when your edition is not covered, the job crosses two systems, or the rule is specific to your business.
 
 ## AI consulting, in plain answers.
 
@@ -87,13 +103,13 @@ A written proposal: what lumic would build, the timeline, and the cost.
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

@@ -2,7 +2,7 @@
 title: "Sage Intacct automation with AI agents | lumic"
 description: "lumic works with Sage Intacct. An agent prepares bills, cash receipts and close entries in Intacct, and a person approves before anything posts."
 canonical: https://get-lumic.com/systems/sage-intacct/
-last_updated: 2026-12-01
+last_updated: 2026-12-04
 ---
 
 # Sage Intacct automation with AI agents | lumic
@@ -17,13 +17,13 @@ lumic works with Sage Intacct. An agent prepares bills, receipts and entries in 
 
 [Book a call](https://cal.com/lumic/20-minute-call) See the jobs
 
-## Built around your Sage Intacct, not a template.
+## Built around how your Sage Intacct is set up.
 
 Every Sage Intacct account is set up its own way, with its own entities, dimensions, approval steps and month-end habits. lumic’s FDEs start beside the person who does the job today and build the agent around how your system really works.
 
 ### Its own login
 
-The agent works in Sage Intacct under its own login, with access to the records its job needs and nothing more.
+The agent gets a Sage Intacct login of its own and signs in with it. The login opens the records its job needs and nothing more, and each step the agent takes goes into the log.
 
 - Access scoped to the job
 - Every action logged
@@ -37,7 +37,7 @@ The agent prepares each entry, and a person on your team approves it before anyt
 
 ### Live dashboards on the same data
 
-Sales, margin, receivables and purchasing read live from Sage Intacct, so nobody exports the same report every morning.
+The dashboards read sales, margin, receivables and purchasing straight from Sage Intacct each time you open them. Nobody has to export the same report every morning.
 
 - Dashboards only read
 - Current the moment you open it
@@ -86,21 +86,22 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 ## Related
 
-- [Systems lumic works with](https://get-lumic.com/systems/)
+- [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
+- [ERP with no API](https://get-lumic.com/systems/no-api/)
+- [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
-- [Portfolio](https://get-lumic.com/portfolio/)
 
 ## Based in St. Louis. Start with a conversation.
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

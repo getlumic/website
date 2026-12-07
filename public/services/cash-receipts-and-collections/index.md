@@ -2,7 +2,7 @@
 title: "AR automation: cash application and collections | lumic"
 description: "An AI agent for accounts receivable reads remittances and ACH detail, applies cash in your ERP and drafts collections emails. A person approves each."
 canonical: https://get-lumic.com/services/cash-receipts-and-collections/
-last_updated: 2026-12-01
+last_updated: 2026-12-03
 ---
 
 # AR automation: cash application and collections | lumic
@@ -14,6 +14,8 @@ Source: https://get-lumic.com/services/cash-receipts-and-collections/ | Contact:
 # Cash receipts entered and collections drafted, ready when the day starts.
 
 An agent reads remittances and ACH detail and keys them into the ERP. Another drafts the collections email and the statement for each past-due customer, from live aging. A person approves each receipt and sends every email. lumic builds it on site and keeps it working.
+
+Works with: [the ERP and accounting systems your team runs](https://get-lumic.com/systems/), including [systems with no API](https://get-lumic.com/systems/no-api/).
 
 [Book a call](https://cal.com/lumic/20-minute-call) See how it works
 
@@ -38,8 +40,6 @@ Accounts receivable automation covers both ends of the cycle: cash application w
 ## Automated dunning, drafted from live aging.
 
 Because the collections agent drafts from live aging, each reminder matches what the customer owes that morning, not last week’s export. A person sends every one.
-
-In production
 
 ## Running every day.
 
@@ -101,7 +101,7 @@ lumic builds it, and keeps it working.
 
 ### Can an agent handle dunning?
 
-Yes, in draft. Dunning means the reminder emails and statements that go to past-due customers. The agent writes them and never sends one; a person on your team sends each.
+Yes, in draft. Dunning means the reminder emails and statements that go to past-due customers. The agent writes them; by default, a person on your team sends each one.
 
 ### Free consultation.
 
@@ -130,13 +130,13 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

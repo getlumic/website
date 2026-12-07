@@ -2,7 +2,7 @@
 title: "AI agent for accounts payable and PO matching | lumic"
 description: "An AI agent reads each vendor bill from email, matches it to the PO and enters it once a person approves. AP automation as a service, live in weeks."
 canonical: https://get-lumic.com/services/ap-automation/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # AI agent for accounts payable and PO matching | lumic
@@ -14,6 +14,10 @@ Source: https://get-lumic.com/services/ap-automation/ | Contact: hello@get-lumic
 # An AI agent that enters your vendor bills. A person approves each one.
 
 The agent reads each vendor bill from email, matches it to the purchase order, and flags a price difference before anyone pays. A person approves it, and it lands in your accounting software, ready to post. lumic builds it on site and keeps it working.
+
+Last reviewed: December 2026
+
+Works with: [the ERP and accounting systems your team runs](https://get-lumic.com/systems/), including [systems with no API](https://get-lumic.com/systems/no-api/).
 
 [Book a call](https://cal.com/lumic/20-minute-call) See the proof
 
@@ -36,8 +40,6 @@ A person on your team checks the entry and approves it. It lands in your account
 ## AP automation with machine learning, run as a service.
 
 lumic builds the AP agent inside the systems a team already runs. The agent reads each bill with a machine-learning model, then checks the math against the purchase order: [invoice-to-PO matching](https://get-lumic.com/services/ap-automation/po-matching/). lumic runs it and keeps it working for a monthly fee.
-
-Proof
 
 ## Live and working.
 
@@ -102,6 +104,15 @@ It is the same job either way. lumic runs it on a dedicated computer and keeps i
 
 [AI agent skills](https://get-lumic.com/ai-agent-skills/)
 
+## Can AI invoice processing post directly into your ERP?
+
+It can, and a lumic agent stops one step short on purpose. The agent reads the invoice, matches it to the purchase order and prepares the entry inside the ERP itself, for example in an unposted batch. A person on your team approves, and the final post stays with that person. Nothing is keyed twice, and by default nothing posts without approval.
+
+- The system → Where the agent prepares the bill → Details
+- An ERP with batch entry → In an unposted batch, with the PO receipt → [AI for ERP](https://get-lumic.com/systems/)
+- A cloud ERP or accounting system → In the system itself, under the agent’s own login and role → [AI for ERP](https://get-lumic.com/systems/)
+- A system with no API → Through the screens your team uses → [ERP with no API](https://get-lumic.com/systems/no-api/)
+
 ## AP automation for St. Louis businesses
 
 lumic’s FDEs set up AP automation on site across Greater St. Louis, including the Metro East in Illinois. An agent reads each vendor bill from email, matches it to the purchase order and enters it once a person approves. The bills it can’t match go to a person with the reason. See [AI automation in St. Louis](https://get-lumic.com/st-louis/ai-automation/).
@@ -157,13 +168,13 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

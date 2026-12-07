@@ -2,7 +2,7 @@
 title: "How to choose an AI consultant in St. Louis | lumic"
 description: "How to choose an AI consultant in St. Louis: five questions about who builds it, where it runs, who approves it and who keeps it working."
 canonical: https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/
-last_updated: 2026-12-01
+last_updated: 2026-12-06
 ---
 
 # How to choose an AI consultant in St. Louis | lumic
@@ -53,7 +53,7 @@ Free consultation. On-site work $1,500/day, credited toward phase one.
 
 ## On site or remote?
 
-On-site days are in person across Greater St. Louis, including the Metro East in Illinois. Elsewhere in the United States, lumic travels for the right fit and runs the rest remotely. Being on site is how an FDE sees the screens, the checks and the exceptions that never reach a written procedure.
+On-site days are in person across Greater St. Louis, including the Metro East in Illinois. Elsewhere in the United States, lumic works remotely, from a few hours of recorded workflow sessions. Being on site is how an FDE sees the screens, the checks and the exceptions that never reach a written procedure.
 
 ## Consultant, agency, managed IT provider or FDE?
 
@@ -104,13 +104,13 @@ A 20-minute call about one job your people do by hand. It is free.
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

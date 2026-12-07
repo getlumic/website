@@ -161,6 +161,15 @@
    ]
   },
   {
+   "identifier": "urn:air:get-lumic.com:docs:remote-ai-automation-markdown",
+   "displayName": "Remote AI automation as markdown",
+   "type": "text/markdown",
+   "url": "https://get-lumic.com/remote-ai-automation/index.md",
+   "representativeQueries": [
+    "Remote AI automation for small businesses"
+   ]
+  },
+  {
    "identifier": "urn:air:get-lumic.com:docs:guardrails-markdown",
    "displayName": "Guardrails as markdown",
    "type": "text/markdown",
@@ -274,7 +283,7 @@
    "type": "text/markdown",
    "url": "https://get-lumic.com/systems/index.md",
    "representativeQueries": [
-    "Systems lumic works with: any software you run"
+    "AI for ERP: agents for the ERP you already run"
    ]
   },
   {
@@ -301,7 +310,7 @@
    "type": "text/markdown",
    "url": "https://get-lumic.com/systems/sage-100/index.md",
    "representativeQueries": [
-    "Sage 100 automation and dashboards"
+    "AI for Sage 100: agents for AP, AR and month-end"
    ]
   },
   {
@@ -329,6 +338,42 @@
    "url": "https://get-lumic.com/systems/sage-intacct/index.md",
    "representativeQueries": [
     "Sage Intacct automation with AI agents"
+   ]
+  },
+  {
+   "identifier": "urn:air:get-lumic.com:docs:business-central-markdown",
+   "displayName": "Business Central as markdown",
+   "type": "text/markdown",
+   "url": "https://get-lumic.com/systems/business-central/index.md",
+   "representativeQueries": [
+    "Business Central automation with AI agents"
+   ]
+  },
+  {
+   "identifier": "urn:air:get-lumic.com:docs:acumatica-markdown",
+   "displayName": "Acumatica as markdown",
+   "type": "text/markdown",
+   "url": "https://get-lumic.com/systems/acumatica/index.md",
+   "representativeQueries": [
+    "Acumatica automation with AI agents"
+   ]
+  },
+  {
+   "identifier": "urn:air:get-lumic.com:docs:xero-markdown",
+   "displayName": "Xero as markdown",
+   "type": "text/markdown",
+   "url": "https://get-lumic.com/systems/xero/index.md",
+   "representativeQueries": [
+    "Xero automation with AI agents"
+   ]
+  },
+  {
+   "identifier": "urn:air:get-lumic.com:docs:systems-no-api-markdown",
+   "displayName": "ERP with no API as markdown",
+   "type": "text/markdown",
+   "url": "https://get-lumic.com/systems/no-api/index.md",
+   "representativeQueries": [
+    "AI automation for an ERP with no API"
    ]
   },
   {

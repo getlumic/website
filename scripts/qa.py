@@ -70,7 +70,11 @@ PRODUCT_PATTERNS = [p if p.startswith(r"\b") else rf"\b{p}\b" for p in PRODUCT_P
 FAMILIES = {"quickbooks": [r"/systems/quickbooks/", r"\bQuickBooks Online\b", r"\bQuickBooks Desktop\b", r"\bQuickBooks\b"],
             "netsuite": [r"/systems/netsuite/", r"\bNetSuite\b"],
             "sage-100": [r"/systems/sage-100/", r"\bSage 100\b"],
-            "sage-intacct": [r"/systems/sage-intacct/", r"\bSage Intacct\b"]}  # own URL slug counts; a bare "Sage" still fails
+            "sage-intacct": [r"/systems/sage-intacct/", r"\bSage Intacct\b"],
+            "business-central": [r"/systems/business-central/", r"\bMicrosoft Dynamics 365 Business Central\b", r"\bDynamics 365\b",
+                                 r"\bBusiness Central\b"],
+            "acumatica": [r"/systems/acumatica/", r"\bAcumatica\b"],
+            "xero": [r"/systems/xero/", r"\bXero\b"]}  # own URL slug counts; a bare "Sage" still fails
 # Pages that carry the general process only (Christian 2026-10-11, 9:33 PM CT): no client proof at all
 NO_PROOF_PATHS = ("/systems/", "/industries/", "/services/payroll/", "/services/month-end-close/", "/ai-agent-skills/")  # Track 2: no results or proof numbers
 # No proof, figure or client description on a /systems/ page (a product must never be tied to a client or a number)
@@ -128,7 +132,7 @@ OLD_PRICE_LINES_BUILD = ["scoped after the free consultation", "Scoped after the
 GUARDRAILS_NEW_CLAIMS = [r"\bSOC ?2\b", r"encrypt", r"certif", r"\bISO\b", r"HIPAA", r"\bGDPR\b", r"penetration",
                          r"zero[- ]trust", r"compliant"]
 # Revamp 2026-11-24 (CEO brief): home title, H1 (with its kicker), the brand tagline under it, the nav, the four offer steps
-HOME_TITLE = "lumic | St. Louis AI company: custom AI and FDEs"
+HOME_TITLE = "lumic | AI agents for ERP and accounting systems, St. Louis"
 HOME_H1 = "Custom AI, built into your business and kept working."  # audit P2-2: the kicker moved out of the h1 into the eyebrow
 TAGLINE = "AI that works with your systems and keeps working."
 NAV_LABELS = ["Services", "Managed AI", "How lumic works", "Pricing", "St. Louis"]
@@ -141,11 +145,11 @@ OPEN_DETAILS_TEXT = """(() => { const c = [...document.querySelectorAll('details
 
 # GEO round (2026-11-25): the entity schema on home, and llms.txt's generated top
 ORG_DISAMBIG = ("lumic (get-lumic.com) is a St. Louis AI automation firm that can work with businesses anywhere in "
-                "the United States. It is not lumic.ai, Lumiq, Lumicera, Lumico or getlumic.com, and it is not affiliated with Lumic lighting products (trylumic.com).")
+                "the United States. It is not lumic.ai, LUMIQ (lumiq.ai), Lumicera, Lumico, getlumic.com, LUMIC Sistemas (lumic.com.br) or lumic.fr, and it is not affiliated with Lumic lighting products (trylumic.com).")
 # Based in St. Louis, can work with businesses anywhere in the United States (the owner, 2026-11-25); never stated as
 # current clients ("across the United States", "nationwide" fail on any page or llms file)
 GLANCE_WHERE = ("Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere "
-                "else in the United States by travel and remotely.")
+                "else in the United States remotely, from recorded workflow sessions.")
 LLMS_LEAD = "lumic is a St. Louis AI automation firm that can work with businesses anywhere in the United States."
 CLIENT_REACH = [r"across the United States", r"\bnationwide\b"]
 ORG_SAMEAS = ["https://www.linkedin.com/company/get-lumic", "https://clutch.co/profile/lumic"]
@@ -579,7 +583,10 @@ def check_pages(b):
                             fails.append(f"{where}: proof or client detail {m.group(0)!r} on a general-process page")
                     if re.search(r'href="/portfolio/#', html):
                         fails.append(f"{where}: links to a portfolio card (general-process pages link the portfolio page only)")
-                allow = [x for f in FAMILIES.values() for x in f] if p.get("systems_hub") else FAMILIES.get(p.get("system"), ())
+                # the hub is the systems page: the listed products (LIST_ITEMS) and the family names may be named on it, never a bare "Sage"; a page with a list of families (e.g. /systems/no-api/) gets each
+                fams = p.get("system") or []
+                fams = fams if isinstance(fams, list) else [fams]
+                allow = [rf"\b{re.escape(x)}\b" for x in LIST_ITEMS if x[0].isalnum()] + [x for f in FAMILIES.values() for x in f] if p.get("systems_hub") else [x for f in fams for x in FAMILIES.get(f, ())]
                 fails += content_checks(where, ptext, html, allow=allow)
                 # internal links answer 200 (fragments dropped), media answers 200
                 links = pg.evaluate("[...document.querySelectorAll('a[href^=\"/\"]')].map(a => a.href.split('#')[0])")
@@ -630,7 +637,7 @@ def check_pages(b):
         op = urllib.request.build_opener(NoRedirect)
         # every entry in src/worker.js REDIRECTS (/about(/) included), with and without the trailing slash
         wjs = (Path(__file__).resolve().parent.parent / "src" / "worker.js").read_text(encoding="utf-8")
-        redirects = dict(re.findall(r'"(/[a-z0-9/-]*)": "(/[a-z0-9/-]*/)"', re.search(r"const REDIRECTS = \{(.*?)\};", wjs, re.S).group(1)))
+        redirects = dict(re.findall(r'"(/[a-z0-9/-]*)": "(/(?:[a-z0-9/-]*/)?(?:#[a-z0-9-]+)?)"', re.search(r"const REDIRECTS = \{(.*?)\};", wjs, re.S).group(1)))
         if redirects.get("/about/") != "/how-lumic-works/" or redirects.get("/about") != "/how-lumic-works/":
             fails.append("src/worker.js: /about(/) no longer redirects to /how-lumic-works/")
         for path, want in sorted(redirects.items()):

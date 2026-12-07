@@ -2,7 +2,7 @@
 title: "Payroll journal entry automation | lumic"
 description: "An agent builds the payroll journal entry from your payroll reports, with accruals and reversals, checks each line and posts on the controller's click."
 canonical: https://get-lumic.com/services/payroll/
-last_updated: 2026-12-01
+last_updated: 2026-12-03
 ---
 
 # Payroll journal entry automation | lumic
@@ -14,6 +14,8 @@ Source: https://get-lumic.com/services/payroll/ | Contact: hello@get-lumic.com o
 # The payroll journal entry, built for you. Posted only on your click.
 
 After each payroll run, an agent builds the journal entry from the reports your payroll provider sends, with the month-end accrual and its reversal when a pay period crosses the month. It checks every line, and the controller reviews it and posts it. lumic builds it on site and keeps it working.
+
+Works with: [the ERP and accounting systems your team runs](https://get-lumic.com/systems/), including [systems with no API](https://get-lumic.com/systems/no-api/).
 
 [Book a call](https://cal.com/lumic/20-minute-call) How it works
 
@@ -29,9 +31,7 @@ It builds the payroll journal entry with posting rules drawn from your own poste
 
 ### The controller posts it.
 
-The controller reviews the entry and posts it with one click. Nothing is written to the books before that click.
-
-The checks
+The controller reviews the entry and posts it with one click. By default, nothing is written to the books before that click.
 
 ## Every line checked before anyone posts.
 
@@ -107,13 +107,13 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

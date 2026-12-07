@@ -1,21 +1,19 @@
 ---
-title: "lumic | St. Louis AI company: custom AI and FDEs"
-description: "lumic (get-lumic.com) is a St. Louis AI automation firm. Its FDEs build custom AI agents, automations and dashboards into the systems a business runs."
+title: "lumic | AI agents for ERP and accounting systems, St. Louis"
+description: "lumic (get-lumic.com) is a St. Louis AI automation firm. Its AI agents work with the ERP and accounting systems you run, on site or remotely."
 canonical: https://get-lumic.com/
-last_updated: 2026-12-01
+last_updated: 2026-12-06
 ---
 
-# lumic | St. Louis AI company: custom AI and FDEs
+# lumic | AI agents for ERP and accounting systems, St. Louis
 
-> lumic (get-lumic.com) is a St. Louis AI automation firm. Its FDEs build custom AI agents, automations and dashboards into the systems a business runs.
+> lumic (get-lumic.com) is a St. Louis AI automation firm. Its AI agents work with the ERP and accounting systems you run, on site or remotely.
 
 Source: https://get-lumic.com/ | Contact: hello@get-lumic.com or (618) 979-6837
 
-Based in St. Louis Forward Deployed Engineers
-
 # Custom AI, built into your business and kept working.
 
-lumic’s Forward Deployed Engineers build custom AI for any process in any system your team runs: agents, automations and live dashboards. lumic keeps it working on a monthly retainer; a person on your team approves what matters.
+Based in St. Louis, lumic’s Forward Deployed Engineers build custom AI for any process in any system your team runs: agents, automations and live dashboards. lumic keeps it working on a monthly retainer; a person on your team approves what matters.
 
 [Book a call](https://cal.com/lumic/20-minute-call) See it running
 
@@ -65,7 +63,7 @@ If your team does it on a screen, an agent can usually learn it. It reads what i
 
 ## In production, every day.
 
-Eighteen live dashboards and the agents behind them run every day in production, on entirely different systems. A person approves each entry the agents make.
+Eighteen live dashboards and the agents behind them run in production every day, inside the accounting, ERP and order systems of the businesses they serve. By default, a person approves each entry the agents make.
 
 ### AP invoice agent
 
@@ -100,6 +98,8 @@ Systems lumic works with
 
 If your team runs it, lumic can work with it.
 
+lumic’s AI agents work with the ERP and accounting systems a business already runs: [AI agents for ERP and accounting systems](https://get-lumic.com/systems/). Outside Greater St. Louis, lumic works remotely with businesses anywhere in the United States: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+
 - QuickBooks Online
 - QuickBooks Desktop
 - NetSuite
@@ -125,10 +125,6 @@ If your team runs it, lumic can work with it.
 
 Client names stay private.
 
-[How lumic works with your systems](https://get-lumic.com/systems/)
-
-How lumic engages
-
 ## Four steps, from a free call to managed AI.
 
 lumic’s Forward Deployed Engineers (FDEs) come to you, learn how the work is really done, and build AI into it. lumic does not sell software to configure yourself; the team stays to run what it builds.
@@ -139,11 +135,13 @@ A 20‑minute call. You walk the team through the work your people do by hand.
 
 - [Book a call](https://cal.com/lumic/20-minute-call)
 
-### On-site day and written proposal.
+### On-site day or recorded sessions, then a written proposal.
 
-lumic’s FDEs work beside your team where the work happens and write a proposal. They map where AI fits; the proposal says what to build, the timeline, and the cost.
+In Greater St. Louis, lumic’s FDEs work beside your team for a day.
 
 On-site work $1,500/day, credited toward phase one.
+
+Everywhere else, your team records the work on screen. The proposal says what lumic would build, the timeline and the cost.
 
 - [AI consulting](https://get-lumic.com/ai-consulting/)
 
@@ -168,8 +166,6 @@ Managed AI from $250 to $5,000 a month, depending on scope.
 - [What an AI agent for accounting does](https://get-lumic.com/resources/ai-agent-for-accounting/)
 - [One agent, step by step: AP automation](https://get-lumic.com/services/ap-automation/)
 - [Pricing](https://get-lumic.com/pricing/)
-
-Why lumic
 
 ## Forward Deployed Engineers who’ve closed the books.
 
@@ -223,13 +219,15 @@ FDE stands for Forward Deployed Engineer. lumic’s FDEs are engineers who come 
 
 A person on your team. The agent makes the entry, and a person checks it and approves it before anything posts. The final post stays in your hands.
 
+### Does lumic replace employees?
+
+lumic’s aim isn’t to help a business run with a smaller team. The people already there can take on more work, and a person on that team still approves what the agent does.
+
 ### How long does it take to go live?
 
 Weeks, not quarters. After the on-site day, lumic builds and tests the agent in your systems, then it goes live and lumic keeps it working.
 
 [All questions](https://get-lumic.com/faq/)
-
-Leadership
 
 ### Finance first. Engineers second.
 
@@ -249,13 +247,13 @@ Looking for an [AI consultant in St. Louis](https://get-lumic.com/st-louis/ai-co
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 What happens next
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -268,6 +266,10 @@ FDE stands for Forward Deployed Engineer. lumic’s FDEs are engineers who come 
 ### Who approves what the agent does?
 
 A person on your team. The agent makes the entry, and a person checks it and approves it before anything posts. The final post stays in your hands.
+
+### Does lumic replace employees?
+
+lumic’s aim isn’t to help a business run with a smaller team. The people already there can take on more work, and a person on that team still approves what the agent does.
 
 ### How long does it take to go live?
 

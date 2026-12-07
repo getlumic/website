@@ -2,7 +2,7 @@
 title: "Guardrails: approval, audit log, access and upkeep | lumic"
 description: "A person approves every entry before it posts, every action is logged, and each agent reaches only what its job needs. The practices on every lumic agent."
 canonical: https://get-lumic.com/guardrails/
-last_updated: 2026-12-01
+last_updated: 2026-12-03
 ---
 
 # Guardrails: approval, audit log, access and upkeep | lumic
@@ -21,7 +21,7 @@ The practices lumic follows on every agent, in one place. A person approves ever
 
 ### A person approves every entry.
 
-The agent prepares each entry. A person on your team checks it and approves it before anything posts, and the final post stays in your hands. A person sends every collections email.
+The agent prepares each entry. A person on your team checks it and approves it before anything posts, and the final post stays in your hands. A person sends every collections email. A person approving each entry is the default on every lumic agent, and it changes only when the client asks for that in writing.
 
 ### Everything is logged.
 
@@ -66,7 +66,7 @@ Data lumic handles for a client is covered by that client’s written agreement 
 ## Related
 
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
-- [Systems lumic works with](https://get-lumic.com/systems/)
+- [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
 - [Pricing](https://get-lumic.com/pricing/)
 - [Common questions](https://get-lumic.com/faq/)
 
@@ -74,13 +74,13 @@ Data lumic handles for a client is covered by that client’s written agreement 
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

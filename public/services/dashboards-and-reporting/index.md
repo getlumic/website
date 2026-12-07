@@ -2,7 +2,7 @@
 title: "Live ERP dashboards and reporting | lumic"
 description: "Sales and margin, receivables, purchasing, job costing and consolidated financials, read live from your ERP. Dashboards only read; nothing posts from them."
 canonical: https://get-lumic.com/services/dashboards-and-reporting/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Live ERP dashboards and reporting | lumic
@@ -15,9 +15,9 @@ Source: https://get-lumic.com/services/dashboards-and-reporting/ | Contact: hell
 
 Sales and margin, receivables, purchasing, job costing and consolidated financials, read live from your ERP. Every screen answers a question an owner asks. Dashboards only read: nothing posts from them.
 
-[Book a call](https://cal.com/lumic/20-minute-call) See the dashboards
+Works with: [the ERP and accounting systems your team runs](https://get-lumic.com/systems/), including [systems with no API](https://get-lumic.com/systems/no-api/).
 
-In production
+[Book a call](https://cal.com/lumic/20-minute-call) See the dashboards
 
 ## Eighteen live dashboards, running every day.
 
@@ -174,13 +174,13 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

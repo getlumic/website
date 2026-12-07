@@ -1,0 +1,23 @@
+[
+ {
+  "@type": "Service",
+  "@id": "https://get-lumic.com/systems/#service",
+  "name": "AI agents for ERP and accounting systems",
+  "serviceType": "AI agents for ERP and accounting systems",
+  "provider": {
+   "@id": "https://get-lumic.com/#org"
+  },
+  "areaServed": [
+   {
+    "@type": "Country",
+    "name": "United States"
+   }
+  ],
+  "audience": {
+   "@type": "BusinessAudience",
+   "name": "Small and mid-sized businesses"
+  },
+  "url": "https://get-lumic.com/systems/",
+  "description": "lumic builds AI agents that work inside the ERP and accounting systems a business already runs, through an API or through the screens, and a person approves each entry before it posts."
+ }
+]

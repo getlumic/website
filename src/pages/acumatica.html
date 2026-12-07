@@ -1,0 +1,98 @@
+<!-- ============ HERO ============ -->
+<section class="hero page-hero" id="top">
+  <div class="wrap hero-grid solo">
+    <div>
+      {{crumbs}}
+      <h1>AI agents that work <em class="s">in Acumatica.</em></h1>
+      <p class="lead">lumic works with Acumatica. An agent takes one job your team does by hand there, such as entering AP bills against purchase receipts or applying customer payments, and a person on your team approves the work before it is released. lumic builds it on site and keeps it working.</p>
+      {{reviewed}}
+      <div class="cta">
+        {{book}}
+        <a class="btn btn-g" href="#jobs">See the jobs <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BUILT AROUND YOUR SETUP ============ -->
+<section id="how-it-works" aria-labelledby="hiw-h" style="padding-top:clamp(24px,3vw,48px)">
+  <div class="wrap">
+    <div class="two-head rv">
+      <h2 id="hiw-h">Built around how your Acumatica <em class="s">is set up.</em></h2>
+      <p class="lead">Acumatica companies differ in their branches, account and subaccount segments, approval maps and customizations. The segmented keys are chosen during the initial setup and stay fixed after that. The agent codes to your structure. lumic&rsquo;s FDEs sit beside the person who does the job today and build the agent around it.</p>
+    </div>
+    <div class="pgrid rv">
+      <article class="pf"><h3>Its own Acumatica user</h3>
+        <p>The agent gets its own Acumatica user, set up with only the roles the job needs. Acumatica licenses a set number of API connections, so at the end of each run the agent signs out and hands the connection back.</p>
+        <ul><li>Roles scoped to the job</li><li>Every action logged</li></ul></article>
+      <article class="pf"><h3>Your approval maps</h3>
+        <p>A bill the agent prepares goes through the approval map in AP preferences. Whoever approves a clerk&rsquo;s bills today approves the agent&rsquo;s as well.</p>
+        <ul><li>Same approvers as today</li><li>Release stays with your team</li></ul></article>
+      <article class="pf"><h3>Branch and subaccount on every line</h3>
+        <p>Bills come in by email and remittances come from the bank. The agent works through both, putting the right branch and subaccount on each line it codes.</p>
+        <ul><li>Email, bank detail, spreadsheets</li><li>Coded to your segments</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOBS ============ -->
+<section id="jobs" aria-labelledby="jobs-h">
+  <div class="wrap">
+    <h2 id="jobs-h" class="rv">What an agent can do <em class="s">in Acumatica.</em></h2>
+    <div class="why-grid">
+      <ul class="wl rv">
+        <li>{{ck}}<div><h3>AP bills.</h3><p>Each vendor invoice entered as an AP bill on the Bills and Adjustments form, with the purchase receipt lines added, for a person to approve. <a href="/services/ap-automation/">AP automation</a></p></div></li>
+        <li>{{ck}}<div><h3>Payments and applications.</h3><p>Customer payments entered and applied to the open invoices, and dunning letters prepared at the levels your team set, for a person to send. <a href="/services/cash-receipts-and-collections/">Cash receipts and collections</a></p></div></li>
+        <li>{{ck}}<div><h3>Recurring transactions.</h3><p>Month-end entries prepared from your recurring transaction schedules and left for the controller to release. <a href="/services/month-end-close/">Month-end close</a></p></div></li>
+        <li>{{ck}}<div><h3>Generic inquiries.</h3><p>The generic inquiries your team already built, read live so the same figures are not rebuilt every week. <a href="/services/dashboards-and-reporting/">Dashboards and reporting</a></p></div></li>
+      </ul>
+      <div class="alts rv">
+        <p class="st2">Scoped per job, on <em class="s">Acumatica forms.</em></p>
+        <table>
+          <thead><tr><th scope="col">Instead of</th><th aria-hidden="true"></th><th scope="col">With lumic</th></tr></thead>
+          <tbody>
+            <tr><td class="o">Keying every bill by hand</td><td class="ar" aria-hidden="true">{{ar}}</td><td class="nw">An agent prepares it; you approve</td></tr>
+            <tr><td class="o">A long reimplementation project</td><td class="ar" aria-hidden="true">{{ar}}</td><td class="nw">One job at a time, live in weeks</td></tr>
+            <tr><td class="o">Build-and-ghost consultants</td><td class="ar" aria-hidden="true">{{ar}}</td><td class="nw">A team that stays on</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW THE AGENT GETS IN ============ -->
+<section id="access" aria-labelledby="access-h">
+  <div class="wrap">
+    <div class="two-head rv">
+      <h2 id="access-h">How the agent <em class="s">gets in.</em></h2>
+      <p class="lead">Acumatica&rsquo;s contract-based REST API works with business objects rather than screens. Generic inquiries can also be read through OData, and import scenarios repeat a person&rsquo;s steps on a form on a schedule. The agent uses the route that fits the job, and the screens your team uses where no route does. More on screen work: <a href="/systems/no-api/">ERP with no API</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VENDOR BILLS ============ -->
+<section id="bills" aria-labelledby="bills-h">
+  <div class="wrap">
+    <div class="two-head rv">
+      <h2 id="bills-h">Can an AI agent enter AP bills <em class="s">into Acumatica?</em></h2>
+      <p class="lead">Yes. A lumic agent can read each vendor invoice, create the AP bill and add the lines from the purchase receipt. It flags a price or quantity that differs from the receipt and an invoice number that already exists. By default, the bill then follows your approval map, and a person releases it.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUESTIONS ============ -->
+<section id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <h2 id="faq-h" class="rv">Acumatica, <em class="s">in plain answers.</em></h2>
+    <div class="page-narrow">
+      <ul class="wl rv" style="margin-top:40px">
+{{page_faq}}
+      </ul>
+    </div>
+  </div>
+</section>
+
+{{pricing_section}}
+
+{{related /systems/ /systems/no-api/ /services/ap-automation/ /how-lumic-works/}}

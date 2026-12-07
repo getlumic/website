@@ -2,7 +2,7 @@
 title: "Sage 100 AR automation with an AI agent | lumic"
 description: "An agent reads remittances and ACH detail, prepares Sage 100 cash receipts for approval and drafts collections emails. A person approves and sends."
 canonical: https://get-lumic.com/systems/sage-100/ar-automation/
-last_updated: 2026-12-01
+last_updated: 2026-12-03
 ---
 
 # Sage 100 AR automation with an AI agent | lumic
@@ -29,7 +29,7 @@ It prepares the cash receipt in Sage 100, the cash application a clerk would key
 
 ### A person approves it before it posts.
 
-A person on your team checks the receipt and approves it. Nothing posts without that approval.
+A person on your team checks the receipt and approves it. By default, nothing posts without that approval.
 
 ## Collections drafted from live aging.
 
@@ -67,25 +67,26 @@ Yes. The agent reads each remittance with a cloud AI model, keys the cash receip
 
 ### Does the agent send collections emails on its own?
 
-No. A person on your team sends every one. Any agent can be paused, or its access revoked, at any time.
+By default, no. A person on your team sends every one. Any agent can be paused, or its access revoked, at any time.
 
 ## Related
 
 - [Sage 100](https://get-lumic.com/systems/sage-100/)
 - [Sage 100 AP automation](https://get-lumic.com/systems/sage-100/ap-automation/)
-- [Guardrails](https://get-lumic.com/guardrails/)
+- [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
+- [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 
 ## Based in St. Louis. Start with a conversation.
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

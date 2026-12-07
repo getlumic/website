@@ -1,70 +1,120 @@
 ---
-title: "Sage 100 automation and dashboards | lumic"
-description: "lumic works with Sage 100. An agent prepares bills, receipts and entries on its own computer, dashboards read live, and a person approves each entry."
+title: "AI for Sage 100: agents for AP, AR and month-end | lumic"
+description: "lumic's AI agents work with Sage 100: vendor bills, PO receipts, cash receipts and month-end entries prepared in unposted batches. A person posts each."
 canonical: https://get-lumic.com/systems/sage-100/
-last_updated: 2026-12-01
+last_updated: 2026-12-04
 ---
 
-# Sage 100 automation and dashboards | lumic
+# AI for Sage 100: agents for AP, AR and month-end | lumic
 
-> lumic works with Sage 100. An agent prepares bills, receipts and entries on its own computer, dashboards read live, and a person approves each entry.
+> lumic's AI agents work with Sage 100: vendor bills, PO receipts, cash receipts and month-end entries prepared in unposted batches. A person posts each.
 
 Source: https://get-lumic.com/systems/sage-100/ | Contact: hello@get-lumic.com or (618) 979-6837
 
 # AI agents and live dashboards that work with Sage 100.
 
-lumic works with Sage 100. An agent prepares bills, receipts and entries in Sage 100, the same records a clerk would key, and a person approves before anything posts. Dashboards read the same data live. lumic builds it on site and keeps it working.
+lumic builds AI agents that work with Sage 100. An agent reads vendor bills, remittances and bank activity, then prepares the AP invoice, PO receipt, cash receipt or journal entry in an unposted Sage 100 batch. A person on your team reviews and posts it. Live dashboards read the same Sage 100 data.
+
+Last reviewed: December 2026
 
 [Book a call](https://cal.com/lumic/20-minute-call) See the jobs
 
-## Built around your Sage 100, not a template.
+## What can AI do in Sage 100?
 
-Every Sage 100 company is set up its own way, with its own modules, fields and month-end habits. lumic’s FDEs start beside the person who does the job today and build the agent around how your system really works.
+- Job → What the agent does → What stays with a person
+- Vendor bills (Accounts Payable) → Reads each bill from email, matches it to the purchase order, prepares the AP invoice and the PO receipt in an unposted batch → Reviews and posts the batch
+- Flags on a bill → Flags a price or quantity that differs from the PO, and a duplicate invoice number → Decides what to do with each flag
+- Cash receipts (Accounts Receivable) → Reads remittances and ACH detail, prepares the cash receipt → Approves each receipt
+- Collections → Drafts the email and the statement from live Sage 100 aging → Sends every email
+- Month-end entries (General Ledger) → Prepares recurring entries and runs the tie-outs; entries land unposted → The controller reviews and posts
+- Bank reconciliation → Runs the reconciliation and prepares the adjustments from it, listing what does not match → Approves each adjustment
+- Purchase orders → Drafts the purchase order for the ERP → Approves it before it is written back
+- Reporting → Dashboards read sales, margin, receivables and purchasing live → Dashboards only read; nothing posts from them
 
-### Its own computer and login
+Job pages: [Sage 100 AP automation](https://get-lumic.com/systems/sage-100/ap-automation/) and [Sage 100 AR automation](https://get-lumic.com/systems/sage-100/ar-automation/).
+
+## How do you use AI with Sage 100 to automate accounts payable?
+
+### Pick the inbox.
+
+Vendor bills arrive by email. The agent reads each one as it arrives, the same bill a clerk would open.
+
+### Match to the PO.
+
+The agent finds the purchase order in Sage 100 and compares prices and quantities.
+
+### Flag what does not match.
+
+A price off the PO, a quantity off the PO, or an invoice number already in Sage 100 goes to a person, with the reason.
+
+### Prepare the batch.
+
+The agent prepares the AP invoice and the PO receipt in an unposted Sage 100 batch.
+
+### A person posts.
+
+Someone on your team reviews the batch and posts it. The final post stays in your hands. The full walk-through: [Sage 100 AP automation](https://get-lumic.com/systems/sage-100/ap-automation/).
+
+## What are the options for AI with Sage 100?
+
+lumic builds the third option and keeps it working.
+
+- Option → Fits when
+- Add-on products built for Sage 100 → The add-on covers your process as it stands, and your Sage 100 version supports it
+- AP automation software with a Sage 100 integration → Your bills and approvals follow a standard path, and you want a product your team configures and runs
+- A custom AI agent that works inside Sage 100 → The job has many exceptions, touches a second system, or needs the entry prepared in Sage 100 itself, in a batch your team posts
+
+## Built around how your Sage 100 is set up.
+
+Every Sage 100 company is set up its own way, with its own modules, fields and month-end habits. lumic’s Forward Deployed Engineers (FDEs) learn how the person who does the job today really does it, then build the agent around how your system works. An FDE is an engineer who builds inside the systems a business already runs and stays to keep the work running.
+
+## How does the agent connect to Sage 100?
+
+### Its own computer and login.
 
 The agent works on its own dedicated computer, under its own login, inside the Sage 100 your team already uses.
 
-- Access scoped to the job
-- Every action logged
+### Access scoped to the job.
 
-### The final post stays with you
+lumic gives the agent access to the screens and records its job needs, and nothing more.
 
-The agent prepares each entry, and a person on your team approves it before anything posts. The final post stays in your hands.
+### Every action logged.
 
-- A person approves each entry
-- Gated by the people who know the work
+Entries are added to the log, not edited.
 
-## Sage 100 business intelligence: live dashboards
+### Nothing to migrate.
 
-Sales, margin, receivables and purchasing read live from Sage 100, so nobody exports the same report every morning.
+Sage 100 stays the system of record. There is no new system to learn.
 
-- Dashboards only read
-- Current the moment you open it
+## Sage 100 business intelligence: live dashboards.
 
-## What an agent does with Sage 100.
+Sales, margin, receivables and purchasing read live from Sage 100, so nobody exports the same report every morning. Dashboards only read. See [Dashboards and reporting](https://get-lumic.com/services/dashboards-and-reporting/).
 
-### Vendor bills.
+## On site in St. Louis. Remote anywhere in the United States.
 
-The agent reads each vendor bill from email, matches it to the purchase order, and prepares the bill in Sage 100 for a person to approve. [Sage 100 AP automation](https://get-lumic.com/systems/sage-100/ap-automation/)
+lumic is based in St. Louis and works on site across Greater St. Louis, Missouri and Illinois. Sage 100 businesses elsewhere in the United States work with lumic remotely: the team records a few hours of the job on screen, and lumic builds from those recordings. See [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
-### Cash receipts and collections.
+## Sage 100 and AI, in plain answers.
 
-Remittances read and keyed as receipts for approval, and collections emails drafted from live aging for a person to send. [Sage 100 AR automation](https://get-lumic.com/systems/sage-100/ar-automation/), or the job on any ERP: [Cash receipts and collections](https://get-lumic.com/services/cash-receipts-and-collections/)
+### Can AI work with Sage 100?
 
-### Live reports.
+Yes. A lumic agent prepares AP invoices, PO receipts, cash receipts and journal entries in unposted Sage 100 batches, under a login of its own. A person reviews and posts each batch.
 
-Sales, margin and receivables read live from Sage 100, so nobody exports the same report every morning. [Dashboards and reporting](https://get-lumic.com/services/dashboards-and-reporting/)
+### Does the agent post to Sage 100 on its own?
 
-Gated by the people who know the work.
+By default, no. The agent prepares the batch and leaves it unposted. A person on your team reviews it and posts it. Flagged items wait for a person’s approval.
 
-### It touches only its job.
+### Does Sage 100 have to be replaced?
 
-lumic gives each agent access to the screens and records its job needs, and nothing more. Every action it takes is logged.
+No. Sage 100 stays the system of record, and the agent works in it as it is set up today. Nothing is migrated.
 
-### The final post stays with you.
+### Is this Sage 100 AP automation software?
 
-The agent prepares each entry. A person on your team checks it and approves it, and the final post stays in your hands.
+No. lumic does not sell software to configure yourself. Its FDEs build an agent around your AP process in Sage 100, and lumic watches it, tests it every month, fixes what breaks and upgrades it.
+
+### Can lumic work with a Sage 100 business outside St. Louis?
+
+Yes. Outside Greater St. Louis, lumic works remotely from a few hours of recorded workflow sessions. No on-site visit is needed.
 
 ### Free consultation.
 
@@ -87,21 +137,21 @@ Final pricing depends on your workflow and systems. These figures are starting p
 ## Related
 
 - [Sage 100 AP automation](https://get-lumic.com/systems/sage-100/ap-automation/)
-- [Systems lumic works with](https://get-lumic.com/systems/)
-- [How lumic works](https://get-lumic.com/how-lumic-works/)
-- [Portfolio](https://get-lumic.com/portfolio/)
+- [Sage 100 AR automation](https://get-lumic.com/systems/sage-100/ar-automation/)
+- [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
+- [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 
 ## Based in St. Louis. Start with a conversation.
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

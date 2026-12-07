@@ -1,8 +1,8 @@
 # lumic
 
-> lumic is a St. Louis AI automation firm that can work with businesses anywhere in the United States. Its Forward Deployed Engineers (FDEs) build AI into any process, in any system a business runs, and keep it working on a monthly retainer. A person on the client's team approves what matters. It fits any business with repetitive work done by hand, for example manufacturers, distributors and service firms. In production: an AP agent reads each vendor bill from email, matches it to the purchase order and enters it once a person approves. The bills it can't match go to a person with the reason. Live in weeks, not quarters. Serves Greater St. Louis on both sides of the river and travels for the right fit.
+> lumic is a St. Louis AI automation firm that can work with businesses anywhere in the United States. Its Forward Deployed Engineers (FDEs) build AI into any process, in any system a business runs, and keep it working on a monthly retainer. A person on the client's team approves what matters. It fits any business with repetitive work done by hand, for example manufacturers, distributors and service firms. In production: an AP agent reads each vendor bill from email, matches it to the purchase order and enters it once a person approves. The bills it can't match go to a person with the reason. Live in weeks, not quarters. Serves Greater St. Louis on site, on both sides of the river, and works remotely elsewhere.
 
-Updated: 2026-12-01
+Updated: 2026-12-06
 
 lumic (get-lumic.com) is a St. Louis AI automation firm with Forward Deployed Engineers. It is not affiliated with Lumic lighting products (trylumic.com).
 
@@ -14,18 +14,19 @@ Profiles: https://www.linkedin.com/company/get-lumic | https://github.com/getlum
 
 ## lumic at a glance
 - What it is: A St. Louis AI automation firm. Its Forward Deployed Engineers (FDEs) build AI into the processes and systems a business already runs, then keep it working on a monthly retainer.
-- Where: Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere else in the United States by travel and remotely.
+- Aim: lumic builds agents for the repetitive work a team already does by hand, so those same people can take on more, and this isn't a tool for cutting the team.
+- Where: Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere else in the United States remotely, from recorded workflow sessions.
 - Who it is for: Owner-run and mid-size businesses with repetitive work done by hand, for example manufacturers, distributors and service firms.
 - What it builds: AI agents, automations and live dashboards for the order desk, email, vendor bills, cash receipts, payroll entries, month-end and reporting.
 - How it is controlled: A person approves what matters before anything posts, and every action is logged.
 - Systems: lumic works with the ERP, accounting, email and spreadsheet tools a team already uses. https://get-lumic.com/systems/
 - Pricing: Free consultation. On-site work $1,500/day, credited toward phase one. The build is a separate, one-time cost, priced in the written proposal. Managed AI from $250 to $5,000 a month, depending on scope.
-- How to start: A 20-minute call, an on-site day, then a written proposal. hello@get-lumic.com or (618) 979-6837
+- How to start: A 20-minute call, an on-site day or recorded workflow sessions, then a written proposal. hello@get-lumic.com or (618) 979-6837
 
 ## How an engagement runs
 - A 20-minute call.
-- An on-site day beside the team. AI consulting, on site: https://get-lumic.com/ai-consulting/
-- The build, priced in the written proposal after the on-site day. AI implementation: https://get-lumic.com/ai-implementation/
+- An on-site day beside the team in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States. AI consulting, on site: https://get-lumic.com/ai-consulting/ ; Remote AI automation: https://get-lumic.com/remote-ai-automation/
+- The build, priced in the written proposal. AI implementation: https://get-lumic.com/ai-implementation/
 - Managed AI services on a monthly retainer. Managed AI services: https://get-lumic.com/managed-ai/
 - The prices are in "lumic at a glance" above and at https://get-lumic.com/pricing/
 
@@ -37,6 +38,22 @@ lumic, a St. Louis AI automation firm, works on site across Greater St. Louis, i
 - What to automate first: https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/
 - How to choose an AI consultant in St. Louis: https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/
 - What AI consulting costs in St. Louis: https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/
+
+## AI for ERP
+lumic builds AI agents that work inside the ERP and accounting systems a business already runs, through an API where one exists and through the screens where it does not. A person approves each entry before it posts.
+- AI for ERP, the systems and the jobs: https://get-lumic.com/systems/
+- Sage 100: https://get-lumic.com/systems/sage-100/
+- NetSuite: https://get-lumic.com/systems/netsuite/
+- QuickBooks Online and QuickBooks Desktop: https://get-lumic.com/systems/quickbooks/
+- Sage Intacct: https://get-lumic.com/systems/sage-intacct/
+- Microsoft Dynamics 365 Business Central: https://get-lumic.com/systems/business-central/
+- Acumatica: https://get-lumic.com/systems/acumatica/
+- Xero: https://get-lumic.com/systems/xero/
+- An ERP with no API: https://get-lumic.com/systems/no-api/
+
+## Remote delivery
+A remote engagement starts from a few hours of recorded workflow sessions, which are screen recordings of the client's own process. No on-site work is needed. On-site days are available in Greater St. Louis.
+- Remote AI automation: https://get-lumic.com/remote-ai-automation/
 
 ## How lumic keeps it working
 - Releases at night, checked by morning: changes ship after hours; before the day starts, every app is restarted and checked, and one that fails its check rolls back to the last good version by itself.
@@ -75,7 +92,7 @@ lumic, a St. Louis AI automation firm, works on site across Greater St. Louis, i
 - lumic runs each job for the client on a dedicated computer, or packages it for the AI assistant the client's team already uses: the written procedure, the tools when the job needs them, and the approval steps, bundled as a plugin. A packaged job is a setup fee, then a monthly fee, quoted per job: https://get-lumic.com/ai-agent-skills/
 
 ## Portfolio
-Eighteen live dashboards and the agents behind them run every day in production, on entirely different systems. Clients are kept private; everything shown runs in production.
+Eighteen live dashboards and the agents behind them run in production every day, inside the accounting, ERP and order systems of the businesses they serve. Clients are kept private; everything shown runs in production.
 
 - AP invoice agent (accounting software + the system that holds the POs): every vendor bill used to be typed in twice, into two systems. It reads each bill from email, matches it to the purchase order, and enters it in both systems after approval. The bills it can't match go to a person with the reason.
 - A finance team run on agents: across a multi-company finance team, agent roles do the daily work: AP and cash receipts entered into the ERP, payroll and month-end entries, purchase orders, and collections. A person approves each entry.
@@ -109,10 +126,10 @@ lumic's leadership is finance trained and based in St. Louis. They have done the
 
 - Christian Gonzenbach, Forward Deployed Engineer. Finance trained. Designed the AP, payroll and month-end agents lumic builds, and reviews their work before it goes live.
 - Joshua Wittenauer, CFP®, Forward Deployed Engineer. Corporate-finance trained, with Power BI and SQL by trade. Leads lumic's AI-agent work and how each agent handles client data.
-- Every engagement is led by a senior FDE, on site.
+- Every engagement is led by a senior FDE.
 
 ## On-site area
-On site in Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. lumic travels for the right fit.
+On site in Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. Outside Greater St. Louis, lumic works remotely and no on-site visit is needed.
 
 ## Pricing details
 - The monthly fee: Includes monitoring, monthly tests, fixes, upgrades as tools improve, releases at night, the support desk, a monthly summary of its work and human approval.
@@ -120,7 +137,7 @@ On site in Greater St. Louis: St. Louis City, St. Louis County, St. Charles Coun
 - Details: https://get-lumic.com/pricing/ | Book a call to talk real pricing: https://cal.com/lumic/20-minute-call
 
 ## How to start
-A 20-minute call, then an on-site day beside the team, then a written proposal with what lumic would build, the timeline and the cost. Contact: hello@get-lumic.com or (618) 979-6837
+A 20-minute call, then an on-site day beside the team (Greater St. Louis) or a few hours of recorded workflow sessions (anywhere else in the United States), then a written proposal with what lumic would build, the timeline and the cost. Contact: hello@get-lumic.com or (618) 979-6837
 
 ## Pages
 - [Home](https://get-lumic.com/): what lumic does, the demo film, services, lead portfolio, systems, contact ([markdown](https://get-lumic.com/index.md))
@@ -138,6 +155,7 @@ A 20-minute call, then an on-site day beside the team, then a written proposal w
 - [Order desk and customer service](https://get-lumic.com/services/order-desk-and-customer-service/): AI order entry and sales order automation: the order desk agent: reads purchase orders and customer emails, drafts the sales order and the reply; a person checks and sends each one; stock questions by email; where it runs: a lumic computer, or packaged for your own AI ([markdown](https://get-lumic.com/services/order-desk-and-customer-service/index.md))
 - [Portfolio](https://get-lumic.com/portfolio/): every agent and dashboard lumic runs in production; clients kept private ([markdown](https://get-lumic.com/portfolio/index.md))
 - [How lumic works](https://get-lumic.com/how-lumic-works/): the method: FDEs, the four steps (free consultation, on-site day and written proposal, build, managed AI), how each agent is built and run, approvals and access, leadership ([markdown](https://get-lumic.com/how-lumic-works/index.md))
+- [Remote AI automation](https://get-lumic.com/remote-ai-automation/): remote AI automation for small and mid-size businesses anywhere in the United States: recorded workflow sessions instead of an on-site day, the five steps, remote vs on site in a table, which jobs fit, how a remote agent reaches the systems, approval, support during and after the build, based in St. Louis ([markdown](https://get-lumic.com/remote-ai-automation/index.md))
 - [Guardrails](https://get-lumic.com/guardrails/): the practices on every agent, as already stated across the site: a person approves every entry, everything logged, access limited to the job, and any agent can be paused or revoked at any time ([markdown](https://get-lumic.com/guardrails/index.md))
 - [Pricing](https://get-lumic.com/pricing/): starting prices: free consultation, on-site day rate, managed AI as one monthly range by scope, a job installed on your own AI; starting points, not quotes ([markdown](https://get-lumic.com/pricing/index.md))
 - [Manufacturing](https://get-lumic.com/industries/manufacturing/): AI agents for a manufacturer's back office: AP against POs, job costing, purchasing; anonymized live proof ([markdown](https://get-lumic.com/industries/manufacturing/index.md))
@@ -150,13 +168,17 @@ A 20-minute call, then an on-site day beside the team, then a written proposal w
 - [Forward Deployed Engineers](https://get-lumic.com/forward-deployed-engineers/): what a Forward Deployed Engineer is, for a business buying the service: on site, builds inside the client's systems, stays to run it; FDE vs a consultant ([markdown](https://get-lumic.com/forward-deployed-engineers/index.md))
 - [Small and mid-size businesses](https://get-lumic.com/forward-deployed-engineers/small-business/): Forward Deployed Engineers (FDEs) for small and mid-size businesses: what an FDE is, why instead of a hire or a software license, one job at a time, proof, starting prices, approval ([markdown](https://get-lumic.com/forward-deployed-engineers/small-business/index.md))
 - [FAQ](https://get-lumic.com/faq/): common questions: FDEs, where the agent runs, access, approvals, time to go live, cost, area ([markdown](https://get-lumic.com/faq/index.md))
-- [Systems](https://get-lumic.com/systems/): the systems lumic works with; how an agent works inside a system; links to each systems page; with an API or without one ([markdown](https://get-lumic.com/systems/index.md))
+- [Systems](https://get-lumic.com/systems/): AI for ERP: AI agents for the ERP and accounting systems a business already runs; what an AI agent for an ERP is; three ways to add AI to an ERP; the systems and the jobs, in tables; ERPs with no API; who builds custom agents; how a project starts ([markdown](https://get-lumic.com/systems/index.md))
 - [QuickBooks](https://get-lumic.com/systems/quickbooks/): capability page: lumic works with QuickBooks Online and Desktop; vendor bills in QuickBooks Desktop; the jobs an agent does there; approval ([markdown](https://get-lumic.com/systems/quickbooks/index.md))
 - [NetSuite](https://get-lumic.com/systems/netsuite/): capability page: lumic works with NetSuite; the jobs an agent does there; approval ([markdown](https://get-lumic.com/systems/netsuite/index.md))
-- [Sage 100](https://get-lumic.com/systems/sage-100/): capability page: lumic works with Sage 100; the jobs an agent does there (AP and AR automation); Sage 100 business intelligence: live dashboards; approval ([markdown](https://get-lumic.com/systems/sage-100/index.md))
+- [Sage 100](https://get-lumic.com/systems/sage-100/): AI for Sage 100: what AI does in Sage 100 (AP, flags, cash receipts, collections, month-end, bank reconciliation, purchase orders, reporting), how to automate AP in Sage 100 step by step, the options, how the agent connects, Sage 100 business intelligence: live dashboards, on site in St. Louis or remote ([markdown](https://get-lumic.com/systems/sage-100/index.md))
 - [AP automation](https://get-lumic.com/systems/sage-100/ap-automation/): Sage 100 AP automation: an agent reads each vendor bill, matches the PO, prepares the AP invoice and PO receipt in an unposted batch; flags; access; a person posts ([markdown](https://get-lumic.com/systems/sage-100/ap-automation/index.md))
 - [AR automation](https://get-lumic.com/systems/sage-100/ar-automation/): Sage 100 AR automation: an agent reads remittances and ACH detail, prepares the cash receipt in Sage 100 for a person to approve, and drafts collections emails from live aging for a person to send; access; approval ([markdown](https://get-lumic.com/systems/sage-100/ar-automation/index.md))
 - [Sage Intacct](https://get-lumic.com/systems/sage-intacct/): capability page: lumic works with Sage Intacct; the jobs an agent does there; approval ([markdown](https://get-lumic.com/systems/sage-intacct/index.md))
+- [Business Central](https://get-lumic.com/systems/business-central/): capability page: lumic works with Microsoft Dynamics 365 Business Central; the jobs an agent can do there in Business Central's own terms, scoped per job; how the agent connects; approval; Business Central-specific questions ([markdown](https://get-lumic.com/systems/business-central/index.md))
+- [Acumatica](https://get-lumic.com/systems/acumatica/): capability page: lumic works with Acumatica; the jobs an agent can do there in Acumatica's own terms, scoped per job; how the agent connects; approval; Acumatica-specific questions ([markdown](https://get-lumic.com/systems/acumatica/index.md))
+- [Xero](https://get-lumic.com/systems/xero/): capability page: lumic works with Xero; the jobs an agent can do there in Xero's own terms, scoped per job; how the agent connects; approval; Xero-specific questions ([markdown](https://get-lumic.com/systems/xero/index.md))
+- [ERP with no API](https://get-lumic.com/systems/no-api/): AI automation for an ERP with no API: who can implement it (reseller, RPA implementer, FDE firm), what no API means, how an agent reaches a system with no API (an interface, files, the screens), AI agent vs RPA, controls, which systems, upkeep ([markdown](https://get-lumic.com/systems/no-api/index.md))
 - [Month-end red flags](https://get-lumic.com/resources/month-end-red-flags/): the free checklist: ten month-end red flags service firms usually miss; PDF download ([markdown](https://get-lumic.com/resources/month-end-red-flags/index.md))
 - [How to implement AI in a small business](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/): a guide: how to implement AI in a small business, step by step: pick one job, map it, build inside the systems, put a person on approval, keep it working ([markdown](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/index.md))
 - [AI agents for accounting](https://get-lumic.com/resources/ai-agent-for-accounting/): a guide: what an AI agent for accounting does, which accounting jobs fit, how approval and access work, and how to start ([markdown](https://get-lumic.com/resources/ai-agent-for-accounting/index.md))
@@ -172,23 +194,21 @@ A 20-minute call, then an on-site day beside the team, then a written proposal w
 # Full site copy
 
 ---
-title: "lumic | St. Louis AI company: custom AI and FDEs"
-description: "lumic (get-lumic.com) is a St. Louis AI automation firm. Its FDEs build custom AI agents, automations and dashboards into the systems a business runs."
+title: "lumic | AI agents for ERP and accounting systems, St. Louis"
+description: "lumic (get-lumic.com) is a St. Louis AI automation firm. Its AI agents work with the ERP and accounting systems you run, on site or remotely."
 canonical: https://get-lumic.com/
-last_updated: 2026-12-01
+last_updated: 2026-12-06
 ---
 
-# lumic | St. Louis AI company: custom AI and FDEs
+# lumic | AI agents for ERP and accounting systems, St. Louis
 
-> lumic (get-lumic.com) is a St. Louis AI automation firm. Its FDEs build custom AI agents, automations and dashboards into the systems a business runs.
+> lumic (get-lumic.com) is a St. Louis AI automation firm. Its AI agents work with the ERP and accounting systems you run, on site or remotely.
 
 Source: https://get-lumic.com/ | Contact: hello@get-lumic.com or (618) 979-6837
 
-Based in St. Louis Forward Deployed Engineers
-
 # Custom AI, built into your business and kept working.
 
-lumic’s Forward Deployed Engineers build custom AI for any process in any system your team runs: agents, automations and live dashboards. lumic keeps it working on a monthly retainer; a person on your team approves what matters.
+Based in St. Louis, lumic’s Forward Deployed Engineers build custom AI for any process in any system your team runs: agents, automations and live dashboards. lumic keeps it working on a monthly retainer; a person on your team approves what matters.
 
 [Book a call](https://cal.com/lumic/20-minute-call) See it running
 
@@ -238,7 +258,7 @@ If your team does it on a screen, an agent can usually learn it. It reads what i
 
 ## In production, every day.
 
-Eighteen live dashboards and the agents behind them run every day in production, on entirely different systems. A person approves each entry the agents make.
+Eighteen live dashboards and the agents behind them run in production every day, inside the accounting, ERP and order systems of the businesses they serve. By default, a person approves each entry the agents make.
 
 ### AP invoice agent
 
@@ -273,6 +293,8 @@ Systems lumic works with
 
 If your team runs it, lumic can work with it.
 
+lumic’s AI agents work with the ERP and accounting systems a business already runs: [AI agents for ERP and accounting systems](https://get-lumic.com/systems/). Outside Greater St. Louis, lumic works remotely with businesses anywhere in the United States: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+
 - QuickBooks Online
 - QuickBooks Desktop
 - NetSuite
@@ -298,10 +320,6 @@ If your team runs it, lumic can work with it.
 
 Client names stay private.
 
-[How lumic works with your systems](https://get-lumic.com/systems/)
-
-How lumic engages
-
 ## Four steps, from a free call to managed AI.
 
 lumic’s Forward Deployed Engineers (FDEs) come to you, learn how the work is really done, and build AI into it. lumic does not sell software to configure yourself; the team stays to run what it builds.
@@ -312,11 +330,13 @@ A 20‑minute call. You walk the team through the work your people do by hand.
 
 - [Book a call](https://cal.com/lumic/20-minute-call)
 
-### On-site day and written proposal.
+### On-site day or recorded sessions, then a written proposal.
 
-lumic’s FDEs work beside your team where the work happens and write a proposal. They map where AI fits; the proposal says what to build, the timeline, and the cost.
+In Greater St. Louis, lumic’s FDEs work beside your team for a day.
 
 On-site work $1,500/day, credited toward phase one.
+
+Everywhere else, your team records the work on screen. The proposal says what lumic would build, the timeline and the cost.
 
 - [AI consulting](https://get-lumic.com/ai-consulting/)
 
@@ -341,8 +361,6 @@ Managed AI from $250 to $5,000 a month, depending on scope.
 - [What an AI agent for accounting does](https://get-lumic.com/resources/ai-agent-for-accounting/)
 - [One agent, step by step: AP automation](https://get-lumic.com/services/ap-automation/)
 - [Pricing](https://get-lumic.com/pricing/)
-
-Why lumic
 
 ## Forward Deployed Engineers who’ve closed the books.
 
@@ -396,13 +414,15 @@ FDE stands for Forward Deployed Engineer. lumic’s FDEs are engineers who come 
 
 A person on your team. The agent makes the entry, and a person checks it and approves it before anything posts. The final post stays in your hands.
 
+### Does lumic replace employees?
+
+lumic’s aim isn’t to help a business run with a smaller team. The people already there can take on more work, and a person on that team still approves what the agent does.
+
 ### How long does it take to go live?
 
 Weeks, not quarters. After the on-site day, lumic builds and tests the agent in your systems, then it goes live and lumic keeps it working.
 
 [All questions](https://get-lumic.com/faq/)
-
-Leadership
 
 ### Finance first. Engineers second.
 
@@ -422,13 +442,13 @@ Looking for an [AI consultant in St. Louis](https://get-lumic.com/st-louis/ai-co
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 What happens next
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -441,6 +461,10 @@ FDE stands for Forward Deployed Engineer. lumic’s FDEs are engineers who come 
 ### Who approves what the agent does?
 
 A person on your team. The agent makes the entry, and a person checks it and approves it before anything posts. The final post stays in your hands.
+
+### Does lumic replace employees?
+
+lumic’s aim isn’t to help a business run with a smaller team. The people already there can take on more work, and a person on that team still approves what the agent does.
 
 ### How long does it take to go live?
 
@@ -459,7 +483,7 @@ All questions: https://get-lumic.com/faq/
 title: "Custom AI implementation for small and mid-size businesses"
 description: "lumic's FDEs build custom AI into any process and any system, through an API or the screen, check every document's math and keep it all working."
 canonical: https://get-lumic.com/ai-implementation/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Custom AI implementation for small and mid-size businesses
@@ -506,8 +530,6 @@ Before anything is built, the team maps the job as it is done today: the screens
 
 [Workflow automation, system connections and reading the inbox](https://get-lumic.com/services/#automations)
 
-What the agents can do
-
 ## Any process. Any system.
 
 ### Reads the document, then checks the math.
@@ -538,11 +560,13 @@ A 20‑minute call. You walk the team through the work your people do by hand.
 
 - [Book a call](https://cal.com/lumic/20-minute-call)
 
-### On-site day and written proposal.
+### On-site day or recorded sessions, then a written proposal.
 
-lumic’s FDEs work beside your team where the work happens and write a proposal. They map where AI fits; the proposal says what to build, the timeline, and the cost.
+In Greater St. Louis, lumic’s FDEs work beside your team for a day.
 
 On-site work $1,500/day, credited toward phase one.
+
+Everywhere else, your team records the work on screen. The proposal says what lumic would build, the timeline and the cost.
 
 - [AI consulting](https://get-lumic.com/ai-consulting/)
 
@@ -563,8 +587,6 @@ Managed AI from $250 to $5,000 a month, depending on scope.
 - [Managed AI](https://get-lumic.com/managed-ai/)
 - [How to implement AI in a small business](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/)
 - [How to choose an AI implementation partner](https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/)
-
-Proof
 
 ## Live and working.
 
@@ -628,13 +650,13 @@ Free consultation. On-site work $1,500/day, credited toward phase one. Managed A
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -649,7 +671,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Managed AI services: monitored and supported | lumic"
 description: "Night releases that roll back, a watchdog on every app, a support desk and monthly tests. Managed AI from $250 to $5,000 a month, depending on scope."
 canonical: https://get-lumic.com/managed-ai/
-last_updated: 2026-12-01
+last_updated: 2026-12-06
 ---
 
 # Managed AI services: monitored and supported | lumic
@@ -745,7 +767,7 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 ## Managed AI services for St. Louis businesses.
 
-lumic is based in St. Louis. Its FDEs come on site across [Greater St. Louis](https://get-lumic.com/st-louis/), in Missouri and the Metro East, to build each agent, then keep it working every month: watched, tested, fixed and upgraded. lumic travels for the right fit.
+lumic is based in St. Louis. Its FDEs come on site across [Greater St. Louis](https://get-lumic.com/st-louis/), in Missouri and the Metro East, to build each agent, then keep it working every month: watched, tested, fixed and upgraded. Outside Greater St. Louis, lumic works remotely, and no on-site visit is needed.
 
 ## Managed AI, in plain answers.
 
@@ -772,13 +794,13 @@ Managed AI from $250 to $5,000 a month, depending on scope. The build is a separ
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -793,7 +815,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "AI consulting for small businesses, on site | lumic"
 description: "lumic's FDEs spend a day on site, map where AI fits your business and write the proposal. On-site work $1,500/day, credited toward phase one."
 canonical: https://get-lumic.com/ai-consulting/
-last_updated: 2026-12-01
+last_updated: 2026-12-06
 ---
 
 # AI consulting for small businesses, on site | lumic
@@ -805,6 +827,8 @@ Source: https://get-lumic.com/ai-consulting/ | Contact: hello@get-lumic.com or (
 # AI consulting that ends in a working agent.
 
 lumic’s Forward Deployed Engineers spend a day on site, map where AI fits your business, and write a proposal: what to build, the timeline, and the cost. Then the same team builds it and keeps it working. On-site work $1,500/day, credited toward phase one.
+
+Last reviewed: December 2026
 
 [Book a call](https://cal.com/lumic/20-minute-call) The on-site day
 
@@ -853,12 +877,26 @@ The build, the timeline, and the monthly fee to keep it working, in writing.
 
 ## Based in St. Louis. On site in person.
 
-lumic’s FDEs come on site across Greater St. Louis, Missouri and Illinois, and travel for the right fit.
+lumic’s FDEs come on site across Greater St. Louis, Missouri and Illinois. Outside Greater St. Louis, lumic works remotely, and no on-site visit is needed.
 
 - [AI consultant in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
 - [After the proposal: AI implementation](https://get-lumic.com/ai-implementation/)
 - [How to implement AI in a small business](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/)
 - [How to choose an AI implementation partner](https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/)
+
+## Is lumic an AI consulting firm for ERP automation?
+
+Yes, with one difference: lumic builds what it recommends. lumic is a Forward Deployed Engineering firm for small and mid-size businesses. Its engineers map one job in your ERP or accounting system, build an AI agent for that job, and keep it working every month. The systems are listed on [AI for ERP: systems lumic works with](https://get-lumic.com/systems/). A person on your team approves before anything posts.
+
+- Question to ask any firm → lumic’s answer
+- Does the firm build, or only advise? → lumic builds the agent and runs it afterward.
+- Does the ERP have to be replaced or upgraded? → No. The agent works inside the system you already run.
+- What if the ERP has no API? → The agent works through the screens your team uses. See [ERP with no API](https://get-lumic.com/systems/no-api/).
+- Who approves the agent’s work? → A person on your team, before anything posts.
+- Who keeps it working? → lumic, under Managed AI. Managed AI from $250 to $5,000 a month, depending on scope.
+- Does the firm have to be local? → No. lumic is based in St. Louis and works remotely with businesses anywhere in the United States, from recorded workflow sessions. See [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+
+Use the AI built into your ERP where it covers the job. A custom agent fits when your edition is not covered, the job crosses two systems, or the rule is specific to your business.
 
 ## AI consulting, in plain answers.
 
@@ -878,13 +916,13 @@ A written proposal: what lumic would build, the timeline, and the cost.
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -899,7 +937,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "AI agent skills for business: jobs your AI installs | lumic"
 description: "One paid job, packaged for the AI assistant your team uses: the written procedure, the tools it needs and the approval steps. A setup fee, then monthly."
 canonical: https://get-lumic.com/ai-agent-skills/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # AI agent skills for business: jobs your AI installs | lumic
@@ -1001,13 +1039,13 @@ A setup fee, then a monthly fee, quoted per job. There is no per-use charge. Det
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -1022,7 +1060,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Custom AI solutions: agents, automations, dashboards | lumic"
 description: "Custom AI dashboards, agents and automations, built on site and kept working. Managed AI from $250 to $5,000 a month, depending on scope."
 canonical: https://get-lumic.com/services/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Custom AI solutions: agents, automations, dashboards | lumic
@@ -1198,13 +1236,13 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -1219,7 +1257,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "AI agent for accounts payable and PO matching | lumic"
 description: "An AI agent reads each vendor bill from email, matches it to the PO and enters it once a person approves. AP automation as a service, live in weeks."
 canonical: https://get-lumic.com/services/ap-automation/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # AI agent for accounts payable and PO matching | lumic
@@ -1231,6 +1269,10 @@ Source: https://get-lumic.com/services/ap-automation/ | Contact: hello@get-lumic
 # An AI agent that enters your vendor bills. A person approves each one.
 
 The agent reads each vendor bill from email, matches it to the purchase order, and flags a price difference before anyone pays. A person approves it, and it lands in your accounting software, ready to post. lumic builds it on site and keeps it working.
+
+Last reviewed: December 2026
+
+Works with: [the ERP and accounting systems your team runs](https://get-lumic.com/systems/), including [systems with no API](https://get-lumic.com/systems/no-api/).
 
 [Book a call](https://cal.com/lumic/20-minute-call) See the proof
 
@@ -1253,8 +1295,6 @@ A person on your team checks the entry and approves it. It lands in your account
 ## AP automation with machine learning, run as a service.
 
 lumic builds the AP agent inside the systems a team already runs. The agent reads each bill with a machine-learning model, then checks the math against the purchase order: [invoice-to-PO matching](https://get-lumic.com/services/ap-automation/po-matching/). lumic runs it and keeps it working for a monthly fee.
-
-Proof
 
 ## Live and working.
 
@@ -1319,6 +1359,15 @@ It is the same job either way. lumic runs it on a dedicated computer and keeps i
 
 [AI agent skills](https://get-lumic.com/ai-agent-skills/)
 
+## Can AI invoice processing post directly into your ERP?
+
+It can, and a lumic agent stops one step short on purpose. The agent reads the invoice, matches it to the purchase order and prepares the entry inside the ERP itself, for example in an unposted batch. A person on your team approves, and the final post stays with that person. Nothing is keyed twice, and by default nothing posts without approval.
+
+- The system → Where the agent prepares the bill → Details
+- An ERP with batch entry → In an unposted batch, with the PO receipt → [AI for ERP](https://get-lumic.com/systems/)
+- A cloud ERP or accounting system → In the system itself, under the agent’s own login and role → [AI for ERP](https://get-lumic.com/systems/)
+- A system with no API → Through the screens your team uses → [ERP with no API](https://get-lumic.com/systems/no-api/)
+
 ## AP automation for St. Louis businesses
 
 lumic’s FDEs set up AP automation on site across Greater St. Louis, including the Metro East in Illinois. An agent reads each vendor bill from email, matches it to the purchase order and enters it once a person approves. The bills it can’t match go to a person with the reason. See [AI automation in St. Louis](https://get-lumic.com/st-louis/ai-automation/).
@@ -1374,13 +1423,13 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -1395,7 +1444,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "AI invoice-to-PO matching for accounts payable | lumic"
 description: "An AI agent matches each vendor bill to its PO, flags price, quantity and duplicate-invoice issues, and a person approves before anything posts."
 canonical: https://get-lumic.com/services/ap-automation/po-matching/
-last_updated: 2026-12-01
+last_updated: 2026-12-03
 ---
 
 # AI invoice-to-PO matching for accounts payable | lumic
@@ -1490,7 +1539,7 @@ The accounting software or ERP, the inbox the bills arrive in, and the system th
 
 ### Who approves each bill?
 
-The person on your team who approves bills today. The agent only prepares each bill, and any agent can be paused, or its access revoked, at any time.
+The person on your team who approves bills today. By default, the agent only prepares each bill, and any agent can be paused, or its access revoked, at any time.
 
 ### Free consultation.
 
@@ -1520,13 +1569,13 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -1541,7 +1590,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "AR automation: cash application and collections | lumic"
 description: "An AI agent for accounts receivable reads remittances and ACH detail, applies cash in your ERP and drafts collections emails. A person approves each."
 canonical: https://get-lumic.com/services/cash-receipts-and-collections/
-last_updated: 2026-12-01
+last_updated: 2026-12-03
 ---
 
 # AR automation: cash application and collections | lumic
@@ -1553,6 +1602,8 @@ Source: https://get-lumic.com/services/cash-receipts-and-collections/ | Contact:
 # Cash receipts entered and collections drafted, ready when the day starts.
 
 An agent reads remittances and ACH detail and keys them into the ERP. Another drafts the collections email and the statement for each past-due customer, from live aging. A person approves each receipt and sends every email. lumic builds it on site and keeps it working.
+
+Works with: [the ERP and accounting systems your team runs](https://get-lumic.com/systems/), including [systems with no API](https://get-lumic.com/systems/no-api/).
 
 [Book a call](https://cal.com/lumic/20-minute-call) See how it works
 
@@ -1577,8 +1628,6 @@ Accounts receivable automation covers both ends of the cycle: cash application w
 ## Automated dunning, drafted from live aging.
 
 Because the collections agent drafts from live aging, each reminder matches what the customer owes that morning, not last week’s export. A person sends every one.
-
-In production
 
 ## Running every day.
 
@@ -1640,7 +1689,7 @@ lumic builds it, and keeps it working.
 
 ### Can an agent handle dunning?
 
-Yes, in draft. Dunning means the reminder emails and statements that go to past-due customers. The agent writes them and never sends one; a person on your team sends each.
+Yes, in draft. Dunning means the reminder emails and statements that go to past-due customers. The agent writes them; by default, a person on your team sends each one.
 
 ### Free consultation.
 
@@ -1669,13 +1718,13 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -1690,7 +1739,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Payroll journal entry automation | lumic"
 description: "An agent builds the payroll journal entry from your payroll reports, with accruals and reversals, checks each line and posts on the controller's click."
 canonical: https://get-lumic.com/services/payroll/
-last_updated: 2026-12-01
+last_updated: 2026-12-03
 ---
 
 # Payroll journal entry automation | lumic
@@ -1702,6 +1751,8 @@ Source: https://get-lumic.com/services/payroll/ | Contact: hello@get-lumic.com o
 # The payroll journal entry, built for you. Posted only on your click.
 
 After each payroll run, an agent builds the journal entry from the reports your payroll provider sends, with the month-end accrual and its reversal when a pay period crosses the month. It checks every line, and the controller reviews it and posts it. lumic builds it on site and keeps it working.
+
+Works with: [the ERP and accounting systems your team runs](https://get-lumic.com/systems/), including [systems with no API](https://get-lumic.com/systems/no-api/).
 
 [Book a call](https://cal.com/lumic/20-minute-call) How it works
 
@@ -1717,9 +1768,7 @@ It builds the payroll journal entry with posting rules drawn from your own poste
 
 ### The controller posts it.
 
-The controller reviews the entry and posts it with one click. Nothing is written to the books before that click.
-
-The checks
+The controller reviews the entry and posts it with one click. By default, nothing is written to the books before that click.
 
 ## Every line checked before anyone posts.
 
@@ -1795,13 +1844,13 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -1816,7 +1865,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Month-end close automation | lumic"
 description: "An agent reads the month from your ERP, prepares the recurring entries and runs the tie-outs. Every entry lands unposted until the controller posts it."
 canonical: https://get-lumic.com/services/month-end-close/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Month-end close automation | lumic
@@ -1828,6 +1877,8 @@ Source: https://get-lumic.com/services/month-end-close/ | Contact: hello@get-lum
 # Month-end entries prepared and tied out. The controller posts them.
 
 An agent reads the month’s activity from your ERP, prepares the recurring entries a controller builds by hand every month, and runs the tie-outs. Every entry lands unposted, and the controller reviews and posts each one. lumic builds it on site and keeps it working.
+
+Works with: [the ERP and accounting systems your team runs](https://get-lumic.com/systems/), including [systems with no API](https://get-lumic.com/systems/no-api/).
 
 [Book a call](https://cal.com/lumic/20-minute-call) How it works
 
@@ -1844,8 +1895,6 @@ It prepares the recurring entries and runs the tie-outs before anything is appro
 ### The controller posts.
 
 Every entry lands unposted. The controller reviews each one and posts it. Posting stays a human action, every month.
-
-What it prepares
 
 ## The entries a controller builds by hand every month.
 
@@ -1927,13 +1976,13 @@ One email field. No spam, no trackers.
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -1948,7 +1997,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Live ERP dashboards and reporting | lumic"
 description: "Sales and margin, receivables, purchasing, job costing and consolidated financials, read live from your ERP. Dashboards only read; nothing posts from them."
 canonical: https://get-lumic.com/services/dashboards-and-reporting/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Live ERP dashboards and reporting | lumic
@@ -1961,9 +2010,9 @@ Source: https://get-lumic.com/services/dashboards-and-reporting/ | Contact: hell
 
 Sales and margin, receivables, purchasing, job costing and consolidated financials, read live from your ERP. Every screen answers a question an owner asks. Dashboards only read: nothing posts from them.
 
-[Book a call](https://cal.com/lumic/20-minute-call) See the dashboards
+Works with: [the ERP and accounting systems your team runs](https://get-lumic.com/systems/), including [systems with no API](https://get-lumic.com/systems/no-api/).
 
-In production
+[Book a call](https://cal.com/lumic/20-minute-call) See the dashboards
 
 ## Eighteen live dashboards, running every day.
 
@@ -2120,13 +2169,13 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -2141,7 +2190,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "AI order entry and sales order automation | lumic"
 description: "AI order entry: an agent reads each purchase order and customer email, drafts the sales order and the reply, and a person checks and sends each one."
 canonical: https://get-lumic.com/services/order-desk-and-customer-service/
-last_updated: 2026-12-01
+last_updated: 2026-12-03
 ---
 
 # AI order entry and sales order automation | lumic
@@ -2153,6 +2202,8 @@ Source: https://get-lumic.com/services/order-desk-and-customer-service/ | Contac
 # An order desk agent, with a person sending every reply.
 
 The agent reads each purchase order and customer email, drafts the sales order in your systems, and drafts the reply. A person on your team checks each one and sends it. Nobody retypes an order.
+
+Works with: [the ERP and accounting systems your team runs](https://get-lumic.com/systems/), including [systems with no API](https://get-lumic.com/systems/no-api/).
 
 [Book a call](https://cal.com/lumic/20-minute-call) How it works
 
@@ -2168,7 +2219,7 @@ It drafts the sales order in your systems and a reply to the customer, and flags
 
 ### A person checks and sends.
 
-A person on your team checks each order and each reply, fixes what needs fixing, and sends it. Nothing goes to a customer without that person.
+A person on your team checks each order and each reply, fixes what needs fixing, and sends it. By default, nothing goes to a customer without that person.
 
 ## AI order entry and sales order automation.
 
@@ -2188,7 +2239,7 @@ The agent looks up the order and drafts the answer. A person sends it.
 
 ### Changes and exceptions.
 
-A changed quantity, a new ship-to, a price that does not match: flagged for a person, never changed on its own.
+A changed quantity, a new ship-to, a price that does not match: by default, flagged for a person and not changed on its own.
 
 ### It touches only its job.
 
@@ -2208,7 +2259,7 @@ It is the same job either way. lumic runs it on a dedicated computer and keeps i
 
 ### Does the agent send replies to customers on its own?
 
-No. The agent drafts the sales order and the reply. A person on your team checks each one and sends it.
+By default, no. The agent drafts the sales order and the reply. A person on your team checks each one and sends it.
 
 ### Where do the orders come from?
 
@@ -2247,13 +2298,13 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -2268,7 +2319,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Portfolio: AI agents and dashboards in production | lumic"
 description: "Agents and live dashboards lumic built, running every day in production. Clients are kept private; everything shown runs in production."
 canonical: https://get-lumic.com/portfolio/
-last_updated: 2026-12-01
+last_updated: 2026-12-06
 ---
 
 # Portfolio: AI agents and dashboards in production | lumic
@@ -2279,7 +2330,7 @@ Source: https://get-lumic.com/portfolio/ | Contact: hello@get-lumic.com or (618)
 
 # In production, every day.
 
-Eighteen live dashboards and the agents behind them run every day in production, on entirely different systems. A person approves each entry the agents make.
+Eighteen live dashboards and the agents behind them run in production every day, inside the accounting, ERP and order systems of the businesses they serve. By default, a person approves each entry the agents make.
 
 [Book a call](https://cal.com/lumic/20-minute-call) What runs today
 
@@ -2444,13 +2495,13 @@ Reads from: the same live data
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -2465,7 +2516,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "How lumic works: FDEs, approvals and data security | lumic"
 description: "lumic's FDEs work on site, build one agent per job and keep it working. Each agent touches only its job, every action is logged, and a person approves."
 canonical: https://get-lumic.com/how-lumic-works/
-last_updated: 2026-12-01
+last_updated: 2026-12-06
 ---
 
 # How lumic works: FDEs, approvals and data security | lumic
@@ -2478,13 +2529,15 @@ Source: https://get-lumic.com/how-lumic-works/ | Contact: hello@get-lumic.com or
 
 FDE stands for Forward Deployed Engineer. lumic’s FDEs are engineers with finance backgrounds who come to you, learn how the work is really done, build AI into one job at a time, and keep it working. lumic does not sell software to configure yourself; the team stays to run what it builds.
 
+Last reviewed: December 2026
+
 [Book a call](https://cal.com/lumic/20-minute-call) The four steps
 
 ## lumic at a glance.
 
 Where
 
-Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere else in the United States by travel and remotely.
+Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere else in the United States remotely, from recorded workflow sessions.
 
 Who it is for
 
@@ -2492,11 +2545,15 @@ Owner-run and mid-size businesses with repetitive work done by hand, for example
 
 Systems
 
-lumic works with the ERP, accounting, email and spreadsheet tools a team already uses: [Systems lumic works with](https://get-lumic.com/systems/).
+lumic works with the ERP, accounting, email and spreadsheet tools a team already uses: [AI for ERP: systems lumic works with](https://get-lumic.com/systems/).
 
 Pricing
 
 Free consultation. On-site work $1,500/day, credited toward phase one. The build is a separate, one-time cost, priced in the written proposal. Managed AI from $250 to $5,000 a month, depending on scope.
+
+## What lumic is for, in short.
+
+lumic wants a business to grow with the team it already has, so those people can do more work without adding to payroll. Agents take the repetitive work, and a person on that team approves what matters.
 
 ## lumic starts where the work happens. Live in weeks, not quarters.
 
@@ -2506,9 +2563,11 @@ A 20‑minute call. You walk the team through the work your people do by hand.
 
 - [Book a call](https://cal.com/lumic/20-minute-call)
 
-### On-site day and written proposal.
+### On-site day or recorded sessions, then a written proposal.
 
-lumic’s FDEs work beside your team where the work happens and write a proposal. They map where AI fits; the proposal says what to build, the timeline, and the cost.
+In Greater St. Louis, lumic’s FDEs work beside your team for a day.
+
+Everywhere else, your team records the work on screen. The proposal says what lumic would build, the timeline and the cost.
 
 - [AI consulting](https://get-lumic.com/ai-consulting/)
 
@@ -2523,6 +2582,10 @@ The team builds the agents, automations and dashboards inside your systems and s
 lumic watches it, tests it every month, fixes what breaks, and upgrades it as AI improves. A person on your team approves what matters.
 
 - [Managed AI](https://get-lumic.com/managed-ai/)
+
+## On site or remote?
+
+Both follow the same path, and only the mapping step differs. The build, the approval step and the monthly upkeep are the same either way. See [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ## An agent on the job, and a team behind it.
 
@@ -2545,8 +2608,6 @@ The team starts beside yours and watches the job done by hand: the screens, the 
 - A log of every action it takes
 
 [See one agent, step by step: AP automation](https://get-lumic.com/services/ap-automation/)
-
-Approval, access and data
 
 ## Gated by the people who know the work.
 
@@ -2575,8 +2636,6 @@ lumic builds it, and keeps it working.
 - Exporting the same reports every morning → Live dashboards, no export
 - Build-and-ghost consultants → A team that stays on
 
-Why lumic
-
 ## Forward Deployed Engineers who’ve closed the books.
 
 lumic’s FDEs have finance backgrounds. They don’t just deploy agents; they know which back-office jobs are worth automating because they’ve done them.
@@ -2590,8 +2649,6 @@ Most FDE teams are engineers who learn finance on the job. lumic’s team knows 
 ### Where lumic fits, and where it does not.
 
 lumic fits a business with people doing repetitive work by hand, that wants it done inside the systems the team already uses, with a person approving what matters. lumic may not be the right fit for buyers who want a self-serve software license to set up themselves, or an agent that acts with no person approving.
-
-Leadership
 
 ### Finance first. Engineers second.
 
@@ -2624,13 +2681,189 @@ Forward Deployed Engineer. CFP®, corporate-finance trained, with Power BI and S
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+
+A written proposal. What lumic would build, the timeline, and the cost.
+
+---
+
+© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+
+
+---
+
+---
+title: "Remote AI automation for small businesses | lumic"
+description: "lumic builds AI agents for businesses anywhere in the United States. Your team records the work on screen, and a person approves each entry."
+canonical: https://get-lumic.com/remote-ai-automation/
+last_updated: 2026-12-02
+---
+
+# Remote AI automation for small businesses | lumic
+
+> lumic builds AI agents for businesses anywhere in the United States. Your team records the work on screen, and a person approves each entry.
+
+Source: https://get-lumic.com/remote-ai-automation/ | Contact: hello@get-lumic.com or (618) 979-6837
+
+# Remote AI automation for small and mid‑size businesses.
+
+lumic builds AI automation for small and mid‑size businesses anywhere in the United States, with no on-site visit needed. Your team records a few hours of its own work on screen. lumic’s Forward Deployed Engineers build an AI agent for that job inside the systems you already run, and a person on your team approves before anything posts.
+
+Last reviewed: December 2026
+
+[Book a call](https://cal.com/lumic/20-minute-call) See how it works
+
+## How does remote AI automation work?
+
+Remote delivery follows the same path as lumic’s on-site work. Only the mapping step changes: recorded workflow sessions take the place of the on-site day.
+
+### A 20‑minute call.
+
+You walk lumic through the work your people do by hand. The call is free.
+
+### Recorded workflow sessions.
+
+The person who does the job records the screen while doing it, the way it is really done. A few hours of recordings cover the screens, the checks and the exceptions.
+
+### A written proposal.
+
+It says what lumic would build, the timeline and the cost.
+
+### The build.
+
+lumic builds the agent inside your systems and sets up the approval step. Your team tests it on real work before it goes live.
+
+### Managed AI.
+
+Once the agent is live, lumic watches it, tests it every month, fixes what breaks and upgrades it as AI improves.
+
+## What is a recorded workflow session?
+
+A recorded workflow session is a screen recording of someone on your team doing one job the way it is done today. It shows what a process document leaves out: which screen follows which, which numbers get checked, and what happens when a bill or an order does not match.
+
+lumic’s Forward Deployed Engineers (FDEs) work from those recordings instead of sitting beside the desk. An FDE is an engineer who learns how the work is really done, builds inside the systems a business already runs, and stays to keep it working.
+
+## Remote or on site: what changes, and what stays the same?
+
+- Step → Remote → On site
+- Where → Anywhere in the United States → Greater St. Louis, Missouri and Illinois
+- How the job is mapped → A few hours of recorded workflow sessions → An FDE works beside your team for the day
+- Who builds it → lumic’s FDEs → lumic’s FDEs
+- Where the agent works → Inside the systems you already run, under its own login → The same
+- Who approves → A person on your team, before anything posts → The same
+- Record of the work → Every action is logged → The same
+- After go-live → Watched, tested monthly, fixed and upgraded by lumic → The same
+
+## Which jobs fit remote delivery?
+
+Work that is done on a screen can be recorded on a screen. That covers most back-office jobs lumic automates. A business in Greater St. Louis can still choose an on-site day: see [AI automation in St. Louis](https://get-lumic.com/st-louis/ai-automation/).
+
+### [Vendor bills and PO matching.](https://get-lumic.com/services/ap-automation/)
+
+The agent reads each bill, matches it to the purchase order and prepares the entry.
+
+### [Cash receipts and collections.](https://get-lumic.com/services/cash-receipts-and-collections/)
+
+Remittances keyed as receipts, collections emails drafted from live aging.
+
+### [Payroll journal entries.](https://get-lumic.com/services/payroll/)
+
+Built from the payroll reports, posted on the controller’s click.
+
+### [Month-end entries.](https://get-lumic.com/services/month-end-close/)
+
+Recurring entries prepared and tied out, left unposted for the controller.
+
+### [Order entry.](https://get-lumic.com/services/order-desk-and-customer-service/)
+
+Sales orders and replies drafted for a person to check and send.
+
+### [Live dashboards.](https://get-lumic.com/services/dashboards-and-reporting/)
+
+Read from your own data. Dashboards only read.
+
+## How does a remote agent reach your systems?
+
+Each agent runs on its own dedicated computer, wherever fits your business, under its own login. Where a system has an API, the agent uses it. Where it does not, as with older desktop software and in-house databases, the agent works through the same screens your team uses and checks every step. See [AI for ERP: systems lumic works with](https://get-lumic.com/systems/).
+
+lumic gives each agent access to the screens and records its job needs, and nothing more.
+
+## Who approves the work?
+
+Your team does. The agent prepares each entry, and a person who knows the work approves it before anything posts. The final post stays in your hands, and every action the agent takes is logged. The practices are listed on [Guardrails](https://get-lumic.com/guardrails/).
+
+## How does lumic stay in touch during and after the build?
+
+### Tested before go-live.
+
+Your team tests the agent on real work before it goes live.
+
+### A support desk with ticket numbers.
+
+Every request gets a ticket number and an owner. A ticket closes when the fix is live in your system.
+
+### Releases at night.
+
+Changes are released at night and checked before the day starts.
+
+### A monthly summary.
+
+Each managed agent comes with a monthly summary of its work. Details: [Managed AI](https://get-lumic.com/managed-ai/).
+
+## Based in St. Louis. Working with businesses anywhere in the United States.
+
+lumic is a Forward Deployed Engineering firm based in St. Louis, Missouri. Its FDEs have finance backgrounds and build one back-office AI agent at a time. In Greater St. Louis, on both sides of the river, they work on site. Everywhere else in the United States, they work remotely from recorded workflow sessions.
+
+## Remote AI automation, in plain answers.
+
+### Does lumic need to visit in person?
+
+No. For a remote client, lumic maps the job from screen recordings instead of a visit, then builds the agent and stays in touch through the build. Businesses in Greater St. Louis can still book an on-site day.
+
+### What does your team need to record?
+
+One job, done the way it is done today, on screen. For example: entering a day of vendor bills, applying a batch of cash receipts, or building a month-end entry. Include the exceptions, because those are what the agent has to handle.
+
+### Can lumic automate a desktop or on-premises system remotely?
+
+Yes. Older desktop accounting software and in-house databases are handled like cloud systems: the agent reaches them through an API where one exists, or through the screens your team uses.
+
+### Which businesses does remote delivery fit?
+
+Owner-run and mid-size businesses with repetitive work done by hand on a screen, for example manufacturers, distributors and service firms. It fits a team that wants the work done inside the systems it already uses, with a person approving what matters.
+
+### Is this the same as buying automation software?
+
+No. lumic does not sell software for you to configure. Its FDEs build the agent around your process, and lumic keeps it working every month.
+
+### Where is lumic based?
+
+In St. Louis, Missouri. lumic works on site across Greater St. Louis, including the Metro East in Illinois, and remotely with businesses anywhere else in the United States.
+
+## Related
+
+- [How lumic works](https://get-lumic.com/how-lumic-works/)
+- [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
+- [FDEs for small and mid-size businesses](https://get-lumic.com/forward-deployed-engineers/small-business/)
+- [Pricing](https://get-lumic.com/pricing/)
+
+## Based in St. Louis. Start with a conversation.
+
+[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+
+Every engagement is led by a senior FDE.
+
+How to start
+
+A 20‑minute call. You walk the team through the work your people do by hand.
+
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -2645,7 +2878,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Guardrails: approval, audit log, access and upkeep | lumic"
 description: "A person approves every entry before it posts, every action is logged, and each agent reaches only what its job needs. The practices on every lumic agent."
 canonical: https://get-lumic.com/guardrails/
-last_updated: 2026-12-01
+last_updated: 2026-12-03
 ---
 
 # Guardrails: approval, audit log, access and upkeep | lumic
@@ -2664,7 +2897,7 @@ The practices lumic follows on every agent, in one place. A person approves ever
 
 ### A person approves every entry.
 
-The agent prepares each entry. A person on your team checks it and approves it before anything posts, and the final post stays in your hands. A person sends every collections email.
+The agent prepares each entry. A person on your team checks it and approves it before anything posts, and the final post stays in your hands. A person sends every collections email. A person approving each entry is the default on every lumic agent, and it changes only when the client asks for that in writing.
 
 ### Everything is logged.
 
@@ -2709,7 +2942,7 @@ Data lumic handles for a client is covered by that client’s written agreement 
 ## Related
 
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
-- [Systems lumic works with](https://get-lumic.com/systems/)
+- [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
 - [Pricing](https://get-lumic.com/pricing/)
 - [Common questions](https://get-lumic.com/faq/)
 
@@ -2717,13 +2950,13 @@ Data lumic handles for a client is covered by that client’s written agreement 
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -2738,7 +2971,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Pricing: custom AI implementation and managed AI | lumic"
 description: "Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope."
 canonical: https://get-lumic.com/pricing/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Pricing: custom AI implementation and managed AI | lumic
@@ -2755,7 +2988,7 @@ Free consultation. On-site work $1,500/day, credited toward phase one. Managed A
 
 ## Starting prices, before the proposal.
 
-Each figure is where a conversation starts. The written proposal, after the on-site day, sets the price of the build.
+Each figure is where a conversation starts. The written proposal sets the price of the build.
 
 ### Consultation
 
@@ -2790,9 +3023,7 @@ A setup fee, then a monthly fee, quoted per job.
 
 [AI agent skills](https://get-lumic.com/ai-agent-skills/)
 
-What the monthly fee covers
-
-### Running and supporting your agents.
+### What the monthly fee covers.
 
 Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
@@ -2821,13 +3052,13 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -2842,7 +3073,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Custom AI for manufacturers: shop floor to books | lumic"
 description: "Custom AI for manufacturers: production schedules, purchasing and POs, freight and vendor bills, job costing and month-end. A person approves each entry."
 canonical: https://get-lumic.com/industries/manufacturing/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Custom AI for manufacturers: shop floor to books | lumic
@@ -2969,13 +3200,13 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -2990,7 +3221,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Custom AI for distributors: orders, purchasing, cash | lumic"
 description: "Cash receipts keyed, collections drafted, and margin by customer, product and rep, live across companies. Each entry waits for a person's approval."
 canonical: https://get-lumic.com/industries/distribution/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Custom AI for distributors: orders, purchasing, cash | lumic
@@ -3117,13 +3348,13 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -3138,7 +3369,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Custom AI for service firms: inbox, billing, close | lumic"
 description: "Custom AI for a service firm: the inbox, vendor bills, cash receipts, collections, payroll and month-end entries. A person approves each entry."
 canonical: https://get-lumic.com/industries/service-firms/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Custom AI for service firms: inbox, billing, close | lumic
@@ -3273,13 +3504,13 @@ One email field. No spam, no trackers.
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -3292,20 +3523,20 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 title: "St. Louis AI automation firm: custom AI, on site | lumic"
-description: "lumic's St. Louis AI team works on site beside your people and builds custom AI into any process, in any system you run. lumic travels for the right fit."
+description: "lumic's St. Louis AI team works on site beside your people and builds custom AI into any process, in any system you run. Outside Greater St. Louis, lumic works remotely."
 canonical: https://get-lumic.com/st-louis/
-last_updated: 2026-12-01
+last_updated: 2026-12-06
 ---
 
 # St. Louis AI automation firm: custom AI, on site | lumic
 
-> lumic's St. Louis AI team works on site beside your people and builds custom AI into any process, in any system you run. lumic travels for the right fit.
+> lumic's St. Louis AI team works on site beside your people and builds custom AI into any process, in any system you run. Outside Greater St. Louis, lumic works remotely.
 
 Source: https://get-lumic.com/st-louis/ | Contact: hello@get-lumic.com or (618) 979-6837
 
 # Forward Deployed Engineers in St. Louis. Custom AI, built on site.
 
-lumic is a St. Louis AI automation firm. Its Forward Deployed Engineers have finance backgrounds. They work beside your team at your place of business, build custom AI into one job at a time, and keep it working. The team travels for the right fit.
+lumic is a St. Louis AI automation firm. Its Forward Deployed Engineers have finance backgrounds. They work beside your team at your place of business, build custom AI into one job at a time, and keep it working. Outside Greater St. Louis, the team works remotely.
 
 [Book a call](https://cal.com/lumic/20-minute-call) Area served
 
@@ -3334,8 +3565,6 @@ lumic is an AI company based in St. Louis. Its Forward Deployed Engineers build 
 
 [AI consultant in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
 
-How lumic works
-
 ## lumic starts where the work happens. Live in weeks, not quarters.
 
 ### Free consultation.
@@ -3344,11 +3573,13 @@ A 20‑minute call. You walk the team through the work your people do by hand.
 
 - [Book a call](https://cal.com/lumic/20-minute-call)
 
-### On-site day and written proposal.
+### On-site day or recorded sessions, then a written proposal.
 
-lumic’s FDEs work beside your team where the work happens and write a proposal. They map where AI fits; the proposal says what to build, the timeline, and the cost.
+In Greater St. Louis, lumic’s FDEs work beside your team for a day.
 
 On-site work $1,500/day, credited toward phase one.
+
+Everywhere else, your team records the work on screen. The proposal says what lumic would build, the timeline and the cost.
 
 - [AI consulting](https://get-lumic.com/ai-consulting/)
 
@@ -3372,7 +3603,7 @@ Managed AI from $250 to $5,000 a month, depending on scope.
 
 ### Does lumic work outside St. Louis?
 
-Yes. lumic is based in St. Louis and can work with businesses anywhere in the United States. On-site days are in person: across Greater St. Louis as standard, and elsewhere by travel. The rest of the work runs remotely.
+Yes. lumic is based in St. Louis and can work with businesses anywhere in the United States. On-site days are in person across Greater St. Louis. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ### What is an FDE?
 
@@ -3395,19 +3626,19 @@ Watch the AP agent read, match and enter a vendor bill on the [AP automation](ht
 - [AI consulting in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
 - [AI automation in St. Louis](https://get-lumic.com/st-louis/ai-automation/)
 - [Forward Deployed Engineers](https://get-lumic.com/forward-deployed-engineers/)
-- [Pricing](https://get-lumic.com/pricing/)
+- [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/)
 
 ## Based in St. Louis. Start with a conversation.
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -3422,7 +3653,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "AI consultant in St. Louis: AI consulting firm | lumic"
 description: "AI consultant in St. Louis: lumic's FDEs come on site, build AI automation into the systems a business runs, and keep it working. Free consultation."
 canonical: https://get-lumic.com/st-louis/ai-consulting/
-last_updated: 2026-12-01
+last_updated: 2026-12-06
 ---
 
 # AI consultant in St. Louis: AI consulting firm | lumic
@@ -3440,8 +3671,6 @@ lumic is a St. Louis AI automation and consulting firm. Its Forward Deployed Eng
 ## Looking for an AI consultant in St. Louis?
 
 A consultant can tell you where AI fits. lumic also builds it, inside your own systems, and stays to run it.
-
-What lumic automates
 
 ## Advice that ends in a working agent.
 
@@ -3526,9 +3755,9 @@ Sales, margin, receivables and purchasing, read live from the systems the busine
 
 ## lumic starts where the work happens. Live in weeks, not quarters.
 
-### On-site diagnostic.
+### On-site day or recorded sessions.
 
-lumic’s FDEs work beside your team where the work happens. They map your systems, your data, and the manual steps that take the most time.
+In Greater St. Louis, lumic’s FDEs sit with your team for a day, right where the work gets done, and map the systems, the data and the manual steps that take the most time. Outside Greater St. Louis, your team records the same work on screen.
 
 ### Build the agent.
 
@@ -3576,26 +3805,26 @@ A person on your team. The agent makes the entry, and a person checks it and app
 
 ### Which areas does lumic serve?
 
-Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. lumic travels for the right fit. The area in full: [St. Louis](https://get-lumic.com/st-louis/).
+Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. Outside Greater St. Louis, lumic works remotely and no on-site visit is needed. The area in full: [St. Louis](https://get-lumic.com/st-louis/).
 
 ## Related
 
 - [AI automation in St. Louis](https://get-lumic.com/st-louis/ai-automation/)
 - [How to choose an AI consultant in St. Louis](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/)
+- [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/)
 - [St. Louis](https://get-lumic.com/st-louis/)
-- [Pricing](https://get-lumic.com/pricing/)
 
 ## Based in St. Louis. Start with a conversation.
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -3610,7 +3839,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "AI automation in St. Louis: built on site | lumic"
 description: "AI automation in St. Louis: lumic's FDEs come on site, build agents into the systems a business runs, and keep them working. A person approves each step."
 canonical: https://get-lumic.com/st-louis/ai-automation/
-last_updated: 2026-12-01
+last_updated: 2026-12-06
 ---
 
 # AI automation in St. Louis: built on site | lumic
@@ -3631,25 +3860,25 @@ One agent for each back-office job, built inside the systems your team already r
 
 ### Vendor bills and PO matching
 
-The agent reads each vendor bill from email, matches it to the purchase order, and flags a price difference before anyone pays. A person approves it.
+The agent reads each vendor bill from email, matches it to the purchase order, and flags a price difference before anyone pays. By default, a person approves it.
 
 [AP automation](https://get-lumic.com/services/ap-automation/)
 
 ### Cash receipts and collections
 
-Remittances and ACH detail, read and keyed into the ERP. Collections emails drafted from live aging, and a person sends every one.
+Remittances and ACH detail, read and keyed into the ERP. Collections emails drafted from live aging, and by default a person sends each one.
 
 [Cash receipts and collections](https://get-lumic.com/services/cash-receipts-and-collections/)
 
 ### Payroll entries
 
-The agent builds the payroll journal entry from your payroll reports and checks every line. The controller reviews it and posts it.
+The agent builds the payroll journal entry from your payroll reports and checks every line. By default, the controller reviews it and posts it.
 
 [Payroll](https://get-lumic.com/services/payroll/)
 
 ### Month-end close
 
-An agent prepares the recurring month-end entries and runs the tie-outs. Every entry waits unposted until the controller posts it.
+An agent prepares the recurring month-end entries and runs the tie-outs. By default, each entry waits unposted until the controller posts it.
 
 [Month-end close](https://get-lumic.com/services/month-end-close/)
 
@@ -3661,7 +3890,7 @@ Sales, margin, receivables and purchasing, read live from your ERP. No more morn
 
 ### Order desk and customer email
 
-The agent reads each purchase order and customer email and drafts the sales order and the reply. A person checks and sends each one.
+The agent reads each purchase order and customer email and drafts the sales order and the reply. By default, a person checks and sends each one.
 
 [Order desk and customer service](https://get-lumic.com/services/order-desk-and-customer-service/)
 
@@ -3691,7 +3920,7 @@ Managed AI from $250 to $5,000 a month, depending on scope.
 
 ## Where lumic works
 
-On site across Greater St. Louis: St. Louis City and County, St. Charles, Jefferson and Franklin counties in Missouri, and Madison and St. Clair counties in Illinois. lumic can work with businesses anywhere in the United States and travels for the right fit.
+On site across Greater St. Louis: St. Louis City and County, St. Charles, Jefferson and Franklin counties in Missouri, and Madison and St. Clair counties in Illinois. lumic can work with businesses anywhere in the United States, remotely outside Greater St. Louis.
 
 The on-site day is in person on either side of the river. On the Illinois side, see [AI automation in the Metro East](https://get-lumic.com/st-louis/metro-east/); for who lumic is in St. Louis and the full area served, see [St. Louis](https://get-lumic.com/st-louis/).
 
@@ -3713,11 +3942,11 @@ Start with work that happens on a schedule and ends in an entry or a draft: bill
 
 ### Does AI automation replace the ERP or accounting software?
 
-No. The agent works inside the software a team already runs, using its API where one exists and the system’s own screens where it does not. The records it creates are the ones a clerk would key.
+No. The agent works inside the software a team already runs, using its API where one exists and the system’s own screens where it does not. The records it creates are the ones a clerk would key. Details: [AI for ERP: systems lumic works with](https://get-lumic.com/systems/).
 
 ### Can lumic come on site?
 
-Yes. On-site days are in person, and the Metro East in Illinois counts as home territory. Outside the region, the on-site day is by travel and the build runs remotely.
+Yes. On-site days are in person, and the Metro East in Illinois counts as home territory. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ### How does a project start?
 
@@ -3734,13 +3963,13 @@ With a 20-minute call that costs nothing. After that comes a day on site and a w
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -3755,7 +3984,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "AI automation for Metro East businesses, on site | lumic"
 description: "lumic's FDEs work on site across the Metro East, in Madison and St. Clair counties, building custom AI one process at a time. A person approves each entry."
 canonical: https://get-lumic.com/st-louis/metro-east/
-last_updated: 2026-12-01
+last_updated: 2026-12-06
 ---
 
 # AI automation for Metro East businesses, on site | lumic
@@ -3780,8 +4009,6 @@ Illinois
 - St. Clair County
 
 [The full area served: St. Louis](https://get-lumic.com/st-louis/)
-
-What lumic automates
 
 ## Any process, one agent at a time.
 
@@ -3852,9 +4079,9 @@ Clients are kept private; everything shown runs in production.
 
 ## lumic starts where the work happens. Live in weeks, not quarters.
 
-### On-site diagnostic.
+### On-site day or recorded sessions.
 
-lumic’s FDEs work beside your team where the work happens. They map your systems, your data, and the manual steps that take the most time.
+In Greater St. Louis, lumic’s FDEs sit with your team for a day, right where the work gets done, and map the systems, the data and the manual steps that take the most time. Outside Greater St. Louis, your team records the same work on screen.
 
 ### Build the agent.
 
@@ -3887,13 +4114,13 @@ Yes. The on-site day, its rate and the written proposal after it are the same on
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -3908,7 +4135,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Forward Deployed Engineers (FDEs) in St. Louis | lumic"
 description: "What a Forward Deployed Engineer does for a business, and how lumic's St. Louis FDEs work on site, build inside your systems and stay after launch."
 canonical: https://get-lumic.com/forward-deployed-engineers/
-last_updated: 2026-12-01
+last_updated: 2026-12-06
 ---
 
 # Forward Deployed Engineers (FDEs) in St. Louis | lumic
@@ -3919,7 +4146,7 @@ Source: https://get-lumic.com/forward-deployed-engineers/ | Contact: hello@get-l
 
 # Forward Deployed Engineers (FDEs) in St. Louis
 
-A Forward Deployed Engineer (FDE) works on site, builds inside your own systems, and stays to run what was built after launch. A consultant advises and leaves. lumic’s FDEs are based in St. Louis and can work with businesses anywhere in the United States: on site across Greater St. Louis, and by travel and remotely elsewhere. They have finance backgrounds and build AI into one back-office job at a time.
+A Forward Deployed Engineer (FDE) works on site, builds inside your own systems, and stays to run what was built after launch. A consultant advises and leaves. lumic’s FDEs are based in St. Louis and can work with businesses anywhere in the United States: on site across Greater St. Louis, and remotely elsewhere. They have finance backgrounds and build AI into one back-office job at a time.
 
 [Book a call](https://cal.com/lumic/20-minute-call) FDE or consultant
 
@@ -3959,9 +4186,9 @@ A consultant and an FDE, side by side.
 
 ## lumic starts where the work happens. Live in weeks, not quarters.
 
-### On-site diagnostic.
+### On-site day or recorded sessions.
 
-lumic’s FDEs work beside your team where the work happens. They map your systems, your data, and the manual steps that take the most time.
+In Greater St. Louis, lumic’s FDEs sit with your team for a day, right where the work gets done, and map the systems, the data and the manual steps that take the most time. Outside Greater St. Louis, your team records the same work on screen.
 
 ### Build the agent.
 
@@ -3970,8 +4197,6 @@ The team builds an agent for one job, connects it to your systems, and sets up t
 ### Managed and kept working.
 
 lumic watches it, tests it, fixes it, and upgrades it, for a monthly fee. You run the business.
-
-Questions
 
 ## Forward Deployed Engineers, in plain answers.
 
@@ -3985,7 +4210,7 @@ A consultant advises and leaves. An FDE builds the work inside your own systems 
 
 ### Where are lumic’s FDEs based?
 
-In St. Louis. They can work with businesses anywhere in the United States: on site across Greater St. Louis, Missouri and Illinois, and by travel and remotely elsewhere.
+In St. Louis. They work on site across Greater St. Louis, Missouri and Illinois. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ### What do lumic’s FDEs build?
 
@@ -4006,13 +4231,13 @@ With a free consultation: a 20-minute call. Then an on-site day beside your team
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -4027,7 +4252,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "FDEs for small and mid-size businesses | lumic"
 description: "lumic's FDEs work on site, build custom AI, one process at a time inside the systems a business already runs, and stay to keep it working."
 canonical: https://get-lumic.com/forward-deployed-engineers/small-business/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # FDEs for small and mid-size businesses | lumic
@@ -4078,8 +4303,6 @@ Three ways to get the work done, side by side.
 - A new hire to train on the job → An agent built around how the work is really done
 - A software license to set up yourself → Built inside the systems you already run
 - Build-and-ghost consultants → A team that stays on
-
-One job at a time
 
 ## Pick the job that takes the most hours.
 
@@ -4199,13 +4422,13 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -4220,7 +4443,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "FAQ: FDEs, AI agents and approvals | lumic"
 description: "What an FDE is, where the agent runs, what it can touch, who approves its work, how long it takes to go live, and how lumic prices a job."
 canonical: https://get-lumic.com/faq/
-last_updated: 2026-12-01
+last_updated: 2026-12-06
 ---
 
 # FAQ: FDEs, AI agents and approvals | lumic
@@ -4232,8 +4455,6 @@ Source: https://get-lumic.com/faq/ | Contact: hello@get-lumic.com or (618) 979-6
 # Common questions about lumic.
 
 What an FDE is, where the agent runs, what it can touch, who approves its work, how long it takes to go live, and how lumic prices a job.
-
-Questions
 
 ## Plain answers.
 
@@ -4253,6 +4474,10 @@ Only what its job needs. lumic gives each agent access to the screens and record
 
 A person on your team. The agent makes the entry, and a person checks it and approves it before anything posts. The final post stays in your hands.
 
+### Does lumic replace employees?
+
+lumic’s aim isn’t to help a business run with a smaller team. The people already there can take on more work, and a person on that team still approves what the agent does.
+
 ### How long does it take to go live?
 
 Weeks, not quarters. After the on-site day, lumic builds and tests the agent in your systems, then it goes live and lumic keeps it working.
@@ -4263,7 +4488,7 @@ It depends on the job. The consultation is free, and on-site work is $1,500/day,
 
 ### Do you work outside St. Louis?
 
-Yes. lumic is based in St. Louis and can work with businesses anywhere in the United States. On-site days are in person: across Greater St. Louis as standard, and elsewhere by travel. The rest of the work runs remotely.
+Yes. lumic is based in St. Louis and can work with businesses anywhere in the United States. On-site days are in person across Greater St. Louis. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ### Does lumic sell software?
 
@@ -4291,13 +4516,13 @@ lumic fits a business with people doing repetitive work by hand, that wants it d
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -4309,25 +4534,51 @@ A written proposal. What lumic would build, the timeline, and the cost.
 ---
 
 ---
-title: "Systems lumic works with: any software you run | lumic"
-description: "ERP, accounting, CRM, email, spreadsheets, payroll and desktop apps: through an API where there is one, through the screen where there isn't."
+title: "AI for ERP: agents for the ERP you already run | lumic"
+description: "AI for ERP without replacing it. lumic builds AI agents that work with QuickBooks, NetSuite, Sage 100, Sage Intacct and more. A person approves each entry."
 canonical: https://get-lumic.com/systems/
-last_updated: 2026-12-01
+last_updated: 2026-12-04
 ---
 
-# Systems lumic works with: any software you run | lumic
+# AI for ERP: agents for the ERP you already run | lumic
 
-> ERP, accounting, CRM, email, spreadsheets, payroll and desktop apps: through an API where there is one, through the screen where there isn't.
+> AI for ERP without replacing it. lumic builds AI agents that work with QuickBooks, NetSuite, Sage 100, Sage Intacct and more. A person approves each entry.
 
 Source: https://get-lumic.com/systems/ | Contact: hello@get-lumic.com or (618) 979-6837
 
-# If your team runs it, lumic can work with it.
+# AI agents for the ERP and accounting systems your team already runs.
 
-lumic’s agents work inside the ERP, accounting, payroll, email and spreadsheet tools your team already uses. There is no new system to learn and nothing to migrate. A person approves before anything posts.
+AI for ERP means software that does ERP work a person does by hand today: reading documents, keying entries, matching records and preparing reports. lumic builds AI agents that work inside the ERP a business already runs, through its API or through its screens. The agent prepares each entry, and a person approves before anything posts.
+
+Last reviewed: December 2026
 
 [Book a call](https://cal.com/lumic/20-minute-call) See the systems
 
-## Systems lumic works with.
+## What is an AI agent for an ERP system?
+
+Software that carries out one job inside the ERP from start to finish, the way a clerk would. It reads the source document, such as a vendor bill, a remittance or a purchase order. It finds the matching record, prepares the entry in the ERP and flags anything that does not match. A lumic agent stops there: a person on your team approves, and the final post stays with that person.
+
+## What are the ways to add AI to an ERP?
+
+There are three, and many businesses end up using more than one. lumic builds the third kind and keeps it working.
+
+- Option → What it is → Fits when → Check before choosing
+- AI built into the ERP → Features the ERP vendor ships inside its own product → The job is one the vendor already covers, and your edition includes it → Whether your version and edition have the feature
+- Packaged automation software → A separate product, such as AP automation software, that connects to the ERPs it supports → The process is standard and your ERP is on the product’s supported list → How it connects to your ERP: a live sync, or file import and export
+- Custom AI agents → An agent built around your own process, working inside your ERP → The job crosses two systems, has many exceptions, or runs in software with no API → Who keeps the agent working after launch, and who approves its entries
+
+## Which ERP and accounting systems do lumic’s agents work with?
+
+- System → How the agent works with it → Typical jobs → Details
+- Sage 100 → On its own computer and login, inside your Sage 100; entries are prepared in unposted batches → Vendor bills and PO receipts, cash receipts, month-end entries, live dashboards → [Sage 100](https://get-lumic.com/systems/sage-100/)
+- QuickBooks Desktop → On its own computer and login, inside your company file → Vendor bills, payroll journal entries, report pulls → [QuickBooks](https://get-lumic.com/systems/quickbooks/)
+- QuickBooks Online → Through its own login to your QuickBooks Online company → Vendor bills, receipts, entries → [QuickBooks](https://get-lumic.com/systems/quickbooks/)
+- NetSuite → Under its own login and role → Vendor bills, cash receipts, close entries → [NetSuite](https://get-lumic.com/systems/netsuite/)
+- Sage Intacct → Under its own login → Bills, cash receipts, close entries → [Sage Intacct](https://get-lumic.com/systems/sage-intacct/)
+- Microsoft Dynamics 365 Business Central → Through the API where the job allows, through the screens where it does not → Scoped per job → [Business Central](https://get-lumic.com/systems/business-central/)
+- Acumatica → Through the API where the job allows, through the screens where it does not → Scoped per job → [Acumatica](https://get-lumic.com/systems/acumatica/)
+- Xero → Through the API where the job allows, through the screens where it does not → Scoped per job → [Xero](https://get-lumic.com/systems/xero/)
+- A system with no API → Through the same screens your team uses, under its own login → Scoped per job → [ERP with no API](https://get-lumic.com/systems/no-api/)
 
 Systems lumic works with
 
@@ -4355,47 +4606,42 @@ Systems lumic works with
 - Shopify
 - …and hundreds more.
 
-Client names stay private.
+The tools around the ERP count too: payroll, expenses, email, spreadsheets and CRM. Client names stay private.
 
-### QuickBooks
+## Which ERP jobs can an AI agent do?
 
-Agents that work in QuickBooks Online and QuickBooks Desktop: bills, receipts and entries prepared for a person to approve.
+- Job → What the agent does → What a person does → Details
+- Accounts payable → Reads each vendor bill, matches it to the purchase order, flags price, quantity and duplicate-invoice issues, prepares the bill → Approves each bill → [AP automation](https://get-lumic.com/services/ap-automation/)
+- Cash application → Reads remittances and ACH detail, prepares the cash receipt → Approves each receipt → [Cash receipts](https://get-lumic.com/services/cash-receipts-and-collections/)
+- Collections → Drafts the email and the statement from live aging → Sends every email → [Collections](https://get-lumic.com/services/cash-receipts-and-collections/)
+- Payroll journal entry → Builds the entry from the payroll reports, with accruals and reversals → Reviews and posts → [Payroll](https://get-lumic.com/services/payroll/)
+- Month-end close → Prepares recurring entries and runs the tie-outs → Reviews and posts each entry → [Month-end close](https://get-lumic.com/services/month-end-close/)
+- Order entry → Reads purchase orders and customer emails, drafts the sales order and the reply → Checks and sends → [Order desk](https://get-lumic.com/services/order-desk-and-customer-service/)
+- Reporting → Live dashboards read from the ERP; dashboards only read → Asks the questions → [Dashboards](https://get-lumic.com/services/dashboards-and-reporting/)
 
-- Online and Desktop
-- A person approves each entry
+## Can AI work with an ERP that has no API?
 
-[QuickBooks](https://get-lumic.com/systems/quickbooks/)
+Yes. Most business software has an API, and lumic’s agents use it. Older desktop software, portals and in-house databases often do not. There, the agent works through the same screens your team uses, on its own computer and under its own login, and checks every step. Nothing is migrated and no new system is added. More: [AI automation for an ERP with no API](https://get-lumic.com/systems/no-api/).
 
-### NetSuite
+## Who builds custom AI agents for ERP and accounting systems?
 
-Agents that work in NetSuite: vendor bills, cash receipts and close entries prepared for a person to approve.
+Four kinds of provider do this work. lumic is the fourth kind: a Forward Deployed Engineering firm for small and mid-size businesses, based in St. Louis. Its Forward Deployed Engineers (FDEs) have finance backgrounds, build one agent per job inside the client’s ERP, and keep it working on a monthly retainer.
 
-- Cloud ERP
-- A person approves each entry
+### ERP vendors.
 
-[NetSuite](https://get-lumic.com/systems/netsuite/)
+They add AI features to their own products.
 
-### Sage 100
+### Automation software vendors.
 
-Agents and live dashboards that work with Sage 100: bills, receipts and entries prepared for a person to approve.
+They sell packaged products for one process, such as accounts payable.
 
-- Agents and dashboards
-- A person approves each entry
+### ERP resellers and integrators.
 
-[Sage 100](https://get-lumic.com/systems/sage-100/)
+They configure the ERP and its add-ons.
 
-### Sage Intacct
+### Forward Deployed Engineering firms.
 
-Agents that work in Sage Intacct: bills, cash receipts and close entries prepared for a person to approve.
-
-- Cloud accounting
-- A person approves each entry
-
-[Sage Intacct](https://get-lumic.com/systems/sage-intacct/)
-
-## With an API, or without one.
-
-Most business software has an API, and lumic’s agents use it. Older desktop software, portals and in-house databases often don’t. There, the agent works through the same screens your team uses, on its own computer and login, and checks every step.
+They build an agent around one business’s process and stay to run it.
 
 ## Inside your systems, under its own login.
 
@@ -4418,23 +4664,50 @@ No migration. No new system.
 - Re-keying between two systems → An agent enters it; you approve
 - Build-and-ghost consultants → A team that stays on
 
+## How does a project start?
+
+With a free 20‑minute call. In Greater St. Louis, an FDE then spends a day on site beside your team. Anywhere else in the United States, your team records a few hours of the work on screen and lumic builds from those recordings. See [remote AI automation](https://get-lumic.com/remote-ai-automation/) and [how lumic works](https://get-lumic.com/how-lumic-works/).
+
+## AI for ERP, in plain answers.
+
+### What is the best AI for ERP?
+
+There is no single best AI for ERP. It depends on the ERP, the job and who will keep it running. An ERP’s built-in AI fits jobs the vendor already covers. Packaged software fits a standard process on a supported ERP. A custom agent fits a job that spans two systems, breaks the standard path often, or sits in software with no API.
+
+### Does adding AI mean replacing the ERP?
+
+No. A lumic agent works inside the ERP your team already runs. There is no migration and no new system to learn.
+
+### Can an AI agent post entries to the ERP by itself?
+
+By default, a lumic agent does not. It prepares each entry, and a person on your team approves it before anything posts. Every action the agent takes is logged.
+
+### Which ERP systems does lumic work with?
+
+QuickBooks Online and QuickBooks Desktop, NetSuite, Sage 100, Sage Intacct, Microsoft Dynamics 365 Business Central, Acumatica and Xero, along with the payroll, email and spreadsheet tools around them.
+
+### Does lumic work with businesses outside St. Louis?
+
+Yes. lumic is based in St. Louis and works on site across Greater St. Louis. For businesses anywhere else in the United States it works remotely, from a few hours of recorded workflow sessions. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+
 ## Related
 
 - [Services](https://get-lumic.com/services/)
-- [Sage 100 AR automation](https://get-lumic.com/systems/sage-100/ar-automation/)
+- [AI implementation](https://get-lumic.com/ai-implementation/)
+- [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
 ## Based in St. Louis. Start with a conversation.
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -4449,7 +4722,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "QuickBooks AP automation with AI agents | lumic"
 description: "lumic works with QuickBooks Online and Desktop. An agent reads each vendor bill, matches the PO and enters the bill once a person approves."
 canonical: https://get-lumic.com/systems/quickbooks/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # QuickBooks AP automation with AI agents | lumic
@@ -4555,21 +4828,22 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 ## Related
 
-- [Systems lumic works with](https://get-lumic.com/systems/)
+- [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
+- [ERP with no API](https://get-lumic.com/systems/no-api/)
+- [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
-- [Portfolio](https://get-lumic.com/portfolio/)
 
 ## Based in St. Louis. Start with a conversation.
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -4584,7 +4858,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "NetSuite automation with AI agents | lumic"
 description: "lumic works with NetSuite. An agent prepares vendor bills, cash receipts and close entries in NetSuite, and a person approves before anything posts."
 canonical: https://get-lumic.com/systems/netsuite/
-last_updated: 2026-12-01
+last_updated: 2026-12-04
 ---
 
 # NetSuite automation with AI agents | lumic
@@ -4597,15 +4871,17 @@ Source: https://get-lumic.com/systems/netsuite/ | Contact: hello@get-lumic.com o
 
 lumic works with NetSuite. An agent prepares vendor bills, cash receipts and close entries in NetSuite, the same records your team keys today, and a person approves before anything posts. lumic builds it on site and keeps it working.
 
+Last reviewed: December 2026
+
 [Book a call](https://cal.com/lumic/20-minute-call) See the jobs
 
-## Built around your NetSuite, not a template.
+## Built around how your NetSuite is set up.
 
 Every NetSuite account is set up differently: its own subsidiaries, approval routing, custom fields and saved searches. lumic’s FDEs start beside the person who does the job today and build the agent around how your account really works.
 
 ### Its own role and login
 
-The agent works in NetSuite under its own login, with access to the records its job needs and nothing more.
+The agent signs in to NetSuite with a login and a role of its own. The role opens the records its job needs and nothing more, and each step the agent takes goes into the log.
 
 - Access scoped to the job
 - Every action logged
@@ -4619,7 +4895,7 @@ The agent prepares each entry, and a person on your team approves it before anyt
 
 ### Across the tools around it
 
-Bills arrive by email, remittances come from the bank, and someone keeps a spreadsheet on the side. The agent works across all of it, not just inside NetSuite.
+The bills come in by email and the remittances come from the bank. Somebody also keeps a spreadsheet on the side. The agent picks up the work in each of those places and finishes it in NetSuite.
 
 - Email, bank detail, spreadsheets
 - One job, end to end
@@ -4645,6 +4921,10 @@ lumic builds it, and keeps it working.
 - A long reimplementation project → One job at a time, live in weeks
 - Build-and-ghost consultants → A team that stays on
 
+## Can an AI agent enter vendor bills into NetSuite?
+
+Yes. A lumic agent can read each vendor bill from email, find the vendor and the purchase order in NetSuite, and prepare the bill under its own login and role. It flags a price or quantity that differs from the purchase order and an invoice number that already exists. By default, a person on your team approves each bill. A custom agent fits when the bill also has to be matched or entered in a second system, or when your approval rule is specific to your business.
+
 ### Free consultation.
 
 On-site work $1,500/day, credited toward phase one.
@@ -4665,21 +4945,22 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 ## Related
 
-- [Systems lumic works with](https://get-lumic.com/systems/)
+- [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
+- [ERP with no API](https://get-lumic.com/systems/no-api/)
+- [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
-- [Portfolio](https://get-lumic.com/portfolio/)
 
 ## Based in St. Louis. Start with a conversation.
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -4691,72 +4972,122 @@ A written proposal. What lumic would build, the timeline, and the cost.
 ---
 
 ---
-title: "Sage 100 automation and dashboards | lumic"
-description: "lumic works with Sage 100. An agent prepares bills, receipts and entries on its own computer, dashboards read live, and a person approves each entry."
+title: "AI for Sage 100: agents for AP, AR and month-end | lumic"
+description: "lumic's AI agents work with Sage 100: vendor bills, PO receipts, cash receipts and month-end entries prepared in unposted batches. A person posts each."
 canonical: https://get-lumic.com/systems/sage-100/
-last_updated: 2026-12-01
+last_updated: 2026-12-04
 ---
 
-# Sage 100 automation and dashboards | lumic
+# AI for Sage 100: agents for AP, AR and month-end | lumic
 
-> lumic works with Sage 100. An agent prepares bills, receipts and entries on its own computer, dashboards read live, and a person approves each entry.
+> lumic's AI agents work with Sage 100: vendor bills, PO receipts, cash receipts and month-end entries prepared in unposted batches. A person posts each.
 
 Source: https://get-lumic.com/systems/sage-100/ | Contact: hello@get-lumic.com or (618) 979-6837
 
 # AI agents and live dashboards that work with Sage 100.
 
-lumic works with Sage 100. An agent prepares bills, receipts and entries in Sage 100, the same records a clerk would key, and a person approves before anything posts. Dashboards read the same data live. lumic builds it on site and keeps it working.
+lumic builds AI agents that work with Sage 100. An agent reads vendor bills, remittances and bank activity, then prepares the AP invoice, PO receipt, cash receipt or journal entry in an unposted Sage 100 batch. A person on your team reviews and posts it. Live dashboards read the same Sage 100 data.
+
+Last reviewed: December 2026
 
 [Book a call](https://cal.com/lumic/20-minute-call) See the jobs
 
-## Built around your Sage 100, not a template.
+## What can AI do in Sage 100?
 
-Every Sage 100 company is set up its own way, with its own modules, fields and month-end habits. lumic’s FDEs start beside the person who does the job today and build the agent around how your system really works.
+- Job → What the agent does → What stays with a person
+- Vendor bills (Accounts Payable) → Reads each bill from email, matches it to the purchase order, prepares the AP invoice and the PO receipt in an unposted batch → Reviews and posts the batch
+- Flags on a bill → Flags a price or quantity that differs from the PO, and a duplicate invoice number → Decides what to do with each flag
+- Cash receipts (Accounts Receivable) → Reads remittances and ACH detail, prepares the cash receipt → Approves each receipt
+- Collections → Drafts the email and the statement from live Sage 100 aging → Sends every email
+- Month-end entries (General Ledger) → Prepares recurring entries and runs the tie-outs; entries land unposted → The controller reviews and posts
+- Bank reconciliation → Runs the reconciliation and prepares the adjustments from it, listing what does not match → Approves each adjustment
+- Purchase orders → Drafts the purchase order for the ERP → Approves it before it is written back
+- Reporting → Dashboards read sales, margin, receivables and purchasing live → Dashboards only read; nothing posts from them
 
-### Its own computer and login
+Job pages: [Sage 100 AP automation](https://get-lumic.com/systems/sage-100/ap-automation/) and [Sage 100 AR automation](https://get-lumic.com/systems/sage-100/ar-automation/).
+
+## How do you use AI with Sage 100 to automate accounts payable?
+
+### Pick the inbox.
+
+Vendor bills arrive by email. The agent reads each one as it arrives, the same bill a clerk would open.
+
+### Match to the PO.
+
+The agent finds the purchase order in Sage 100 and compares prices and quantities.
+
+### Flag what does not match.
+
+A price off the PO, a quantity off the PO, or an invoice number already in Sage 100 goes to a person, with the reason.
+
+### Prepare the batch.
+
+The agent prepares the AP invoice and the PO receipt in an unposted Sage 100 batch.
+
+### A person posts.
+
+Someone on your team reviews the batch and posts it. The final post stays in your hands. The full walk-through: [Sage 100 AP automation](https://get-lumic.com/systems/sage-100/ap-automation/).
+
+## What are the options for AI with Sage 100?
+
+lumic builds the third option and keeps it working.
+
+- Option → Fits when
+- Add-on products built for Sage 100 → The add-on covers your process as it stands, and your Sage 100 version supports it
+- AP automation software with a Sage 100 integration → Your bills and approvals follow a standard path, and you want a product your team configures and runs
+- A custom AI agent that works inside Sage 100 → The job has many exceptions, touches a second system, or needs the entry prepared in Sage 100 itself, in a batch your team posts
+
+## Built around how your Sage 100 is set up.
+
+Every Sage 100 company is set up its own way, with its own modules, fields and month-end habits. lumic’s Forward Deployed Engineers (FDEs) learn how the person who does the job today really does it, then build the agent around how your system works. An FDE is an engineer who builds inside the systems a business already runs and stays to keep the work running.
+
+## How does the agent connect to Sage 100?
+
+### Its own computer and login.
 
 The agent works on its own dedicated computer, under its own login, inside the Sage 100 your team already uses.
 
-- Access scoped to the job
-- Every action logged
+### Access scoped to the job.
 
-### The final post stays with you
+lumic gives the agent access to the screens and records its job needs, and nothing more.
 
-The agent prepares each entry, and a person on your team approves it before anything posts. The final post stays in your hands.
+### Every action logged.
 
-- A person approves each entry
-- Gated by the people who know the work
+Entries are added to the log, not edited.
 
-## Sage 100 business intelligence: live dashboards
+### Nothing to migrate.
 
-Sales, margin, receivables and purchasing read live from Sage 100, so nobody exports the same report every morning.
+Sage 100 stays the system of record. There is no new system to learn.
 
-- Dashboards only read
-- Current the moment you open it
+## Sage 100 business intelligence: live dashboards.
 
-## What an agent does with Sage 100.
+Sales, margin, receivables and purchasing read live from Sage 100, so nobody exports the same report every morning. Dashboards only read. See [Dashboards and reporting](https://get-lumic.com/services/dashboards-and-reporting/).
 
-### Vendor bills.
+## On site in St. Louis. Remote anywhere in the United States.
 
-The agent reads each vendor bill from email, matches it to the purchase order, and prepares the bill in Sage 100 for a person to approve. [Sage 100 AP automation](https://get-lumic.com/systems/sage-100/ap-automation/)
+lumic is based in St. Louis and works on site across Greater St. Louis, Missouri and Illinois. Sage 100 businesses elsewhere in the United States work with lumic remotely: the team records a few hours of the job on screen, and lumic builds from those recordings. See [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
-### Cash receipts and collections.
+## Sage 100 and AI, in plain answers.
 
-Remittances read and keyed as receipts for approval, and collections emails drafted from live aging for a person to send. [Sage 100 AR automation](https://get-lumic.com/systems/sage-100/ar-automation/), or the job on any ERP: [Cash receipts and collections](https://get-lumic.com/services/cash-receipts-and-collections/)
+### Can AI work with Sage 100?
 
-### Live reports.
+Yes. A lumic agent prepares AP invoices, PO receipts, cash receipts and journal entries in unposted Sage 100 batches, under a login of its own. A person reviews and posts each batch.
 
-Sales, margin and receivables read live from Sage 100, so nobody exports the same report every morning. [Dashboards and reporting](https://get-lumic.com/services/dashboards-and-reporting/)
+### Does the agent post to Sage 100 on its own?
 
-Gated by the people who know the work.
+By default, no. The agent prepares the batch and leaves it unposted. A person on your team reviews it and posts it. Flagged items wait for a person’s approval.
 
-### It touches only its job.
+### Does Sage 100 have to be replaced?
 
-lumic gives each agent access to the screens and records its job needs, and nothing more. Every action it takes is logged.
+No. Sage 100 stays the system of record, and the agent works in it as it is set up today. Nothing is migrated.
 
-### The final post stays with you.
+### Is this Sage 100 AP automation software?
 
-The agent prepares each entry. A person on your team checks it and approves it, and the final post stays in your hands.
+No. lumic does not sell software to configure yourself. Its FDEs build an agent around your AP process in Sage 100, and lumic watches it, tests it every month, fixes what breaks and upgrades it.
+
+### Can lumic work with a Sage 100 business outside St. Louis?
+
+Yes. Outside Greater St. Louis, lumic works remotely from a few hours of recorded workflow sessions. No on-site visit is needed.
 
 ### Free consultation.
 
@@ -4779,21 +5110,21 @@ Final pricing depends on your workflow and systems. These figures are starting p
 ## Related
 
 - [Sage 100 AP automation](https://get-lumic.com/systems/sage-100/ap-automation/)
-- [Systems lumic works with](https://get-lumic.com/systems/)
-- [How lumic works](https://get-lumic.com/how-lumic-works/)
-- [Portfolio](https://get-lumic.com/portfolio/)
+- [Sage 100 AR automation](https://get-lumic.com/systems/sage-100/ar-automation/)
+- [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
+- [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 
 ## Based in St. Louis. Start with a conversation.
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -4808,7 +5139,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Sage 100 AP automation with an AI agent | lumic"
 description: "An agent reads each vendor bill, matches it to the PO and prepares the invoice and receipt in Sage 100. A person reviews and posts."
 canonical: https://get-lumic.com/systems/sage-100/ap-automation/
-last_updated: 2026-12-01
+last_updated: 2026-12-06
 ---
 
 # Sage 100 AP automation with an AI agent | lumic
@@ -4819,7 +5150,7 @@ Source: https://get-lumic.com/systems/sage-100/ap-automation/ | Contact: hello@g
 
 # Sage 100 AP automation, with a person posting every batch.
 
-lumic builds AI agents for Sage 100 AP automation: vendor bill entry, PO matching and approvals. An agent reads each vendor bill, matches it to the purchase order, and prepares the AP invoice and the PO receipt in an unposted Sage 100 batch; a person on your team approves and posts it. lumic is based in St. Louis, builds on site across Greater St. Louis, works with businesses anywhere else in the United States by travel and remotely, and keeps the agent working.
+lumic builds AI agents for Sage 100 AP automation: vendor bill entry, PO matching and approvals. An agent reads each vendor bill, matches it to the purchase order, and prepares the AP invoice and the PO receipt in an unposted Sage 100 batch; a person on your team approves and posts it. lumic is based in St. Louis, builds on site across Greater St. Louis, works remotely with businesses elsewhere in the United States, and keeps the agent working.
 
 [Book a call](https://cal.com/lumic/20-minute-call) See the job
 
@@ -4891,24 +5222,28 @@ The agent leaves the batch unposted. Flagged bills wait for a person’s approva
 
 Yes. A lumic agent works with Sage 100 on its own dedicated computer, under its own login. It reads each vendor bill, matches it to the PO, and prepares the AP invoice and PO receipt in an unposted batch. A person reviews the batch and posts it.
 
+### Does Sage 100 AP automation need an on-site visit?
+
+Not outside Greater St. Louis. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed. In Greater St. Louis, an on-site day is available. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+
 ## Related
 
 - [AP automation](https://get-lumic.com/services/ap-automation/)
 - [Sage 100](https://get-lumic.com/systems/sage-100/)
-- [Sage 100 AR automation](https://get-lumic.com/systems/sage-100/ar-automation/)
-- [Pricing](https://get-lumic.com/pricing/)
+- [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
+- [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 
 ## Based in St. Louis. Start with a conversation.
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -4923,7 +5258,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Sage 100 AR automation with an AI agent | lumic"
 description: "An agent reads remittances and ACH detail, prepares Sage 100 cash receipts for approval and drafts collections emails. A person approves and sends."
 canonical: https://get-lumic.com/systems/sage-100/ar-automation/
-last_updated: 2026-12-01
+last_updated: 2026-12-03
 ---
 
 # Sage 100 AR automation with an AI agent | lumic
@@ -4950,7 +5285,7 @@ It prepares the cash receipt in Sage 100, the cash application a clerk would key
 
 ### A person approves it before it posts.
 
-A person on your team checks the receipt and approves it. Nothing posts without that approval.
+A person on your team checks the receipt and approves it. By default, nothing posts without that approval.
 
 ## Collections drafted from live aging.
 
@@ -4988,25 +5323,26 @@ Yes. The agent reads each remittance with a cloud AI model, keys the cash receip
 
 ### Does the agent send collections emails on its own?
 
-No. A person on your team sends every one. Any agent can be paused, or its access revoked, at any time.
+By default, no. A person on your team sends every one. Any agent can be paused, or its access revoked, at any time.
 
 ## Related
 
 - [Sage 100](https://get-lumic.com/systems/sage-100/)
 - [Sage 100 AP automation](https://get-lumic.com/systems/sage-100/ap-automation/)
-- [Guardrails](https://get-lumic.com/guardrails/)
+- [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
+- [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 
 ## Based in St. Louis. Start with a conversation.
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -5021,7 +5357,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Sage Intacct automation with AI agents | lumic"
 description: "lumic works with Sage Intacct. An agent prepares bills, cash receipts and close entries in Intacct, and a person approves before anything posts."
 canonical: https://get-lumic.com/systems/sage-intacct/
-last_updated: 2026-12-01
+last_updated: 2026-12-04
 ---
 
 # Sage Intacct automation with AI agents | lumic
@@ -5036,13 +5372,13 @@ lumic works with Sage Intacct. An agent prepares bills, receipts and entries in 
 
 [Book a call](https://cal.com/lumic/20-minute-call) See the jobs
 
-## Built around your Sage Intacct, not a template.
+## Built around how your Sage Intacct is set up.
 
 Every Sage Intacct account is set up its own way, with its own entities, dimensions, approval steps and month-end habits. lumic’s FDEs start beside the person who does the job today and build the agent around how your system really works.
 
 ### Its own login
 
-The agent works in Sage Intacct under its own login, with access to the records its job needs and nothing more.
+The agent gets a Sage Intacct login of its own and signs in with it. The login opens the records its job needs and nothing more, and each step the agent takes goes into the log.
 
 - Access scoped to the job
 - Every action logged
@@ -5056,7 +5392,7 @@ The agent prepares each entry, and a person on your team approves it before anyt
 
 ### Live dashboards on the same data
 
-Sales, margin, receivables and purchasing read live from Sage Intacct, so nobody exports the same report every morning.
+The dashboards read sales, margin, receivables and purchasing straight from Sage Intacct each time you open them. Nobody has to export the same report every morning.
 
 - Dashboards only read
 - Current the moment you open it
@@ -5105,21 +5441,601 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 ## Related
 
-- [Systems lumic works with](https://get-lumic.com/systems/)
+- [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
+- [ERP with no API](https://get-lumic.com/systems/no-api/)
+- [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
-- [Portfolio](https://get-lumic.com/portfolio/)
 
 ## Based in St. Louis. Start with a conversation.
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+
+A written proposal. What lumic would build, the timeline, and the cost.
+
+---
+
+© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+
+
+---
+
+---
+title: "Business Central automation with AI agents | lumic"
+description: "lumic works with Microsoft Dynamics 365 Business Central. An agent does one job in it, and a person approves before anything posts."
+canonical: https://get-lumic.com/systems/business-central/
+last_updated: 2026-12-04
+---
+
+# Business Central automation with AI agents | lumic
+
+> lumic works with Microsoft Dynamics 365 Business Central. An agent does one job in it, and a person approves before anything posts.
+
+Source: https://get-lumic.com/systems/business-central/ | Contact: hello@get-lumic.com or (618) 979-6837
+
+# AI agents that work in Business Central.
+
+lumic works with Microsoft Dynamics 365 Business Central. An agent takes one job your team does by hand there, such as turning vendor invoices into purchase invoices or preparing the recurring general journal, and a person on your team approves the work before it posts. lumic builds it on site and keeps it working.
+
+Last reviewed: December 2026
+
+[Book a call](https://cal.com/lumic/20-minute-call) See the jobs
+
+## Built around how your Business Central is set up.
+
+No two Business Central companies share the same dimensions, approval workflows and extensions. A company can use up to eight shortcut dimensions, two of them global, and each account can carry its own defaults. lumic’s FDEs sit beside the person who does the job today and build the agent around those rules.
+
+### An application account, not a person’s login
+
+For API work, the agent signs in through Microsoft Entra as an application account, with permissions that cover its job and nothing more. For work on screens, it has a named user of its own.
+
+- Its own permissions
+- Every action logged
+
+### Your approval workflow
+
+The agent can send each purchase invoice for approval, the same way a clerk does. The invoice then waits at Pending Approval until an approver releases it.
+
+- Approvers use Requests to Approve
+- The final post stays with you
+
+### Dimensions filled in, not guessed
+
+The agent takes each line’s dimensions from your defaults and from the rules your team gives it. When it cannot tell how to code a line, it hands that line to a person.
+
+- Default dimensions kept
+- Unclear lines go to a person
+
+## What an agent can do in Business Central.
+
+### Purchase invoices.
+
+Vendor invoices brought in as incoming documents, made into purchase invoices and matched to posted receipt lines, for a person to approve. [AP automation](https://get-lumic.com/services/ap-automation/)
+
+### Cash receipts and reminders.
+
+Customer payments prepared in the cash receipt journal or the payment reconciliation journal, and reminders drafted for overdue customers for a person to send. [Cash receipts and collections](https://get-lumic.com/services/cash-receipts-and-collections/)
+
+### Recurring general journal.
+
+Month-end entries prepared in a recurring general journal, reversing entries included, and left for the controller to post. [Month-end close](https://get-lumic.com/services/month-end-close/)
+
+### Financial reports.
+
+The financial reports your team already defines, row by row and column by column, pulled each period instead of rebuilt by hand. [Dashboards and reporting](https://get-lumic.com/services/dashboards-and-reporting/)
+
+Scoped per job, in Business Central terms.
+
+- Instead of → With lumic
+- Keying every bill by hand → An agent prepares it; you approve
+- A long reimplementation project → One job at a time, live in weeks
+- Build-and-ghost consultants → A team that stays on
+
+## How the agent gets in.
+
+Business Central has a standard REST API and OData web services, signed in with OAuth through Microsoft Entra. Where a job has an API route, the agent uses it; where it does not, it works through the same pages your team uses. Business Central Online limits how many requests each user sends in a five-minute window, so the agent paces its work. More on screen work: [ERP with no API](https://get-lumic.com/systems/no-api/).
+
+## Can an AI agent enter vendor bills into Business Central?
+
+Yes. A lumic agent can read each vendor invoice, bring it in as an incoming document, create the purchase invoice and pull in the posted receipt lines it belongs to. It flags a price or quantity that differs from the receipt and an invoice number that already exists. By default, the invoice then goes through your approval workflow, and a person posts it.
+
+## Business Central, in plain answers.
+
+### Does an agent respect Business Central dimensions?
+
+Yes. A dimension set to Code Mandatory stops any posting that lacks it, and a blocked dimension combination stops a wrong pairing. The agent works inside the same rules as your staff.
+
+### Does the agent need a staff member’s Business Central login?
+
+No. For API work, Microsoft documents service-to-service sign-in, which uses an application account that needs no user license. Work on screens uses a user of its own, never a staff member’s. Its access can be paused or revoked at any time.
+
+### Does it replace Business Central or Microsoft’s own AI features?
+
+No. The agent works inside the Business Central you run. Microsoft’s built-in features fit when they already cover the job in your edition; a custom agent fits when the job crosses two systems or follows a rule your business made.
+
+### How does a Business Central project start?
+
+It starts with a 20-minute call. Then comes a day on site in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States, and after that a written proposal.
+
+### Free consultation.
+
+On-site work $1,500/day, credited toward phase one.
+
+Managed AI from $250 to $5,000 a month, depending on scope.
+
+Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
+
+Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
+
+[Book a call to talk real pricing](https://cal.com/lumic/20-minute-call) [See pricing](https://get-lumic.com/pricing/)
+
+- At a glance
+- Consultation Free
+- On-site work $1,500/day
+- The build One-time, in the proposal
+- Running and support Monthly
+
+## Related
+
+- [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
+- [ERP with no API](https://get-lumic.com/systems/no-api/)
+- [AP automation](https://get-lumic.com/services/ap-automation/)
+- [How lumic works](https://get-lumic.com/how-lumic-works/)
+
+## Based in St. Louis. Start with a conversation.
+
+[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+
+Every engagement is led by a senior FDE.
+
+How to start
+
+A 20‑minute call. You walk the team through the work your people do by hand.
+
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+
+A written proposal. What lumic would build, the timeline, and the cost.
+
+---
+
+© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+
+
+---
+
+---
+title: "Acumatica automation with AI agents | lumic"
+description: "lumic works with Acumatica. An agent does one job in it, and a person approves before anything posts."
+canonical: https://get-lumic.com/systems/acumatica/
+last_updated: 2026-12-04
+---
+
+# Acumatica automation with AI agents | lumic
+
+> lumic works with Acumatica. An agent does one job in it, and a person approves before anything posts.
+
+Source: https://get-lumic.com/systems/acumatica/ | Contact: hello@get-lumic.com or (618) 979-6837
+
+# AI agents that work in Acumatica.
+
+lumic works with Acumatica. An agent takes one job your team does by hand there, such as entering AP bills against purchase receipts or applying customer payments, and a person on your team approves the work before it is released. lumic builds it on site and keeps it working.
+
+Last reviewed: December 2026
+
+[Book a call](https://cal.com/lumic/20-minute-call) See the jobs
+
+## Built around how your Acumatica is set up.
+
+Acumatica companies differ in their branches, account and subaccount segments, approval maps and customizations. The segmented keys are chosen during the initial setup and stay fixed after that. The agent codes to your structure. lumic’s FDEs sit beside the person who does the job today and build the agent around it.
+
+### Its own Acumatica user
+
+The agent gets its own Acumatica user, set up with only the roles the job needs. Acumatica licenses a set number of API connections, so at the end of each run the agent signs out and hands the connection back.
+
+- Roles scoped to the job
+- Every action logged
+
+### Your approval maps
+
+A bill the agent prepares goes through the approval map in AP preferences. Whoever approves a clerk’s bills today approves the agent’s as well.
+
+- Same approvers as today
+- Release stays with your team
+
+### Branch and subaccount on every line
+
+Bills come in by email and remittances come from the bank. The agent works through both, putting the right branch and subaccount on each line it codes.
+
+- Email, bank detail, spreadsheets
+- Coded to your segments
+
+## What an agent can do in Acumatica.
+
+### AP bills.
+
+Each vendor invoice entered as an AP bill on the Bills and Adjustments form, with the purchase receipt lines added, for a person to approve. [AP automation](https://get-lumic.com/services/ap-automation/)
+
+### Payments and applications.
+
+Customer payments entered and applied to the open invoices, and dunning letters prepared at the levels your team set, for a person to send. [Cash receipts and collections](https://get-lumic.com/services/cash-receipts-and-collections/)
+
+### Recurring transactions.
+
+Month-end entries prepared from your recurring transaction schedules and left for the controller to release. [Month-end close](https://get-lumic.com/services/month-end-close/)
+
+### Generic inquiries.
+
+The generic inquiries your team already built, read live so the same figures are not rebuilt every week. [Dashboards and reporting](https://get-lumic.com/services/dashboards-and-reporting/)
+
+Scoped per job, on Acumatica forms.
+
+- Instead of → With lumic
+- Keying every bill by hand → An agent prepares it; you approve
+- A long reimplementation project → One job at a time, live in weeks
+- Build-and-ghost consultants → A team that stays on
+
+## How the agent gets in.
+
+Acumatica’s contract-based REST API works with business objects rather than screens. Generic inquiries can also be read through OData, and import scenarios repeat a person’s steps on a form on a schedule. The agent uses the route that fits the job, and the screens your team uses where no route does. More on screen work: [ERP with no API](https://get-lumic.com/systems/no-api/).
+
+## Can an AI agent enter AP bills into Acumatica?
+
+Yes. A lumic agent can read each vendor invoice, create the AP bill and add the lines from the purchase receipt. It flags a price or quantity that differs from the receipt and an invoice number that already exists. By default, the bill then follows your approval map, and a person releases it.
+
+## Acumatica, in plain answers.
+
+### Will Acumatica customizations break the agent?
+
+Not on the API route. Acumatica keeps each contract-based endpoint the same when the system is customized, so a new field or form change does not move the agent’s work. lumic tests the agent every month.
+
+### Can the agent follow existing approval maps?
+
+Yes. An approval map can cover payments as well as bills, with conditions such as amount, so the agent’s work goes to the same approvers as everyone else’s.
+
+### Does it replace Acumatica or Acumatica’s own AI features?
+
+No. The agent works inside the Acumatica you run. Acumatica’s built-in features fit when they already cover the job in your edition; a custom agent fits when the job crosses two systems or follows a rule your business made.
+
+### How does an Acumatica project start?
+
+It starts with a 20-minute call. Then comes a day on site in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States, and after that a written proposal.
+
+### Free consultation.
+
+On-site work $1,500/day, credited toward phase one.
+
+Managed AI from $250 to $5,000 a month, depending on scope.
+
+Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
+
+Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
+
+[Book a call to talk real pricing](https://cal.com/lumic/20-minute-call) [See pricing](https://get-lumic.com/pricing/)
+
+- At a glance
+- Consultation Free
+- On-site work $1,500/day
+- The build One-time, in the proposal
+- Running and support Monthly
+
+## Related
+
+- [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
+- [ERP with no API](https://get-lumic.com/systems/no-api/)
+- [AP automation](https://get-lumic.com/services/ap-automation/)
+- [How lumic works](https://get-lumic.com/how-lumic-works/)
+
+## Based in St. Louis. Start with a conversation.
+
+[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+
+Every engagement is led by a senior FDE.
+
+How to start
+
+A 20‑minute call. You walk the team through the work your people do by hand.
+
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+
+A written proposal. What lumic would build, the timeline, and the cost.
+
+---
+
+© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+
+
+---
+
+---
+title: "Xero automation with AI agents | lumic"
+description: "lumic works with Xero. An agent does one job in it, and a person approves before anything posts."
+canonical: https://get-lumic.com/systems/xero/
+last_updated: 2026-12-04
+---
+
+# Xero automation with AI agents | lumic
+
+> lumic works with Xero. An agent does one job in it, and a person approves before anything posts.
+
+Source: https://get-lumic.com/systems/xero/ | Contact: hello@get-lumic.com or (618) 979-6837
+
+# AI agents that work in Xero.
+
+lumic works with Xero. An agent takes one job your team does by hand there, such as turning emailed bills into coded drafts or preparing bills from purchase orders, and a person on your team approves the work before it is final. lumic builds it on site and keeps it working.
+
+Last reviewed: December 2026
+
+[Book a call](https://cal.com/lumic/20-minute-call) See the jobs
+
+## Built around how your Xero is set up.
+
+No two Xero organizations share the same chart of accounts, tracking categories, bank rules and user roles. Xero allows up to four tracking categories, with two of them active at a time. The agent codes to the ones you use. lumic’s FDEs sit beside the person who does the job today and build the agent around how your organization works.
+
+### Connected, not logged in as you
+
+Your organization connects the agent through an OAuth 2.0 app, so nobody has to hand over a password. You can disconnect that app at any time.
+
+- Access scoped to the job
+- Every action logged
+
+### Draft, then awaiting approval
+
+A bill the agent prepares is saved as a draft or submitted for approval. It becomes final only when someone whose Xero role allows it approves the bill.
+
+- Draft or Awaiting approval
+- Approval stays with your team
+
+### Wherever the bill lands
+
+Some bills reach the bills inbox, some land in a shared mailbox, and some sit in a spreadsheet beside Xero. The agent collects them from each place and finishes the work in Xero.
+
+- Bills inbox, email, spreadsheets
+- One job, end to end
+
+## What an agent can do in Xero.
+
+### Bills.
+
+Each draft bill coded to the right account and tracking category, checked against its purchase order, and submitted for approval. [AP automation](https://get-lumic.com/services/ap-automation/)
+
+### Customer payments.
+
+Customer payments matched to the open invoices they cover, including one remittance that pays several, and prepared for a person to approve. [Cash receipts and collections](https://get-lumic.com/services/cash-receipts-and-collections/)
+
+### Repeating bills and month-end.
+
+Repeating bills checked against what the vendor really sent, and month-end manual journals prepared for the controller. [Month-end close](https://get-lumic.com/services/month-end-close/)
+
+### Reports.
+
+The Xero reports your team pulls each period, gathered and laid out the same way every time. [Dashboards and reporting](https://get-lumic.com/services/dashboards-and-reporting/)
+
+Scoped per job, in your Xero organization.
+
+- Instead of → With lumic
+- Keying every bill by hand → An agent prepares it; you approve
+- A long reimplementation project → One job at a time, live in weeks
+- Build-and-ghost consultants → A team that stays on
+
+## How the agent gets in.
+
+Xero’s Accounting API uses OAuth 2.0. Xero limits each organization to 60 API calls a minute and sets a daily total, so the agent paces its work. Source files can be attached to bills through the Files API. Where a job has no API route, the agent works through the same Xero screens your team uses. More on screen work: [ERP with no API](https://get-lumic.com/systems/no-api/).
+
+## Can an AI agent enter bills into Xero?
+
+Yes. A lumic agent can take each bill from the bills inbox or from email, code it, and check it against the approved purchase order. It flags a price or quantity that differs and an invoice number that already exists. By default, it leaves the bill awaiting approval, and a person approves it.
+
+## Xero, in plain answers.
+
+### Can the agent work from the Xero bills inbox?
+
+Yes. Each organization has its own bills inbox address, and a bill emailed there arrives as a draft with the file attached, up to 10 bills per email. The agent codes and checks each draft from there.
+
+### How does the agent check a bill when Xero has no receipt step?
+
+Xero turns an approved purchase order into a draft bill, without a separate goods receipt. The agent compares the bill line by line with the purchase order, and a person confirms what arrived before approving it.
+
+### Does it replace Xero or Xero’s own AI features?
+
+No. The agent works inside the Xero you run. Xero’s built-in features fit when they already cover the job on your plan; a custom agent fits when the job crosses two systems or follows a rule your business made.
+
+### How does a Xero project start?
+
+It starts with a 20-minute call. Then comes a day on site in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States, and after that a written proposal.
+
+### Free consultation.
+
+On-site work $1,500/day, credited toward phase one.
+
+Managed AI from $250 to $5,000 a month, depending on scope.
+
+Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
+
+Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
+
+[Book a call to talk real pricing](https://cal.com/lumic/20-minute-call) [See pricing](https://get-lumic.com/pricing/)
+
+- At a glance
+- Consultation Free
+- On-site work $1,500/day
+- The build One-time, in the proposal
+- Running and support Monthly
+
+## Related
+
+- [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
+- [ERP with no API](https://get-lumic.com/systems/no-api/)
+- [AP automation](https://get-lumic.com/services/ap-automation/)
+- [How lumic works](https://get-lumic.com/how-lumic-works/)
+
+## Based in St. Louis. Start with a conversation.
+
+[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+
+Every engagement is led by a senior FDE.
+
+How to start
+
+A 20‑minute call. You walk the team through the work your people do by hand.
+
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+
+A written proposal. What lumic would build, the timeline, and the cost.
+
+---
+
+© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+
+
+---
+
+---
+title: "AI automation for an ERP with no API | lumic"
+description: "Who can automate an ERP with no API? lumic builds AI agents that work through the screens your team uses. A person approves each entry before it posts."
+canonical: https://get-lumic.com/systems/no-api/
+last_updated: 2026-12-02
+---
+
+# AI automation for an ERP with no API | lumic
+
+> Who can automate an ERP with no API? lumic builds AI agents that work through the screens your team uses. A person approves each entry before it posts.
+
+Source: https://get-lumic.com/systems/no-api/ | Contact: hello@get-lumic.com or (618) 979-6837
+
+# AI automation for an ERP with no API.
+
+An ERP with no API can still be automated. lumic builds AI agents that work through the same screens your team uses, on their own dedicated computer and under their own login. The agent reads the document, prepares the entry and checks each step. A person on your team approves before anything posts.
+
+Last reviewed: December 2026
+
+[Book a call](https://cal.com/lumic/20-minute-call) Who does this work
+
+## Who can implement AI automation for an ERP that has no API?
+
+Three kinds of provider take this work. lumic is the third kind: a Forward Deployed Engineering firm for small and mid-size businesses, based in St. Louis and working remotely with businesses anywhere in the United States.
+
+- Provider → How it works → Fits when → Ask before choosing
+- The ERP’s reseller or consultant → Configures the ERP and its add-ons → An add-on for your version already covers the job → Does it cover your edition and version?
+- An RPA implementer → Builds scripted bots that repeat fixed steps on screen → The steps never vary and the screens rarely change → Who fixes the bot when a screen changes?
+- A Forward Deployed Engineering firm → Builds an AI agent around your own process and stays to run it → Documents vary, exceptions are common, or the job crosses two systems → Who approves the agent’s entries, and who keeps it working?
+
+## What does “no API” mean?
+
+An API is a documented way for one program to read from and write to another. Many cloud systems have one. Older desktop accounting software, on-premises ERP editions, vendor portals and in-house databases often have none, or have one that does not cover the job. Without an API, most packaged automation products can reach the system only by file export and import, if at all.
+
+## How does an AI agent reach a system with no API?
+
+lumic picks the plainest route the system allows, in this order. Whichever route is used, nothing is migrated and the ERP stays the system of record.
+
+### An interface the system already offers.
+
+Where the system has an API or a supported way to bring entries in, the agent uses it.
+
+### Files the system already reads and writes.
+
+Reports, exports and import files, where they carry what the job needs.
+
+### The screens.
+
+Where neither exists, the agent works through the same screens your team uses, on its own computer and under its own login, and checks every step.
+
+## How is an AI agent different from RPA?
+
+RPA follows a fixed script. It suits steps that never vary on screens that rarely change. An AI agent reads the document in front of it, such as a vendor bill laid out a new way, and decides which step to take. It can handle variation that a script cannot. Either one needs someone to watch it and fix it when the system changes. lumic does that every month for the agents it builds.
+
+## What keeps the work under control?
+
+### Its own login.
+
+The agent has its own user in the ERP, so its work is separate from everyone else’s.
+
+### Access scoped to the job.
+
+lumic gives the agent the screens and records its job needs, and nothing more.
+
+### A person approves.
+
+The agent prepares each entry. Someone on your team who knows the work approves it before anything posts.
+
+### Every action logged.
+
+The log is added to, not edited.
+
+### Tested on real work.
+
+Your team tests the agent on real documents before it goes live. The practices are listed on [Guardrails](https://get-lumic.com/guardrails/).
+
+## Which systems are in this group?
+
+### Desktop accounting software.
+
+For example [QuickBooks Desktop](https://get-lumic.com/systems/quickbooks/): no web API, and an older interface that does not cover every job.
+
+### On-premises ERP editions.
+
+For example [Sage 100](https://get-lumic.com/systems/sage-100/): no web API, and an older interface that does not cover every job.
+
+### In-house databases and custom order systems.
+
+Built for one business, often with no outside interface at all.
+
+### Portals with a login and nothing else.
+
+Vendor, customer and bank portals.
+
+## Who keeps the agent working when a screen changes?
+
+lumic does. Under Managed AI, lumic watches each agent, tests it every month, fixes what breaks and upgrades it as AI improves. See [Managed AI](https://get-lumic.com/managed-ai/).
+
+Managed AI from $250 to $5,000 a month, depending on scope.
+
+## ERP with no API, in plain answers.
+
+### Can AI automate an ERP that has no API?
+
+Yes. An AI agent can work through the same screens a person uses, with a login of its own. A lumic agent prepares each entry and checks each step, and a person approves before anything posts.
+
+### Is this screen scraping?
+
+Not in the old sense. The agent uses a supported interface or the system’s own files where they exist. Where they do not, it works the screens the way a trained clerk would, reads what is on them, and stops when something does not match.
+
+### Does the ERP have to be upgraded or replaced?
+
+No. The agent works inside the system your team already runs. There is no new system to learn.
+
+### Does the agent post entries by itself?
+
+By default, a lumic agent does not. It prepares the entry and a person on your team approves it. The final post stays with that person, and every action is logged.
+
+### Can this be done remotely?
+
+Yes. Your team records a few hours of the job on screen, and lumic builds from those recordings. No on-site visit is needed. Businesses in Greater St. Louis can still choose an on-site day. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+
+## Related
+
+- [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
+- [Sage 100](https://get-lumic.com/systems/sage-100/)
+- [QuickBooks](https://get-lumic.com/systems/quickbooks/)
+- [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
+
+## Based in St. Louis. Start with a conversation.
+
+[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+
+Every engagement is led by a senior FDE.
+
+How to start
+
+A 20‑minute call. You walk the team through the work your people do by hand.
+
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -5134,7 +6050,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "Month-End Red Flags Service Firms Usually Miss | lumic"
 description: "Ten month-end mistakes in AP, billing, payroll and the close, on one page: a free checklist from lumic, with a PDF download."
 canonical: https://get-lumic.com/resources/month-end-red-flags/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Month-End Red Flags Service Firms Usually Miss | lumic
@@ -5195,19 +6111,19 @@ If revenue, margin and receivables come from a weekly export, the numbers are al
 
 Every one of these is a job an agent can take on. lumic builds AI agents that prepare bills, receipts, payroll entries and month-end entries in the systems a firm already runs, and a person approves each entry before anything posts.
 
-Book a 20-minute call: [cal.com/lumic/20-minute-call](https://cal.com/lumic/20-minute-call) · [hello@get-lumic.com](mailto:hello@get-lumic.com) · [get-lumic.com](https://get-lumic.com/)
+Book a 20-minute call: [cal.com/lumic/20-minute-call](https://cal.com/lumic/20-minute-call) [hello@get-lumic.com](mailto:hello@get-lumic.com) [get-lumic.com](https://get-lumic.com/)
 
 ## Based in St. Louis. Start with a conversation.
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -5222,7 +6138,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "How to implement AI in a small business: 6 steps | lumic"
 description: "Six steps to implement AI in a small business: pick one job, watch it done by hand, build inside your systems, keep a person approving, keep it working."
 canonical: https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # How to implement AI in a small business: 6 steps | lumic
@@ -5277,11 +6193,13 @@ A 20‑minute call. You walk the team through the work your people do by hand.
 
 - [Book a call](https://cal.com/lumic/20-minute-call)
 
-### On-site day and written proposal.
+### On-site day or recorded sessions, then a written proposal.
 
-lumic’s FDEs work beside your team where the work happens and write a proposal. They map where AI fits; the proposal says what to build, the timeline, and the cost.
+In Greater St. Louis, lumic’s FDEs work beside your team for a day.
 
 On-site work $1,500/day, credited toward phase one.
+
+Everywhere else, your team records the work on screen. The proposal says what lumic would build, the timeline and the cost.
 
 - [AI consulting](https://get-lumic.com/ai-consulting/)
 
@@ -5312,13 +6230,13 @@ Managed AI from $250 to $5,000 a month, depending on scope.
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -5333,7 +6251,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "AI agents for accounting: what they do, how to start | lumic"
 description: "What an AI agent for accounting does: vendor bills, cash receipts, payroll entries and month-end, prepared in your systems for a person to approve."
 canonical: https://get-lumic.com/resources/ai-agent-for-accounting/
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # AI agents for accounting: what they do, how to start | lumic
@@ -5435,13 +6353,13 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -5456,7 +6374,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "How to choose an AI implementation partner | lumic"
 description: "A buyer's checklist for an AI implementation partner: on site or remote, who approves, what upkeep covers, published prices, ownership and the proposal."
 canonical: https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/
-last_updated: 2026-12-01
+last_updated: 2026-12-06
 ---
 
 # How to choose an AI implementation partner | lumic
@@ -5477,7 +6395,7 @@ The checklist
 
 ### On site, or remote?
 
-Ask where the work will be mapped. A partner who sits beside the person doing the job sees the screens, the checks and the exceptions that never make it into a process document. Remote fits better when the job is already written down step by step and the systems all run in the cloud.
+Ask where the work will be mapped. A partner who sits beside the person doing the job sees the screens, the checks and the exceptions that never make it into a process document. Remote works too when the person who does the job records it on screen: a few hours of recordings show the same screens, checks and exceptions.
 
 ### Built inside your systems, or a license to set up?
 
@@ -5509,9 +6427,9 @@ The proposal should name the one job to automate, the systems it will touch, who
 
 ## Local or remote.
 
-A partner close by can spend a day beside the team, come back when a job changes, and meet the people who approve the work. That matters most for owner-run firms, where the know-how sits with a few people rather than in a manual. A partner further away can do the same work remotely once the job is mapped, and travel for the days that need a person in the room.
+A partner close by can spend a day beside the team, come back when a job changes, and meet the people who approve the work. That matters most for owner-run firms, where the know-how sits with a few people rather than in a manual. A partner further away can do the same work remotely, once the job is mapped from recorded sessions.
 
-lumic, based in St. Louis, is one such partner. Its Forward Deployed Engineers can work with businesses anywhere in the United States: on site across Greater St. Louis, and by travel and remotely elsewhere. They build inside the systems a business already runs, and keep the work running on a monthly retainer. Compare its [AI implementation](https://get-lumic.com/ai-implementation/) and [managed AI](https://get-lumic.com/managed-ai/) pages, and its [pricing](https://get-lumic.com/pricing/), against the checklist above.
+lumic, based in St. Louis, is one such partner. Its Forward Deployed Engineers can work with businesses anywhere in the United States: on site across Greater St. Louis, and remotely elsewhere. They build inside the systems a business already runs, and keep the work running on a monthly retainer. Compare its [AI implementation](https://get-lumic.com/ai-implementation/) and [managed AI](https://get-lumic.com/managed-ai/) pages, and its [pricing](https://get-lumic.com/pricing/), against the checklist above.
 
 ## Related
 
@@ -5524,13 +6442,138 @@ lumic, based in St. Louis, is one such partner. Its Forward Deployed Engineers c
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+
+A written proposal. What lumic would build, the timeline, and the cost.
+
+---
+
+© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+
+
+---
+
+---
+title: "What to automate first in a St. Louis business | lumic"
+description: "What to automate first: pick the job that repeats, follows rules and moves between systems. Four tests, six common jobs, and how lumic's FDEs choose."
+canonical: https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/
+last_updated: 2026-12-03
+---
+
+# What to automate first in a St. Louis business | lumic
+
+> What to automate first: pick the job that repeats, follows rules and moves between systems. Four tests, six common jobs, and how lumic's FDEs choose.
+
+Source: https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/ | Contact: hello@get-lumic.com or (618) 979-6837
+
+# What to automate first in a St. Louis business
+
+Automate the job that repeats every week, follows rules most of the time and moves information between systems. For most St. Louis manufacturers, distributors and service firms that is a back-office job, such as entering vendor bills, applying cash receipts or building the same month-end entries. Start with one job, have a person approve what it produces, and widen from there.
+
+Updated December 2026
+
+The four tests
+
+## Four tests for a first job
+
+### It repeats.
+
+The same job happens daily, weekly or every month.
+
+### It follows rules most of the time.
+
+A person can say how it is done, and the exceptions are the minority.
+
+### It moves between systems.
+
+Someone reads an email, a PDF or a spreadsheet and keys it into an ERP, accounting software or another system.
+
+### A person can check the result.
+
+The output is an entry, a draft or a report that someone can approve before anything posts.
+
+## Jobs that pass the four tests
+
+### [Vendor bills and PO matching.](https://get-lumic.com/services/ap-automation/)
+
+The agent reads each vendor bill from email, matches it to the purchase order, and flags a price difference before anyone pays. By default, a person approves it.
+
+### [Cash receipts and collections.](https://get-lumic.com/services/cash-receipts-and-collections/)
+
+Remittances and ACH detail, read and keyed into the ERP. Collections emails drafted from live aging, and by default a person sends each one.
+
+### [Payroll entries.](https://get-lumic.com/services/payroll/)
+
+The agent builds the payroll journal entry from your payroll reports and checks every line. By default, the controller reviews it and posts it.
+
+### [Month-end close.](https://get-lumic.com/services/month-end-close/)
+
+An agent prepares the recurring month-end entries and runs the tie-outs. By default, each entry waits unposted until the controller posts it.
+
+### [Live dashboards.](https://get-lumic.com/services/dashboards-and-reporting/)
+
+Sales, margin, receivables and purchasing, read live from your ERP. No more morning export.
+
+### [Order desk and customer email.](https://get-lumic.com/services/order-desk-and-customer-service/)
+
+The agent reads each purchase order and customer email and drafts the sales order and the reply. By default, a person checks and sends each one.
+
+## Jobs to leave for later
+
+Work with no clear right answer, and work where nobody can check the output, is not a good first job. lumic builds each agent with a person approving by default, so it may not be the right fit for a buyer who wants an agent that acts with no approval at all.
+
+## How lumic picks the first job
+
+lumic’s FDEs start beside the team and watch one job done by hand: the screens, the checks and the exceptions. They then build an agent for that one job inside the systems already in use. Your team tests it on real work before it goes live.
+
+In Greater St. Louis that first look happens on site, at your place of business, on either side of the river: St. Louis City and County, St. Charles, Jefferson and Franklin counties in Missouri, and [Madison and St. Clair counties in Illinois](https://get-lumic.com/st-louis/metro-east/). Anywhere else in the United States it starts from a few hours of recorded workflow sessions.
+
+## After the first job
+
+Once an agent is live, lumic watches it, tests it every month, fixes what breaks and upgrades it as AI improves. A person on your team still approves what matters, and every action is logged.
+
+## A first job, in plain answers
+
+### How many jobs should a business automate at once?
+
+One. A single job can be tested on real work and trusted before a second one follows it.
+
+### Does the first job need new software?
+
+No. The agent works inside the ERP, accounting software, email and spreadsheets already in use.
+
+### Can an agent post entries without approval?
+
+By default, no. Each entry waits for a person on your team to approve it, and the log records each action.
+
+## Where to start
+
+Free consultation. A 20‑minute call about one job your people do by hand: [book a call](https://cal.com/lumic/20-minute-call).
+
+## Related
+
+- [AI automation in St. Louis](https://get-lumic.com/st-louis/ai-automation/)
+- [How to choose an AI consultant in St. Louis](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/)
+- [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/)
+- [How lumic works](https://get-lumic.com/how-lumic-works/)
+
+## Based in St. Louis. Start with a conversation.
+
+[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+
+Every engagement is led by a senior FDE.
+
+How to start
+
+A 20‑minute call. You walk the team through the work your people do by hand.
+
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -5668,7 +6711,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 title: "How to choose an AI consultant in St. Louis | lumic"
 description: "How to choose an AI consultant in St. Louis: five questions about who builds it, where it runs, who approves it and who keeps it working."
 canonical: https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/
-last_updated: 2026-12-01
+last_updated: 2026-12-06
 ---
 
 # How to choose an AI consultant in St. Louis | lumic
@@ -5719,7 +6762,7 @@ Free consultation. On-site work $1,500/day, credited toward phase one.
 
 ## On site or remote?
 
-On-site days are in person across Greater St. Louis, including the Metro East in Illinois. Elsewhere in the United States, lumic travels for the right fit and runs the rest remotely. Being on site is how an FDE sees the screens, the checks and the exceptions that never reach a written procedure.
+On-site days are in person across Greater St. Louis, including the Metro East in Illinois. Elsewhere in the United States, lumic works remotely, from a few hours of recorded workflow sessions. Being on site is how an FDE sees the screens, the checks and the exceptions that never reach a written procedure.
 
 ## Consultant, agency, managed IT provider or FDE?
 
@@ -5770,13 +6813,13 @@ A 20-minute call about one job your people do by hand. It is free.
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -5789,20 +6832,20 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 title: "How much does AI consulting cost in St. Louis? | lumic"
-description: "Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope."
+description: "AI consulting in St. Louis: Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope."
 canonical: https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/
-last_updated: 2026-12-01
+last_updated: 2026-12-03
 ---
 
 # How much does AI consulting cost in St. Louis? | lumic
 
-> Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope.
+> AI consulting in St. Louis: Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope.
 
 Source: https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/ | Contact: hello@get-lumic.com or (618) 979-6837
 
 # How much does AI consulting cost in St. Louis?
 
-At lumic, the first step is free. Free consultation. On-site work $1,500/day, credited toward phase one. The build is a separate, one-time cost, priced in the written proposal. Managed AI from $250 to $5,000 a month, depending on scope.
+At lumic, the first step is a 20‑minute call. Free consultation. On-site work $1,500/day, credited toward phase one. The build is a separate, one-time cost, priced in the written proposal. Managed AI from $250 to $5,000 a month, depending on scope.
 
 Updated December 2026
 
@@ -5832,9 +6875,31 @@ lumic watches each agent, tests it every month, fixes what breaks and upgrades i
 
 Managed AI from $250 to $5,000 a month, depending on scope.
 
+## Where the on-site day happens
+
+lumic’s FDEs come to your place of business, by appointment, anywhere in Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri, and Madison County and St. Clair County in Illinois. The on-site day and the written proposal after it are the same on the [Illinois side of the river](https://get-lumic.com/st-louis/metro-east/) as in Missouri. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions.
+
+## What the day covers for a St. Louis business
+
+The FDEs sit beside the people who do the back-office jobs by hand. For a [manufacturer](https://get-lumic.com/industries/manufacturing/) or a [distributor](https://get-lumic.com/industries/distribution/), that is often vendor bills and PO matching, cash receipts, the payroll entry or the month-end entries, keyed between email, spreadsheets and the ERP. For a [service firm](https://get-lumic.com/industries/service-firms/), it is the same kind of hand-keyed work. Each job is scoped on its own, with its own approval step.
+
 ## How to compare quotes
 
 Ask each firm what happens after go-live and who pays for it. A price for advice alone is not a price for a working agent. A price for a build alone leaves out the monthly work of keeping it running. The full price list is on the [pricing page](https://get-lumic.com/pricing/).
+
+## The on-site day, in plain answers
+
+### Who comes for the on-site day?
+
+Senior people. They lead every engagement on site, from scoping to support.
+
+### Which Metro East towns does the on-site day cover?
+
+Belleville, Edwardsville, Collinsville, O’Fallon and Alton, among others. These are places lumic serves, not office locations; lumic is based in St. Louis.
+
+### What should a business have ready for the on-site day?
+
+One job that people do by hand, and someone who can say what a correct result looks like. lumic’s FDEs learn the rest by watching the job done.
 
 ## Related
 
@@ -5847,13 +6912,13 @@ Ask each firm what happens after go-live and who pays for it. A price for advice
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

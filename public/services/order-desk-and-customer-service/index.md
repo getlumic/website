@@ -2,7 +2,7 @@
 title: "AI order entry and sales order automation | lumic"
 description: "AI order entry: an agent reads each purchase order and customer email, drafts the sales order and the reply, and a person checks and sends each one."
 canonical: https://get-lumic.com/services/order-desk-and-customer-service/
-last_updated: 2026-12-01
+last_updated: 2026-12-03
 ---
 
 # AI order entry and sales order automation | lumic
@@ -14,6 +14,8 @@ Source: https://get-lumic.com/services/order-desk-and-customer-service/ | Contac
 # An order desk agent, with a person sending every reply.
 
 The agent reads each purchase order and customer email, drafts the sales order in your systems, and drafts the reply. A person on your team checks each one and sends it. Nobody retypes an order.
+
+Works with: [the ERP and accounting systems your team runs](https://get-lumic.com/systems/), including [systems with no API](https://get-lumic.com/systems/no-api/).
 
 [Book a call](https://cal.com/lumic/20-minute-call) How it works
 
@@ -29,7 +31,7 @@ It drafts the sales order in your systems and a reply to the customer, and flags
 
 ### A person checks and sends.
 
-A person on your team checks each order and each reply, fixes what needs fixing, and sends it. Nothing goes to a customer without that person.
+A person on your team checks each order and each reply, fixes what needs fixing, and sends it. By default, nothing goes to a customer without that person.
 
 ## AI order entry and sales order automation.
 
@@ -49,7 +51,7 @@ The agent looks up the order and drafts the answer. A person sends it.
 
 ### Changes and exceptions.
 
-A changed quantity, a new ship-to, a price that does not match: flagged for a person, never changed on its own.
+A changed quantity, a new ship-to, a price that does not match: by default, flagged for a person and not changed on its own.
 
 ### It touches only its job.
 
@@ -69,7 +71,7 @@ It is the same job either way. lumic runs it on a dedicated computer and keeps i
 
 ### Does the agent send replies to customers on its own?
 
-No. The agent drafts the sales order and the reply. A person on your team checks each one and sends it.
+By default, no. The agent drafts the sales order and the reply. A person on your team checks each one and sends it.
 
 ### Where do the orders come from?
 
@@ -108,13 +110,13 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

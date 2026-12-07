@@ -14,7 +14,7 @@ import { EmailMessage } from "cloudflare:email";
 
 const APEX = "get-lumic.com";
 // md-pages:start
-const MD_PAGES = new Set(["/", "/ai-implementation/", "/managed-ai/", "/ai-consulting/", "/ai-agent-skills/", "/services/", "/services/ap-automation/", "/services/ap-automation/po-matching/", "/services/cash-receipts-and-collections/", "/services/payroll/", "/services/month-end-close/", "/services/dashboards-and-reporting/", "/services/order-desk-and-customer-service/", "/portfolio/", "/how-lumic-works/", "/guardrails/", "/pricing/", "/industries/manufacturing/", "/industries/distribution/", "/industries/service-firms/", "/st-louis/", "/st-louis/ai-consulting/", "/st-louis/ai-automation/", "/st-louis/metro-east/", "/forward-deployed-engineers/", "/forward-deployed-engineers/small-business/", "/faq/", "/systems/", "/systems/quickbooks/", "/systems/netsuite/", "/systems/sage-100/", "/systems/sage-100/ap-automation/", "/systems/sage-100/ar-automation/", "/systems/sage-intacct/", "/resources/month-end-red-flags/", "/resources/how-to-implement-ai-in-a-small-business/", "/resources/ai-agent-for-accounting/", "/resources/how-to-choose-an-ai-implementation-partner/", "/resources/what-to-automate-first-in-a-st-louis-business/", "/resources/how-to-choose-an-ai-consultant-in-st-louis/", "/resources/how-much-does-ai-consulting-cost-in-st-louis/"]);
+const MD_PAGES = new Set(["/", "/ai-implementation/", "/managed-ai/", "/ai-consulting/", "/ai-agent-skills/", "/services/", "/services/ap-automation/", "/services/ap-automation/po-matching/", "/services/cash-receipts-and-collections/", "/services/payroll/", "/services/month-end-close/", "/services/dashboards-and-reporting/", "/services/order-desk-and-customer-service/", "/portfolio/", "/how-lumic-works/", "/remote-ai-automation/", "/guardrails/", "/pricing/", "/industries/manufacturing/", "/industries/distribution/", "/industries/service-firms/", "/st-louis/", "/st-louis/ai-consulting/", "/st-louis/ai-automation/", "/st-louis/metro-east/", "/forward-deployed-engineers/", "/forward-deployed-engineers/small-business/", "/faq/", "/systems/", "/systems/quickbooks/", "/systems/netsuite/", "/systems/sage-100/", "/systems/sage-100/ap-automation/", "/systems/sage-100/ar-automation/", "/systems/sage-intacct/", "/systems/business-central/", "/systems/acumatica/", "/systems/xero/", "/systems/no-api/", "/resources/month-end-red-flags/", "/resources/how-to-implement-ai-in-a-small-business/", "/resources/ai-agent-for-accounting/", "/resources/how-to-choose-an-ai-implementation-partner/", "/resources/what-to-automate-first-in-a-st-louis-business/", "/resources/how-to-choose-an-ai-consultant-in-st-louis/", "/resources/how-much-does-ai-consulting-cost-in-st-louis/"]);
 // md-pages:end
 // Old or short paths -> their page (301), with and without the trailing slash. qa.py checks each one off localhost.
 const REDIRECTS = {
@@ -29,7 +29,16 @@ const REDIRECTS = {
   "/installable-jobs": "/ai-agent-skills/", "/installable-jobs/": "/ai-agent-skills/",
   "/agent-skills": "/ai-agent-skills/", "/agent-skills/": "/ai-agent-skills/",
   "/services/order-desk": "/services/order-desk-and-customer-service/", "/services/order-desk/": "/services/order-desk-and-customer-service/",
+  "/team": "/how-lumic-works/#leadership", "/team/": "/how-lumic-works/#leadership",
+  "/leadership": "/how-lumic-works/#leadership", "/leadership/": "/how-lumic-works/#leadership",
+  "/contact": "/#contact", "/contact/": "/#contact",
 };
+// A target may carry a #fragment (/team -> /how-lumic-works/#leadership): the query goes before it, not into it.
+function redirectTo(target, url) {
+  const i = target.indexOf("#");
+  const path = i < 0 ? target : target.slice(0, i), hash = i < 0 ? "" : target.slice(i);
+  return new URL(path + url.search + hash, url).toString();
+}
 function mdFor(path) {
   if (path === "/index.html") return "/index.md";
   return MD_PAGES.has(path) ? path + "index.md" : null;
@@ -93,7 +102,7 @@ async function serveVideo(req, env) {
   const range = req.headers.get("Range");
   const plain = new Headers(req.headers);
   plain.delete("Range");
-  const res = await env.ASSETS.fetch(new Request(req.url, { method: "GET", headers: plain }));
+  const res = await env.ASSETS.fetch(new Request(req.url, { method: "GET", headers: plain, redirect: "manual" }));
   if (!res.ok) return finish(res);
   const h = new Headers(res.headers);
   h.set("Accept-Ranges", "bytes");
@@ -198,11 +207,11 @@ export default {
     if (url.pathname === "/api/checklist") return checklist(req, env, url, ctx);
     const get = req.method === "GET" || req.method === "HEAD";
     if (get && REDIRECTS[url.pathname]) {
-      return new Response(null, { status: 301, headers: { Location: new URL(REDIRECTS[url.pathname] + url.search, url).toString(), "Strict-Transport-Security": HSTS } });
+      return new Response(null, { status: 301, headers: { Location: redirectTo(REDIRECTS[url.pathname], url), "Strict-Transport-Security": HSTS } });
     }
     // Search engine ownership files: served at their exact .html path (the assets would redirect "x.html" to "x").
     if (get && /^\/google[0-9a-f]+\.html$/.test(url.pathname)) {
-      const f = await env.ASSETS.fetch(new Request(new URL(url.pathname.replace(/\.html$/, ""), url), req));
+      const f = await env.ASSETS.fetch(new Request(new URL(url.pathname.replace(/\.html$/, ""), url), req), { redirect: "manual" });
       if (f.ok) return finish(f, { "Content-Type": "text/html; charset=utf-8" });
     }
     if (get && url.pathname.startsWith("/video/")) return serveVideo(req, env);
@@ -210,10 +219,10 @@ export default {
     const md = get && wantsMarkdown(req, url);
     const mdPath = mdFor(url.pathname);
     if (md && mdPath) {
-      const res = await env.ASSETS.fetch(new Request(new URL(mdPath, url), req));
+      const res = await env.ASSETS.fetch(new Request(new URL(mdPath, url), req), { redirect: "manual" });
       if (res.ok) return finish(res, { "Content-Type": "text/markdown; charset=utf-8", "Vary": "Accept", "Link": link(mdPath) });
     }
-    const res = await env.ASSETS.fetch(req);
+    const res = await env.ASSETS.fetch(req, { redirect: "manual" });
     if (res.status === 307 || res.status === 302) {          // the assets' trailing-slash and /index.html redirects
       const loc = res.headers.get("Location");
       if (loc) return new Response(null, { status: 301, headers: { Location: new URL(loc, url).toString(), "Strict-Transport-Security": HSTS } });
@@ -224,7 +233,7 @@ export default {
     const extra = {};
     if (mdPath || res.status === 404) extra.Vary = "Accept";
     if (/^text\/html/i.test(res.headers.get("Content-Type") || "")) extra.Link = link(mdPath);
-    if (url.pathname.startsWith("/img/") && res.ok) extra["Cache-Control"] = mediaCache(url);   // never a long cache on an error
+    if ((url.pathname.startsWith("/img/") || url.pathname.startsWith("/fonts/")) && res.ok) extra["Cache-Control"] = mediaCache(url);   // never a long cache on an error
     return finish(res, extra);
   },
 };

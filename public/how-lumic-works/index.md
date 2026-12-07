@@ -2,7 +2,7 @@
 title: "How lumic works: FDEs, approvals and data security | lumic"
 description: "lumic's FDEs work on site, build one agent per job and keep it working. Each agent touches only its job, every action is logged, and a person approves."
 canonical: https://get-lumic.com/how-lumic-works/
-last_updated: 2026-12-01
+last_updated: 2026-12-06
 ---
 
 # How lumic works: FDEs, approvals and data security | lumic
@@ -15,13 +15,15 @@ Source: https://get-lumic.com/how-lumic-works/ | Contact: hello@get-lumic.com or
 
 FDE stands for Forward Deployed Engineer. lumic’s FDEs are engineers with finance backgrounds who come to you, learn how the work is really done, build AI into one job at a time, and keep it working. lumic does not sell software to configure yourself; the team stays to run what it builds.
 
+Last reviewed: December 2026
+
 [Book a call](https://cal.com/lumic/20-minute-call) The four steps
 
 ## lumic at a glance.
 
 Where
 
-Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere else in the United States by travel and remotely.
+Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere else in the United States remotely, from recorded workflow sessions.
 
 Who it is for
 
@@ -29,11 +31,15 @@ Owner-run and mid-size businesses with repetitive work done by hand, for example
 
 Systems
 
-lumic works with the ERP, accounting, email and spreadsheet tools a team already uses: [Systems lumic works with](https://get-lumic.com/systems/).
+lumic works with the ERP, accounting, email and spreadsheet tools a team already uses: [AI for ERP: systems lumic works with](https://get-lumic.com/systems/).
 
 Pricing
 
 Free consultation. On-site work $1,500/day, credited toward phase one. The build is a separate, one-time cost, priced in the written proposal. Managed AI from $250 to $5,000 a month, depending on scope.
+
+## What lumic is for, in short.
+
+lumic wants a business to grow with the team it already has, so those people can do more work without adding to payroll. Agents take the repetitive work, and a person on that team approves what matters.
 
 ## lumic starts where the work happens. Live in weeks, not quarters.
 
@@ -43,9 +49,11 @@ A 20‑minute call. You walk the team through the work your people do by hand.
 
 - [Book a call](https://cal.com/lumic/20-minute-call)
 
-### On-site day and written proposal.
+### On-site day or recorded sessions, then a written proposal.
 
-lumic’s FDEs work beside your team where the work happens and write a proposal. They map where AI fits; the proposal says what to build, the timeline, and the cost.
+In Greater St. Louis, lumic’s FDEs work beside your team for a day.
+
+Everywhere else, your team records the work on screen. The proposal says what lumic would build, the timeline and the cost.
 
 - [AI consulting](https://get-lumic.com/ai-consulting/)
 
@@ -60,6 +68,10 @@ The team builds the agents, automations and dashboards inside your systems and s
 lumic watches it, tests it every month, fixes what breaks, and upgrades it as AI improves. A person on your team approves what matters.
 
 - [Managed AI](https://get-lumic.com/managed-ai/)
+
+## On site or remote?
+
+Both follow the same path, and only the mapping step differs. The build, the approval step and the monthly upkeep are the same either way. See [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ## An agent on the job, and a team behind it.
 
@@ -82,8 +94,6 @@ The team starts beside yours and watches the job done by hand: the screens, the 
 - A log of every action it takes
 
 [See one agent, step by step: AP automation](https://get-lumic.com/services/ap-automation/)
-
-Approval, access and data
 
 ## Gated by the people who know the work.
 
@@ -112,8 +122,6 @@ lumic builds it, and keeps it working.
 - Exporting the same reports every morning → Live dashboards, no export
 - Build-and-ghost consultants → A team that stays on
 
-Why lumic
-
 ## Forward Deployed Engineers who’ve closed the books.
 
 lumic’s FDEs have finance backgrounds. They don’t just deploy agents; they know which back-office jobs are worth automating because they’ve done them.
@@ -127,8 +135,6 @@ Most FDE teams are engineers who learn finance on the job. lumic’s team knows 
 ### Where lumic fits, and where it does not.
 
 lumic fits a business with people doing repetitive work by hand, that wants it done inside the systems the team already uses, with a person approving what matters. lumic may not be the right fit for buyers who want a self-serve software license to set up themselves, or an agent that acts with no person approving.
-
-Leadership
 
 ### Finance first. Engineers second.
 
@@ -161,13 +167,13 @@ Forward Deployed Engineer. CFP®, corporate-finance trained, with Power BI and S
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE, on site.
+Every engagement is led by a senior FDE.
 
 How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day. lumic’s FDEs work beside your team where the work happens. They come on site across Greater St. Louis and travel for the right fit.
+An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

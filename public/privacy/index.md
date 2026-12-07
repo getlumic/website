@@ -2,7 +2,7 @@
 title: "Privacy policy | lumic"
 description: "What lumic collects through get-lumic.com and by email, what it does with it, and how to see, correct or delete it. No cookies, ads or tracking pixels."
 canonical: https://get-lumic.com/privacy/
-last_updated: 2026-12-01
+last_updated: 2026-12-03
 ---
 
 # Privacy policy | lumic
@@ -15,7 +15,7 @@ Source: https://get-lumic.com/privacy/ | Contact: hello@get-lumic.com or (618) 9
 
 # Privacy, in plain words.
 
-Last updated 1 December 2026
+Last updated 3 December 2026
 
 This page explains what information lumic LLC ("lumic") collects through get-lumic.com and when you contact lumic, and what lumic does with it.
 
@@ -24,7 +24,7 @@ This page explains what information lumic LLC ("lumic") collects through get-lum
 - The site sets no cookies and has no ads or tracking pixels.
 - The site has one form: the checklist form. It stores the email address you enter, the page it was submitted from, your browser type, and the time it was sent. These are kept with Cloudflare, the site’s host.
 - The site’s host, Cloudflare, processes standard request data (such as your IP address and browser type) to deliver the site and protect it from abuse. lumic keeps the site’s request logs, which include that data, for up to seven days, to find errors and misuse of the site.
-- The site loads its fonts from Google Fonts, so your browser sends a request to Google when a page opens.
+- The site serves its fonts from get-lumic.com, the same host as the rest of the pages.
 - lumic counts visits with Cloudflare Web Analytics. It uses no cookies, does not follow you to other sites, and shows lumic only totals, such as page views and which pages people read.
 
 ## When you email lumic

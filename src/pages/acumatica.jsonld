@@ -1,0 +1,18 @@
+[
+ {
+  "@type": "Service",
+  "@id": "https://get-lumic.com/systems/acumatica/#service",
+  "name": "AI agents for Acumatica",
+  "serviceType": "AI automation for Acumatica",
+  "provider": {
+   "@id": "https://get-lumic.com/#org"
+  },
+  "areaServed": "@AREA",
+  "audience": {
+   "@type": "BusinessAudience",
+   "name": "Small and mid-sized businesses"
+  },
+  "url": "https://get-lumic.com/systems/acumatica/",
+  "description": "lumic works with Acumatica. An agent does one job in it, and a person approves before anything posts."
+ }
+]

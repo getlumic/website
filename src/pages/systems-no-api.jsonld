@@ -1,0 +1,23 @@
+[
+ {
+  "@type": "Service",
+  "@id": "https://get-lumic.com/systems/no-api/#service",
+  "name": "AI automation for ERP systems with no API",
+  "serviceType": "AI automation for ERP systems with no API",
+  "provider": {
+   "@id": "https://get-lumic.com/#org"
+  },
+  "areaServed": [
+   {
+    "@type": "Country",
+    "name": "United States"
+   }
+  ],
+  "audience": {
+   "@type": "BusinessAudience",
+   "name": "Small and mid-sized businesses"
+  },
+  "url": "https://get-lumic.com/systems/no-api/",
+  "description": "lumic builds AI agents that work through the screens of an ERP with no API, on their own computer and under their own login, and a person approves each entry before it posts."
+ }
+]
