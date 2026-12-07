@@ -46,6 +46,7 @@
     });
     return { vals: vals, errs: errs };
   }
+  function hrs(n) { return (Math.abs(n - Math.round(n)) < 1e-9 ? num0.format(n) : num1.format(n)) + ' hrs'; }
   function money(n) { return n < 0 ? '(' + usd.format(-n) + ')' : usd.format(n); }
   function payback(build, net) {
     if (build == null) return { cell: 'Add build cost', text: null };
@@ -103,10 +104,10 @@
       sum.textContent = anyBad ? 'Fix the fields marked with an error and your estimate shows up here.' : 'Fill in the numbers above and your estimate shows up here.';
     } else {
       var o = compute(r.vals);
-      setCell('manual', num1.format(o.manual) + ' hrs');
-      setCell('rework', num1.format(o.rework) + ' hrs');
-      setCell('now', num1.format(o.now) + ' hrs');
-      setCell('saved-wk', num1.format(o.savedWk) + ' hrs');
+      setCell('manual', hrs(o.manual));
+      setCell('rework', hrs(o.rework));
+      setCell('now', hrs(o.now));
+      setCell('saved-wk', hrs(o.savedWk));
       setCell('saved-yr', num0.format(o.savedYr) + ' hrs');
       setCell('gross', money(o.gross));
       setCell('runyr', money(o.runYr));
@@ -117,13 +118,13 @@
       setCell('payback-half', o.pbHalf.cell);
       sum.innerHTML = sentence(o);
     }
-    writeUrl();
+    writeUrl(r.errs);
   }
-  function writeUrl() {
+  function writeUrl(errs) {
     var q = [];
     F.forEach(function (f) {
       var v = $(NS + f.id).value.trim();
-      if (v !== '' && !(f.id === 'weeks' && v === '48')) q.push(f.p + '=' + encodeURIComponent(v));
+      if (v !== '' && !errs[f.id] && !(f.id === 'weeks' && v === '48')) q.push(f.p + '=' + encodeURIComponent(v));
     });
     try { history.replaceState(null, '', location.pathname + (q.length ? '?' + q.join('&') : '') + location.hash); } catch (e) { /* file: or sandboxed */ }
   }
