@@ -21,15 +21,7 @@ The four tests
 
 ## Four tests for a first job
 
-A good first job passes four tests.
-
-It repeats: the same work comes back every day, every week or at month-end.
-
-It mostly follows rules, so someone on your team could explain it in a few minutes and the odd cases are rare.
-
-It moves between systems, because a person reads an email, a PDF or a spreadsheet and types it into the ERP, the accounting software or another system.
-
-A person can check the result, since what comes out is an entry, a draft or a report that someone approves before anything posts.
+A good first job passes four tests. It repeats: the same work comes back every day, every week or at month-end. It mostly follows rules, so someone on your team could explain it in a few minutes and the odd cases are rare. It moves between systems, because a person reads an email, a PDF or a spreadsheet and types it into the ERP, the accounting software or another system. And a person can check the result, since what comes out is an entry, a draft or a report that someone approves before anything posts.
 
 ## Jobs that pass the four tests
 
