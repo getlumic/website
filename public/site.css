@@ -495,6 +495,8 @@ html.lb-open{overflow:hidden}
 .ol-steps li:last-child{border-bottom:var(--hair)}
 .ol-steps li::before{content:counter(st,decimal-leading-zero);font-size:13px;font-weight:600;letter-spacing:.06em;color:var(--primary-d);font-variant-numeric:tabular-nums;padding-top:3px}
 .ol-steps h3{font-size:17px;margin-bottom:4px}
+.lead-tests{max-width:60ch}
+.lead-tests b{color:var(--text-strong)}
 .ol-steps p{font-size:15px;color:var(--muted)}
 /* P1-4 / P2-3: one link per line, never chained */
 ul.links{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:12px;justify-items:start}
