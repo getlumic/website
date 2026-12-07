@@ -1,0 +1,6 @@
+# gitleaks config (v8.30.1). Extends the default ruleset; allowlists only reviewed false positives.
+# Added by burn2-1206 R2-3. To add an exception: prefer a fingerprint in .gitleaksignore or a narrow regex here.
+title = "lumic secret scanning"
+
+[extend]
+useDefault = true
