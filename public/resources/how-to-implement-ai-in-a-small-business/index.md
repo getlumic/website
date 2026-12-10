@@ -2,7 +2,7 @@
 title: "How to implement AI in a small business: 6 steps | lumic"
 description: "Six steps to implement AI in a small business: pick one job, watch it done by hand, build inside your systems, keep a person approving, keep it working."
 canonical: https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/
-last_updated: 2026-12-02
+last_updated: 2026-12-06
 ---
 
 # How to implement AI in a small business: 6 steps | lumic
@@ -45,7 +45,7 @@ The agent prepares each entry; a person checks it and approves it before anythin
 
 ### Keep it working.
 
-Systems change, document layouts change, and AI models improve. Someone has to watch the agent, test it every month, fix what breaks and upgrade it. Then pick the following job.
+The work around an agent changes, and the models get better too. The managed part is simple. lumic checks it every day and keeps the logs, then uses those logs to improve it. It fixes anything that breaks and upgrades it when better models come out, and you’ll get a report each month on how it went. Then pick the following job.
 
 [See the method on one agent, step by step: AP automation](https://get-lumic.com/services/ap-automation/)
 
@@ -77,7 +77,7 @@ Priced in the written proposal.
 
 ### Managed AI.
 
-lumic watches it, tests it every month, fixes what breaks, and upgrades it as AI improves. A person on your team approves what matters.
+The managed part is simple. lumic checks the agent every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves what matters.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
 

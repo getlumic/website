@@ -1,19 +1,19 @@
 ---
 title: "Managed AI services: monitored and supported | lumic"
-description: "Night releases that roll back, a watchdog on every app, a support desk and monthly tests. Managed AI from $250 to $5,000 a month, depending on scope."
+description: "The managed part is simple. lumic checks each agent every day and keeps the logs, then sends a report each month on how it went. Managed AI from $250 to $5,000 a month, depending on scope."
 canonical: https://get-lumic.com/managed-ai/
 last_updated: 2026-12-06
 ---
 
 # Managed AI services: monitored and supported | lumic
 
-> Night releases that roll back, a watchdog on every app, a support desk and monthly tests. Managed AI from $250 to $5,000 a month, depending on scope.
+> The managed part is simple. lumic checks each agent every day and keeps the logs, then sends a report each month on how it went. Managed AI from $250 to $5,000 a month, depending on scope.
 
 Source: https://get-lumic.com/managed-ai/ | Contact: hello@get-lumic.com or (618) 979-6837
 
 # Managed AI services: lumic keeps it working.
 
-Once an agent is live, lumic watches it, tests it every month, fixes what breaks, and upgrades it as AI improves. A person on your team approves anything before it posts. You run the business.
+Once an agent is live, lumic stays with it, the same way it would for an AP or payroll agent. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves anything before it posts. You run the business.
 
 [Book a call](https://cal.com/lumic/20-minute-call) What the retainer covers
 
@@ -21,20 +21,20 @@ Once an agent is live, lumic watches it, tests it every month, fixes what breaks
 
 Each agent does one role, such as AP clerk, payroll, or month-end entries, on its own dedicated computer. Once it is live, lumic runs it for a monthly fee.
 
-### Watched, tested, fixed and upgraded.
+### Watched every day, with a report each month.
 
-Every agent is watched around the clock, tested monthly, fixed when it breaks and upgraded as AI improves. When your team is ready, the same team builds the agent for another job.
+The managed part is simple. Once an agent is live, lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. When your team is ready, the same team builds the agent for another job.
 
-Every month, a summary of what the agent did. A person on your team approves anything before it posts.
+A report each month on how it went. A person on your team approves anything before it posts.
 
 - Each managed agent Covered
-- Monitoring Ongoing
+- Watching Every day
 - Testing Monthly
 - Fixes Included
 - Upgrades as tools improve Included
 - Releases At night
 - Support desk Included
-- A summary of its work Monthly
+- A report each month on how it went Monthly
 - Human approval Built in
 
 ## What upkeep covers.
@@ -61,7 +61,7 @@ An agent depends on connections, rules and checks. The work around it changes: a
 
 - Instead of → With lumic
 - Build-and-ghost consultants → A team that stays on
-- A tool that breaks when a system changes → Tested every month, fixed when it breaks
+- A tool that breaks when a system changes → Watched daily, logged, fixed and upgraded by lumic
 - The AI model it shipped with → Upgraded as AI improves
 
 ## The controls stay with your team.
@@ -98,13 +98,13 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 ## Managed AI services for St. Louis businesses.
 
-lumic is based in St. Louis. Its FDEs come on site across [Greater St. Louis](https://get-lumic.com/st-louis/), in Missouri and the Metro East, to build each agent, then keep it working every month: watched, tested, fixed and upgraded. Outside Greater St. Louis, lumic works remotely, and no on-site visit is needed.
+lumic is based in St. Louis. Its FDEs come on site across [Greater St. Louis](https://get-lumic.com/st-louis/), in Missouri and the Metro East, to build each agent, then keep it working every month: watched every day, logged, fixed and upgraded. Outside Greater St. Louis, lumic works remotely, and no on-site visit is needed.
 
 ## Managed AI, in plain answers.
 
 ### What is a managed AI agent?
 
-An AI agent that lumic built for one job and runs for a monthly fee. The team watches it, tests it every month, fixes what breaks, and upgrades it as AI improves. A person on your team approves anything before it posts.
+An AI agent that lumic built for one job and runs for a monthly fee. The managed part is simple. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves anything before it posts.
 
 ### Can an agent be paused?
 

@@ -13,7 +13,7 @@
    "name": "Small and mid-sized businesses"
   },
   "url": "https://get-lumic.com/managed-ai/",
-  "description": "Once an agent is live, lumic watches it, tests it every month, fixes what breaks, and upgrades it as AI improves, with a monthly summary. A person on the client's team approves anything before it posts. Any agent can be paused, or its access revoked, at any time.",
+  "description": "Once an agent is live, lumic stays with it. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out, and the client gets a report each month on how it went. A person on the client's team approves anything before it posts. Any agent can be paused, or its access revoked, at any time.",
   "offers": {
    "@type": "Offer",
    "name": "Managed AI",

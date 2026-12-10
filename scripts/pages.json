@@ -178,14 +178,14 @@
       "crumb": "Managed AI",
       "purpose": "managed AI services on a monthly retainer: what the retainer covers, why AI needs upkeep, pause or revoke any time, starting prices; what upkeep covers: night releases with rollback, a watchdog on every app, feedback and Updates in every dashboard, a ticketed support desk; on site across Greater St. Louis",
       "title": "Managed AI services: monitored and supported | lumic",
-      "description": "Night releases that roll back, a watchdog on every app, a support desk and monthly tests. Managed AI from $250 to $5,000 a month, depending on scope.",
+      "description": "The managed part is simple. lumic checks each agent every day and keeps the logs, then sends a report each month on how it went. Managed AI from $250 to $5,000 a month, depending on scope.",
       "type": "WebPage",
       "films": [],
       "h1": "Managed AI services: lumic keeps it working.",
       "faq": [
         {
           "q": "What is a managed AI agent?",
-          "a": "An AI agent that lumic built for one job and runs for a monthly fee. The team watches it, tests it every month, fixes what breaks, and upgrades it as AI improves. A person on your team approves anything before it posts."
+          "a": "An AI agent that lumic built for one job and runs for a monthly fee. The managed part is simple. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You'll get a report each month on how it went. A person on your team approves anything before it posts."
         },
         {
           "q": "Can an agent be paused?",
@@ -883,7 +883,7 @@
         },
         {
           "q": "Is this Sage 100 AP automation software?",
-          "a": "No. lumic does not sell software to configure yourself. Its FDEs build an agent around your AP process in Sage 100, and lumic watches it, tests it every month, fixes what breaks and upgrades it."
+          "a": "No. lumic does not sell software to configure yourself. Its FDEs build an agent around your AP process in Sage 100, and lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You'll get a report each month on how it went."
         },
         {
           "q": "Can lumic work with a Sage 100 business outside St. Louis?",
@@ -1328,7 +1328,7 @@
     },
     {
       "q": "What happens after an agent goes live?",
-      "a": "lumic runs it for a monthly fee. The team watches it, tests it every month, fixes what breaks, and upgrades it as AI improves. A person on your team approves anything before it posts."
+      "a": "lumic runs it for a monthly fee. The managed part is simple. lumic checks the agent every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You'll get a report each month on how it went. A person on your team approves anything before it posts."
     },
     {
       "q": "What systems does lumic work with?",

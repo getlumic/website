@@ -55,7 +55,7 @@ No. lumic does not sell software to configure yourself; the team stays to run wh
 
 ### What happens after an agent goes live?
 
-lumic runs it for a monthly fee. The team watches it, tests it every month, fixes what breaks, and upgrades it as AI improves. A person on your team approves anything before it posts.
+lumic runs it for a monthly fee. The managed part is simple. lumic checks the agent every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves anything before it posts.
 
 ### What systems does lumic work with?
 
