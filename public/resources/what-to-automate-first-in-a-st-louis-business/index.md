@@ -2,7 +2,7 @@
 title: "What to automate first in a St. Louis business | lumic"
 description: "What to automate first: pick the job that repeats, follows rules and moves between systems. Four tests, six common jobs, and how lumic's FDEs choose."
 canonical: https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/
-last_updated: 2026-12-06
+last_updated: 2026-12-10
 ---
 
 # What to automate first in a St. Louis business | lumic
@@ -21,21 +21,7 @@ The four tests
 
 ## Four tests for a first job
 
-### It repeats.
-
-The same job happens daily, weekly or every month.
-
-### It follows rules most of the time.
-
-A person can say how it is done, and the exceptions are the minority.
-
-### It moves between systems.
-
-Someone reads an email, a PDF or a spreadsheet and keys it into an ERP, accounting software or another system.
-
-### A person can check the result.
-
-The output is an entry, a draft or a report that someone can approve before anything posts.
+A good first job passes four tests. It repeats: the same work comes back every day, every week or at month-end. It mostly follows rules, so someone on your team could explain it in a few minutes and the odd cases are rare. It moves between systems, because a person reads an email, a PDF or a spreadsheet and types it into the ERP, the accounting software or another system. And a person can check the result, since what comes out is an entry, a draft or a report that someone approves before anything posts.
 
 ## Jobs that pass the four tests
 

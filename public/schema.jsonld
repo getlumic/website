@@ -505,7 +505,7 @@
    "isPartOf": {
     "@id": "https://get-lumic.com/#website"
    },
-   "dateModified": "2026-12-06"
+   "dateModified": "2026-12-10"
   },
   {
    "@type": "WebPage",
@@ -5365,7 +5365,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/#breadcrumb"
    },
-   "dateModified": "2026-12-06"
+   "dateModified": "2026-12-10"
   },
   {
    "@type": "BreadcrumbList",
@@ -5405,7 +5405,7 @@
    },
    "datePublished": "2026-12-03",
    "inLanguage": "en",
-   "dateModified": "2026-12-06"
+   "dateModified": "2026-12-10"
   },
   {
    "@type": "FAQPage",
