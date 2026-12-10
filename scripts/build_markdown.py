@@ -151,10 +151,13 @@ def main():
     # The top of llms.txt, after the summary line, is generated too: the Updated date (the newest sitemap lastmod, which
     # build_pages.py stamps from git; never hand-typed), the not-to-be-confused line, the profiles, then "lumic at a
     # glance" (pages.json "glance", the same list as on /how-lumic-works/) as the first section.
+    # The date the price lines were last confirmed. Change it only when the prices are re-checked; never name an old price.
+    PRICES_AS_OF = "December 2026"
     updated = max(re.findall(r"<lastmod>(\d{4}-\d\d-\d\d)</lastmod>", io.open(PUB / "sitemap.xml", encoding="utf-8").read()))
     def gline(g):  # a fact that links a page on the site carries its full URL
         link = re.search(r'href="(/[^"]*)"', g.get("html", ""))
-        return f"- {g['q']}: {g['a']}" + (f" {SITE}{link.group(1)}" if link else "")
+        q = g['q'] + (f" (current as of {PRICES_AS_OF})" if g['q'] == "Pricing" else "")
+        return f"- {q}: {g['a']}" + (f" {SITE}{link.group(1)}" if link else "")
     glance = "\n".join(gline(g) for g in cfg["glance"])
     top = (f"Updated: {updated}\n\n"
            "lumic (get-lumic.com) is a St. Louis AI automation firm with Forward Deployed Engineers. It is not affiliated with Lumic lighting products (trylumic.com).\n\n"
