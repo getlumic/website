@@ -1,0 +1,38 @@
+{
+  "fee_covers": {
+    "sha": "0f62716ffff14865",
+    "date": "2026-12-06"
+  },
+  "fee_covers_line": {
+    "sha": "e5375e2c92c1d32a",
+    "date": "2026-12-06"
+  },
+  "fee_covers_short": {
+    "sha": "8befc237f48322aa",
+    "date": "2026-12-06"
+  },
+  "four_steps": {
+    "sha": "d1264cd212d99fb4",
+    "date": "2026-12-06"
+  },
+  "four_steps_plain": {
+    "sha": "17d9b0d6782800bd",
+    "date": "2026-12-06"
+  },
+  "price_agents": {
+    "sha": "d13c0c955f4ed1ae",
+    "date": "2000-01-01"
+  },
+  "price_build": {
+    "sha": "154f13a5a268c2ee",
+    "date": "2000-01-01"
+  },
+  "price_build_line": {
+    "sha": "235e19bd2e637999",
+    "date": "2000-01-01"
+  },
+  "price_final": {
+    "sha": "584e80a0ec8a7511",
+    "date": "2000-01-01"
+  }
+}

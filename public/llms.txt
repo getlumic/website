@@ -88,7 +88,7 @@ A remote engagement starts from a few hours of recorded workflow sessions, which
 - The agent runs on its own dedicated computer, wherever fits the business, under its own login, inside the systems the team already uses. To read a document, it uses a cloud AI model.
 - Each agent gets access only to the screens and records its job needs. Every action it takes is logged.
 - A person on the client's team approves what the agent enters before it posts. The final post stays with the client.
-- Once an agent is live, lumic watches it, tests it every month, fixes what breaks, and upgrades it, for a monthly fee.
+- Once an agent is live, lumic checks it every day and keeps the logs, then uses those logs to improve the agent, for a monthly fee. It fixes anything that breaks and upgrades it when better models come out, and the client gets a report each month on how it went.
 - lumic runs each job for the client on a dedicated computer, or packages it for the AI assistant the client's team already uses: the written procedure, the tools when the job needs them, and the approval steps, bundled as a plugin. A packaged job is a setup fee, then a monthly fee, quoted per job: https://get-lumic.com/ai-agent-skills/
 
 ## Portfolio
@@ -132,7 +132,7 @@ lumic's leadership is finance trained and based in St. Louis. They have done the
 On site in Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. Outside Greater St. Louis, lumic works remotely and no on-site visit is needed.
 
 ## Pricing details
-- The monthly fee: Includes monitoring, monthly tests, fixes, upgrades as tools improve, releases at night, the support desk, a monthly summary of its work and human approval.
+- The monthly fee: The monthly fee covers the work after go-live, including the monthly tests. The managed part is simple. lumic checks the agent every day and keeps the logs, then uses what it sees to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You'll get a report each month on how it went.
 - Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 - Details: https://get-lumic.com/pricing/ | Book a call to talk real pricing: https://cal.com/lumic/20-minute-call
 

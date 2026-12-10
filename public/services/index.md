@@ -2,7 +2,7 @@
 title: "Custom AI solutions: agents, automations, dashboards | lumic"
 description: "Custom AI dashboards, agents and automations, built on site and kept working. Managed AI from $250 to $5,000 a month, depending on scope."
 canonical: https://get-lumic.com/services/
-last_updated: 2026-12-02
+last_updated: 2026-12-06
 ---
 
 # Custom AI solutions: agents, automations, dashboards | lumic
@@ -138,7 +138,7 @@ lumic builds each agent on site, one job at a time, then runs it on a dedicated 
 
 ### Built on site, then kept working.
 
-The team starts beside yours and watches the job done by hand: the screens, the checks, the exceptions. Then it builds an agent for that one job and connects it to the systems it needs. Your team tests it on real work before it goes live. After that, lumic watches it, tests it every month, fixes what breaks, and upgrades it as AI improves.
+The team starts beside yours and watches the job done by hand: the screens, the checks, the exceptions. Then it builds an agent for that one job and connects it to the systems it needs. Your team tests it on real work before it goes live. After that, lumic checks the agent every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out, and you’ll get a report each month on how it went.
 
 [Managed AI](https://get-lumic.com/managed-ai/)
 
@@ -147,7 +147,7 @@ The team starts beside yours and watches the job done by hand: the screens, the 
 - A live connection to your systems
 - A person approves every entry
 - A log of every step it takes
-- Monitoring, monthly tests, fixes and upgrades
+- Watched every day, with a report each month.
 
 ### Free consultation.
 

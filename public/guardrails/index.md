@@ -2,7 +2,7 @@
 title: "Guardrails: approval, audit log, access and upkeep | lumic"
 description: "A person approves every entry before it posts, every action is logged, and each agent reaches only what its job needs. The practices on every lumic agent."
 canonical: https://get-lumic.com/guardrails/
-last_updated: 2026-12-03
+last_updated: 2026-12-06
 ---
 
 # Guardrails: approval, audit log, access and upkeep | lumic
@@ -55,9 +55,9 @@ Dashboards read live from your ERP. Nothing posts from them.
 
 To read a document, such as a vendor bill, the agent uses a cloud AI model.
 
-### Watched and tested every month.
+### Watched every day, with a report each month.
 
-Once an agent is live, lumic watches it, tests it every month, fixes what breaks, and upgrades it as AI improves.
+Once an agent is live, lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out, and you’ll get a report each month on how it went.
 
 ### Client data stays under contract.
 

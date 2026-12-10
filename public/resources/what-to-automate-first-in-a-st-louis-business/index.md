@@ -2,7 +2,7 @@
 title: "What to automate first in a St. Louis business | lumic"
 description: "What to automate first: pick the job that repeats, follows rules and moves between systems. Four tests, six common jobs, and how lumic's FDEs choose."
 canonical: https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/
-last_updated: 2026-12-03
+last_updated: 2026-12-06
 ---
 
 # What to automate first in a St. Louis business | lumic
@@ -75,7 +75,7 @@ In Greater St. Louis that first look happens on site, at your place of business,
 
 ## After the first job
 
-Once an agent is live, lumic watches it, tests it every month, fixes what breaks and upgrades it as AI improves. A person on your team still approves what matters, and every action is logged.
+Once an agent is live, lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. A person on your team still approves what matters, and you’ll get a report each month on how it went.
 
 ## A first job, in plain answers
 

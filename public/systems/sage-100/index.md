@@ -2,7 +2,7 @@
 title: "AI for Sage 100: agents for AP, AR and month-end | lumic"
 description: "lumic's AI agents work with Sage 100: vendor bills, PO receipts, cash receipts and month-end entries prepared in unposted batches. A person posts each."
 canonical: https://get-lumic.com/systems/sage-100/
-last_updated: 2026-12-04
+last_updated: 2026-12-06
 ---
 
 # AI for Sage 100: agents for AP, AR and month-end | lumic
@@ -110,7 +110,7 @@ No. Sage 100 stays the system of record, and the agent works in it as it is set 
 
 ### Is this Sage 100 AP automation software?
 
-No. lumic does not sell software to configure yourself. Its FDEs build an agent around your AP process in Sage 100, and lumic watches it, tests it every month, fixes what breaks and upgrades it.
+No. lumic does not sell software to configure yourself. Its FDEs build an agent around your AP process in Sage 100, and lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went.
 
 ### Can lumic work with a Sage 100 business outside St. Louis?
 

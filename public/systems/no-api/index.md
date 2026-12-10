@@ -2,7 +2,7 @@
 title: "AI automation for an ERP with no API | lumic"
 description: "Who can automate an ERP with no API? lumic builds AI agents that work through the screens your team uses. A person approves each entry before it posts."
 canonical: https://get-lumic.com/systems/no-api/
-last_updated: 2026-12-02
+last_updated: 2026-12-06
 ---
 
 # AI automation for an ERP with no API | lumic
@@ -94,7 +94,7 @@ Vendor, customer and bank portals.
 
 ## Who keeps the agent working when a screen changes?
 
-lumic does. Under Managed AI, lumic watches each agent, tests it every month, fixes what breaks and upgrades it as AI improves. See [Managed AI](https://get-lumic.com/managed-ai/).
+lumic does. Under Managed AI, lumic checks each agent every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out, and you’ll get a report each month on how it went. See [Managed AI](https://get-lumic.com/managed-ai/).
 
 Managed AI from $250 to $5,000 a month, depending on scope.
 

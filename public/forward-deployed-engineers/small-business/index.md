@@ -2,7 +2,7 @@
 title: "FDEs for small and mid-size businesses | lumic"
 description: "lumic's FDEs work on site, build custom AI, one process at a time inside the systems a business already runs, and stay to keep it working."
 canonical: https://get-lumic.com/forward-deployed-engineers/small-business/
-last_updated: 2026-12-02
+last_updated: 2026-12-06
 ---
 
 # FDEs for small and mid-size businesses | lumic
@@ -29,7 +29,7 @@ The team builds an agent for one job, connects it to your systems, and sets up t
 
 ### Stays.
 
-Once an agent is live, lumic runs it for a monthly fee. The team watches it, tests it every month, fixes what breaks, and upgrades it as AI improves.
+Once an agent is live, lumic runs it for a monthly fee. The managed part is simple. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out, and you’ll get a report each month on how it went.
 
 ## Not another hire. Not a software license.
 

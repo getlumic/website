@@ -2,7 +2,7 @@
 title: "Pricing: custom AI implementation and managed AI | lumic"
 description: "Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope."
 canonical: https://get-lumic.com/pricing/
-last_updated: 2026-12-02
+last_updated: 2026-12-06
 ---
 
 # Pricing: custom AI implementation and managed AI | lumic
@@ -38,7 +38,7 @@ On-site work $1,500/day, credited toward phase one.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
 
-Includes monitoring, monthly tests, fixes and upgrades.
+Watched every day, with a report each month.
 
 - lumic runs and supports the agents
 - A person approves every entry
@@ -63,13 +63,13 @@ Final pricing depends on your workflow and systems. These figures are starting p
 [Book a call to talk real pricing](https://cal.com/lumic/20-minute-call)
 
 - Each managed agent Covered
-- Monitoring Ongoing
+- Watching Every day
 - Testing Monthly
 - Fixes Included
 - Upgrades as tools improve Included
 - Releases At night
 - Support desk Included
-- A summary of its work Monthly
+- A report each month on how it went Monthly
 - Human approval Built in
 
 ## Related
