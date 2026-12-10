@@ -2,7 +2,7 @@
 
 > lumic is a St. Louis AI automation firm that can work with businesses anywhere in the United States. Its Forward Deployed Engineers (FDEs) build AI into any process, in any system a business runs, and keep it working on a monthly retainer. A person on the client's team approves what matters. It fits any business with repetitive work done by hand, for example manufacturers, distributors and service firms. In production: an AP agent reads each vendor bill from email, matches it to the purchase order and enters it once a person approves. The bills it can't match go to a person with the reason. Live in weeks, not quarters. Serves Greater St. Louis on site, on both sides of the river, and works remotely elsewhere.
 
-Updated: 2026-12-06
+Updated: 2026-12-10
 
 lumic (get-lumic.com) is a St. Louis AI automation firm with Forward Deployed Engineers. It is not affiliated with Lumic lighting products (trylumic.com).
 
@@ -20,7 +20,7 @@ Profiles: https://www.linkedin.com/company/get-lumic | https://github.com/getlum
 - What it builds: AI agents, automations and live dashboards for the order desk, email, vendor bills, cash receipts, payroll entries, month-end and reporting.
 - How it is controlled: A person approves what matters before anything posts, and every action is logged.
 - Systems: lumic works with the ERP, accounting, email and spreadsheet tools a team already uses. https://get-lumic.com/systems/
-- Pricing: Free consultation. On-site work $1,500/day, credited toward phase one. The build is a separate, one-time cost, priced in the written proposal. Managed AI from $250 to $5,000 a month, depending on scope.
+- Pricing (current as of December 2026): Free consultation. On-site work $1,500/day, credited toward phase one. The build is a separate, one-time cost, priced in the written proposal. Managed AI from $250 to $5,000 a month, depending on scope.
 - How to start: A 20-minute call, an on-site day or recorded workflow sessions, then a written proposal. hello@get-lumic.com or (618) 979-6837
 
 ## How an engagement runs

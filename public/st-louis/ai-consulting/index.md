@@ -2,7 +2,7 @@
 title: "AI consultant in St. Louis: AI consulting firm | lumic"
 description: "AI consultant in St. Louis: lumic's FDEs come on site, build AI automation into the systems a business runs, and keep it working. Free consultation."
 canonical: https://get-lumic.com/st-louis/ai-consulting/
-last_updated: 2026-12-06
+last_updated: 2026-12-10
 ---
 
 # AI consultant in St. Louis: AI consulting firm | lumic
@@ -115,6 +115,8 @@ The team builds an agent for one job, connects it to your systems, and sets up t
 ### Managed and kept working.
 
 The managed part is simple. lumic checks the agent every day and keeps the logs, then uses what it sees to improve the agent. It fixes anything that breaks and upgrades it when better models come out, for a monthly fee. You’ll get a report each month on how it went. You run the business.
+
+What it costs, as of December 2026. Free consultation. On-site work $1,500/day, credited toward phase one. The build is a separate, one-time cost, priced in the written proposal. Managed AI from $250 to $5,000 a month, depending on scope.
 
 The method in full: [How lumic works](https://get-lumic.com/how-lumic-works/). The practices on every agent: [Guardrails](https://get-lumic.com/guardrails/). Starting prices: [Pricing](https://get-lumic.com/pricing/). On site across the region: [St. Louis](https://get-lumic.com/st-louis/). What an FDE is: [Forward Deployed Engineers](https://get-lumic.com/forward-deployed-engineers/).
 
