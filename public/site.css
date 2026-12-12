@@ -415,6 +415,8 @@ section.tight{padding-top:clamp(24px,3vw,48px)}
 }
 .hero-grid[data-print="map"]::after{background-image:url(/img/map.webp)}
 .hero-grid[data-print="map"]::before{margin:0 0 6% 55%;width:21%}
+.hero-grid[data-print="busch"]::after{background-image:url(/img/busch-stadium.webp)}
+.hero-grid[data-print="busch"]::before{margin:0 0 29% 13%}
 .hero-grid[data-print="arch"]::after{background-image:url(/img/riverfront-1200.webp)}
 .hero-grid[data-print="arch"]::before{margin:0 0 24% 52%}
 @media (prefers-reduced-motion:no-preference){
@@ -427,6 +429,7 @@ section.tight{padding-top:clamp(24px,3vw,48px)}
   .hero-grid[data-print]::after{max-width:420px;justify-self:center}
   .hero-grid[data-print]::before{max-width:106px;margin:0 0 12% 21%}
   .hero-grid[data-print="map"]::before{margin:0 0 4% 55%}
+  .hero-grid[data-print="busch"]::before{margin:0 0 min(29%,122px) calc(50% - min(37%,155px))}
   .hero-grid[data-print="arch"]::before{margin:0 0 20% 52%}
   .page-hero h1{max-width:15em}
   .page-hero .lead{max-width:37em}

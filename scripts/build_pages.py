@@ -601,6 +601,8 @@ def top_align(body):
 def hero_print(page):
     if page["id"] == "st-louis":
         return "arch"
+    if page["id"] == "st-louis-ai-consulting":
+        return "busch"
     if page["path"].startswith(("/resources/", "/st-louis/", "/systems/")) or page["id"] in {
         "pricing", "managed-ai", "remote-ai-automation", "how-lumic-works", "forward-deployed-engineers",
         "service-firms", "faq", "guardrails", "ai-consulting",

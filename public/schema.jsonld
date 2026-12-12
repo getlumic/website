@@ -68,7 +68,7 @@
      "@id": "https://get-lumic.com/how-lumic-works/#christian-gonzenbach",
      "name": "Christian Gonzenbach",
      "jobTitle": "Forward Deployed Engineer",
-     "description": "Finance trained. Designed the AP, payroll and month-end agents lumic builds, and reviews their work before it goes live.",
+     "description": "Finance-trained, and has done accounts payable and month-end close by hand. Christian designed lumic’s AP, payroll and month-end agents and reviews each one’s work before it goes live.",
      "image": "https://get-lumic.com/img/founders/christian.jpg",
      "worksFor": {
       "@id": "https://get-lumic.com/#org"
@@ -81,7 +81,7 @@
      "name": "Joshua Wittenauer",
      "jobTitle": "Forward Deployed Engineer",
      "honorificSuffix": "CFP®",
-     "description": "CFP®, corporate-finance trained. Leads lumic's AI-agent work and how each agent handles client data.",
+     "description": "CFP®, corporate-finance trained, with Power BI and SQL by trade. Leads development of lumic’s AI agents and oversees how they handle client data, so each one touches only its own job.",
      "image": "https://get-lumic.com/img/founders/josh.jpg",
      "worksFor": {
       "@id": "https://get-lumic.com/#org"
@@ -2428,7 +2428,7 @@
    "@id": "https://get-lumic.com/how-lumic-works/#christian-gonzenbach",
    "name": "Christian Gonzenbach",
    "jobTitle": "Forward Deployed Engineer",
-   "description": "Finance trained. Designed the AP, payroll and month-end agents lumic builds, and reviews their work before it goes live.",
+   "description": "Finance-trained, and has done accounts payable and month-end close by hand. Christian designed lumic’s AP, payroll and month-end agents and reviews each one’s work before it goes live.",
    "image": "https://get-lumic.com/img/founders/christian.jpg",
    "worksFor": {
     "@id": "https://get-lumic.com/#org"
@@ -2441,7 +2441,7 @@
    "name": "Joshua Wittenauer",
    "jobTitle": "Forward Deployed Engineer",
    "honorificSuffix": "CFP®",
-   "description": "CFP®, corporate-finance trained. Leads lumic's AI-agent work and how each agent handles client data.",
+   "description": "CFP®, corporate-finance trained, with Power BI and SQL by trade. Leads development of lumic’s AI agents and oversees how they handle client data, so each one touches only its own job.",
    "image": "https://get-lumic.com/img/founders/josh.jpg",
    "worksFor": {
     "@id": "https://get-lumic.com/#org"

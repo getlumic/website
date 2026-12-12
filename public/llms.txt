@@ -139,8 +139,8 @@ Live dashboards in production:
 ## Who leads lumic
 lumic's leadership is finance trained and based in St. Louis. They have done these back-office jobs by hand, so they know which ones are worth automating. Senior people lead every engagement, from scoping to support.
 
-- Christian Gonzenbach, Forward Deployed Engineer. Finance trained. Designed the AP, payroll and month-end agents lumic builds, and reviews their work before it goes live.
-- Joshua Wittenauer, CFP®, Forward Deployed Engineer. Corporate-finance trained, with Power BI and SQL by trade. Leads lumic's AI-agent work and how each agent handles client data.
+- Christian Gonzenbach, Forward Deployed Engineer. He has done accounts payable and month-end close by hand, so he knows where that work stalls. He designed lumic’s accounts payable, payroll and month-end agents and reviews each agent’s work before it goes live.
+- Joshua Wittenauer, CFP®, Forward Deployed Engineer. Corporate-finance trained, with Power BI and SQL by trade. Leads development of lumic’s AI agents and oversees how they handle client data, so each one touches only its own job.
 - Every engagement is led by a senior FDE.
 
 ## On-site area

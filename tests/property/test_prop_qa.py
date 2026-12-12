@@ -20,6 +20,17 @@ from hypothesis import given, settings, strategies as st
 SCRIPTS = Path(__file__).resolve().parents[2] / "scripts"
 
 
+def test_stadium_print_is_exclusive_to_st_louis_consulting():
+    public = SCRIPTS.parent / "public"
+    asset = "/img/busch-stadium.webp"
+    assert (public / asset.lstrip("/")).is_file()
+    css = (public / "site.css").read_text(encoding="utf-8")
+    assert re.search(r'\[data-print="busch"\]::after\s*\{[^}]*' + re.escape(asset), css)
+    pages = [p.relative_to(public).as_posix() for p in public.rglob("*.html")
+             if 'data-print="busch"' in p.read_text(encoding="utf-8")]
+    assert pages == ["st-louis/ai-consulting/index.html"]
+
+
 def _load_qa():
     """Import scripts/qa.py without running main() (guarded by __name__) and without a CLI base url from pytest's argv."""
     if str(SCRIPTS) not in sys.path:

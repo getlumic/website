@@ -153,13 +153,13 @@ Bring one example of work your staff has to do twice. If a software license is u
 
 ### Christian Gonzenbach
 
-Finance-trained, Christian designed lumic’s accounts payable, payroll and month-end agents. He reviews each agent’s work before it goes live.
+Christian has done accounts payable and month-end close by hand, so he knows where that work stalls. He designed lumic’s accounts payable, payroll and month-end agents and reviews each agent’s work before it goes live.
 
 [LinkedIn](https://www.linkedin.com/in/christian-gonzenbach/)
 
 ### Joshua Wittenauer, CFP®
 
-Joshua trained in corporate finance. He leads development of lumic’s AI agents and oversees how they handle client data.
+Joshua is a CFP® trained in corporate finance, with Power BI and SQL by trade. He leads development of lumic’s AI agents and oversees how they handle client data, so each one touches only its own job.
 
 [LinkedIn](https://www.linkedin.com/in/joshua-wittenauer-890339191/)
 
