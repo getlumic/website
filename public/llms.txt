@@ -40,7 +40,7 @@ Profiles: https://www.linkedin.com/company/get-lumic | https://github.com/getlum
 ## How an engagement runs
 Consult, build, run.
 - A free 20-minute call.
-- Consult: You can start with a free stack evaluation or pay for an hour of consulting. Ask about a day on site if that suits the work better. After a custom build, Managed AI covers the upkeep. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. AI consulting: https://get-lumic.com/ai-consulting/ ; Remote AI automation: https://get-lumic.com/remote-ai-automation/
+- Consult: You can start with a free stack evaluation or pay for an hour of consulting. Ask about a day on site if that suits the work better. After a custom build, Managed AI covers the upkeep. Day rate and travel costs: https://get-lumic.com/pricing/#on-site-review AI consulting: https://get-lumic.com/ai-consulting/ ; Remote AI automation: https://get-lumic.com/remote-ai-automation/
 - Build: lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Software license replacement: https://get-lumic.com/software-license-replacement/ ; AI implementation: https://get-lumic.com/ai-implementation/
 - Run: After launch, the Managed AI retainer is the monthly fee for ongoing support. Managed AI services: https://get-lumic.com/managed-ai/
 - The prices are in "lumic at a glance" above and at https://get-lumic.com/pricing/
@@ -145,7 +145,7 @@ lumic's leadership is finance trained and based in St. Louis. They have done the
 
 ## On-site area
 On site in Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois.
-On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+Day rate and travel costs: https://get-lumic.com/pricing/#on-site-review
 
 ## Pricing details
 - The monthly fee: lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. The monthly fee covers the work after go-live, including the monthly tests. The managed part is simple. lumic checks the agent every day and keeps the logs, then uses what it sees to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You'll get a report each month on how it went.

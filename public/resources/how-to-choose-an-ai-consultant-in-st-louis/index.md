@@ -83,7 +83,7 @@ See the work: [every agent and dashboard in the portfolio](https://get-lumic.com
 
 ### Does an AI consultant in St. Louis need to be local?
 
-Not always. A screen recording can show an engineer where your staff has to stop and check an order. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+Not always. A screen recording can show an engineer where your staff has to stop and check an order. You can also book an [on-site review](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/#on-site-review).
 
 ### What is the difference between an AI consultant and an FDE?
 

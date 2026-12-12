@@ -169,15 +169,14 @@ PRICING_BLOCK = f"""<article class="keep rv" id="pricing">
         <li><span>Managed AI</span><span class="st">Monthly retainer</span></li>
       </ul>
     </article>"""
-# The four steps (revamp 2026-11-24; delta 2 2026-12-12: the build and managed detail from main restored in .ph-x, custom builds keep their link; consulting-first 2026-12-12: the funnel lines are the SEO & AEO plan's gate-scored blocks, word for word): the same wording on home (between its steps markers) and /how-lumic-works/
-# ({{four_steps}}). Each step links its own page and carries its approved pricing line word for word. Reuses .steps
-# (.s4: four columns on wide screens).
+# Inner-page steps. How lumic works already lists the rates at a glance.
+_BUILD_TEST = "lumic builds the agent or custom tool in your own systems. You know how last week’s work turned out, so you can run it again and compare the results."
 _STEP_LINK = 'style="margin-top:14px"'
 FOUR_STEPS = f"""<ol class="steps s4 rv">
       <li class="track" aria-hidden="true"><i></i></li>
       <li class="step"><h3>Free consultation.</h3><p>lumic starts with a free 20&#8209;minute call about the work you want help with and the software you pay for.</p><a class="founder-link" {_STEP_LINK} href="{CAL}" target="_blank" rel="noopener">Book a call →</a></li>
       <li class="step"><h3>AI consulting by the hour.</h3><p>You can book an engineer by the hour for a video call anywhere in the United States.</p><p style="margin-top:10px"><strong>{PRICE_ONSITE}</strong></p><a class="founder-link" {_STEP_LINK} href="/ai-consulting/">AI consulting by the hour →</a></li>
-      <li class="step"><h3>The build.</h3><p>Before you start relying on it, put the software through a day’s work. Your team checks the results and makes sure the right person can approve each entry.</p><p style="margin-top:10px"><strong>{PRICE_BUILD_LINE}</strong></p><a class="founder-link" {_STEP_LINK} href="/software-license-replacement/">Replacing software licenses →</a><a class="founder-link" style="margin-top:6px" href="/ai-implementation/">Custom builds →</a></li>
+      <li class="step"><h3>The build.</h3><p>{_BUILD_TEST}</p><p style="margin-top:10px"><strong>{PRICE_BUILD_LINE}</strong></p><a class="founder-link" {_STEP_LINK} href="/software-license-replacement/">Replacing software licenses →</a><a class="founder-link" style="margin-top:6px" href="/ai-implementation/">Custom builds →</a></li>
       <li class="step"><h3>Managed AI.</h3><p>lumic checks the agent daily and sends you a report each month.</p><p style="margin-top:10px"><strong>{PRICE_AGENTS}</strong></p><a class="founder-link" {_STEP_LINK} href="/managed-ai/">Managed AI →</a></li>
     </ol>"""
 # The shorter home version keeps the approved day rate and managed range beside the relevant service.
@@ -194,6 +193,9 @@ HOME_LADDER = f"""<ol class="steps s4">
 # The same four steps with their price lines taken out, for a page that shows the prices in one other place
 # (/how-lumic-works/: its "lumic at a glance" block carries all four price lines). {{four_steps_plain}}
 FOUR_STEPS_PLAIN = re.sub(r'<p style="margin-top:10px"><strong>.*?</strong></p>', "", FOUR_STEPS)
+FOUR_STEPS_PLAIN = FOUR_STEPS_PLAIN.replace(
+    _BUILD_TEST, _BUILD_TEST + " Before you agree to the build, you’ll see what it costs and how long it will take, in writing."
+)
 # Shared blocks a page can render; a page's date moves when one it renders changes (shared_block_date).
 SHARED_BLOCKS = {**CFG["shared_copy"], "pricing_block": PRICING_BLOCK, "pricing_section": PRICING_BLOCK,
                  "system_items": system_rows(), "payroll_items": system_items(PAYROLL),
@@ -620,6 +622,13 @@ def build_page(p):
                  "{{reviewed}}": '<p class="pf-meta">Last reviewed: ' + datetime.date.fromisoformat(page_lastmod(p)).strftime("%B %Y") + "</p>"}.items():
         body = body.replace(k, v)
     body = shared_copy(body)
+    # Link short answers to the single full review policy on this page.
+    if body.count(PRICE_ONSITE) > 1:
+        raise ValueError(f"{p['path']}: duplicate on-site terms")
+    if 'href="#on-site-review"' in body:
+        if PRICE_ONSITE not in body:
+            raise ValueError(f"{p['path']}: missing on-site terms")
+        body = body.replace(PRICE_ONSITE, f'<span id="on-site-review">{PRICE_ONSITE}</span>')
     body = re.sub(r"\{\{related ([^}]+)\}\}", lambda m: related(m.group(1).split()), body)
     assert "{{" not in body, f'{p["id"]}: unfilled token {re.search(r"{{.*?}}", body).group(0)}'
     body = body.replace('class="wrap hero-grid solo"', f'class="wrap hero-grid" data-print="{hero_print(p)}"', 1)

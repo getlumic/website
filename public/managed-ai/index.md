@@ -102,7 +102,7 @@ lumic is based in St. Louis. Its FDEs come on site across [Greater St. Louis](ht
 
 ### What does lumic do for you once an AI agent goes live?
 
-An AI agent that lumic built for one job and runs. The managed part is simple. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves anything before it posts. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
+lumic checks the agent daily, fixes problems and sends you a report every month. If a vendor changes the layout of a bill, for example, the engineer can check the logs and adjust how the agent reads it. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 ### Can you stop the agent if something goes wrong?
 

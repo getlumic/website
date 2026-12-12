@@ -55,7 +55,7 @@ You can book an engineer by the hour for a video call anywhere in the United Sta
 
 ### The build.
 
-Before you start relying on it, put the software through a day’s work. Your team checks the results and makes sure the right person can approve each entry.
+lumic builds the agent or custom tool in your own systems. You know how last week’s work turned out, so you can run it again and compare the results. Before you agree to the build, you’ll see what it costs and how long it will take, in writing.
 
 - [Replacing software licenses](https://get-lumic.com/software-license-replacement/) [Custom builds](https://get-lumic.com/ai-implementation/)
 

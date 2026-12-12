@@ -20,8 +20,9 @@ BLOCK = {"dt", "dd", "h1", "h2", "h3", "p", "li", "summary", "figcaption", "bloc
 
 
 class MD(HTMLParser):
-    def __init__(self):
+    def __init__(self, url=SITE + "/"):
         super().__init__(convert_charrefs=True)
+        self.url = url
         self.out, self.buf, self.skip, self.stack, self.cells, self.href, self.inmain = [], "", 0, [], None, None, False
         self.kick = None  # stack depth of an open h1 kicker (<span class="h1-k">), written as its own line above the heading
 
@@ -53,6 +54,9 @@ class MD(HTMLParser):
             self.cells = []
         if tag == "a":
             href = a.get("href", "")
+            # The terms live on the HTML page, not in the standalone Markdown file.
+            if href == "#on-site-review":
+                href = self.url + href
             self.href = (SITE + href) if href.startswith("/") else (None if href.startswith("#") else href)
             if self.href:
                 self.buf += " ["
@@ -110,9 +114,9 @@ class MD(HTMLParser):
             self.buf += d
 
 
-def page_md(html):
+def page_md(html, url=SITE + "/"):
     """The <main> copy of one page as markdown blocks."""
-    p = MD()
+    p = MD(url)
     p.feed(html)
     lines, prev = [], None
     for l in p.out:
@@ -148,7 +152,7 @@ def main():
     assert n == 1, "llms.txt: missing systems catalog"
     llms = re.sub(r"^> .*", lambda _: "> " + cfg["summary"], llms, count=1, flags=re.M)
     options = next(item["a"] for item in cfg["glance"] if item["q"] == "Consulting options")
-    for label, value in [("Consult", options + " " + build_pages.PRICE_ONSITE),
+    for label, value in [("Consult", options + " Day rate and travel costs: " + SITE + "/pricing/#on-site-review"),
                          ("Build", build_pages.PRICE_BUILD_LINE)]:
         llms, n = re.subn(rf"^- {label}: .*?(?= (?:AI consulting|Software license replacement): https://)",
                           f"- {label}: {value}", llms, flags=re.M)
@@ -179,8 +183,8 @@ def main():
     llms, n = re.subn(r"\A(# lumic\n\n> [^\n]+\n\n).*?(?=^## (?!lumic at a glance))", lambda m: m.group(1) + top, llms, flags=re.S | re.M)
     assert n == 1, "llms.txt: the top (title, summary, first section) not found"
     # Keep the coverage list intact across builds, even when the travel policy changes.
-    llms, n = re.subn(r"^## On-site area\n(.*?\n)(?:[^#]*?)(?=^## Pricing details)",
-                      lambda m: "## On-site area\n" + m[1] + build_pages.PRICE_ONSITE + "\n\n",
+    llms, n = re.subn(r"^## On-site area\n(.*?\n)(?s:.*?)(?=^## Pricing details)",
+                      lambda m: "## On-site area\n" + m[1] + "Day rate and travel costs: " + SITE + "/pricing/#on-site-review\n\n",
                       llms, flags=re.M)
     assert n == 1, "llms.txt: missing coverage section"
     # the monthly-fee line comes from the same row list as the ledger on /managed-ai/ and /pricing/ (build_pages.FEE_ROWS)
@@ -211,7 +215,7 @@ def main():
         h = io.open(src, encoding="utf-8").read()
         url = SITE + p["path"]
         md = (f"---\ntitle: \"{p['title']}\"\ndescription: \"{p['description']}\"\ncanonical: {url}\nlast_updated: {lastmods.get(url, today)}\n---\n\n"
-              f"> {p['description']}\n\nSource: {url} | Contact: hello@get-lumic.com or (618) 979-6837\n\n{page_md(h)}\n\n---\n\n{foot}\n")
+              f"> {p['description']}\n\nSource: {url} | Contact: hello@get-lumic.com or (618) 979-6837\n\n{page_md(h, url)}\n\n---\n\n{foot}\n")
         io.open(src.parent / "index.md", "w", encoding="utf-8", newline="\n").write(md)
         copies.append(md)
         seen = {g.get("@id") for g in graph if g.get("@id")}

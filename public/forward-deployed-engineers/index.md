@@ -77,7 +77,7 @@ A consultant advises and leaves. An FDE builds the work inside your own systems 
 
 ### Where are lumic’s FDEs based?
 
-In St. Louis, Missouri. You can work with lumic by video anywhere in the United States. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+In St. Louis, Missouri. You can arrange an [on-site review](https://get-lumic.com/forward-deployed-engineers/#on-site-review) or show the engineer the work by video from anywhere in the United States. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ### What do lumic’s FDEs build?
 

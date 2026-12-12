@@ -87,7 +87,7 @@ On-site work $1,500/day, credited toward phase one. On-site reviews are for Grea
 
 ### The build.
 
-Before you start relying on it, put the software through a day’s work. Your team checks the results and makes sure the right person can approve each entry.
+lumic builds the agent or custom tool in your own systems. You know how last week’s work turned out, so you can run it again and compare the results.
 
 lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
@@ -152,7 +152,7 @@ For a single job, it may be a matter of weeks. Your written proposal gives you t
 
 ### What does an AI implementation cost?
 
-Free consultation. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Managed AI from $250 to $5,000 a month, depending on scope. Final pricing depends on your workflow and systems. These figures are starting points, not quotes. Details: [Pricing](https://get-lumic.com/pricing/).
+The 20-minute call is free. For a visit to your office, see the [day rate and travel costs](https://get-lumic.com/ai-implementation/#on-site-review). lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Managed AI from $250 to $5,000 a month, depending on scope. Final pricing depends on your workflow and systems. These figures are starting points, not quotes. Details: [Pricing](https://get-lumic.com/pricing/).
 
 ## Related
 

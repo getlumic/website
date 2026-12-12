@@ -90,7 +90,7 @@ Sales, margin, receivables and purchasing read live from Sage 100, so nobody exp
 
 ## On site in St. Louis. Remote anywhere in the United States.
 
-lumic is based in St. Louis and works on site across Greater St. Louis, Missouri and Illinois. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. See [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+lumic is based in St. Louis. You can book an [on-site review](https://get-lumic.com/systems/sage-100/#on-site-review) or show the engineer how your team uses Sage 100 by video. See [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ## Sage 100 and AI, in plain answers.
 
@@ -112,7 +112,7 @@ No. lumic does not sell software to configure yourself. Its FDEs build an agent 
 
 ### Can lumic work with a Sage 100 business outside St. Louis?
 
-Yes. You can work with lumic by video anywhere in the United States. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+Yes. You can book a video call from anywhere in the United States. If you prefer to meet in person, check the [day rate and travel costs](https://get-lumic.com/systems/sage-100/#on-site-review).
 
 ### Free consultation.
 

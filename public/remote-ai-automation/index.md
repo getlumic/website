@@ -124,7 +124,7 @@ lumic is a Forward Deployed Engineering firm based in St. Louis, Missouri. Its F
 
 ### Does lumic need to visit in person?
 
-No. A few hours of screen recordings let the engineer follow the work without coming to your office. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+No. A recording of the job is often enough. If you’d like an engineer to visit your office instead, see the [day rate and travel costs](https://get-lumic.com/remote-ai-automation/#on-site-review).
 
 ### What does your team need to record?
 
@@ -144,7 +144,7 @@ No. lumic does not sell software for you to configure. Its FDEs build the agent 
 
 ### Where is lumic based?
 
-In St. Louis, Missouri. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+lumic is based in St. Louis, Missouri. If you’d like an engineer to visit your office, see the [day rate and travel costs](https://get-lumic.com/remote-ai-automation/#on-site-review).
 
 ## Related
 

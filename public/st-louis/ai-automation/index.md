@@ -107,7 +107,7 @@ No. The agent works inside the software a team already runs, using its API where
 
 ### Can lumic come on site?
 
-Yes. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+Yes. If you’d like an engineer to visit your office, see the [day rate and travel costs](https://get-lumic.com/st-louis/ai-automation/#on-site-review). You can also work by video. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ### How does a project start?
 

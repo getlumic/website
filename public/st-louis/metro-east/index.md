@@ -117,7 +117,7 @@ Belleville, Edwardsville, Collinsville, O’Fallon and Alton, among others. Thes
 
 ### Is the on-site day the same in Illinois?
 
-Yes. Madison and St. Clair counties are part of Greater St. Louis. The day rate and written proposal are the same on either side of the river. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+Yes. If you’re in Madison or St. Clair County, the [same day rate](https://get-lumic.com/st-louis/metro-east/#on-site-review) applies as in St. Louis. You get a written proposal either way.
 
 ## Related
 

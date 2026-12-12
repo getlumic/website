@@ -58,7 +58,7 @@ On-site work $1,500/day, credited toward phase one. On-site reviews are for Grea
 
 ### The build.
 
-Before you start relying on it, put the software through a day’s work. Your team checks the results and makes sure the right person can approve each entry.
+lumic builds the agent or custom tool in your own systems. You know how last week’s work turned out, so you can run it again and compare the results.
 
 lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
@@ -76,7 +76,7 @@ Managed AI from $250 to $5,000 a month, depending on scope.
 
 ### Does lumic work outside St. Louis?
 
-Yes. You can work with lumic by video anywhere in the United States. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+Yes. You can work with lumic by video anywhere in the United States. If you’d like an engineer to come to you, see the [day rate and travel costs](https://get-lumic.com/st-louis/#on-site-review). Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ### What is an FDE?
 

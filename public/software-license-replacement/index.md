@@ -56,9 +56,9 @@ lumic sits with your team while they do the work and writes every step, rule and
 
 lumic designs the new tool from scratch, with its own screens and colors. Nothing gets copied from the old vendor.
 
-### Test each part
+### Plan the build
 
-How do you know a report is right? You could compare it with last month’s figures. Each small part of the build gets a check like that.
+You and the engineer decide what to build and how you’ll check each part. For a report, you could compare the numbers with last month’s figures.
 
 ### Check the plan
 
@@ -91,7 +91,7 @@ No, lumic leaves your ERP alone. It’s the add-on licenses, per-seat subscripti
 
 ### What does consulting cost?
 
-The 20-minute call is free. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
+The 20-minute call is free. If you’d like an engineer at your office, check the [day rate and travel costs](https://get-lumic.com/software-license-replacement/#on-site-review). lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 ### Can lumic just advise, without building anything?
 

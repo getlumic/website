@@ -163,7 +163,7 @@ QuickBooks Online and QuickBooks Desktop, NetSuite, Sage 100, Sage Intacct, Micr
 
 ### Does lumic work with businesses outside St. Louis?
 
-Yes. You can work with lumic by video anywhere in the United States. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+Yes. You can work with lumic by video anywhere in the United States. If you’d like an engineer to come to you, see the [day rate and travel costs](https://get-lumic.com/systems/#on-site-review). Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ## Related
 

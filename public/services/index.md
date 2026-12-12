@@ -17,7 +17,7 @@ A customer emails an order. How many times does someone type in the same part nu
 
 ## Consulting, training and evaluations.
 
-Want a second opinion on a job before you build anything? Book an engineer by the hour for an evaluation, a working session or team training by video. You can stop there.
+You can spend an hour on a video call with an engineer and leave it there. Bring a job to evaluate, work through a problem or arrange training for your team.
 
 - [AI consulting by the hour](https://get-lumic.com/ai-consulting/)
 
@@ -31,7 +31,7 @@ Ask the person who enters the order to show you every step. That’s where lumic
 
 ### Order desk and customer service
 
-Do you type up a sales order every time a purchase order comes in by email? An agent can read both the email and the purchase order, leaving you a draft sales order and a reply to check and send.
+If you get a purchase order by email, you can check the draft sales order and reply together. The agent reads the email and the attachment and prepares both for you.
 
 - Orders and replies drafted
 - A person sends every reply
@@ -47,7 +47,7 @@ How much did the customer pay last time? An AI assistant can look that up in you
 
 ### AI agent skills
 
-What would it take to give your AI assistant one of these jobs? lumic writes out the steps, supplies any tools the job needs and sets out what a person has to approve.
+You can give your AI assistant a job your team already knows how to do. lumic writes down the steps, provides the tools and spells out what a person needs to approve.
 
 - A setup fee, then a monthly fee
 - A person approves what matters
@@ -83,7 +83,7 @@ Vendor bills, remittances and ACH detail, purchase orders and customer emails: r
 
 ### Live dashboards
 
-Do you start the morning with an ERP export? A read-only dashboard shows sales and margin, receivables, purchasing, job costs and consolidated financials as they stand now.
+You can see where sales, margin and receivables stand without pulling a fresh ERP export. The same read-only dashboard covers purchasing, job costs and consolidated financials.
 
 - Live, on your own data
 - Nothing posts from a dashboard
@@ -136,7 +136,7 @@ Runs in: the ERP
 
 [Month-end close](https://get-lumic.com/services/month-end-close/)
 
-What happens to an order after your customer places it? lumic can carry the details from the order desk through purchasing, production and freight, even if those systems don’t talk to one another.
+Your team can follow an order from the order desk through purchasing, production and freight, even when each department uses different software.
 
 [See the full portfolio](https://get-lumic.com/portfolio/)
 

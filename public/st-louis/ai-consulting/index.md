@@ -124,7 +124,7 @@ The method in full: [How lumic works](https://get-lumic.com/how-lumic-works/). T
 
 ### Does lumic offer AI consulting in St. Louis?
 
-Yes. lumic is based in St. Louis, Missouri. A free call gives the engineer a chance to ask about the job before you decide whether to book a review. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+Yes. lumic is based in St. Louis, Missouri. A free call gives the engineer a chance to ask about the job before you decide whether to book an [on-site review](https://get-lumic.com/st-louis/ai-consulting/#on-site-review).
 
 ### Does lumic build the software as well as advise you?
 
@@ -156,7 +156,7 @@ Your team picks who can sign off. By default, the agent leaves the entry in draf
 
 ### Which areas does lumic serve?
 
-Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. The area in full: [St. Louis](https://get-lumic.com/st-louis/).
+The [on-site review](https://get-lumic.com/st-louis/ai-consulting/#on-site-review) is available in St. Louis City and in St. Louis, St. Charles, Jefferson and Franklin counties in Missouri. On the Illinois side, it covers Madison and St. Clair counties. See the [full St. Louis service area](https://get-lumic.com/st-louis/).
 
 ## Related
 

@@ -57,7 +57,7 @@ Ask each firm what happens after go-live and who pays for it. A price for advice
 
 ### Who comes for the on-site day?
 
-A senior engineer leads the review. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+You’ll work with a senior engineer. If you’d like to meet at your office, see the [day rate and travel costs](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/#on-site-review).
 
 ### Which Metro East towns does the on-site day cover?
 

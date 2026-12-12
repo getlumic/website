@@ -51,7 +51,7 @@ Look for the work that takes your staff the most time by hand. What would it cos
 
 ### Does it work with the systems the team already runs?
 
-Where does an order come in, and where does your staff enter it? That tells the engineer what the agent would read and write in your ERP, accounting software, email, spreadsheets or cloud apps.
+An order might arrive by email and end up in your ERP. The engineer traces the steps in between to see what the agent needs to read or write.
 
 ### Who approves what the agent does?
 
@@ -88,7 +88,7 @@ Can the AI in your ERP already do the job? Use it if you can. A custom agent may
 
 ### How does hourly consulting work?
 
-What could your staff get done with an hour of an engineer’s time? Bring a job you do by hand to a video call. You’ll get the notes in writing.
+You can bring a job your staff does by hand to a video call with an engineer. You pay by the hour and get the notes in writing.
 
 ### Do I have to hire lumic to build afterward?
 
@@ -96,11 +96,11 @@ No. Plenty of teams only want the evaluation. If a build makes sense, lumic writ
 
 ### Does lumic only work in St. Louis?
 
-No. You can work with lumic by video anywhere in the United States. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+No. You can work with lumic by video anywhere in the United States. If you’d rather meet in person, see the [day rate and travel costs](https://get-lumic.com/ai-consulting/#on-site-review).
 
 ### What will you pay for a day with an engineer?
 
-The consultation before it is free. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Details: [Pricing](https://get-lumic.com/pricing/).
+The day costs $1,500, which counts toward your build. You’ll find the [travel terms](https://get-lumic.com/ai-consulting/#on-site-review) for visits outside Greater St. Louis with the day rate. Details: [Pricing](https://get-lumic.com/pricing/).
 
 Start with the free stack evaluation. If nothing’s worth replacing, lumic will tell you that too.
 

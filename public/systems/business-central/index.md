@@ -91,7 +91,7 @@ No. The agent works inside the Business Central you run. Microsoft’s built-in 
 
 ### How does a Business Central project start?
 
-Start with a 20-minute call. Your team can record the job on screen for a remote review. The engineer then sends a written proposal. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+You can show an engineer the job on a screen recording or book an [on-site review](https://get-lumic.com/systems/business-central/#on-site-review). Either way, you start with a free 20-minute call and get a written proposal.
 
 ### Free consultation.
 

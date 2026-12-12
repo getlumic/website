@@ -40,7 +40,7 @@ Profiles: https://www.linkedin.com/company/get-lumic | https://github.com/getlum
 ## How an engagement runs
 Consult, build, run.
 - A free 20-minute call.
-- Consult: You can start with a free stack evaluation or pay for an hour of consulting. Ask about a day on site if that suits the work better. After a custom build, Managed AI covers the upkeep. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. AI consulting: https://get-lumic.com/ai-consulting/ ; Remote AI automation: https://get-lumic.com/remote-ai-automation/
+- Consult: You can start with a free stack evaluation or pay for an hour of consulting. Ask about a day on site if that suits the work better. After a custom build, Managed AI covers the upkeep. Day rate and travel costs: https://get-lumic.com/pricing/#on-site-review AI consulting: https://get-lumic.com/ai-consulting/ ; Remote AI automation: https://get-lumic.com/remote-ai-automation/
 - Build: lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Software license replacement: https://get-lumic.com/software-license-replacement/ ; AI implementation: https://get-lumic.com/ai-implementation/
 - Run: After launch, the Managed AI retainer is the monthly fee for ongoing support. Managed AI services: https://get-lumic.com/managed-ai/
 - The prices are in "lumic at a glance" above and at https://get-lumic.com/pricing/
@@ -145,7 +145,7 @@ lumic's leadership is finance trained and based in St. Louis. They have done the
 
 ## On-site area
 On site in Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois.
-On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+Day rate and travel costs: https://get-lumic.com/pricing/#on-site-review
 
 ## Pricing details
 - The monthly fee: lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. The monthly fee covers the work after go-live, including the monthly tests. The managed part is simple. lumic checks the agent every day and keeps the logs, then uses what it sees to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You'll get a report each month on how it went.
@@ -473,7 +473,7 @@ On-site work $1,500/day, credited toward phase one. On-site reviews are for Grea
 
 ### The build.
 
-Before you start relying on it, put the software through a day’s work. Your team checks the results and makes sure the right person can approve each entry.
+lumic builds the agent or custom tool in your own systems. You know how last week’s work turned out, so you can run it again and compare the results.
 
 lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
@@ -538,7 +538,7 @@ For a single job, it may be a matter of weeks. Your written proposal gives you t
 
 ### What does an AI implementation cost?
 
-Free consultation. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Managed AI from $250 to $5,000 a month, depending on scope. Final pricing depends on your workflow and systems. These figures are starting points, not quotes. Details: [Pricing](https://get-lumic.com/pricing/).
+The 20-minute call is free. For a visit to your office, see the [day rate and travel costs](https://get-lumic.com/ai-implementation/#on-site-review). lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Managed AI from $250 to $5,000 a month, depending on scope. Final pricing depends on your workflow and systems. These figures are starting points, not quotes. Details: [Pricing](https://get-lumic.com/pricing/).
 
 ## Related
 
@@ -671,7 +671,7 @@ lumic is based in St. Louis. Its FDEs come on site across [Greater St. Louis](ht
 
 ### What does lumic do for you once an AI agent goes live?
 
-An AI agent that lumic built for one job and runs. The managed part is simple. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves anything before it posts. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
+lumic checks the agent daily, fixes problems and sends you a report every month. If a vendor changes the layout of a bill, for example, the engineer can check the logs and adjust how the agent reads it. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 ### Can you stop the agent if something goes wrong?
 
@@ -762,7 +762,7 @@ Look for the work that takes your staff the most time by hand. What would it cos
 
 ### Does it work with the systems the team already runs?
 
-Where does an order come in, and where does your staff enter it? That tells the engineer what the agent would read and write in your ERP, accounting software, email, spreadsheets or cloud apps.
+An order might arrive by email and end up in your ERP. The engineer traces the steps in between to see what the agent needs to read or write.
 
 ### Who approves what the agent does?
 
@@ -799,7 +799,7 @@ Can the AI in your ERP already do the job? Use it if you can. A custom agent may
 
 ### How does hourly consulting work?
 
-What could your staff get done with an hour of an engineer’s time? Bring a job you do by hand to a video call. You’ll get the notes in writing.
+You can bring a job your staff does by hand to a video call with an engineer. You pay by the hour and get the notes in writing.
 
 ### Do I have to hire lumic to build afterward?
 
@@ -807,11 +807,11 @@ No. Plenty of teams only want the evaluation. If a build makes sense, lumic writ
 
 ### Does lumic only work in St. Louis?
 
-No. You can work with lumic by video anywhere in the United States. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+No. You can work with lumic by video anywhere in the United States. If you’d rather meet in person, see the [day rate and travel costs](https://get-lumic.com/ai-consulting/#on-site-review).
 
 ### What will you pay for a day with an engineer?
 
-The consultation before it is free. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Details: [Pricing](https://get-lumic.com/pricing/).
+The day costs $1,500, which counts toward your build. You’ll find the [travel terms](https://get-lumic.com/ai-consulting/#on-site-review) for visits outside Greater St. Louis with the day rate. Details: [Pricing](https://get-lumic.com/pricing/).
 
 Start with the free stack evaluation. If nothing’s worth replacing, lumic will tell you that too.
 
@@ -896,9 +896,9 @@ lumic sits with your team while they do the work and writes every step, rule and
 
 lumic designs the new tool from scratch, with its own screens and colors. Nothing gets copied from the old vendor.
 
-### Test each part
+### Plan the build
 
-How do you know a report is right? You could compare it with last month’s figures. Each small part of the build gets a check like that.
+You and the engineer decide what to build and how you’ll check each part. For a report, you could compare the numbers with last month’s figures.
 
 ### Check the plan
 
@@ -931,7 +931,7 @@ No, lumic leaves your ERP alone. It’s the add-on licenses, per-seat subscripti
 
 ### What does consulting cost?
 
-The 20-minute call is free. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
+The 20-minute call is free. If you’d like an engineer at your office, check the [day rate and travel costs](https://get-lumic.com/software-license-replacement/#on-site-review). lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 ### Can lumic just advise, without building anything?
 
@@ -1117,7 +1117,7 @@ A customer emails an order. How many times does someone type in the same part nu
 
 ## Consulting, training and evaluations.
 
-Want a second opinion on a job before you build anything? Book an engineer by the hour for an evaluation, a working session or team training by video. You can stop there.
+You can spend an hour on a video call with an engineer and leave it there. Bring a job to evaluate, work through a problem or arrange training for your team.
 
 - [AI consulting by the hour](https://get-lumic.com/ai-consulting/)
 
@@ -1131,7 +1131,7 @@ Ask the person who enters the order to show you every step. That’s where lumic
 
 ### Order desk and customer service
 
-Do you type up a sales order every time a purchase order comes in by email? An agent can read both the email and the purchase order, leaving you a draft sales order and a reply to check and send.
+If you get a purchase order by email, you can check the draft sales order and reply together. The agent reads the email and the attachment and prepares both for you.
 
 - Orders and replies drafted
 - A person sends every reply
@@ -1147,7 +1147,7 @@ How much did the customer pay last time? An AI assistant can look that up in you
 
 ### AI agent skills
 
-What would it take to give your AI assistant one of these jobs? lumic writes out the steps, supplies any tools the job needs and sets out what a person has to approve.
+You can give your AI assistant a job your team already knows how to do. lumic writes down the steps, provides the tools and spells out what a person needs to approve.
 
 - A setup fee, then a monthly fee
 - A person approves what matters
@@ -1183,7 +1183,7 @@ Vendor bills, remittances and ACH detail, purchase orders and customer emails: r
 
 ### Live dashboards
 
-Do you start the morning with an ERP export? A read-only dashboard shows sales and margin, receivables, purchasing, job costs and consolidated financials as they stand now.
+You can see where sales, margin and receivables stand without pulling a fresh ERP export. The same read-only dashboard covers purchasing, job costs and consolidated financials.
 
 - Live, on your own data
 - Nothing posts from a dashboard
@@ -1236,7 +1236,7 @@ Runs in: the ERP
 
 [Month-end close](https://get-lumic.com/services/month-end-close/)
 
-What happens to an order after your customer places it? lumic can carry the details from the order desk through purchasing, production and freight, even if those systems don’t talk to one another.
+Your team can follow an order from the order desk through purchasing, production and freight, even when each department uses different software.
 
 [See the full portfolio](https://get-lumic.com/portfolio/)
 
@@ -2597,7 +2597,7 @@ You can book an engineer by the hour for a video call anywhere in the United Sta
 
 ### The build.
 
-Before you start relying on it, put the software through a day’s work. Your team checks the results and makes sure the right person can approve each entry.
+lumic builds the agent or custom tool in your own systems. You know how last week’s work turned out, so you can run it again and compare the results. Before you agree to the build, you’ll see what it costs and how long it will take, in writing.
 
 - [Replacing software licenses](https://get-lumic.com/software-license-replacement/) [Custom builds](https://get-lumic.com/ai-implementation/)
 
@@ -2847,7 +2847,7 @@ lumic is a Forward Deployed Engineering firm based in St. Louis, Missouri. Its F
 
 ### Does lumic need to visit in person?
 
-No. A few hours of screen recordings let the engineer follow the work without coming to your office. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+No. A recording of the job is often enough. If you’d like an engineer to visit your office instead, see the [day rate and travel costs](https://get-lumic.com/remote-ai-automation/#on-site-review).
 
 ### What does your team need to record?
 
@@ -2867,7 +2867,7 @@ No. lumic does not sell software for you to configure. Its FDEs build the agent 
 
 ### Where is lumic based?
 
-In St. Louis, Missouri. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+lumic is based in St. Louis, Missouri. If you’d like an engineer to visit your office, see the [day rate and travel costs](https://get-lumic.com/remote-ai-automation/#on-site-review).
 
 ## Related
 
@@ -3596,7 +3596,7 @@ On-site work $1,500/day, credited toward phase one. On-site reviews are for Grea
 
 ### The build.
 
-Before you start relying on it, put the software through a day’s work. Your team checks the results and makes sure the right person can approve each entry.
+lumic builds the agent or custom tool in your own systems. You know how last week’s work turned out, so you can run it again and compare the results.
 
 lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
@@ -3614,7 +3614,7 @@ Managed AI from $250 to $5,000 a month, depending on scope.
 
 ### Does lumic work outside St. Louis?
 
-Yes. You can work with lumic by video anywhere in the United States. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+Yes. You can work with lumic by video anywhere in the United States. If you’d like an engineer to come to you, see the [day rate and travel costs](https://get-lumic.com/st-louis/#on-site-review). Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ### What is an FDE?
 
@@ -3786,7 +3786,7 @@ The method in full: [How lumic works](https://get-lumic.com/how-lumic-works/). T
 
 ### Does lumic offer AI consulting in St. Louis?
 
-Yes. lumic is based in St. Louis, Missouri. A free call gives the engineer a chance to ask about the job before you decide whether to book a review. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+Yes. lumic is based in St. Louis, Missouri. A free call gives the engineer a chance to ask about the job before you decide whether to book an [on-site review](https://get-lumic.com/st-louis/ai-consulting/#on-site-review).
 
 ### Does lumic build the software as well as advise you?
 
@@ -3818,7 +3818,7 @@ Your team picks who can sign off. By default, the agent leaves the entry in draf
 
 ### Which areas does lumic serve?
 
-Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. The area in full: [St. Louis](https://get-lumic.com/st-louis/).
+The [on-site review](https://get-lumic.com/st-louis/ai-consulting/#on-site-review) is available in St. Louis City and in St. Louis, St. Charles, Jefferson and Franklin counties in Missouri. On the Illinois side, it covers Madison and St. Clair counties. See the [full St. Louis service area](https://get-lumic.com/st-louis/).
 
 ## Related
 
@@ -3957,7 +3957,7 @@ No. The agent works inside the software a team already runs, using its API where
 
 ### Can lumic come on site?
 
-Yes. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+Yes. If you’d like an engineer to visit your office, see the [day rate and travel costs](https://get-lumic.com/st-louis/ai-automation/#on-site-review). You can also work by video. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ### How does a project start?
 
@@ -4110,7 +4110,7 @@ Belleville, Edwardsville, Collinsville, O’Fallon and Alton, among others. Thes
 
 ### Is the on-site day the same in Illinois?
 
-Yes. Madison and St. Clair counties are part of Greater St. Louis. The day rate and written proposal are the same on either side of the river. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+Yes. If you’re in Madison or St. Clair County, the [same day rate](https://get-lumic.com/st-louis/metro-east/#on-site-review) applies as in St. Louis. You get a written proposal either way.
 
 ## Related
 
@@ -4219,7 +4219,7 @@ A consultant advises and leaves. An FDE builds the work inside your own systems 
 
 ### Where are lumic’s FDEs based?
 
-In St. Louis, Missouri. You can work with lumic by video anywhere in the United States. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+In St. Louis, Missouri. You can arrange an [on-site review](https://get-lumic.com/forward-deployed-engineers/#on-site-review) or show the engineer the work by video from anywhere in the United States. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ### What do lumic’s FDEs build?
 
@@ -4397,7 +4397,7 @@ lumic does not sell software to configure yourself. lumic’s Forward Deployed E
 
 ### What does it cost to start?
 
-Free consultation. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Managed AI from $250 to $5,000 a month, depending on scope. Final pricing depends on your workflow and systems. These figures are starting points, not quotes. Details: [Pricing](https://get-lumic.com/pricing/).
+The 20-minute call is free. For a visit to your office, see the [day rate and travel costs](https://get-lumic.com/forward-deployed-engineers/small-business/#on-site-review). lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Managed AI from $250 to $5,000 a month, depending on scope. Final pricing depends on your workflow and systems. These figures are starting points, not quotes. Details: [Pricing](https://get-lumic.com/pricing/).
 
 ### Free consultation.
 
@@ -4492,7 +4492,7 @@ It depends on the job. Free consultation. On-site work $1,500/day, credited towa
 
 ### Do you work outside St. Louis?
 
-Yes. You can work with lumic by video anywhere in the United States. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+Yes. You can work with lumic by video anywhere in the United States. If you’d like an engineer to come to you, see the [day rate and travel costs](https://get-lumic.com/faq/#on-site-review). Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ### Does lumic sell software?
 
@@ -4709,7 +4709,7 @@ QuickBooks Online and QuickBooks Desktop, NetSuite, Sage 100, Sage Intacct, Micr
 
 ### Does lumic work with businesses outside St. Louis?
 
-Yes. You can work with lumic by video anywhere in the United States. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+Yes. You can work with lumic by video anywhere in the United States. If you’d like an engineer to come to you, see the [day rate and travel costs](https://get-lumic.com/systems/#on-site-review). Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ## Related
 
@@ -5079,7 +5079,7 @@ Sales, margin, receivables and purchasing read live from Sage 100, so nobody exp
 
 ## On site in St. Louis. Remote anywhere in the United States.
 
-lumic is based in St. Louis and works on site across Greater St. Louis, Missouri and Illinois. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. See [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+lumic is based in St. Louis. You can book an [on-site review](https://get-lumic.com/systems/sage-100/#on-site-review) or show the engineer how your team uses Sage 100 by video. See [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ## Sage 100 and AI, in plain answers.
 
@@ -5101,7 +5101,7 @@ No. lumic does not sell software to configure yourself. Its FDEs build an agent 
 
 ### Can lumic work with a Sage 100 business outside St. Louis?
 
-Yes. You can work with lumic by video anywhere in the United States. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+Yes. You can book a video call from anywhere in the United States. If you prefer to meet in person, check the [day rate and travel costs](https://get-lumic.com/systems/sage-100/#on-site-review).
 
 ### Free consultation.
 
@@ -5567,7 +5567,7 @@ No. The agent works inside the Business Central you run. Microsoft’s built-in 
 
 ### How does a Business Central project start?
 
-Start with a 20-minute call. Your team can record the job on screen for a remote review. The engineer then sends a written proposal. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+You can show an engineer the job on a screen recording or book an [on-site review](https://get-lumic.com/systems/business-central/#on-site-review). Either way, you start with a free 20-minute call and get a written proposal.
 
 ### Free consultation.
 
@@ -5707,7 +5707,7 @@ No. The agent works inside the Acumatica you run. Acumatica’s built-in feature
 
 ### How does an Acumatica project start?
 
-Start with a 20-minute call. Your team can record the job on screen for a remote review. The engineer then sends a written proposal. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+You can show an engineer the job on a screen recording or book an [on-site review](https://get-lumic.com/systems/acumatica/#on-site-review). Either way, you start with a free 20-minute call and get a written proposal.
 
 ### Free consultation.
 
@@ -5847,7 +5847,7 @@ No. The agent works inside the Xero you run. Xero’s built-in features fit when
 
 ### How does a Xero project start?
 
-Start with a 20-minute call. Your team can record the job on screen for a remote review. The engineer then sends a written proposal. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+You can show an engineer the job on a screen recording or book an [on-site review](https://get-lumic.com/systems/xero/#on-site-review). Either way, you start with a free 20-minute call and get a written proposal.
 
 ### Free consultation.
 
@@ -6196,7 +6196,7 @@ On-site work $1,500/day, credited toward phase one. On-site reviews are for Grea
 
 ### The build.
 
-Before you start relying on it, put the software through a day’s work. Your team checks the results and makes sure the right person can approve each entry.
+lumic builds the agent or custom tool in your own systems. You know how last week’s work turned out, so you can run it again and compare the results.
 
 lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
@@ -6640,7 +6640,7 @@ See the work: [every agent and dashboard in the portfolio](https://get-lumic.com
 
 ### Does an AI consultant in St. Louis need to be local?
 
-Not always. A screen recording can show an engineer where your staff has to stop and check an order. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+Not always. A screen recording can show an engineer where your staff has to stop and check an order. You can also book an [on-site review](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/#on-site-review).
 
 ### What is the difference between an AI consultant and an FDE?
 
@@ -6737,7 +6737,7 @@ Ask each firm what happens after go-live and who pays for it. A price for advice
 
 ### Who comes for the on-site day?
 
-A senior engineer leads the review. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+You’ll work with a senior engineer. If you’d like to meet at your office, see the [day rate and travel costs](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/#on-site-review).
 
 ### Which Metro East towns does the on-site day cover?
 

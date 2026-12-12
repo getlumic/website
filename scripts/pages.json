@@ -166,8 +166,8 @@
         },
         {
           "q": "What does an AI implementation cost?",
-          "a": "Free consultation. {{onsite}} {{billing}} Managed AI from $250 to $5,000 a month, depending on scope. Final pricing depends on your workflow and systems. These figures are starting points, not quotes.",
-          "html": "Free consultation. {{onsite}} {{billing}} Managed AI from $250 to $5,000 a month, depending on scope. Final pricing depends on your workflow and systems. These figures are starting points, not quotes. Details: <a href=\"/pricing/\">Pricing</a>."
+          "a": "The 20-minute call is free. For a visit to your office, see the day rate and travel costs. {{billing}} Managed AI from $250 to $5,000 a month, depending on scope. Final pricing depends on your workflow and systems. These figures are starting points, not quotes.",
+          "html": "The 20-minute call is free. For a visit to your office, see the <a href=\"#on-site-review\">day rate and travel costs</a>. {{billing}} Managed AI from $250 to $5,000 a month, depending on scope. Final pricing depends on your workflow and systems. These figures are starting points, not quotes. Details: <a href=\"/pricing/\">Pricing</a>."
         }
       ]
     },
@@ -183,7 +183,7 @@
       "faq": [
         {
           "q": "What does lumic do for you once an AI agent goes live?",
-          "a": "An AI agent that lumic built for one job and runs. The managed part is simple. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You'll get a report each month on how it went. A person on your team approves anything before it posts. {{billing}}"
+          "a": "lumic checks the agent daily, fixes problems and sends you a report every month. If a vendor changes the layout of a bill, for example, the engineer can check the logs and adjust how the agent reads it. {{billing}}"
         },
         {
           "q": "Can you stop the agent if something goes wrong?",
@@ -208,7 +208,7 @@
       "faq": [
         {
           "q": "How does hourly consulting work?",
-          "a": "What could your staff get done with an hour of an engineer’s time? Bring a job you do by hand to a video call. You’ll get the notes in writing."
+          "a": "You can bring a job your staff does by hand to a video call with an engineer. You pay by the hour and get the notes in writing."
         },
         {
           "q": "Do I have to hire lumic to build afterward?",
@@ -216,12 +216,13 @@
         },
         {
           "q": "Does lumic only work in St. Louis?",
-          "a": "No. You can work with lumic by video anywhere in the United States. {{onsite}}"
+          "a": "No. You can work with lumic by video anywhere in the United States. If you’d rather meet in person, see the day rate and travel costs.",
+          "html": "No. You can work with lumic by video anywhere in the United States. If you’d rather meet in person, see the <a href=\"#on-site-review\">day rate and travel costs</a>."
         },
         {
           "q": "What will you pay for a day with an engineer?",
-          "a": "The consultation before it is free. {{onsite}} {{billing}}",
-          "html": "The consultation before it is free. {{onsite}} {{billing}} Details: <a href=\"/pricing/\">Pricing</a>."
+          "a": "The day costs $1,500, which counts toward your build. You’ll find the travel terms for visits outside Greater St. Louis with the day rate.",
+          "html": "The day costs $1,500, which counts toward your build. You’ll find the <a href=\"#on-site-review\">travel terms</a> for visits outside Greater St. Louis with the day rate. Details: <a href=\"/pricing/\">Pricing</a>."
         }
       ]
     },
@@ -246,7 +247,8 @@
         },
         {
           "q": "What does consulting cost?",
-          "a": "The 20-minute call is free. {{onsite}} {{billing}}"
+          "a": "The 20-minute call is free. If you’d like an engineer at your office, check the day rate and travel costs. {{billing}}",
+          "html": "The 20-minute call is free. If you’d like an engineer at your office, check the <a href=\"#on-site-review\">day rate and travel costs</a>. {{billing}}"
         },
         {
           "q": "Can lumic just advise, without building anything?",
@@ -497,7 +499,8 @@
       "faq": [
         {
           "q": "Does lumic need to visit in person?",
-          "a": "No. A few hours of screen recordings let the engineer follow the work without coming to your office. {{onsite}}"
+          "a": "No. A recording of the job is often enough. If you’d like an engineer to visit your office instead, see the day rate and travel costs.",
+          "html": "No. A recording of the job is often enough. If you’d like an engineer to visit your office instead, see the <a href=\"#on-site-review\">day rate and travel costs</a>."
         },
         {
           "q": "What does your team need to record?",
@@ -517,7 +520,8 @@
         },
         {
           "q": "Where is lumic based?",
-          "a": "In St. Louis, Missouri. {{onsite}}"
+          "a": "lumic is based in St. Louis, Missouri. If you’d like an engineer to visit your office, see the day rate and travel costs.",
+          "html": "lumic is based in St. Louis, Missouri. If you’d like an engineer to visit your office, see the <a href=\"#on-site-review\">day rate and travel costs</a>."
         }
       ]
     },
@@ -583,8 +587,8 @@
       "faq": [
         {
           "q": "Does lumic work outside St. Louis?",
-          "a": "Yes. You can work with lumic by video anywhere in the United States. {{onsite}}",
-          "html": "Yes. You can work with lumic by video anywhere in the United States. {{onsite}} Details: <a href=\"/remote-ai-automation/\">remote AI automation</a>."
+          "a": "Yes. You can work with lumic by video anywhere in the United States. If you’d like an engineer to come to you, see the day rate and travel costs.",
+          "html": "Yes. You can work with lumic by video anywhere in the United States. If you’d like an engineer to come to you, see the <a href=\"#on-site-review\">day rate and travel costs</a>. Details: <a href=\"/remote-ai-automation/\">remote AI automation</a>."
         },
         {
           "q": "What is an FDE?",
@@ -617,7 +621,8 @@
       "faq": [
         {
           "q": "Does lumic offer AI consulting in St. Louis?",
-          "a": "Yes. lumic is based in St. Louis, Missouri. A free call gives the engineer a chance to ask about the job before you decide whether to book a review. {{onsite}}"
+          "a": "Yes. lumic is based in St. Louis, Missouri. A free call gives the engineer a chance to ask about the job before you decide whether to book an on-site review.",
+          "html": "Yes. lumic is based in St. Louis, Missouri. A free call gives the engineer a chance to ask about the job before you decide whether to book an <a href=\"#on-site-review\">on-site review</a>."
         },
         {
           "q": "Does lumic build the software as well as advise you?",
@@ -650,8 +655,8 @@
         },
         {
           "q": "Which areas does lumic serve?",
-          "a": "Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. {{onsite}}",
-          "html": "Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. {{onsite}} The area in full: <a href=\"/st-louis/\">St. Louis</a>."
+          "a": "The on-site review is available in St. Louis City and in St. Louis, St. Charles, Jefferson and Franklin counties in Missouri. On the Illinois side, it covers Madison and St. Clair counties. See the full St. Louis service area.",
+          "html": "The <a href=\"#on-site-review\">on-site review</a> is available in St. Louis City and in St. Louis, St. Charles, Jefferson and Franklin counties in Missouri. On the Illinois side, it covers Madison and St. Clair counties. See the <a href=\"/st-louis/\">full St. Louis service area</a>."
         }
       ]
     },
@@ -686,8 +691,8 @@
         },
         {
           "q": "Can lumic come on site?",
-          "a": "Yes. {{onsite}}",
-          "html": "Yes. {{onsite}} Details: <a href=\"/remote-ai-automation/\">remote AI automation</a>."
+          "a": "Yes. If you’d like an engineer to visit your office, see the day rate and travel costs. You can also work by video.",
+          "html": "Yes. If you’d like an engineer to visit your office, see the <a href=\"#on-site-review\">day rate and travel costs</a>. You can also work by video. Details: <a href=\"/remote-ai-automation/\">remote AI automation</a>."
         },
         {
           "q": "How does a project start?",
@@ -715,7 +720,8 @@
         },
         {
           "q": "Is the on-site day the same in Illinois?",
-          "a": "Yes. Madison and St. Clair counties are part of Greater St. Louis. The day rate and written proposal are the same on either side of the river. {{onsite}}"
+          "a": "Yes. If you’re in Madison or St. Clair County, the same day rate applies as in St. Louis. You get a written proposal either way.",
+          "html": "Yes. If you’re in Madison or St. Clair County, the <a href=\"#on-site-review\">same day rate</a> applies as in St. Louis. You get a written proposal either way."
         }
       ]
     },
@@ -739,8 +745,8 @@
         },
         {
           "q": "Where are lumic's FDEs based?",
-          "a": "In St. Louis, Missouri. You can work with lumic by video anywhere in the United States. {{onsite}}",
-          "html": "In St. Louis, Missouri. You can work with lumic by video anywhere in the United States. {{onsite}} Details: <a href=\"/remote-ai-automation/\">remote AI automation</a>."
+          "a": "In St. Louis, Missouri. You can arrange an on-site review or show the engineer the work by video from anywhere in the United States.",
+          "html": "In St. Louis, Missouri. You can arrange an <a href=\"#on-site-review\">on-site review</a> or show the engineer the work by video from anywhere in the United States. Details: <a href=\"/remote-ai-automation/\">remote AI automation</a>."
         },
         {
           "q": "What do lumic's FDEs build?",
@@ -777,8 +783,8 @@
         },
         {
           "q": "What does it cost to start?",
-          "a": "Free consultation. {{onsite}} {{billing}} Managed AI from $250 to $5,000 a month, depending on scope. Final pricing depends on your workflow and systems. These figures are starting points, not quotes.",
-          "html": "Free consultation. {{onsite}} {{billing}} Managed AI from $250 to $5,000 a month, depending on scope. Final pricing depends on your workflow and systems. These figures are starting points, not quotes. Details: <a href=\"/pricing/\">Pricing</a>."
+          "a": "The 20-minute call is free. For a visit to your office, see the day rate and travel costs. {{billing}} Managed AI from $250 to $5,000 a month, depending on scope. Final pricing depends on your workflow and systems. These figures are starting points, not quotes.",
+          "html": "The 20-minute call is free. For a visit to your office, see the <a href=\"#on-site-review\">day rate and travel costs</a>. {{billing}} Managed AI from $250 to $5,000 a month, depending on scope. Final pricing depends on your workflow and systems. These figures are starting points, not quotes. Details: <a href=\"/pricing/\">Pricing</a>."
         }
       ]
     },
@@ -821,8 +827,8 @@
         },
         {
           "q": "Does lumic work with businesses outside St. Louis?",
-          "a": "Yes. You can work with lumic by video anywhere in the United States. {{onsite}}",
-          "html": "Yes. You can work with lumic by video anywhere in the United States. {{onsite}} Details: <a href=\"/remote-ai-automation/\">remote AI automation</a>."
+          "a": "Yes. You can work with lumic by video anywhere in the United States. If you’d like an engineer to come to you, see the day rate and travel costs.",
+          "html": "Yes. You can work with lumic by video anywhere in the United States. If you’d like an engineer to come to you, see the <a href=\"#on-site-review\">day rate and travel costs</a>. Details: <a href=\"/remote-ai-automation/\">remote AI automation</a>."
         }
       ]
     },
@@ -895,7 +901,8 @@
         },
         {
           "q": "Can lumic work with a Sage 100 business outside St. Louis?",
-          "a": "Yes. You can work with lumic by video anywhere in the United States. {{onsite}}"
+          "a": "Yes. You can book a video call from anywhere in the United States. If you prefer to meet in person, check the day rate and travel costs.",
+          "html": "Yes. You can book a video call from anywhere in the United States. If you prefer to meet in person, check the <a href=\"#on-site-review\">day rate and travel costs</a>."
         }
       ]
     },
@@ -1006,7 +1013,8 @@
         },
         {
           "q": "How does a Business Central project start?",
-          "a": "Start with a 20-minute call. Your team can record the job on screen for a remote review. The engineer then sends a written proposal. {{onsite}}"
+          "a": "You can show an engineer the job on a screen recording or book an on-site review. Either way, you start with a free 20-minute call and get a written proposal.",
+          "html": "You can show an engineer the job on a screen recording or book an <a href=\"#on-site-review\">on-site review</a>. Either way, you start with a free 20-minute call and get a written proposal."
         }
       ]
     },
@@ -1040,7 +1048,8 @@
         },
         {
           "q": "How does an Acumatica project start?",
-          "a": "Start with a 20-minute call. Your team can record the job on screen for a remote review. The engineer then sends a written proposal. {{onsite}}"
+          "a": "You can show an engineer the job on a screen recording or book an on-site review. Either way, you start with a free 20-minute call and get a written proposal.",
+          "html": "You can show an engineer the job on a screen recording or book an <a href=\"#on-site-review\">on-site review</a>. Either way, you start with a free 20-minute call and get a written proposal."
         }
       ]
     },
@@ -1074,7 +1083,8 @@
         },
         {
           "q": "How does a Xero project start?",
-          "a": "Start with a 20-minute call. Your team can record the job on screen for a remote review. The engineer then sends a written proposal. {{onsite}}"
+          "a": "You can show an engineer the job on a screen recording or book an on-site review. Either way, you start with a free 20-minute call and get a written proposal.",
+          "html": "You can show an engineer the job on a screen recording or book an <a href=\"#on-site-review\">on-site review</a>. Either way, you start with a free 20-minute call and get a written proposal."
         }
       ]
     },
@@ -1195,7 +1205,8 @@
       "faq": [
         {
           "q": "Does an AI consultant in St. Louis need to be local?",
-          "a": "Not always. A screen recording can show an engineer where your staff has to stop and check an order. {{onsite}}"
+          "a": "Not always. A screen recording can show an engineer where your staff has to stop and check an order. You can also book an on-site review.",
+          "html": "Not always. A screen recording can show an engineer where your staff has to stop and check an order. You can also book an <a href=\"#on-site-review\">on-site review</a>."
         },
         {
           "q": "What is the difference between an AI consultant and an FDE?",
@@ -1219,7 +1230,8 @@
       "faq": [
         {
           "q": "Who comes for the on-site day?",
-          "a": "A senior engineer leads the review. {{onsite}}"
+          "a": "You’ll work with a senior engineer. If you’d like to meet at your office, see the day rate and travel costs.",
+          "html": "You’ll work with a senior engineer. If you’d like to meet at your office, see the <a href=\"#on-site-review\">day rate and travel costs</a>."
         },
         {
           "q": "Which Metro East towns does the on-site day cover?",
@@ -1331,8 +1343,8 @@
     },
     {
       "q": "Do you work outside St. Louis?",
-      "a": "Yes. You can work with lumic by video anywhere in the United States. {{onsite}}",
-      "html": "Yes. You can work with lumic by video anywhere in the United States. {{onsite}} Details: <a href=\"/remote-ai-automation/\">remote AI automation</a>."
+      "a": "Yes. You can work with lumic by video anywhere in the United States. If you’d like an engineer to come to you, see the day rate and travel costs.",
+      "html": "Yes. You can work with lumic by video anywhere in the United States. If you’d like an engineer to come to you, see the <a href=\"#on-site-review\">day rate and travel costs</a>. Details: <a href=\"/remote-ai-automation/\">remote AI automation</a>."
     },
     {
       "q": "Does lumic sell software?",
