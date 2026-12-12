@@ -136,8 +136,8 @@ TAGLINE = "Replacing expensive software licenses with custom solutions."
 NAV_LABELS = ["Consulting", "License replacement", "Services", "Managed AI", "How lumic works", "Pricing", "St. Louis"]
 # Home ladder (lumic Ops delta 3): four rungs under the hero, each with its first link (the shared four steps elsewhere are unchanged)
 HOME_LADDER_H2 = "Four ways to work with lumic."
-LADDER = ["Talk", "Learn", "Free stack evaluation", "Build"]
-STEP_LINKS = ["/ai-consulting/", "/ai-consulting/", "/software-license-replacement/#audit", "/ai-implementation/"]
+LADDER = ["Free stack evaluation", "Talk", "Learn", "Build"]
+STEP_LINKS = ["/software-license-replacement/#audit", "/ai-consulting/", "/ai-consulting/", "/ai-implementation/"]
 # Both hooks on home and the license page (Christian 2026-12-12; the hook in its scored sentence form, the other as the tagline)
 HOOKS = ["lumic is disrupting bloated legacy software.", "Replacing expensive software licenses with custom solutions."]
 SLR = "/software-license-replacement/"
@@ -148,10 +148,9 @@ EVAL_BODY = ("Send lumic the software and licenses your team pays for. You get a
              "what to cut and what to replace, and some of it will be to keep.")
 EVAL_BUTTON = "Book a free stack evaluation"
 # Delta 5 (Christian): the consulting front door and the two build pillars on home, word for word
-HOME_FRONT_DOOR = ("Not sure where to start? Book a free stack evaluation, an hour on Zoom, or a day in your office. lumic tells you "
-                   "plainly what's worth fixing.")
+HOME_FRONT_DOOR = "Not sure where to start? The 20-minute call is free, and lumic reviews the software you send in writing at no charge."
 HOME_PILLARS = ["Replacing expensive software licenses with custom solutions",
-                "If you're paying every year for an add-on or a pile of seats nobody really uses, lumic can build a tool you own that does the same job.",
+                "If you're paying every year for an add-on or a pile of seats nobody really uses, lumic can build a custom tool that does the same job.",
                 "AI workflow automation",
                 "lumic also automates the repetitive back-office work, like order entry and vendor bills, inside the ERP you already run. Someone on your team still signs off before anything posts."]
 HOME_HOOK = ("lumic is disrupting bloated legacy software. Replacing expensive software licenses with custom solutions sounds big, but it "
