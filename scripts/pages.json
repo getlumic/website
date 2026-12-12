@@ -3,15 +3,21 @@
   "nav": [
     {
       "label": "Consulting",
-      "href": "/consulting/"
+      "href": "/ai-consulting/"
+    },
+    {
+      "label": "License replacement",
+      "href": "/software-license-replacement/"
     },
     {
       "label": "Services",
-      "href": "/services/"
+      "href": "/services/",
+      "opt": true
     },
     {
       "label": "Managed AI",
-      "href": "/managed-ai/"
+      "href": "/managed-ai/",
+      "opt": true
     },
     {
       "label": "How lumic works",
@@ -46,12 +52,12 @@
       "href": "/managed-ai/"
     },
     {
-      "label": "Consulting",
-      "href": "/consulting/"
-    },
-    {
       "label": "AI consulting",
       "href": "/ai-consulting/"
+    },
+    {
+      "label": "Software license replacement",
+      "href": "/software-license-replacement/"
     },
     {
       "label": "AI agent skills",
@@ -156,44 +162,6 @@
   ],
   "pages": [
     {
-      "id": "consulting",
-      "path": "/consulting/",
-      "crumb": "Consulting",
-      "purpose": "the front door for buying lumic's time: hourly AI consulting over Zoom, a day in your office, team training, stack and workflow evaluations; replacing expensive software licenses with custom solutions (and saying when to keep a license); Managed AI after the build; consult, build, run; where lumic works",
-      "title": "AI consulting, training and evaluations by the hour | lumic",
-      "description": "Hire lumic by the hour or the day: Zoom calls, a day in your office, team training or a stack evaluation. Replacing expensive software licenses with custom solutions.",
-      "type": "WebPage",
-      "films": [],
-      "main_service": true,
-      "h1": "Hire lumic for AI consulting, by the hour or the day.",
-      "faq": [
-        {
-          "q": "Can I hire lumic just for a few hours?",
-          "a": "Yes. Hourly time over Zoom is its own engagement. Use it for one question or one tool, and stop there if that's all you need."
-        },
-        {
-          "q": "Does training need a build after it?",
-          "a": "No. Training stands on its own. A build only follows if your team finds a job worth building for and you ask for a proposal."
-        },
-        {
-          "q": "Will lumic always recommend replacing software?",
-          "a": "No. Plenty of licenses are worth what they cost, and the evaluation names them. A replacement is proposed only where a custom tool would do the same job on systems you already own."
-        },
-        {
-          "q": "What kinds of software can a custom tool replace?",
-          "a": "Tools bought for one narrow job are the usual candidates: seat-priced add-ons, report builders, document capture for bills, and scheduling or CRM extras. Your ERP and core accounting system stay; the custom tool works with them."
-        },
-        {
-          "q": "Do I have to be in St. Louis?",
-          "a": "No. Consulting, training and evaluations run over Zoom for a business anywhere in the United States. Only the day in your office needs you in Greater St. Louis, on the Missouri or Illinois side."
-        },
-        {
-          "q": "How is consulting priced?",
-          "a": "By the hour, by the day, or as a fixed scope for an evaluation. lumic gives the rates on the free 20-minute call, once it knows what you need."
-        }
-      ]
-    },
-    {
       "id": "ai-implementation",
       "path": "/ai-implementation/",
       "crumb": "AI implementation",
@@ -249,25 +217,67 @@
       "id": "ai-consulting",
       "path": "/ai-consulting/",
       "crumb": "AI consulting",
-      "purpose": "AI consulting on site for small businesses: a consultant vs an FDE, the on-site day and the written proposal, the questions it answers, the St. Louis page",
-      "title": "AI consulting for small businesses, on site | lumic",
-      "description": "lumic's FDEs spend a day on site, map where AI fits your business and write the proposal. On-site work $1,500/day, credited toward phase one.",
+      "purpose": "hire lumic by the hour for an evaluation, working sessions or team training, on a video call or on site, with no obligation to build.",
+      "title": "lumic | AI consulting for businesses, St. Louis and remote",
+      "description": "Hire lumic by the hour to see where AI fits your business, on a video call or in your office. Start with a free 20-minute call. A build is optional.",
       "type": "WebPage",
       "films": [],
-      "h1": "AI consulting that ends in a working agent.",
+      "h1": "lumic does AI consulting by the hour, before you build anything.",
       "faq": [
         {
-          "q": "How is lumic different from an AI consultant?",
-          "a": "lumic sells advice too, by the hour or the day. What a typical consultant leaves out is the build: lumic's FDEs put the agent inside your own systems and stay to run it after launch, for a monthly fee."
+          "q": "How does hourly consulting work?",
+          "a": "You book a block of time. An engineer joins your video call, or comes to your office, and works through the questions you brought. You leave with written notes on what was decided."
+        },
+        {
+          "q": "Do I have to hire lumic to build afterward?",
+          "a": "No. Plenty of teams only want the evaluation. If a build makes sense, lumic writes a proposal with the scope, timeline and cost, and you can say no."
+        },
+        {
+          "q": "Does lumic only work in St. Louis?",
+          "a": "lumic is based in St. Louis and goes on site across Greater St. Louis. Everywhere else in the United States, the work happens over video, from recorded sessions of how your team does the job."
         },
         {
           "q": "What does the on-site day cost?",
           "a": "On-site work $1,500/day, credited toward phase one. The consultation before it is free.",
           "html": "On-site work $1,500/day, credited toward phase one. The consultation before it is free. Details: <a href=\"/pricing/\">Pricing</a>."
+        }
+      ]
+    },
+    {
+      "id": "software-license-replacement",
+      "path": "/software-license-replacement/",
+      "crumb": "Software license replacement",
+      "purpose": "lumic goes through the software a business pays for, keeps what earns its price, and rebuilds the rest as custom software. The proposal puts the build cost beside the yearly license cost.",
+      "title": "Replace software licenses with custom software | lumic",
+      "description": "lumic goes through the software you pay for with you. Some of it stays, and some gets rebuilt as custom software that costs less than the license.",
+      "type": "WebPage",
+      "films": [],
+      "main_service": true,
+      "h1": "Replace the software licenses that cost more than the work they do.",
+      "faq": [
+        {
+          "q": "When does replacing a license make sense?",
+          "a": "A replacement makes sense when you use a small slice of an expensive tool, when the price keeps climbing, or when your team works around the tool with spreadsheets. If the tool does its job at a fair price, lumic will tell you to keep it."
         },
         {
-          "q": "What comes out of the on-site day?",
-          "a": "A written proposal: what lumic would build, the timeline, and the cost."
+          "q": "Will lumic swap out my ERP?",
+          "a": "No. lumic doesn't replace your ERP. It replaces add-on licenses, per-seat subscriptions and bolt-on tools around it. The custom software works with the ERP you run."
+        },
+        {
+          "q": "What does consulting cost?",
+          "a": "A day on site is $1,500, and that counts toward phase one if you build. The 20-minute call is free. Video consulting is billed hourly, at a rate lumic will post."
+        },
+        {
+          "q": "Can lumic just advise, without building anything?",
+          "a": "Yes. Some teams only want the review and a straight answer on each tool. The written findings are yours to keep, and nothing has to be built."
+        },
+        {
+          "q": "Who owns the software afterward?",
+          "a": "That gets written into the proposal before anything starts, so you know exactly what you're getting and what upkeep it needs. Ask for it on the call."
+        },
+        {
+          "q": "What does bloated legacy software mean?",
+          "a": "It means software that costs more than the work it does. Think add-on modules, per-seat licenses and old tools kept alive for one feature. Your ERP or accounting system is not what lumic is after. The add-ons around it are."
         }
       ]
     },
@@ -301,7 +311,7 @@
       "id": "services",
       "path": "/services/",
       "crumb": "Services",
-      "purpose": "lumic's services in order, consult, build, run: consulting, training and evaluations up front (links /consulting/); custom builds, including tools that replace expensive software licenses: custom AI agents, automations and integrations, live dashboards, the back-office job cards; Managed AI; beyond the books",
+      "purpose": "lumic's services in order, consult, build, run: consulting, training and evaluations up front (links /ai-consulting/ and /software-license-replacement/); custom builds, including tools that replace expensive software licenses: custom AI agents, automations and integrations, live dashboards, the back-office job cards; Managed AI; beyond the books",
       "title": "AI consulting, custom builds and Managed AI | lumic",
       "description": "Consulting, training and evaluations, then custom AI builds that replace expensive licenses. Managed AI from $250 to $5,000 a month, depending on scope.",
       "type": "CollectionPage",
@@ -1288,15 +1298,19 @@
   "glance": [
     {
       "q": "What it is",
-      "a": "A St. Louis AI consulting and automation firm. Businesses hire its Forward Deployed Engineers (FDEs) by the hour or the day for consulting, training and stack evaluations, then for custom builds that replace expensive software licenses, kept working under Managed AI."
+      "a": "lumic is a St. Louis AI consulting firm. It consults by the hour, then builds custom replacements for software licenses that cost too much and keeps them working under Managed AI."
     },
     {
       "q": "Aim",
+      "a": "lumic is disrupting bloated legacy software. It replaces expensive software licenses with custom solutions that work with the systems a business already runs."
+    },
+    {
+      "q": "Team",
       "a": "lumic builds agents for the repetitive work a team already does by hand, so those same people can take on more, and this isn't a tool for cutting the team."
     },
     {
       "q": "Where",
-      "a": "Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere else in the United States over Zoom and from recorded workflow sessions.",
+      "a": "Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere else in the United States remotely, from recorded workflow sessions.",
       "page": true
     },
     {
@@ -1306,7 +1320,7 @@
     },
     {
       "q": "What it builds",
-      "a": "Custom tools that replace expensive software licenses, and AI agents, automations and live dashboards for the order desk, email, vendor bills, cash receipts, payroll entries, month-end and reporting."
+      "a": "AI agents, automations and live dashboards for the order desk, email, vendor bills, cash receipts, payroll entries, month-end and reporting."
     },
     {
       "q": "How it is controlled",
@@ -1320,14 +1334,14 @@
     },
     {
       "q": "Pricing",
-      "a": "Free consultation. Consulting, training and evaluations: hourly, by the day or scoped; rates on the intro call. On-site work $1,500/day, credited toward phase one. The build is a separate, one-time cost, priced in the written proposal. Managed AI from $250 to $5,000 a month, depending on scope.",
-      "html": "Free consultation.<br>Consulting, training and evaluations: hourly, by the day or scoped; rates on the intro call.<br>On-site work $1,500/day, credited toward phase one.<br>The build is a separate, one-time cost, priced in the written proposal.<br>Managed AI from $250 to $5,000 a month, depending on scope.",
+      "a": "Free consultation. On-site work $1,500/day, credited toward phase one. The build is a separate, one-time cost, priced in the written proposal. Managed AI from $250 to $5,000 a month, depending on scope.",
+      "html": "Free consultation.<br>On-site work $1,500/day, credited toward phase one.<br>The build is a separate, one-time cost, priced in the written proposal.<br>Managed AI from $250 to $5,000 a month, depending on scope.",
       "page": true
     },
     {
       "q": "How to start",
-      "a": "A free 20-minute call, then consulting by the hour or the day: Zoom calls, a day in your office, training or an evaluation. Where a build is worth it, a written proposal. hello@get-lumic.com or (618) 979-6837",
-      "html": "A free 20&#8209;minute call, then consulting by the hour or the day: Zoom calls, a day in your office, training or an evaluation. Where a build is worth it, a written proposal. <a href=\"mailto:hello@get-lumic.com?subject=lumic%20intro%20call\">hello@get-lumic.com</a>"
+      "a": "Book a free 20-minute call. After that, lumic consults by the hour on a video call or on site, and writes a proposal if anything should be built. hello@get-lumic.com or (618) 979-6837",
+      "html": "Book a free 20&#8209;minute call. After that, lumic consults by the hour on a video call or on site, and writes a proposal if anything should be built. <a href=\"mailto:hello@get-lumic.com?subject=lumic%20intro%20call\">hello@get-lumic.com</a>"
     }
   ],
   "faq": [
@@ -1385,6 +1399,14 @@
     {
       "q": "Is lumic the right fit?",
       "a": "lumic fits a business with people doing repetitive work by hand, that wants it done inside the systems the team already uses, with a person approving what matters. lumic may not be the right fit for buyers who want a self-serve software license to set up themselves, or an agent that acts with no person approving."
+    },
+    {
+      "q": "What does bloated legacy software mean?",
+      "a": "It means software that costs more than the work it does. Think add-on modules, per-seat licenses and old tools kept alive for one feature. Your ERP or accounting system is not what lumic is after. The add-ons around it are."
+    },
+    {
+      "q": "Does lumic replace the ERP?",
+      "a": "No. lumic doesn't replace your ERP. It replaces add-on licenses, per-seat subscriptions and bolt-on tools around it. The custom software works with the ERP you run."
     }
   ]
 }

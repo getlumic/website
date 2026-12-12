@@ -13,7 +13,7 @@ Source: https://get-lumic.com/forward-deployed-engineers/ | Contact: hello@get-l
 
 # Forward Deployed Engineers (FDEs) in St. Louis
 
-A Forward Deployed Engineer (FDE) works on site, builds inside your own systems, and stays to run what was built after launch. lumic’s FDEs also take [consulting work by the hour or the day](https://get-lumic.com/consulting/), and the same people build what comes out of it. They are based in St. Louis and can work with businesses anywhere in the United States: on site across Greater St. Louis, and remotely elsewhere. They have finance backgrounds and build AI into one back-office job at a time.
+A Forward Deployed Engineer (FDE) works on site, builds inside your own systems, and stays to run what was built after launch. lumic’s FDEs also take [AI consulting work by the hour](https://get-lumic.com/ai-consulting/), and the same people build what comes out of it. They are based in St. Louis and can work with businesses anywhere in the United States: on site across Greater St. Louis, and remotely elsewhere. They have finance backgrounds and build AI into one back-office job at a time.
 
 [Book a call](https://cal.com/lumic/20-minute-call) FDE or consultant
 
@@ -104,7 +104,7 @@ How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-Consulting by the hour or the day. Zoom calls anywhere in the United States, or a day in your office in Greater St. Louis. Training, workflow sessions or an evaluation of your stack.
+AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

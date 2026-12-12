@@ -2,7 +2,7 @@
 title: "FAQ: FDEs, AI agents and approvals | lumic"
 description: "What an FDE is, where the agent runs, what it can touch, who approves its work, how long it takes to go live, and how lumic prices a job."
 canonical: https://get-lumic.com/faq/
-last_updated: 2026-12-06
+last_updated: 2026-12-12
 ---
 
 # FAQ: FDEs, AI agents and approvals | lumic
@@ -13,7 +13,7 @@ Source: https://get-lumic.com/faq/ | Contact: hello@get-lumic.com or (618) 979-6
 
 # Common questions about lumic.
 
-What an FDE is, where the agent runs, what it can touch, who approves its work, how long it takes to go live, and how lumic prices a job.
+What an FDE is, where the agent runs, what it can touch, who approves its work, how long it takes to go live, and how lumic prices a job. To start smaller, see [AI consulting by the hour](https://get-lumic.com/ai-consulting/) or [software license replacement](https://get-lumic.com/software-license-replacement/).
 
 ## Plain answers.
 
@@ -65,6 +65,14 @@ If your team runs it, lumic can work with it, whether that’s an ERP, accountin
 
 lumic fits a business with people doing repetitive work by hand, that wants it done inside the systems the team already uses, with a person approving what matters. lumic may not be the right fit for buyers who want a self-serve software license to set up themselves, or an agent that acts with no person approving.
 
+### What does bloated legacy software mean?
+
+It means software that costs more than the work it does. Think add-on modules, per-seat licenses and old tools kept alive for one feature. Your ERP or accounting system is not what lumic is after. The add-ons around it are.
+
+### Does lumic replace the ERP?
+
+No. lumic doesn’t replace your ERP. It replaces add-on licenses, per-seat subscriptions and bolt-on tools around it. The custom software works with the ERP you run.
+
 ## Related
 
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
@@ -81,7 +89,7 @@ How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-Consulting by the hour or the day. Zoom calls anywhere in the United States, or a day in your office in Greater St. Louis. Training, workflow sessions or an evaluation of your stack.
+AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

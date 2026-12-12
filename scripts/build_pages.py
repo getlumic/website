@@ -49,8 +49,6 @@ BOOK = f'<a class="btn btn-p" href="{CAL}" target="_blank" rel="noopener">Book a
 # Pricing (Christian 2026-10-12, via the Phase 5 brief): the lines are approved word for word; do not reword them.
 BOOK_PRICING = f'<a class="btn btn-p" href="{CAL}" target="_blank" rel="noopener">Book a call to talk real pricing\n          {ARROW}</a>'
 PRICE_ONSITE = "On-site work $1,500/day, credited toward phase one."
-# Consulting-first shift (Christian 2026-12-12): no number; the rates are given on the intro call
-PRICE_CONSULTING = "Consulting, training and evaluations: hourly, by the day or scoped. Rates on the intro call."
 PRICE_AGENTS = "Managed AI from $250 to $5,000 a month, depending on scope."  # Christian 2026-11-25: one range, floor $250
 PRICE_BUILD_LINE = "The build is a separate, one-time cost, priced in the written proposal."  # the approved build line on its own
 PRICE_BUILD = "Monthly pricing covers running and supporting your agents. " + PRICE_BUILD_LINE  # Christian 2026-11-24: the build is priced in the proposal, after the on-site day
@@ -74,7 +72,6 @@ FEE_COVERS = ('<ul class="ledger" aria-label="Covered for each managed agent">\n
 PRICING_BLOCK = f"""<article class="keep rv" id="pricing">
       <div>
         <h3>Free consultation.</h3>
-        <p>{PRICE_CONSULTING}</p>
         <p>{PRICE_ONSITE}</p>
         <p>{PRICE_AGENTS}</p>
         <p>{PRICE_BUILD}</p>
@@ -87,22 +84,21 @@ PRICING_BLOCK = f"""<article class="keep rv" id="pricing">
       <ul class="ledger" aria-label="Pricing at a glance">
         <li class="hd"><span>At a glance</span></li>
         <li><span>Consultation</span><span class="st">Free</span></li>
-        <li><span>Consulting and training</span><span class="st">Hourly, daily or scoped</span></li>
         <li><span>On-site work</span><span class="st">$1,500/day</span></li>
         <li><span>The build</span><span class="st">One-time, in the proposal</span></li>
         <li><span>Running and support</span><span class="st">Monthly</span></li>
       </ul>
     </article>"""
-# The four steps (revamp 2026-11-24; consulting-first 2026-12-12: step 2 is consulting, step 3 names license replacement): the same wording on home (between its steps markers) and /how-lumic-works/
+# The four steps (revamp 2026-11-24; consulting-first 2026-12-12: the funnel lines are the SEO & AEO plan's gate-scored blocks, word for word): the same wording on home (between its steps markers) and /how-lumic-works/
 # ({{four_steps}}). Each step links its own page and carries its approved pricing line word for word. Reuses .steps
 # (.s4: four columns on wide screens).
 _STEP_LINK = 'style="margin-top:14px"'
 FOUR_STEPS = f"""<ol class="steps s4 rv">
       <li class="track" aria-hidden="true"><i></i></li>
-      <li class="step"><h3>Free consultation.</h3><p>A 20&#8209;minute call.<span class="ph-x"> You walk the team through the work your people do by hand.</span></p><a class="founder-link" {_STEP_LINK} href="{CAL}" target="_blank" rel="noopener">Book a call →</a></li>
-      <li class="step"><h3>Consulting by the hour or the day, then a written proposal.</h3><p>Zoom calls, a day in your office, training for your team, or an evaluation of your stack and workflows. In Greater St.&nbsp;Louis, lumic&rsquo;s FDEs can work beside your team for a day.</p><p style="margin-top:10px"><strong>{PRICE_ONSITE}</strong></p><p style="margin-top:10px">Everywhere else, the work runs over Zoom or from recorded sessions.<span class="ph-x"> The proposal says what lumic would build, the timeline and the cost.</span></p><a class="founder-link" {_STEP_LINK} href="/consulting/">Consulting →</a></li>
-      <li class="step"><h3>The build.</h3><p>Custom solutions on the systems you already run, including tools that replace expensive software licenses. The team builds the agents, automations and dashboards and sets up the approval step.<span class="ph-x"> Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.</span></p><p style="margin-top:10px"><strong>Priced in the written proposal.</strong></p><a class="founder-link" {_STEP_LINK} href="/ai-implementation/">AI implementation →</a></li>
-      <li class="step"><h3>Managed AI.</h3><p>The managed part is simple. lumic checks the agent every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves what matters.</p><p style="margin-top:10px"><strong>{PRICE_AGENTS}</strong></p><a class="founder-link" {_STEP_LINK} href="/managed-ai/">Managed AI →</a></li>
+      <li class="step"><h3>Free consultation.</h3><p>lumic starts with a free 20&#8209;minute call about the work you want help with and the software you pay for.</p><a class="founder-link" {_STEP_LINK} href="{CAL}" target="_blank" rel="noopener">Book a call →</a></li>
+      <li class="step"><h3>AI consulting by the hour.</h3><p>lumic consults by the hour, on video or in your office, and writes down a plain answer on each tool you pay for.</p><p style="margin-top:10px"><strong>{PRICE_ONSITE}</strong></p><a class="founder-link" {_STEP_LINK} href="/ai-consulting/">AI consulting by the hour →</a></li>
+      <li class="step"><h3>The build.</h3><p>lumic builds custom replacements for the software licenses that cost too much, and works with the systems you run.</p><p style="margin-top:10px"><strong>Priced in the written proposal.</strong></p><a class="founder-link" {_STEP_LINK} href="/software-license-replacement/">Replacing software licenses →</a></li>
+      <li class="step"><h3>Managed AI.</h3><p>lumic checks the software every day and sends a report each month, under Managed AI.</p><p style="margin-top:10px"><strong>{PRICE_AGENTS}</strong></p><a class="founder-link" {_STEP_LINK} href="/managed-ai/">Managed AI →</a></li>
     </ol>"""
 # The same four steps with their price lines taken out, for a page that shows the prices in one other place
 # (/how-lumic-works/: its "lumic at a glance" block carries all four price lines). {{four_steps_plain}}
@@ -245,7 +241,7 @@ CONTACT = f"""<!-- ============ CONTACT ============ -->
           <p class="cc-k">How to start</p>
           <ol class="nx">
             <li><span class="n">1</span><div><b>A 20&#8209;minute call.</b><span>You walk the team through the work your people do by hand.</span></div></li>
-            <li><span class="n">2</span><div><b>Consulting by the hour or the day.</b><span>Zoom calls anywhere in the United States, or a day in your office in Greater St.&nbsp;Louis. Training, workflow sessions or an evaluation of your stack.</span></div></li>
+            <li><span class="n">2</span><div><b>AI consulting by the hour.</b><span>On a video call anywhere in the United States, or a day in your office in Greater St.&nbsp;Louis.</span></div></li>
             <li><span class="n">3</span><div><b>A written proposal.</b><span>What lumic would build, the timeline, and the cost.</span></div></li>
           </ol>
         </div>
@@ -282,7 +278,7 @@ def ld_text(f):
 
 
 # One "Related" list per page (at most 4 links, placed last, before the contact block): {{related /a/ /b/ ...}}
-LABELS = {"/consulting/": "Consulting", "/services/": "Services", "/ai-implementation/": "AI implementation", "/managed-ai/": "Managed AI",
+LABELS = {"/software-license-replacement/": "Software license replacement", "/services/": "Services", "/ai-implementation/": "AI implementation", "/managed-ai/": "Managed AI",
           "/ai-consulting/": "AI consulting", "/ai-agent-skills/": "AI agent skills", "/pricing/": "Pricing",
           "/how-lumic-works/": "How lumic works", "/guardrails/": "Guardrails", "/portfolio/": "Portfolio",
           "/systems/": "AI for ERP: systems lumic works with", "/faq/": "Common questions", "/st-louis/": "St.\u00a0Louis",

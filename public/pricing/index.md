@@ -13,7 +13,7 @@ Source: https://get-lumic.com/pricing/ | Contact: hello@get-lumic.com or (618) 9
 
 # Pricing, in plain numbers.
 
-Free consultation. Consulting, training and evaluations are hourly, by the day or scoped, with rates on the intro call. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope. These figures are starting points, not quotes.
+Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope. These figures are starting points, not quotes.
 
 [Book a call to talk real pricing](https://cal.com/lumic/20-minute-call) The figures
 
@@ -26,14 +26,6 @@ Each figure is where a conversation starts. The written proposal sets the price 
 Free. A 20‑minute call.
 
 - You walk the team through the work your people do by hand
-
-### Consulting, training and evaluations
-
-Consulting, training and evaluations: hourly, by the day or scoped. Rates on the intro call.
-
-- Zoom calls, a day in your office, team training or a stack evaluation
-
-[Consulting](https://get-lumic.com/consulting/)
 
 ### The on-site day
 
@@ -61,6 +53,8 @@ A setup fee, then a monthly fee, quoted per job.
 - A person approves what matters
 
 [AI agent skills](https://get-lumic.com/ai-agent-skills/)
+
+Before any build, you can hire lumic for [AI consulting by the hour](https://get-lumic.com/ai-consulting/), or have it go through the software you pay for and look at [replacing software licenses](https://get-lumic.com/software-license-replacement/) that cost too much.
 
 ### What the monthly fee covers.
 
@@ -97,7 +91,7 @@ How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-Consulting by the hour or the day. Zoom calls anywhere in the United States, or a day in your office in Greater St. Louis. Training, workflow sessions or an evaluation of your stack.
+AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

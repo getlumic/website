@@ -1,77 +1,53 @@
 ---
-title: "lumic | AI consulting, training and custom builds, St. Louis"
-description: "Hire lumic for AI consulting, training and stack evaluations by the hour or the day. Then custom builds that replace expensive software licenses, and Managed AI."
+title: "lumic | AI consulting and custom software, St. Louis"
+description: "lumic is a St. Louis AI consulting firm. Hire it by the hour, and if a software license costs too much, it builds a custom replacement. The call is free."
 canonical: https://get-lumic.com/
 last_updated: 2026-12-12
 ---
 
-# lumic | AI consulting, training and custom builds, St. Louis
+# lumic | AI consulting and custom software, St. Louis
 
-> Hire lumic for AI consulting, training and stack evaluations by the hour or the day. Then custom builds that replace expensive software licenses, and Managed AI.
+> lumic is a St. Louis AI consulting firm. Hire it by the hour, and if a software license costs too much, it builds a custom replacement. The call is free.
 
 Source: https://get-lumic.com/ | Contact: hello@get-lumic.com or (618) 979-6837
 
-# AI consulting and training, by the hour or the day.
+# lumic is disrupting bloated legacy software.
 
-Replacing expensive software licenses with custom solutions. lumic’s Forward Deployed Engineers consult over Zoom or in your office, train your team and evaluate your stack.
+lumic is an AI consulting firm in St. Louis. Hire it by the hour, on a video call or in your office. It also builds custom software to replace the licenses that cost too much.
 
-[Book a call](https://cal.com/lumic/20-minute-call) [Ways to hire lumic](https://get-lumic.com/consulting/)
+[Book a call](https://cal.com/lumic/20-minute-call) [Replace a software license](https://get-lumic.com/software-license-replacement/)
 
 Why lumic. Turn sound on for the narration.
 
-## Disrupting bloated legacy software.
+## From a free call to Managed AI.
 
-lumic works in three stages. It starts with consulting, builds custom solutions where they beat a license, and keeps them running.
-
-### Consulting, training and evaluations
-
-Hire lumic’s FDEs by the hour or the day: Zoom calls, a day in your office, training for your team, or an evaluation of what you pay for and what it does.
-
-[Consulting](https://get-lumic.com/consulting/)
-
-### Custom builds that replace expensive licenses
-
-Where a custom tool on the systems you already run can do the job of a costly license, lumic builds it. Where the license is worth keeping, lumic says so.
-
-[AI implementation](https://get-lumic.com/ai-implementation/)
-
-### Managed AI
-
-lumic checks what it built every day, fixes what breaks and sends a report each month. A person on your team approves what matters.
-
-[Managed AI](https://get-lumic.com/managed-ai/)
-
-## Four steps, from a free call to Managed AI.
-
-It starts with consulting. lumic’s Forward Deployed Engineers (FDEs) learn how the work is really done, then build what’s worth building and stay to run it.
+lumic is a St. Louis AI consulting firm that goes after bloated legacy software. Hire it by the hour to find out where AI fits, then have it build custom replacements for the licenses that cost too much.
 
 ### Free consultation.
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+lumic starts with a free 20‑minute call about the work you want help with and the software you pay for.
 
 - [Book a call](https://cal.com/lumic/20-minute-call)
 
-### Consulting by the hour or the day, then a written proposal.
+### AI consulting by the hour.
 
-Zoom calls, a day in your office, training for your team, or an evaluation of your stack and workflows. In Greater St. Louis, lumic’s FDEs can work beside your team for a day.
+lumic consults by the hour, on video or in your office, and writes down a plain answer on each tool you pay for.
 
 On-site work $1,500/day, credited toward phase one.
 
-Everywhere else, the work runs over Zoom or from recorded sessions. The proposal says what lumic would build, the timeline and the cost.
-
-- [Consulting](https://get-lumic.com/consulting/)
+- [AI consulting by the hour](https://get-lumic.com/ai-consulting/)
 
 ### The build.
 
-Custom solutions on the systems you already run, including tools that replace expensive software licenses. The team builds the agents, automations and dashboards and sets up the approval step. Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.
+lumic builds custom replacements for the software licenses that cost too much, and works with the systems you run.
 
 Priced in the written proposal.
 
-- [AI implementation](https://get-lumic.com/ai-implementation/)
+- [Replacing software licenses](https://get-lumic.com/software-license-replacement/)
 
 ### Managed AI.
 
-The managed part is simple. lumic checks the agent every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves what matters.
+lumic checks the software every day and sends a report each month, under Managed AI.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
 
@@ -265,7 +241,7 @@ One email field. No spam, no trackers.
 
 ## Based in St. Louis. Start with a conversation.
 
-Hire lumic by the hour over Zoom, or for a day in your office as an [AI consultant in St. Louis](https://get-lumic.com/st-louis/ai-consulting/).
+Hire lumic by the hour on a video call, or for a day in your office as an [AI consultant in St. Louis](https://get-lumic.com/st-louis/ai-consulting/).
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
@@ -275,7 +251,7 @@ What happens next
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-Consulting by the hour or the day. Zoom calls anywhere in the United States, or a day in your office in Greater St. Louis. Training, workflow sessions or an evaluation of your stack.
+AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

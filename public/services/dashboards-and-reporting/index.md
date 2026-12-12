@@ -149,8 +149,6 @@ The ERP or accounting software your team already runs, and the spreadsheets and 
 
 ### Free consultation.
 
-Consulting, training and evaluations: hourly, by the day or scoped. Rates on the intro call.
-
 On-site work $1,500/day, credited toward phase one.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
@@ -163,7 +161,6 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 - At a glance
 - Consultation Free
-- Consulting and training Hourly, daily or scoped
 - On-site work $1,500/day
 - The build One-time, in the proposal
 - Running and support Monthly
@@ -183,7 +180,7 @@ How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-Consulting by the hour or the day. Zoom calls anywhere in the United States, or a day in your office in Greater St. Louis. Training, workflow sessions or an evaluation of your stack.
+AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

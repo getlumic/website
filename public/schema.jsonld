@@ -20,7 +20,7 @@
    "email": "hello@get-lumic.com",
    "telephone": "+1-618-979-6837",
    "slogan": "Replacing expensive software licenses with custom solutions.",
-   "description": "lumic is a St. Louis AI consulting and automation firm that can work with businesses anywhere in the United States. Businesses hire its Forward Deployed Engineers by the hour or the day: AI consulting over Zoom, a day in the office, training for a team, or an evaluation of the software stack and workflows. Replacing expensive software licenses with custom solutions: where a custom tool built on the systems a business already runs can do the job of a costly license, lumic says so in writing and can build it, and where keeping the license is the better call, it says that too. Its custom builds include AI agents that work with the ERP and accounting systems a small or mid-sized business already runs, including Sage 100, NetSuite and QuickBooks, on jobs such as accounts payable, invoice-to-PO matching, cash receipts and month-end close. After a build, lumic keeps it working under Managed AI. A remote engagement can run over Zoom and from recorded workflow sessions; on-site days are available in Greater St. Louis. A person on the client's team approves what matters. lumic helps a business grow with the team it already has.",
+   "description": "lumic is a St. Louis AI consulting firm that can work with businesses anywhere in the United States. Hire its Forward Deployed Engineers by the hour, on a video call or in your office, to find out where AI fits. When a software license costs more than it's worth, lumic builds a custom replacement and keeps it working on a monthly retainer. A person on the client's team approves what matters. Its Forward Deployed Engineers build AI into any process, in any system a business runs. For example, they build AI agents that work with the ERP and accounting systems a small or mid-sized business already runs, including Sage 100, NetSuite and QuickBooks, on jobs such as accounts payable, invoice-to-PO matching, cash receipts and month-end close. A remote engagement starts from a few hours of recorded workflow sessions, which are screen recordings of the client's own process. No on-site work is needed. On-site days are available in Greater St. Louis. lumic helps a business grow with the team it already has.",
    "disambiguatingDescription": "lumic (get-lumic.com) is a St. Louis AI automation firm that can work with businesses anywhere in the United States. It is not lumic.ai, LUMIQ (lumiq.ai), Lumicera, Lumico, getlumic.com, LUMIC Sistemas (lumic.com.br) or lumic.fr, and it is not affiliated with Lumic lighting products (trylumic.com).",
    "address": {
     "@type": "PostalAddress",
@@ -79,11 +79,12 @@
    "knowsAbout": [
     "AI automation",
     "AI consulting",
-    "AI training",
-    "Technology stack evaluation",
-    "Workflow evaluation",
+    "AI consulting by the hour",
     "Software license replacement",
     "Custom software development",
+    "Build versus buy analysis",
+    "Replacing SaaS with custom software",
+    "AI training for teams",
     "Custom AI solutions",
     "Custom AI implementation",
     "AI implementation services",
@@ -351,28 +352,6 @@
      },
      {
       "@type": "Offer",
-      "name": "AI consulting and training",
-      "description": "Consulting, training and evaluations: hourly, by the day or scoped; rates on the intro call.",
-      "itemOffered": {
-       "@type": "Service",
-       "@id": "https://get-lumic.com/consulting/#service",
-       "name": "AI consulting and training",
-       "url": "https://get-lumic.com/consulting/"
-      }
-     },
-     {
-      "@type": "Offer",
-      "name": "Software license replacement",
-      "description": "An evaluation of the software a business pays for, then custom solutions where they can do the job of an expensive license; the build is priced in the written proposal.",
-      "itemOffered": {
-       "@type": "Service",
-       "@id": "https://get-lumic.com/consulting/#license-replacement",
-       "name": "Software license replacement",
-       "url": "https://get-lumic.com/consulting/#licenses"
-      }
-     },
-     {
-      "@type": "Offer",
       "name": "On-site day",
       "description": "On-site work $1,500/day, credited toward phase one.",
       "priceSpecification": {
@@ -415,6 +394,17 @@
        "@id": "https://get-lumic.com/ai-agent-skills/#service",
        "name": "AI agent skills",
        "url": "https://get-lumic.com/ai-agent-skills/"
+      }
+     },
+     {
+      "@type": "Offer",
+      "name": "Software license review",
+      "description": "lumic goes through the software a business pays for. It keeps what earns its price and builds custom software to replace the rest. The work starts with AI consulting by the hour, on a video call or on site.",
+      "itemOffered": {
+       "@type": "Service",
+       "@id": "https://get-lumic.com/software-license-replacement/#service",
+       "name": "Software license replacement",
+       "url": "https://get-lumic.com/software-license-replacement/"
       }
      }
     ]
@@ -466,7 +456,7 @@
     "@type": "BusinessAudience",
     "name": "Small and mid-sized businesses"
    },
-   "description": "lumic learns how one job is really done, then builds custom AI for it, such as drafting sales orders from customer emails, entering vendor bills or preparing month-end entries, and custom tools that can take the place of an expensive software license. It works in the systems the team already uses, whether that's an ERP, accounting software, email, spreadsheets or cloud apps, on its own dedicated computer, wherever fits the business. A person approves what it enters, every action is logged, and the team keeps it working for a monthly fee."
+   "description": "lumic learns how one job is really done, then builds custom AI for it, such as drafting sales orders from customer emails, entering vendor bills or preparing month-end entries. It works in the systems the team already uses, whether that's an ERP, accounting software, email, spreadsheets or cloud apps, on its own dedicated computer, wherever fits the business. A person approves what it enters, every action is logged, and the team keeps it working for a monthly fee."
   },
   {
    "@type": "FAQPage",
@@ -520,8 +510,8 @@
    "@type": "WebPage",
    "@id": "https://get-lumic.com/#webpage",
    "url": "https://get-lumic.com/",
-   "name": "lumic | AI consulting, training and custom builds, St. Louis",
-   "description": "Hire lumic for AI consulting, training and stack evaluations by the hour or the day. Then custom builds that replace expensive software licenses, and Managed AI.",
+   "name": "lumic | AI consulting and custom software, St. Louis",
+   "description": "lumic is a St. Louis AI consulting firm. Hire it by the hour, and if a software license costs too much, it builds a custom replacement. The call is free.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"
@@ -533,201 +523,6 @@
     "@id": "https://get-lumic.com/#website"
    },
    "dateModified": "2026-12-12"
-  },
-  {
-   "@type": "WebPage",
-   "@id": "https://get-lumic.com/consulting/#webpage",
-   "url": "https://get-lumic.com/consulting/",
-   "name": "AI consulting, training and evaluations by the hour | lumic",
-   "description": "Hire lumic by the hour or the day: Zoom calls, a day in your office, team training or a stack evaluation. Replacing expensive software licenses with custom solutions.",
-   "inLanguage": "en",
-   "about": {
-    "@id": "https://get-lumic.com/#org"
-   },
-   "publisher": {
-    "@id": "https://get-lumic.com/#org"
-   },
-   "isPartOf": {
-    "@id": "https://get-lumic.com/#website"
-   },
-   "breadcrumb": {
-    "@id": "https://get-lumic.com/consulting/#breadcrumb"
-   },
-   "dateModified": "2026-12-12",
-   "mainEntity": {
-    "@id": "https://get-lumic.com/consulting/#service"
-   }
-  },
-  {
-   "@type": "BreadcrumbList",
-   "@id": "https://get-lumic.com/consulting/#breadcrumb",
-   "itemListElement": [
-    {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Home",
-     "item": "https://get-lumic.com/"
-    },
-    {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Consulting",
-     "item": "https://get-lumic.com/consulting/"
-    }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://get-lumic.com/consulting/#service",
-   "name": "AI consulting and training",
-   "serviceType": "AI consulting",
-   "provider": {
-    "@id": "https://get-lumic.com/#org"
-   },
-   "areaServed": [
-    {
-     "@type": "Country",
-     "name": "United States"
-    },
-    {
-     "@type": "City",
-     "name": "St. Louis, Missouri"
-    },
-    {
-     "@type": "AdministrativeArea",
-     "name": "St. Louis County, Missouri"
-    },
-    {
-     "@type": "AdministrativeArea",
-     "name": "St. Charles County, Missouri"
-    },
-    {
-     "@type": "AdministrativeArea",
-     "name": "Jefferson County, Missouri"
-    },
-    {
-     "@type": "AdministrativeArea",
-     "name": "Franklin County, Missouri"
-    },
-    {
-     "@type": "AdministrativeArea",
-     "name": "Madison County, Illinois"
-    },
-    {
-     "@type": "AdministrativeArea",
-     "name": "St. Clair County, Illinois"
-    }
-   ],
-   "audience": {
-    "@type": "BusinessAudience",
-    "name": "Small and mid-sized businesses"
-   },
-   "url": "https://get-lumic.com/consulting/",
-   "description": "Businesses hire lumic's Forward Deployed Engineers by the hour or the day: AI consulting over Zoom, a day in the office in Greater St. Louis, training for a team on AI tools, or an evaluation of the software stack and workflows. Hourly, by the day, or a scoped evaluation; rates are on the intro call."
-  },
-  {
-   "@type": "Service",
-   "@id": "https://get-lumic.com/consulting/#license-replacement",
-   "name": "Software license replacement",
-   "serviceType": "Custom software development",
-   "provider": {
-    "@id": "https://get-lumic.com/#org"
-   },
-   "areaServed": [
-    {
-     "@type": "Country",
-     "name": "United States"
-    },
-    {
-     "@type": "City",
-     "name": "St. Louis, Missouri"
-    },
-    {
-     "@type": "AdministrativeArea",
-     "name": "St. Louis County, Missouri"
-    },
-    {
-     "@type": "AdministrativeArea",
-     "name": "St. Charles County, Missouri"
-    },
-    {
-     "@type": "AdministrativeArea",
-     "name": "Jefferson County, Missouri"
-    },
-    {
-     "@type": "AdministrativeArea",
-     "name": "Franklin County, Missouri"
-    },
-    {
-     "@type": "AdministrativeArea",
-     "name": "Madison County, Illinois"
-    },
-    {
-     "@type": "AdministrativeArea",
-     "name": "St. Clair County, Illinois"
-    }
-   ],
-   "audience": {
-    "@type": "BusinessAudience",
-    "name": "Small and mid-sized businesses"
-   },
-   "url": "https://get-lumic.com/consulting/#licenses",
-   "slogan": "Disrupting bloated legacy software",
-   "description": "Replacing expensive software licenses with custom solutions. The evaluation lists the software a business pays for per seat or per month and what its team actually uses it for. Where a custom tool built on the systems the business already runs can do that job, lumic says so in writing and can build it; where keeping the license is the better call, lumic says that too."
-  },
-  {
-   "@type": "FAQPage",
-   "@id": "https://get-lumic.com/consulting/#faq",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "Can I hire lumic just for a few hours?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes. Hourly time over Zoom is its own engagement. Use it for one question or one tool, and stop there if that’s all you need."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Does training need a build after it?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. Training stands on its own. A build only follows if your team finds a job worth building for and you ask for a proposal."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Will lumic always recommend replacing software?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. Plenty of licenses are worth what they cost, and the evaluation names them. A replacement is proposed only where a custom tool would do the same job on systems you already own."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "What kinds of software can a custom tool replace?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Tools bought for one narrow job are the usual candidates: seat-priced add-ons, report builders, document capture for bills, and scheduling or CRM extras. Your ERP and core accounting system stay; the custom tool works with them."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Do I have to be in St. Louis?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. Consulting, training and evaluations run over Zoom for a business anywhere in the United States. Only the day in your office needs you in Greater St. Louis, on the Missouri or Illinois side."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "How is consulting priced?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "By the hour, by the day, or as a fixed scope for an evaluation. lumic gives the rates on the free 20-minute call, once it knows what you need."
-     }
-    }
-   ]
   },
   {
    "@type": "WebPage",
@@ -993,8 +788,8 @@
    "@type": "WebPage",
    "@id": "https://get-lumic.com/ai-consulting/#webpage",
    "url": "https://get-lumic.com/ai-consulting/",
-   "name": "AI consulting for small businesses, on site | lumic",
-   "description": "lumic's FDEs spend a day on site, map where AI fits your business and write the proposal. On-site work $1,500/day, credited toward phase one.",
+   "name": "lumic | AI consulting for businesses, St. Louis and remote",
+   "description": "Hire lumic by the hour to see where AI fits your business, on a video call or in your office. Start with a free 20-minute call. A build is optional.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"
@@ -1031,7 +826,7 @@
   {
    "@type": "Service",
    "@id": "https://get-lumic.com/ai-consulting/#service",
-   "name": "AI consulting, on site",
+   "name": "AI consulting, by the hour",
    "serviceType": "AI consulting",
    "provider": {
     "@id": "https://get-lumic.com/#org"
@@ -1075,7 +870,7 @@
     "name": "Small and mid-sized businesses"
    },
    "url": "https://get-lumic.com/ai-consulting/",
-   "description": "lumic's Forward Deployed Engineers spend a day on site, map where AI fits the business, and write a proposal: what to build, the timeline, and the cost. Then the same team builds it and keeps it working.",
+   "description": "Hire lumic by the hour to see where AI fits your business, on a video call or in your office. Start with a free 20-minute call. A build is optional.",
    "offers": {
     "@type": "Offer",
     "name": "On-site day",
@@ -1094,10 +889,26 @@
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "How is lumic different from an AI consultant?",
+     "name": "How does hourly consulting work?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "lumic sells advice too, by the hour or the day. What a typical consultant leaves out is the build: lumic’s FDEs put the agent inside your own systems and stay to run it after launch, for a monthly fee."
+      "text": "You book a block of time. An engineer joins your video call, or comes to your office, and works through the questions you brought. You leave with written notes on what was decided."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I have to hire lumic to build afterward?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Plenty of teams only want the evaluation. If a build makes sense, lumic writes a proposal with the scope, timeline and cost, and you can say no."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does lumic only work in St. Louis?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "lumic is based in St. Louis and goes on site across Greater St. Louis. Everywhere else in the United States, the work happens over video, from recorded sessions of how your team does the job."
      }
     },
     {
@@ -1107,13 +918,150 @@
       "@type": "Answer",
       "text": "On-site work $1,500/day, credited toward phase one. The consultation before it is free. Details: Pricing."
      }
+    }
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://get-lumic.com/software-license-replacement/#webpage",
+   "url": "https://get-lumic.com/software-license-replacement/",
+   "name": "Replace software licenses with custom software | lumic",
+   "description": "lumic goes through the software you pay for with you. Some of it stays, and some gets rebuilt as custom software that costs less than the license.",
+   "inLanguage": "en",
+   "about": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "publisher": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
+   "breadcrumb": {
+    "@id": "https://get-lumic.com/software-license-replacement/#breadcrumb"
+   },
+   "dateModified": "2026-12-12",
+   "mainEntity": {
+    "@id": "https://get-lumic.com/software-license-replacement/#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://get-lumic.com/software-license-replacement/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://get-lumic.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Software license replacement",
+     "item": "https://get-lumic.com/software-license-replacement/"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://get-lumic.com/software-license-replacement/#service",
+   "name": "Software license replacement",
+   "serviceType": "Custom software development",
+   "provider": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "United States"
+    },
+    {
+     "@type": "City",
+     "name": "St. Louis, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "St. Louis County, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "St. Charles County, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Jefferson County, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Franklin County, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Madison County, Illinois"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "St. Clair County, Illinois"
+    }
+   ],
+   "audience": {
+    "@type": "BusinessAudience",
+    "name": "Small and mid-sized businesses"
+   },
+   "url": "https://get-lumic.com/software-license-replacement/",
+   "description": "lumic goes through the software a business pays for. It keeps what earns its price and builds custom software to replace the rest. The work starts with AI consulting by the hour, on a video call or on site."
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://get-lumic.com/software-license-replacement/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "When does replacing a license make sense?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A replacement makes sense when you use a small slice of an expensive tool, when the price keeps climbing, or when your team works around the tool with spreadsheets. If the tool does its job at a fair price, lumic will tell you to keep it."
+     }
     },
     {
      "@type": "Question",
-     "name": "What comes out of the on-site day?",
+     "name": "Will lumic swap out my ERP?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "A written proposal: what lumic would build, the timeline, and the cost."
+      "text": "No. lumic doesn’t replace your ERP. It replaces add-on licenses, per-seat subscriptions and bolt-on tools around it. The custom software works with the ERP you run."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does consulting cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A day on site is $1,500, and that counts toward phase one if you build. The 20-minute call is free. Video consulting is billed hourly, at a rate lumic will post."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can lumic just advise, without building anything?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Some teams only want the review and a straight answer on each tool. The written findings are yours to keep, and nothing has to be built."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who owns the software afterward?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "That gets written into the proposal before anything starts, so you know exactly what you’re getting and what upkeep it needs. Ask for it on the call."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does bloated legacy software mean?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It means software that costs more than the work it does. Think add-on modules, per-seat licenses and old tools kept alive for one feature. Your ERP or accounting system is not what lumic is after. The add-ons around it are."
      }
     }
    ]
@@ -2531,7 +2479,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/remote-ai-automation/#breadcrumb"
    },
-   "dateModified": "2026-12-06",
+   "dateModified": "2026-12-12",
    "mainEntity": {
     "@id": "https://get-lumic.com/remote-ai-automation/#service"
    }
@@ -3849,7 +3797,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/faq/#breadcrumb"
    },
-   "dateModified": "2026-12-06"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -3967,6 +3915,22 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "lumic fits a business with people doing repetitive work by hand, that wants it done inside the systems the team already uses, with a person approving what matters. lumic may not be the right fit for buyers who want a self-serve software license to set up themselves, or an agent that acts with no person approving."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does bloated legacy software mean?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It means software that costs more than the work it does. Think add-on modules, per-seat licenses and old tools kept alive for one feature. Your ERP or accounting system is not what lumic is after. The add-ons around it are."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does lumic replace the ERP?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. lumic doesn’t replace your ERP. It replaces add-on licenses, per-seat subscriptions and bolt-on tools around it. The custom software works with the ERP you run."
      }
     }
    ]

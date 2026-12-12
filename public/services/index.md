@@ -15,18 +15,17 @@ Source: https://get-lumic.com/services/ | Contact: hello@get-lumic.com or (618) 
 
 lumic starts with consulting, training and evaluations. Then it builds custom AI agents, automations, dashboards and tools that replace expensive software licenses, inside the systems you already run, and keeps them working.
 
-[Book a call](https://cal.com/lumic/20-minute-call) [Ways to hire lumic](https://get-lumic.com/consulting/)
+[Book a call](https://cal.com/lumic/20-minute-call) [Ways to hire lumic](https://get-lumic.com/ai-consulting/)
 
 ## Consulting, training and evaluations.
 
-Hire lumic’s FDEs by the hour or the day for Zoom calls, a day in your office, team training, or an evaluation of your stack and workflows. Hourly, by the day or scoped. Rates are on the intro call.
+Hire lumic’s FDEs by the hour, on a video call or in your office, for an evaluation, working sessions or team training. A build is optional.
 
-- [Consulting](https://get-lumic.com/consulting/)
-- [AI consulting, on site](https://get-lumic.com/ai-consulting/)
+- [AI consulting by the hour](https://get-lumic.com/ai-consulting/)
 
 ## Custom builds that replace expensive licenses.
 
-When the evaluation finds a license doing a job a custom tool could do on your own systems, lumic can build that tool. The builds below are the agents, automations and dashboards lumic makes for the work your team does by hand.
+When the evaluation finds a license doing a job a custom tool could do on your own systems, lumic can build that tool: [software license replacement](https://get-lumic.com/software-license-replacement/). The builds below are the agents, automations and dashboards lumic makes for the work your team does by hand.
 
 ## Custom AI agents
 
@@ -162,8 +161,6 @@ The team starts beside yours and watches the job done by hand: the screens, the 
 
 ### Free consultation.
 
-Consulting, training and evaluations: hourly, by the day or scoped. Rates on the intro call.
-
 On-site work $1,500/day, credited toward phase one.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
@@ -176,7 +173,6 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 - At a glance
 - Consultation Free
-- Consulting and training Hourly, daily or scoped
 - On-site work $1,500/day
 - The build One-time, in the proposal
 - Running and support Monthly
@@ -198,7 +194,7 @@ How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-Consulting by the hour or the day. Zoom calls anywhere in the United States, or a day in your office in Greater St. Louis. Training, workflow sessions or an evaluation of your stack.
+AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

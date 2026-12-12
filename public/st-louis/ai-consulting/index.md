@@ -19,7 +19,7 @@ lumic is a St. Louis AI automation and consulting firm. Its Forward Deployed Eng
 
 ## Looking for an AI consultant in St. Louis?
 
-A consultant can tell you where AI fits. lumic also builds it, inside your own systems, and stays to run it.
+A consultant can tell you where AI fits. lumic also builds it, inside your own systems, and stays to run it. For advice alone, see [AI consulting by the hour](https://get-lumic.com/ai-consulting/). For a tool that costs too much, see [software license replacement](https://get-lumic.com/software-license-replacement/).
 
 ## Advice that ends in a working agent.
 
@@ -175,7 +175,7 @@ How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-Consulting by the hour or the day. Zoom calls anywhere in the United States, or a day in your office in Greater St. Louis. Training, workflow sessions or an evaluation of your stack.
+AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
