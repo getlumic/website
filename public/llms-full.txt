@@ -263,9 +263,7 @@ On-site work $1,500/day, credited toward phase one.
 
 ### Build
 
-Custom software that replaces the ones that do not earn their cost, then Managed AI to keep it running.
-
-Managed AI runs $250 to $5,000 a month, depending on scope.
+Once you know what to replace, lumic builds it and keeps it running. Managed AI runs $250 to $5,000 a month, depending on scope.
 
 - [Custom builds](https://get-lumic.com/ai-implementation/) [Managed AI](https://get-lumic.com/managed-ai/)
 
