@@ -5,8 +5,6 @@ canonical: https://get-lumic.com/resources/ai-agent-for-accounting/
 last_updated: 2026-12-12
 ---
 
-# AI agents for accounting: what they do, how to start | lumic
-
 > What an AI agent for accounting does: vendor bills, cash receipts, payroll entries and month-end, prepared in your systems for a person to approve.
 
 Source: https://get-lumic.com/resources/ai-agent-for-accounting/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -17,7 +15,7 @@ An AI agent for accounting does one job a clerk does today, such as [entering ve
 
 Updated December 2026
 
-[Book a call](https://cal.com/lumic/20-minute-call) The jobs that fit
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) The jobs that fit
 
 ## Repetitive, rule-bound, and checked by a person.
 
@@ -100,15 +98,15 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [AI implementation](https://get-lumic.com/ai-implementation/)
 - [AP automation](https://get-lumic.com/services/ap-automation/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -116,4 +114,4 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

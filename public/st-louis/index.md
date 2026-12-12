@@ -5,8 +5,6 @@ canonical: https://get-lumic.com/st-louis/
 last_updated: 2026-12-12
 ---
 
-# St. Louis AI automation firm: custom AI, on site | lumic
-
 > lumic's St. Louis AI team works on site beside your people and builds custom AI into any process, in any system you run. Outside Greater St. Louis, lumic works remotely.
 
 Source: https://get-lumic.com/st-louis/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -15,7 +13,7 @@ Source: https://get-lumic.com/st-louis/ | Contact: hello@get-lumic.com or (618) 
 
 lumic is a St. Louis AI automation firm. Its Forward Deployed Engineers have finance backgrounds. They work beside your team at your place of business, build custom AI into one job at a time, and keep it working. Outside Greater St. Louis, the team works remotely.
 
-[Book a call](https://cal.com/lumic/20-minute-call) Area served
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) Area served
 
 ## Greater St. Louis, Missouri and Illinois.
 
@@ -103,15 +101,15 @@ Watch the AP agent read, match and enter a vendor bill on the [AP automation](ht
 - [Forward Deployed Engineers](https://get-lumic.com/forward-deployed-engineers/)
 - [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -119,4 +117,4 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

@@ -1,6 +1,6 @@
 # lumic
 
-> lumic is a St. Louis AI consulting firm that can work with businesses anywhere in the United States. Hire its Forward Deployed Engineers by the hour, on a video call or in your office, to find out where AI fits. When a software license costs more than it's worth, lumic builds a custom replacement and keeps it working on a monthly retainer. A person on the client's team approves what matters.
+> lumic is a St. Louis AI consulting firm that can work with businesses anywhere in the United States. Its forward-deployed engineers automate order entry, accounts payable and reporting in the systems small and midsize businesses already use. They also review software licenses and build replacements for costly add-ons. By default, a person approves entries before posting.
 
 Updated: 2026-12-12
 
@@ -13,22 +13,27 @@ Not to be confused with lumic.ai, Lumiq, Lumicera, Lumico, getlumic.com or lumic
 Profiles: https://www.linkedin.com/company/get-lumic | https://github.com/getlumic | https://clutch.co/profile/lumic | https://www.goodfirms.co/company/lumic | https://builtin.com/company/lumic | https://www.manta.com/c/m1h8m2r/lumic
 
 ## lumic at a glance
-- What it is: lumic is a St. Louis AI consulting firm. It consults by the hour, then builds custom replacements for software licenses that cost too much and keeps them working under Managed AI.
-- Aim: lumic is disrupting bloated legacy software. It replaces expensive software licenses with custom solutions that work with the systems a business already runs.
-- Team: lumic builds agents for the repetitive work a team already does by hand, so those same people can take on more, and this isn't a tool for cutting the team.
+- What it is: lumic is a St. Louis AI consulting and forward-deployed engineering firm. It builds and maintains software for small and midsize businesses.
+- Aim: Automate repetitive work in existing systems and replace costly add-ons when a custom tool makes financial sense.
+- Team: lumic builds software for the people who do the work now. The point is to spare them the second round of typing when they’ve already entered the bill once.
 - Where: Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere else in the United States remotely, from recorded workflow sessions.
 - Who it is for: Owner-run and mid-size businesses with repetitive work done by hand, for example manufacturers, distributors and service firms.
 - What it builds: AI agents, automations and live dashboards for the order desk, email, vendor bills, cash receipts, payroll entries, month-end and reporting.
-- How it is controlled: A person approves what matters before anything posts, and every action is logged.
+- How it is controlled: By default, a person approves entries before posting. Each agent can access only what its job requires and logs every action.
 - Systems: lumic works with the ERP, accounting, email and spreadsheet tools a team already uses. https://get-lumic.com/systems/
 - Pricing (current as of December 2026): Free consultation. On-site work $1,500/day, credited toward phase one. The build is a separate, one-time cost, priced in the written proposal. Managed AI from $250 to $5,000 a month, depending on scope.
 - How to start: Book a free 20-minute call. After that, lumic consults by the hour on a video call or on site, and writes a proposal if anything should be built. hello@get-lumic.com or (618) 979-6837
 
+## AI workflow automation
+- In production, an accounts payable agent reads vendor bills from email, matches them to purchase orders and enters each bill in two systems once a clerk approves. https://get-lumic.com/portfolio/
+- At the order desk, an agent can draft a sales order from a customer email for review. https://get-lumic.com/services/order-desk-and-customer-service/
+- Approvals, access and logging: https://get-lumic.com/guardrails/
+
 ## Software license replacement
-lumic is disrupting bloated legacy software. Bloated legacy software means add-on modules, extra seats and single-purpose tools around the ERP; the ERP itself stays.
+- Free stack evaluation: send the software list for a written review of what to keep, cut or replace. https://get-lumic.com/software-license-replacement/#audit
 - Software license replacement: https://get-lumic.com/software-license-replacement/
 - Q: What is software license replacement? A: lumic goes through the software a business pays for, keeps what earns its price, and rebuilds the rest as custom software. The proposal puts the build cost beside the yearly license cost.
-- Q: What does lumic do? A: lumic is a St. Louis AI consulting firm. It consults by the hour, then builds custom software to replace licenses that cost too much, and keeps it working.
+- Q: What does lumic do? A: lumic automates back-office work and builds custom replacements for costly software licenses. Its engineers maintain what they build.
 - Q: Can lumic replace expensive software licenses? A: Yes, for add-on modules, extra seats and single-purpose tools. lumic goes through each one, says keep it, work around it or rebuild it, and writes up the build cost beside the license cost.
 - AI consulting: hire lumic by the hour for an evaluation, working sessions or team training, on a video call or on site, with no obligation to build. https://get-lumic.com/ai-consulting/
 
@@ -36,7 +41,7 @@ lumic is disrupting bloated legacy software. Bloated legacy software means add-o
 Consult, build, run.
 - A free 20-minute call.
 - Consult: AI consulting by the hour, on a video call anywhere in the United States or a day in the office in Greater St. Louis, or a few hours of recorded workflow sessions. If anything should be built, a written proposal. AI consulting: https://get-lumic.com/ai-consulting/ ; Remote AI automation: https://get-lumic.com/remote-ai-automation/
-- Build: custom replacements for software licenses that cost too much, and AI agents, priced in the written proposal. Software license replacement: https://get-lumic.com/software-license-replacement/ ; AI implementation: https://get-lumic.com/ai-implementation/
+- Build: If you decide to go ahead, lumic puts the price of the work in writing before the engineers start. Software license replacement: https://get-lumic.com/software-license-replacement/ ; AI implementation: https://get-lumic.com/ai-implementation/
 - Run: Managed AI services on a monthly retainer. Managed AI services: https://get-lumic.com/managed-ai/
 - The prices are in "lumic at a glance" above and at https://get-lumic.com/pricing/
 
@@ -206,48 +211,68 @@ Book a free 20-minute call. After that, lumic consults by the hour on a video ca
 
 ---
 title: "lumic | AI consulting and custom software, St. Louis"
-description: "lumic is a St. Louis AI consulting and forward-deployed engineering firm. Get a free software review, replace costly add-ons and automate work in your ERP."
+description: "lumic is an AI consulting firm in St. Louis. Its engineers automate work your team does by hand, from entering orders to matching bills with purchase orders."
 canonical: https://get-lumic.com/
 last_updated: 2026-12-12
 ---
 
-# lumic | AI consulting and custom software, St. Louis
-
-> lumic is a St. Louis AI consulting and forward-deployed engineering firm. Get a free software review, replace costly add-ons and automate work in your ERP.
+> lumic is an AI consulting firm in St. Louis. Its engineers automate work your team does by hand, from entering orders to matching bills with purchase orders.
 
 Source: https://get-lumic.com/ | Contact: hello@get-lumic.com or (618) 979-6837
 
 # Custom AI, built into your business and kept working.
 
-lumic is a St. Louis AI consulting and forward-deployed engineering firm. Its engineers work alongside your team to find software you can drop and jobs you can automate.
+lumic is a St. Louis AI consulting and forward-deployed engineering firm. Its engineers help small and midsize businesses automate order entry, vendor bills and month-end reporting in the systems they already use.
 
-[Book a free stack evaluation](https://cal.com/lumic/20-minute-call) How to start
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) How to start
 
 ## What lumic builds
 
 ### AI workflow automation
 
-When a customer emails a purchase order, AI drafts the sales order in your ERP. Your team checks it before it posts.
+A customer sends a purchase order by email. Instead of typing it all in again, your order desk checks the quantities and prices on a draft that AI prepared in your ERP.
 
-[Services](https://get-lumic.com/services/) [Systems](https://get-lumic.com/systems/) [Managed AI](https://get-lumic.com/managed-ai/)
+[Order entry](https://get-lumic.com/services/order-desk-and-customer-service/)
 
 ### Software license replacement
 
-If you renew an entire software package for one report, lumic can build that report directly into your accounting system.
+If you renew a software package every year for one report, what would it cost to run that report in your accounting system instead? lumic prices both options.
 
-[What to replace](https://get-lumic.com/software-license-replacement/)
+[Free stack evaluation](https://get-lumic.com/software-license-replacement/#audit)
+
+## One bill, two systems
+
+A finance team used to type each vendor bill twice. Here’s how the accounts payable agent handles it today.
+
+[See what runs in production](https://get-lumic.com/portfolio/)
+
+Match
+
+The agent reads the bill from email and checks it against the purchase order.
+
+Review
+
+If a price differs or the order is missing, the clerk gets the bill and the reason.
+
+Enter
+
+Once the clerk approves, the agent enters the bill in both systems.
+
+By default, your team approves entries before posting. Each agent has its own login, can reach only what it needs for the job and keeps a log of every action.
+
+[How approvals work](https://get-lumic.com/guardrails/)
 
 ## How to start with lumic
 
-### Free stack evaluation
+### Free 20‑minute call
 
-Send a list of paid tools. Get a written review of what to keep, cut or replace.
+Bring one recurring task. If you send your software list, the written review of what to keep, cut or replace is free.
 
 - [What the review covers](https://get-lumic.com/software-license-replacement/#audit)
 
 ### AI consultation
 
-Walk through one job on a video call. An engineer helps you decide where AI would save time.
+Paid work starts when you book a working session by the hour or an on-site day.
 
 - [Hourly consulting](https://get-lumic.com/ai-consulting/)
 
@@ -261,7 +286,7 @@ On-site work $1,500/day, credited toward phase one.
 
 ### Build and support
 
-lumic builds the software and keeps it running.
+The proposal sets the build price. After launch, lumic checks the software daily, fixes problems and reports monthly.
 
 Managed AI runs $250 to $5,000 a month, depending on scope.
 
@@ -271,42 +296,66 @@ Managed AI runs $250 to $5,000 a month, depending on scope.
 
 Engineers work on site in Greater St. Louis and remotely anywhere in the United States.
 
+Accounting and ERP
+
 - QuickBooks Online
 - QuickBooks Desktop
-- NetSuite
-- Sage Intacct
 - Sage 100
+- Sage Intacct
+- NetSuite
 - Microsoft Dynamics 365 Business Central
-- Xero
 - Acumatica
+- Xero
+
+Bills and payroll
+
 - Bill.com
-- Ramp
-- Expensify
 - ADP
 - Paychex
 - Gusto
+
+Sales and office
+
 - Salesforce
 - HubSpot
+- Shopify
 - Microsoft 365 / Outlook
 - Excel
-- Power BI
-- SQL Server
 - Google Workspace
-- Shopify
 
-[Portfolio](https://get-lumic.com/portfolio/) [Pricing](https://get-lumic.com/pricing/) [St. Louis AI consulting](https://get-lumic.com/st-louis/ai-consulting/) [FAQ](https://get-lumic.com/faq/)
+[All systems](https://get-lumic.com/systems/)
 
-## What’s up for renewal?
+## Common questions
 
-Bring your software list to a free 20‑minute call.
+[All questions](https://get-lumic.com/faq/)
 
-[Book a free stack evaluation](https://cal.com/lumic/20-minute-call)
+### What is a forward-deployed engineer?
+
+A forward-deployed engineer works alongside your staff. At an order desk, for example, the engineer follows an order from the inbox to the ERP before writing any software.
+
+### Who approves an entry?
+
+By default, someone on your team reviews the draft and approves it before posting. Your team decides who can sign off.
+
+### Does lumic replace employees?
+
+No. An agent can enter a bill, but if the price is wrong, the clerk still calls the vendor and decides what to pay.
+
+### How soon can a job go live?
+
+A single workflow can take a few weeks. The written proposal sets the schedule, including time for your team to test the work.
+
+## What does your team still do by hand?
+
+Walk an engineer through one job, or ask about a license you’re due to renew.
+
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call)
 
 ## Meet the founders
 
 ### Christian Gonzenbach
 
-Christian designed lumic’s accounts payable, payroll and month-end agents. He reviews their work before they go live.
+Christian designed lumic’s accounts payable, payroll and month-end agents. He reviews their work before it goes live.
 
 [LinkedIn](https://www.linkedin.com/in/christian-gonzenbach/)
 
@@ -320,7 +369,7 @@ Questions and answers: https://get-lumic.com/faq/
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -332,8 +381,6 @@ canonical: https://get-lumic.com/ai-implementation/
 last_updated: 2026-12-12
 ---
 
-# Custom AI implementation for small and mid-size businesses
-
 > lumic's FDEs build custom AI into any process and any system, through an API or the screen, check every document's math and keep it all working.
 
 Source: https://get-lumic.com/ai-implementation/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -342,7 +389,7 @@ Source: https://get-lumic.com/ai-implementation/ | Contact: hello@get-lumic.com 
 
 lumic’s Forward Deployed Engineers find the work your team does by hand, build custom agents, automations and live dashboards for it inside the systems you already run, and keep them working. When an expensive license only does one job, the build can be a custom tool that replaces it: [replacing a software license](https://get-lumic.com/software-license-replacement/). Most builds start with [AI consulting by the hour](https://get-lumic.com/ai-consulting/).
 
-[Book a call](https://cal.com/lumic/20-minute-call) What lumic implements
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) What lumic implements
 
 ## Working software, with AI where it fits.
 
@@ -490,15 +537,15 @@ Free consultation. On-site work $1,500/day, credited toward phase one. Managed A
 - [AI consulting](https://get-lumic.com/ai-consulting/)
 - [Pricing](https://get-lumic.com/pricing/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -506,7 +553,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -518,8 +565,6 @@ canonical: https://get-lumic.com/managed-ai/
 last_updated: 2026-12-12
 ---
 
-# Managed AI services: monitored and supported | lumic
-
 > The managed part is simple. lumic checks each agent every day and keeps the logs, then sends a report each month on how it went. Managed AI from $250 to $5,000 a month, depending on scope.
 
 Source: https://get-lumic.com/managed-ai/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -528,7 +573,7 @@ Source: https://get-lumic.com/managed-ai/ | Contact: hello@get-lumic.com or (618
 
 Managed AI is what happens after [the consulting](https://get-lumic.com/ai-consulting/) and the build. If lumic [replaced a software license](https://get-lumic.com/software-license-replacement/) for you, this is what keeps the new tool working. Once an agent or custom tool is live, lumic stays with it. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves anything before it posts. You run the business.
 
-[Book a call](https://cal.com/lumic/20-minute-call) What the retainer covers
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) What the retainer covers
 
 ## A team that stays on, every month.
 
@@ -633,15 +678,15 @@ Managed AI from $250 to $5,000 a month, depending on scope. The build is a separ
 - [AI agent skills](https://get-lumic.com/ai-agent-skills/)
 - [Guardrails](https://get-lumic.com/guardrails/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -649,7 +694,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -661,21 +706,17 @@ canonical: https://get-lumic.com/ai-consulting/
 last_updated: 2026-12-12
 ---
 
-# lumic | AI consulting for businesses, St. Louis and remote
-
 > Hire lumic by the hour to see where AI fits your business, on a video call or in your office. Start with a free 20-minute call. A build is optional.
 
 Source: https://get-lumic.com/ai-consulting/ | Contact: hello@get-lumic.com or (618) 979-6837
 
-# lumic does AI consulting by the hour, before you build anything.
+# AI consulting by the hour.
 
-Not every business needs a build right away. Sometimes you need someone to look at the work, say where AI helps and where it doesn’t, and teach your team what to do with it. lumic’s Forward Deployed Engineers do that by the hour, on a video call or in your office. If you want something built afterward, the same people can build it.
+Sometimes all you need is an hour with someone who can tell you whether a job is worth automating. Bring an example from your office. The engineer can also teach your staff how to do the work with the tools they have.
 
 Last reviewed: December 2026
 
-[Book a call](https://cal.com/lumic/20-minute-call) Ways to hire lumic
-
-lumic is disrupting bloated legacy software.
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) Ways to hire lumic
 
 ## Free stack evaluation
 
@@ -766,15 +807,15 @@ Start with the free stack evaluation. If nothing’s worth replacing, lumic will
 
 [Book a free stack evaluation](https://cal.com/lumic/20-minute-call)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -782,29 +823,27 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
 
 ---
 title: "Replace software licenses with custom software | lumic"
-description: "lumic goes through the software you pay for with you. Some of it stays, and some gets rebuilt as custom software that costs less than the license."
+description: "Start with a free written review of your software list. Compare the cost of renewing a license with a custom replacement before you decide."
 canonical: https://get-lumic.com/software-license-replacement/
 last_updated: 2026-12-12
 ---
 
-# Replace software licenses with custom software | lumic
-
-> lumic goes through the software you pay for with you. Some of it stays, and some gets rebuilt as custom software that costs less than the license.
+> Start with a free written review of your software list. Compare the cost of renewing a license with a custom replacement before you decide.
 
 Source: https://get-lumic.com/software-license-replacement/ | Contact: hello@get-lumic.com or (618) 979-6837
 
-# Replace the software licenses that cost more than the work they do.
+# Which software licenses still earn their keep?
 
-Plenty of businesses pay for tools they use a fraction of. lumic goes through what you pay for and tells you which ones to keep. For the rest, it builds a custom replacement. A build comes after that, and only if the numbers hold up.
+Before you renew, compare the annual license fee with what it would cost to build and maintain the features your team uses.
 
-[Book a call](https://cal.com/lumic/20-minute-call) How a replacement starts
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) How a replacement starts
 
 ## Free stack evaluation
 
@@ -814,7 +853,7 @@ Send lumic the software and licenses your team pays for. You get a written revie
 
 ## How a replacement starts
 
-You list what you pay for, and lumic spends an hour or two on a video call, or a day in your office, looking at how the team uses it. Each tool gets a plain answer in writing: keep it, work around it, or rebuild it.
+The 20‑minute call and written review of your software list are free. Paid work starts when you book a working session by the hour or an on-site day.
 
 If something should be rebuilt, the written proposal puts the build cost beside what the license costs each year. You decide from there.
 
@@ -827,13 +866,13 @@ Good candidates are add-on modules, per-seat subscriptions and single-purpose to
 - [AP automation, an example of a per-job tool lumic builds](https://get-lumic.com/services/ap-automation/)
 - [How a build runs](https://get-lumic.com/ai-implementation/)
 
-## What counts as bloated legacy software
+## When is it cheaper to keep a license?
 
-lumic is disrupting bloated legacy software. That means the add-on module you bought for one feature, or paying for twelve seats when three people log in. Your ERP stays where it is.
+If three people use a twelve-seat license, cutting seats may be enough. If the only feature you need is one report, lumic can build it in your ERP.
 
 ## How it works
 
-Six steps take you from the bill you pay today to a tool that’s yours.
+If the report you need comes with a dozen features you never use, start by showing the engineer that report and where the numbers come from.
 
 ### Audit
 
@@ -907,15 +946,15 @@ Start with the free stack evaluation. If nothing’s worth replacing, lumic will
 - [Managed AI](https://get-lumic.com/managed-ai/)
 - [Pricing](https://get-lumic.com/pricing/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -923,7 +962,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -935,8 +974,6 @@ canonical: https://get-lumic.com/ai-agent-skills/
 last_updated: 2026-12-12
 ---
 
-# AI agent skills for business: jobs your AI installs | lumic
-
 > One paid job, packaged for the AI assistant your team uses: the written procedure, the tools it needs and the approval steps. A setup fee, then monthly.
 
 Source: https://get-lumic.com/ai-agent-skills/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -945,7 +982,7 @@ Source: https://get-lumic.com/ai-agent-skills/ | Contact: hello@get-lumic.com or
 
 Some teams already use an AI assistant that can run agents, and someone on the team owns it. For them, lumic packages the job so that assistant can install it and run it: the written procedure, the tools the job needs, and the approval steps, fitted to your business.
 
-[Book a call](https://cal.com/lumic/20-minute-call) What’s in a package
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) What’s in a package
 
 ## What’s in a package
 
@@ -1000,7 +1037,7 @@ A setup fee, then a monthly fee, quoted per job. No per-use charge.
 
 The setup has a start date and an end date: lumic writes your file, installs the job on your AI assistant, and tests it on real work with your team. The monthly fee keeps the package current as your systems and AI models change.
 
-[Book a call](https://cal.com/lumic/20-minute-call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call)
 
 - At a glance
 - Setup Quoted per job, set dates
@@ -1030,15 +1067,15 @@ A setup fee, then a monthly fee, quoted per job. There is no per-use charge. Det
 - [Pricing](https://get-lumic.com/pricing/)
 - [Order desk and customer service](https://get-lumic.com/services/order-desk-and-customer-service/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -1046,29 +1083,27 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
 
 ---
 title: "AI consulting, custom builds and Managed AI | lumic"
-description: "Start with consulting or a free evaluation. Then lumic builds one of two things: custom software in place of an expensive license, or AI automation for back-office work. Managed AI from $250 to $5,000 a month, depending on scope."
+description: "AI consulting, back-office automation and software license replacement for small and midsize businesses. Managed AI from $250 to $5,000 a month, depending on scope."
 canonical: https://get-lumic.com/services/
 last_updated: 2026-12-12
 ---
 
-# AI consulting, custom builds and Managed AI | lumic
-
-> Start with consulting or a free evaluation. Then lumic builds one of two things: custom software in place of an expensive license, or AI automation for back-office work. Managed AI from $250 to $5,000 a month, depending on scope.
+> AI consulting, back-office automation and software license replacement for small and midsize businesses. Managed AI from $250 to $5,000 a month, depending on scope.
 
 Source: https://get-lumic.com/services/ | Contact: hello@get-lumic.com or (618) 979-6837
 
 # Consulting, custom builds and Managed AI.
 
-lumic starts with consulting, training and evaluations. Then it builds two things: custom software that replaces expensive licenses, and AI workflow automation for the order desk, AP and other back-office work inside the ERP you already run. Managed AI keeps both working.
+A customer emails an order. How many times does someone type in the same part number before it ships? That’s the kind of work lumic engineers look for when they sit down with your staff.
 
-[Book a call](https://cal.com/lumic/20-minute-call) [Ways to hire lumic](https://get-lumic.com/ai-consulting/)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) [Ways to hire lumic](https://get-lumic.com/ai-consulting/)
 
 ## Consulting, training and evaluations.
 
@@ -1076,9 +1111,9 @@ Hire lumic’s FDEs by the hour, on a video call or in your office, for an evalu
 
 - [AI consulting by the hour](https://get-lumic.com/ai-consulting/)
 
-## Custom builds that replace expensive licenses.
+## AI automation and custom software.
 
-When the evaluation finds a license doing a job a custom tool could do on your own systems, lumic can build that tool: [software license replacement](https://get-lumic.com/software-license-replacement/). The builds below are the agents, automations and dashboards lumic makes for the work your team does by hand.
+Below are jobs lumic can automate in the systems your staff already knows. If you’re paying for an add-on just to do one of those jobs, it’s also worth asking about [software license replacement](https://get-lumic.com/software-license-replacement/).
 
 ## AI workflow automation: custom AI agents
 
@@ -1237,15 +1272,15 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 - [Guardrails](https://get-lumic.com/guardrails/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -1253,7 +1288,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -1264,8 +1299,6 @@ description: "An AI agent reads each vendor bill from email, matches it to the P
 canonical: https://get-lumic.com/services/ap-automation/
 last_updated: 2026-12-12
 ---
-
-# AI agent for accounts payable and PO matching | lumic
 
 > An AI agent reads each vendor bill from email, matches it to the PO and enters it once a person approves. AP automation as a service, live in weeks.
 
@@ -1279,7 +1312,7 @@ Last reviewed: December 2026
 
 Works with: [the ERP and accounting systems your team runs](https://get-lumic.com/systems/), including [systems with no API](https://get-lumic.com/systems/no-api/).
 
-[Book a call](https://cal.com/lumic/20-minute-call) See the proof
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See the proof
 
 ## One agent, one job. Done every day.
 
@@ -1421,15 +1454,15 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Pricing](https://get-lumic.com/pricing/)
 - [Guardrails](https://get-lumic.com/guardrails/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -1437,7 +1470,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -1449,8 +1482,6 @@ canonical: https://get-lumic.com/services/ap-automation/po-matching/
 last_updated: 2026-12-12
 ---
 
-# AI invoice-to-PO matching for accounts payable | lumic
-
 > An AI agent matches each vendor bill to its PO, flags price, quantity and duplicate-invoice issues, and a person approves before anything posts.
 
 Source: https://get-lumic.com/services/ap-automation/po-matching/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -1459,7 +1490,7 @@ Source: https://get-lumic.com/services/ap-automation/po-matching/ | Contact: hel
 
 An AI agent reads each vendor bill, finds its purchase order and compares the prices and quantities. It flags a price or quantity off the PO, or a duplicate invoice number, before anyone pays. A person approves each bill before anything posts. lumic builds it on site and keeps it working.
 
-[Book a call](https://cal.com/lumic/20-minute-call) See the match
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See the match
 
 ## How the agent matches a bill to the PO.
 
@@ -1566,15 +1597,15 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Guardrails](https://get-lumic.com/guardrails/)
 - [Pricing](https://get-lumic.com/pricing/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -1582,7 +1613,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -1594,8 +1625,6 @@ canonical: https://get-lumic.com/services/cash-receipts-and-collections/
 last_updated: 2026-12-12
 ---
 
-# AR automation: cash application and collections | lumic
-
 > An AI agent for accounts receivable reads remittances and ACH detail, applies cash in your ERP and drafts collections emails. A person approves each.
 
 Source: https://get-lumic.com/services/cash-receipts-and-collections/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -1606,7 +1635,7 @@ An agent reads remittances and ACH detail and keys them into the ERP. Another dr
 
 Works with: [the ERP and accounting systems your team runs](https://get-lumic.com/systems/), including [systems with no API](https://get-lumic.com/systems/no-api/).
 
-[Book a call](https://cal.com/lumic/20-minute-call) See how it works
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See how it works
 
 ## Cash application, from remittance to statement. A person signs off.
 
@@ -1714,15 +1743,15 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Services](https://get-lumic.com/services/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -1730,7 +1759,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -1742,8 +1771,6 @@ canonical: https://get-lumic.com/services/payroll/
 last_updated: 2026-12-12
 ---
 
-# Payroll journal entry automation | lumic
-
 > An agent builds the payroll journal entry from your payroll reports, with accruals and reversals, checks each line and posts on the controller's click.
 
 Source: https://get-lumic.com/services/payroll/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -1754,7 +1781,7 @@ After each payroll run, an agent builds the journal entry from the reports your 
 
 Works with: [the ERP and accounting systems your team runs](https://get-lumic.com/systems/), including [systems with no API](https://get-lumic.com/systems/no-api/).
 
-[Book a call](https://cal.com/lumic/20-minute-call) How it works
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) How it works
 
 ## From the payroll reports to a posted entry. The controller signs off.
 
@@ -1840,15 +1867,15 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Portfolio](https://get-lumic.com/portfolio/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -1856,7 +1883,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -1868,8 +1895,6 @@ canonical: https://get-lumic.com/services/month-end-close/
 last_updated: 2026-12-12
 ---
 
-# Month-end close automation | lumic
-
 > An agent reads the month from your ERP, prepares the recurring entries and runs the tie-outs. Every entry lands unposted until the controller posts it.
 
 Source: https://get-lumic.com/services/month-end-close/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -1880,7 +1905,7 @@ An agent reads the month’s activity from your ERP, prepares the recurring entr
 
 Works with: [the ERP and accounting systems your team runs](https://get-lumic.com/systems/), including [systems with no API](https://get-lumic.com/systems/no-api/).
 
-[Book a call](https://cal.com/lumic/20-minute-call) How it works
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) How it works
 
 ## Read, prepare, tie out. A person posts.
 
@@ -1972,15 +1997,15 @@ One email field. No spam, no trackers.
 - [Portfolio](https://get-lumic.com/portfolio/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -1988,7 +2013,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -2000,8 +2025,6 @@ canonical: https://get-lumic.com/services/dashboards-and-reporting/
 last_updated: 2026-12-12
 ---
 
-# Live ERP dashboards and reporting | lumic
-
 > Sales and margin, receivables, purchasing, job costing and consolidated financials, read live from your ERP. Dashboards only read; nothing posts from them.
 
 Source: https://get-lumic.com/services/dashboards-and-reporting/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -2012,7 +2035,7 @@ Sales and margin, receivables, purchasing, job costing and consolidated financia
 
 Works with: [the ERP and accounting systems your team runs](https://get-lumic.com/systems/), including [systems with no API](https://get-lumic.com/systems/no-api/).
 
-[Book a call](https://cal.com/lumic/20-minute-call) See the dashboards
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See the dashboards
 
 ## Eighteen live dashboards, running every day.
 
@@ -2152,15 +2175,15 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Services](https://get-lumic.com/services/)
 - [Portfolio](https://get-lumic.com/portfolio/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -2168,7 +2191,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -2180,8 +2203,6 @@ canonical: https://get-lumic.com/services/order-desk-and-customer-service/
 last_updated: 2026-12-12
 ---
 
-# AI order entry and sales order automation | lumic
-
 > AI order entry: an agent reads each purchase order and customer email, drafts the sales order and the reply, and a person checks and sends each one.
 
 Source: https://get-lumic.com/services/order-desk-and-customer-service/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -2192,7 +2213,7 @@ The agent reads each purchase order and customer email, drafts the sales order i
 
 Works with: [the ERP and accounting systems your team runs](https://get-lumic.com/systems/), including [systems with no API](https://get-lumic.com/systems/no-api/).
 
-[Book a call](https://cal.com/lumic/20-minute-call) How it works
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) How it works
 
 ## From the inbox to a drafted order, checked by a person.
 
@@ -2281,15 +2302,15 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Managed AI](https://get-lumic.com/managed-ai/)
 - [Guardrails](https://get-lumic.com/guardrails/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -2297,7 +2318,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -2309,8 +2330,6 @@ canonical: https://get-lumic.com/portfolio/
 last_updated: 2026-12-12
 ---
 
-# Portfolio: AI agents and dashboards in production | lumic
-
 > Agents and live dashboards lumic built, running every day in production. Clients are kept private; everything shown runs in production.
 
 Source: https://get-lumic.com/portfolio/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -2319,7 +2338,7 @@ Source: https://get-lumic.com/portfolio/ | Contact: hello@get-lumic.com or (618)
 
 Eighteen live dashboards and the agents behind them run in production every day, inside the accounting, ERP and order systems of the businesses they serve. By default, a person approves each entry the agents make.
 
-[Book a call](https://cal.com/lumic/20-minute-call) What runs today
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) What runs today
 
 ## Examples in production.
 
@@ -2478,15 +2497,15 @@ Reads from: the same live data
 - [Guardrails](https://get-lumic.com/guardrails/)
 - [Common questions](https://get-lumic.com/faq/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -2494,7 +2513,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -2506,8 +2525,6 @@ canonical: https://get-lumic.com/how-lumic-works/
 last_updated: 2026-12-12
 ---
 
-# How lumic works: FDEs, approvals and data security | lumic
-
 > lumic's FDEs work on site, build one agent per job and keep it working. Each agent touches only its job, every action is logged, and a person approves.
 
 Source: https://get-lumic.com/how-lumic-works/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -2518,7 +2535,7 @@ lumic starts with [AI consulting by the hour](https://get-lumic.com/ai-consultin
 
 Last reviewed: December 2026
 
-[Book a call](https://cal.com/lumic/20-minute-call) The four steps
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) The four steps
 
 ## lumic at a glance.
 
@@ -2661,15 +2678,15 @@ Forward Deployed Engineer. CFP®, corporate-finance trained, with Power BI and S
 - [Pricing](https://get-lumic.com/pricing/)
 - [Forward Deployed Engineers](https://get-lumic.com/forward-deployed-engineers/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -2677,7 +2694,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -2689,8 +2706,6 @@ canonical: https://get-lumic.com/remote-ai-automation/
 last_updated: 2026-12-12
 ---
 
-# Remote AI automation for small businesses | lumic
-
 > lumic builds AI agents for businesses anywhere in the United States. Your team records the work on screen, and a person approves each entry.
 
 Source: https://get-lumic.com/remote-ai-automation/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -2701,7 +2716,7 @@ lumic builds AI automation for small and mid‑size businesses anywhere in the U
 
 Last reviewed: December 2026
 
-[Book a call](https://cal.com/lumic/20-minute-call) See how it works
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See how it works
 
 ## How does remote AI automation work?
 
@@ -2837,15 +2852,15 @@ In St. Louis, Missouri. lumic works on site across Greater St. Louis, including 
 - [FDEs for small and mid-size businesses](https://get-lumic.com/forward-deployed-engineers/small-business/)
 - [Pricing](https://get-lumic.com/pricing/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -2853,7 +2868,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -2865,8 +2880,6 @@ canonical: https://get-lumic.com/guardrails/
 last_updated: 2026-12-12
 ---
 
-# Guardrails: approval, audit log, access and upkeep | lumic
-
 > A person approves every entry before it posts, every action is logged, and each agent reaches only what its job needs. The practices on every lumic agent.
 
 Source: https://get-lumic.com/guardrails/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -2875,7 +2888,7 @@ Source: https://get-lumic.com/guardrails/ | Contact: hello@get-lumic.com or (618
 
 The practices lumic follows on every agent, in one place. A person approves every entry before it posts, every action is logged, and each agent can reach only what its job needs.
 
-[Book a call](https://cal.com/lumic/20-minute-call) The practices
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) The practices
 
 ## Approval, logging, access and upkeep.
 
@@ -2930,15 +2943,15 @@ Data lumic handles for a client is covered by that client’s written agreement 
 - [Pricing](https://get-lumic.com/pricing/)
 - [Common questions](https://get-lumic.com/faq/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -2946,7 +2959,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -2957,8 +2970,6 @@ description: "Free consultation. On-site work $1,500/day, credited toward phase 
 canonical: https://get-lumic.com/pricing/
 last_updated: 2026-12-12
 ---
-
-# Pricing: custom AI implementation and managed AI | lumic
 
 > Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope.
 
@@ -3034,15 +3045,15 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Guardrails](https://get-lumic.com/guardrails/)
 - [St. Louis](https://get-lumic.com/st-louis/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -3050,7 +3061,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -3062,8 +3073,6 @@ canonical: https://get-lumic.com/industries/manufacturing/
 last_updated: 2026-12-12
 ---
 
-# Custom AI for manufacturers: shop floor to books | lumic
-
 > Custom AI for manufacturers: production schedules, purchasing and POs, freight and vendor bills, job costing and month-end. A person approves each entry.
 
 Source: https://get-lumic.com/industries/manufacturing/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -3072,7 +3081,7 @@ Source: https://get-lumic.com/industries/manufacturing/ | Contact: hello@get-lum
 
 lumic builds AI agents for the office behind the plant floor, from vendor bills matched to purchase orders to job costing during the job. A person approves each entry, and lumic keeps it working.
 
-[Book a call](https://cal.com/lumic/20-minute-call) See the jobs
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See the jobs
 
 ## The back-office jobs a manufacturer does by hand.
 
@@ -3181,15 +3190,15 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Service firms](https://get-lumic.com/industries/service-firms/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -3197,7 +3206,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -3209,8 +3218,6 @@ canonical: https://get-lumic.com/industries/distribution/
 last_updated: 2026-12-12
 ---
 
-# Custom AI for distributors: orders, purchasing, cash | lumic
-
 > Cash receipts keyed, collections drafted, and margin by customer, product and rep, live across companies. Each entry waits for a person's approval.
 
 Source: https://get-lumic.com/industries/distribution/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -3219,7 +3226,7 @@ Source: https://get-lumic.com/industries/distribution/ | Contact: hello@get-lumi
 
 Cash receipts keyed, collections drafted, and margin by customer, product and rep, live across companies. lumic builds an AI agent for each back-office job a distributor does by hand. Each entry waits for a person’s approval, and lumic keeps it working.
 
-[Book a call](https://cal.com/lumic/20-minute-call) See the jobs
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See the jobs
 
 ## The back-office jobs a distributor does by hand.
 
@@ -3328,15 +3335,15 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Service firms](https://get-lumic.com/industries/service-firms/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -3344,7 +3351,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -3356,8 +3363,6 @@ canonical: https://get-lumic.com/industries/service-firms/
 last_updated: 2026-12-12
 ---
 
-# Custom AI for service firms: inbox, billing, close | lumic
-
 > Custom AI for a service firm: the inbox, vendor bills, cash receipts, collections, payroll and month-end entries. A person approves each entry.
 
 Source: https://get-lumic.com/industries/service-firms/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -3366,7 +3371,7 @@ Source: https://get-lumic.com/industries/service-firms/ | Contact: hello@get-lum
 
 Vendor bills entered, cash receipts keyed, collections drafted, payroll and month-end entries prepared. lumic builds an AI agent for each back-office job a service firm does by hand. Each entry waits for a person’s approval, and lumic keeps it working.
 
-[Book a call](https://cal.com/lumic/20-minute-call) See the jobs
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See the jobs
 
 ## The back-office jobs a service firm does by hand.
 
@@ -3483,15 +3488,15 @@ One email field. No spam, no trackers.
 - [Distribution](https://get-lumic.com/industries/distribution/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -3499,7 +3504,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -3511,8 +3516,6 @@ canonical: https://get-lumic.com/st-louis/
 last_updated: 2026-12-12
 ---
 
-# St. Louis AI automation firm: custom AI, on site | lumic
-
 > lumic's St. Louis AI team works on site beside your people and builds custom AI into any process, in any system you run. Outside Greater St. Louis, lumic works remotely.
 
 Source: https://get-lumic.com/st-louis/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -3521,7 +3524,7 @@ Source: https://get-lumic.com/st-louis/ | Contact: hello@get-lumic.com or (618) 
 
 lumic is a St. Louis AI automation firm. Its Forward Deployed Engineers have finance backgrounds. They work beside your team at your place of business, build custom AI into one job at a time, and keep it working. Outside Greater St. Louis, the team works remotely.
 
-[Book a call](https://cal.com/lumic/20-minute-call) Area served
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) Area served
 
 ## Greater St. Louis, Missouri and Illinois.
 
@@ -3609,15 +3612,15 @@ Watch the AP agent read, match and enter a vendor bill on the [AP automation](ht
 - [Forward Deployed Engineers](https://get-lumic.com/forward-deployed-engineers/)
 - [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -3625,7 +3628,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -3637,8 +3640,6 @@ canonical: https://get-lumic.com/st-louis/ai-consulting/
 last_updated: 2026-12-12
 ---
 
-# AI consultant in St. Louis: AI consulting firm | lumic
-
 > AI consultant in St. Louis: lumic's FDEs come on site, build AI automation into the systems a business runs, and keep it working. Free consultation.
 
 Source: https://get-lumic.com/st-louis/ai-consulting/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -3647,7 +3648,7 @@ Source: https://get-lumic.com/st-louis/ai-consulting/ | Contact: hello@get-lumic
 
 lumic is a St. Louis AI automation and consulting firm. Its Forward Deployed Engineers have finance backgrounds. They come on site, find the back-office work your team does by hand, build an AI agent for one job at a time inside the systems you already run, and keep it working. A person on your team approves every entry before it posts. For St. Louis AI or STL AI work on the back office, lumic sends Forward Deployed Engineers, not a slide deck.
 
-[Book a call](https://cal.com/lumic/20-minute-call) Questions
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) Questions
 
 ## Looking for an AI consultant in St. Louis?
 
@@ -3797,15 +3798,15 @@ Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jeffers
 - [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/)
 - [St. Louis](https://get-lumic.com/st-louis/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -3813,7 +3814,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -3825,8 +3826,6 @@ canonical: https://get-lumic.com/st-louis/ai-automation/
 last_updated: 2026-12-12
 ---
 
-# AI automation in St. Louis: built on site | lumic
-
 > AI automation in St. Louis: lumic's FDEs come on site, build agents into the systems a business runs, and keep them working. A person approves each step.
 
 Source: https://get-lumic.com/st-louis/ai-automation/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -3835,7 +3834,7 @@ Source: https://get-lumic.com/st-louis/ai-automation/ | Contact: hello@get-lumic
 
 lumic is a St. Louis AI automation firm for back-office work. Its Forward Deployed Engineers come on site, watch one job done by hand, build an AI agent for it inside the systems the business already runs, and keep it working. A person on the client’s team approves what matters before anything posts, and every action is logged.
 
-[Book a call](https://cal.com/lumic/20-minute-call) What it can take over
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) What it can take over
 
 ## What AI automation can take over
 
@@ -3942,15 +3941,15 @@ With a 20-minute call that costs nothing. After that comes a day on site and a w
 - [How to choose an AI consultant in St. Louis](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/)
 - [What to automate first](https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -3958,7 +3957,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -3970,8 +3969,6 @@ canonical: https://get-lumic.com/st-louis/metro-east/
 last_updated: 2026-12-12
 ---
 
-# AI automation for Metro East businesses, on site | lumic
-
 > lumic's FDEs work on site across the Metro East, in Madison and St. Clair counties, building custom AI one process at a time. A person approves each entry.
 
 Source: https://get-lumic.com/st-louis/metro-east/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -3980,7 +3977,7 @@ Source: https://get-lumic.com/st-louis/metro-east/ | Contact: hello@get-lumic.co
 
 lumic builds custom AI for Metro East businesses, on site in Madison and St. Clair counties, Illinois. Its Forward Deployed Engineers (FDEs) are based in St. Louis. They build back-office AI agents inside the systems you already run and keep them working. A person on your team approves every entry before it posts.
 
-[Book a call](https://cal.com/lumic/20-minute-call) Where lumic works
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) Where lumic works
 
 ## The Illinois side of Greater St. Louis.
 
@@ -4093,15 +4090,15 @@ Yes. The on-site day, its rate and the written proposal after it are the same on
 - [Guardrails](https://get-lumic.com/guardrails/)
 - [Forward Deployed Engineers](https://get-lumic.com/forward-deployed-engineers/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -4109,7 +4106,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -4121,8 +4118,6 @@ canonical: https://get-lumic.com/forward-deployed-engineers/
 last_updated: 2026-12-12
 ---
 
-# Forward Deployed Engineers (FDEs) in St. Louis | lumic
-
 > What a Forward Deployed Engineer does for a business, and how lumic's St. Louis FDEs work on site, build inside your systems and stay after launch.
 
 Source: https://get-lumic.com/forward-deployed-engineers/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -4131,7 +4126,7 @@ Source: https://get-lumic.com/forward-deployed-engineers/ | Contact: hello@get-l
 
 A Forward Deployed Engineer (FDE) works on site, builds inside your own systems, and stays to run what was built after launch. lumic’s FDEs also take [AI consulting work by the hour](https://get-lumic.com/ai-consulting/), and the same people build what comes out of it. They are based in St. Louis and can work with businesses anywhere in the United States: on site across Greater St. Louis, and remotely elsewhere. They have finance backgrounds and build AI into one back-office job at a time.
 
-[Book a call](https://cal.com/lumic/20-minute-call) FDE or consultant
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) FDE or consultant
 
 ## What is a Forward Deployed Engineer?
 
@@ -4210,15 +4205,15 @@ With a free consultation: a 20-minute call. Then an on-site day beside your team
 - [AI consulting in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
 - [Guardrails](https://get-lumic.com/guardrails/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -4226,7 +4221,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -4238,8 +4233,6 @@ canonical: https://get-lumic.com/forward-deployed-engineers/small-business/
 last_updated: 2026-12-12
 ---
 
-# FDEs for small and mid-size businesses | lumic
-
 > lumic's FDEs work on site, build custom AI, one process at a time inside the systems a business already runs, and stay to keep it working.
 
 Source: https://get-lumic.com/forward-deployed-engineers/small-business/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -4248,7 +4241,7 @@ Source: https://get-lumic.com/forward-deployed-engineers/small-business/ | Conta
 
 A Forward Deployed Engineer (FDE) works on site with a business, builds inside its own systems, and stays to run what was built. lumic’s FDEs have finance backgrounds. They build one back-office AI agent at a time, inside the systems your team already runs, and keep it working. A person on your team approves every entry before it posts.
 
-[Book a call](https://cal.com/lumic/20-minute-call) What an FDE does
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) What an FDE does
 
 ## An FDE works on site, builds, and stays.
 
@@ -4400,15 +4393,15 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Guardrails](https://get-lumic.com/guardrails/)
 - [Pricing](https://get-lumic.com/pricing/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -4416,7 +4409,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -4427,8 +4420,6 @@ description: "What an FDE is, where the agent runs, what it can touch, who appro
 canonical: https://get-lumic.com/faq/
 last_updated: 2026-12-12
 ---
-
-# FAQ: FDEs, AI agents and approvals | lumic
 
 > What an FDE is, where the agent runs, what it can touch, who approves its work, how long it takes to go live, and how lumic prices a job.
 
@@ -4502,15 +4493,15 @@ No, your ERP stays. What lumic replaces are the add-on licenses, per-seat subscr
 - [AP automation](https://get-lumic.com/services/ap-automation/)
 - [Portfolio](https://get-lumic.com/portfolio/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -4518,7 +4509,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -4530,8 +4521,6 @@ canonical: https://get-lumic.com/systems/
 last_updated: 2026-12-12
 ---
 
-# AI for ERP: agents for the ERP you already run | lumic
-
 > AI for ERP without replacing it. lumic builds AI agents that work with QuickBooks, NetSuite, Sage 100, Sage Intacct and more. A person approves each entry.
 
 Source: https://get-lumic.com/systems/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -4542,7 +4531,7 @@ AI for ERP means software that does ERP work a person does by hand today: readin
 
 Last reviewed: December 2026
 
-[Book a call](https://cal.com/lumic/20-minute-call) See the systems
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See the systems
 
 ## What is an AI agent for an ERP system?
 
@@ -4594,7 +4583,6 @@ Systems lumic works with
 - SQL Server
 - Google Workspace
 - Shopify
-- …and hundreds more.
 
 The tools around the ERP count too: payroll, expenses, email, spreadsheets and CRM. Client names stay private.
 
@@ -4686,15 +4674,15 @@ Yes. lumic is based in St. Louis and works on site across Greater St. Louis. For
 - [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -4702,7 +4690,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -4714,8 +4702,6 @@ canonical: https://get-lumic.com/systems/quickbooks/
 last_updated: 2026-12-12
 ---
 
-# QuickBooks AP automation with AI agents | lumic
-
 > lumic works with QuickBooks Online and Desktop. An agent reads each vendor bill, matches the PO and enters the bill once a person approves.
 
 Source: https://get-lumic.com/systems/quickbooks/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -4724,7 +4710,7 @@ Source: https://get-lumic.com/systems/quickbooks/ | Contact: hello@get-lumic.com
 
 lumic works with QuickBooks Online and QuickBooks Desktop. An agent prepares bills, receipts and entries in QuickBooks, the same records a clerk would key, and a person approves before anything posts. lumic builds it on site and keeps it working.
 
-[Book a call](https://cal.com/lumic/20-minute-call) See the jobs
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See the jobs
 
 ## Both editions, one way of working.
 
@@ -4822,15 +4808,15 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -4838,7 +4824,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -4850,8 +4836,6 @@ canonical: https://get-lumic.com/systems/netsuite/
 last_updated: 2026-12-12
 ---
 
-# NetSuite automation with AI agents | lumic
-
 > lumic works with NetSuite. An agent prepares vendor bills, cash receipts and close entries in NetSuite, and a person approves before anything posts.
 
 Source: https://get-lumic.com/systems/netsuite/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -4862,7 +4846,7 @@ lumic works with NetSuite. An agent prepares vendor bills, cash receipts and clo
 
 Last reviewed: December 2026
 
-[Book a call](https://cal.com/lumic/20-minute-call) See the jobs
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See the jobs
 
 ## Built around how your NetSuite is set up.
 
@@ -4938,15 +4922,15 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -4954,7 +4938,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -4966,8 +4950,6 @@ canonical: https://get-lumic.com/systems/sage-100/
 last_updated: 2026-12-12
 ---
 
-# AI for Sage 100: agents for AP, AR and month-end | lumic
-
 > lumic's AI agents work with Sage 100: vendor bills, PO receipts, cash receipts and month-end entries prepared in unposted batches. A person posts each.
 
 Source: https://get-lumic.com/systems/sage-100/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -4978,7 +4960,7 @@ lumic builds AI agents that work with Sage 100. An agent reads vendor bills, rem
 
 Last reviewed: December 2026
 
-[Book a call](https://cal.com/lumic/20-minute-call) See the jobs
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See the jobs
 
 ## What can AI do in Sage 100?
 
@@ -5102,15 +5084,15 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
 - [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -5118,7 +5100,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -5130,8 +5112,6 @@ canonical: https://get-lumic.com/systems/sage-100/ap-automation/
 last_updated: 2026-12-12
 ---
 
-# Sage 100 AP automation with an AI agent | lumic
-
 > An agent reads each vendor bill, matches it to the PO and prepares the invoice and receipt in Sage 100. A person reviews and posts.
 
 Source: https://get-lumic.com/systems/sage-100/ap-automation/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -5140,7 +5120,7 @@ Source: https://get-lumic.com/systems/sage-100/ap-automation/ | Contact: hello@g
 
 lumic builds AI agents for Sage 100 AP automation: vendor bill entry, PO matching and approvals. An agent reads each vendor bill, matches it to the purchase order, and prepares the AP invoice and the PO receipt in an unposted Sage 100 batch; a person on your team approves and posts it. lumic is based in St. Louis, builds on site across Greater St. Louis, works remotely with businesses elsewhere in the United States, and keeps the agent working.
 
-[Book a call](https://cal.com/lumic/20-minute-call) See the job
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See the job
 
 ## From the inbox to an unposted batch. A person posts it.
 
@@ -5221,15 +5201,15 @@ Not outside Greater St. Louis. Outside Greater St. Louis, lumic works remotely, 
 - [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
 - [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -5237,7 +5217,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -5249,8 +5229,6 @@ canonical: https://get-lumic.com/systems/sage-100/ar-automation/
 last_updated: 2026-12-12
 ---
 
-# Sage 100 AR automation with an AI agent | lumic
-
 > An agent reads remittances and ACH detail, prepares Sage 100 cash receipts for approval and drafts collections emails. A person approves and sends.
 
 Source: https://get-lumic.com/systems/sage-100/ar-automation/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -5259,7 +5237,7 @@ Source: https://get-lumic.com/systems/sage-100/ar-automation/ | Contact: hello@g
 
 An agent reads remittances and ACH detail and prepares the cash receipt in Sage 100 for a person to approve. From live Sage 100 aging, it drafts the collections email and the statement for each past-due customer, and a person sends every one. lumic builds it on site and keeps it working.
 
-[Book a call](https://cal.com/lumic/20-minute-call) See the job
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See the job
 
 ## From remittance to cash receipt. A person approves it.
 
@@ -5320,15 +5298,15 @@ By default, no. A person on your team sends every one. Any agent can be paused, 
 - [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
 - [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -5336,7 +5314,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -5348,8 +5326,6 @@ canonical: https://get-lumic.com/systems/sage-intacct/
 last_updated: 2026-12-12
 ---
 
-# Sage Intacct automation with AI agents | lumic
-
 > lumic works with Sage Intacct. An agent prepares bills, cash receipts and close entries in Intacct, and a person approves before anything posts.
 
 Source: https://get-lumic.com/systems/sage-intacct/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -5358,7 +5334,7 @@ Source: https://get-lumic.com/systems/sage-intacct/ | Contact: hello@get-lumic.c
 
 lumic works with Sage Intacct. An agent prepares bills, receipts and entries in Sage Intacct, the same records a clerk would key, and a person approves before anything posts. Dashboards read the same data live. lumic builds it on site and keeps it working.
 
-[Book a call](https://cal.com/lumic/20-minute-call) See the jobs
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See the jobs
 
 ## Built around how your Sage Intacct is set up.
 
@@ -5434,15 +5410,15 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -5450,7 +5426,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -5462,8 +5438,6 @@ canonical: https://get-lumic.com/systems/business-central/
 last_updated: 2026-12-12
 ---
 
-# Business Central automation with AI agents | lumic
-
 > lumic works with Microsoft Dynamics 365 Business Central. An agent does one job in it, and a person approves before anything posts.
 
 Source: https://get-lumic.com/systems/business-central/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -5474,7 +5448,7 @@ lumic works with Microsoft Dynamics 365 Business Central. An agent takes one job
 
 Last reviewed: December 2026
 
-[Book a call](https://cal.com/lumic/20-minute-call) See the jobs
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See the jobs
 
 ## Built around how your Business Central is set up.
 
@@ -5576,15 +5550,15 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [AP automation](https://get-lumic.com/services/ap-automation/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -5592,7 +5566,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -5604,8 +5578,6 @@ canonical: https://get-lumic.com/systems/acumatica/
 last_updated: 2026-12-12
 ---
 
-# Acumatica automation with AI agents | lumic
-
 > lumic works with Acumatica. An agent does one job in it, and a person approves before anything posts.
 
 Source: https://get-lumic.com/systems/acumatica/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -5616,7 +5588,7 @@ lumic works with Acumatica. An agent takes one job your team does by hand there,
 
 Last reviewed: December 2026
 
-[Book a call](https://cal.com/lumic/20-minute-call) See the jobs
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See the jobs
 
 ## Built around how your Acumatica is set up.
 
@@ -5718,15 +5690,15 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [AP automation](https://get-lumic.com/services/ap-automation/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -5734,7 +5706,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -5746,8 +5718,6 @@ canonical: https://get-lumic.com/systems/xero/
 last_updated: 2026-12-12
 ---
 
-# Xero automation with AI agents | lumic
-
 > lumic works with Xero. An agent does one job in it, and a person approves before anything posts.
 
 Source: https://get-lumic.com/systems/xero/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -5758,7 +5728,7 @@ lumic works with Xero. An agent takes one job your team does by hand there, such
 
 Last reviewed: December 2026
 
-[Book a call](https://cal.com/lumic/20-minute-call) See the jobs
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See the jobs
 
 ## Built around how your Xero is set up.
 
@@ -5860,15 +5830,15 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [AP automation](https://get-lumic.com/services/ap-automation/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -5876,7 +5846,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -5888,8 +5858,6 @@ canonical: https://get-lumic.com/systems/no-api/
 last_updated: 2026-12-12
 ---
 
-# AI automation for an ERP with no API | lumic
-
 > Who can automate an ERP with no API? lumic builds AI agents that work through the screens your team uses. A person approves each entry before it posts.
 
 Source: https://get-lumic.com/systems/no-api/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -5900,7 +5868,7 @@ An ERP with no API can still be automated. lumic builds AI agents that work thro
 
 Last reviewed: December 2026
 
-[Book a call](https://cal.com/lumic/20-minute-call) Who does this work
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) Who does this work
 
 ## Who can implement AI automation for an ERP that has no API?
 
@@ -6010,15 +5978,15 @@ Yes. Your team records a few hours of the job on screen, and lumic builds from t
 - [QuickBooks](https://get-lumic.com/systems/quickbooks/)
 - [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -6026,7 +5994,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -6037,8 +6005,6 @@ description: "Ten month-end mistakes in AP, billing, payroll and the close, on o
 canonical: https://get-lumic.com/resources/month-end-red-flags/
 last_updated: 2026-12-12
 ---
-
-# Month-End Red Flags Service Firms Usually Miss | lumic
 
 > Ten month-end mistakes in AP, billing, payroll and the close, on one page: a free checklist from lumic, with a PDF download.
 
@@ -6098,15 +6064,15 @@ Every one of these is a job an agent can take on. lumic builds AI agents that pr
 
 Book a 20-minute call: [cal.com/lumic/20-minute-call](https://cal.com/lumic/20-minute-call) [hello@get-lumic.com](mailto:hello@get-lumic.com) [get-lumic.com](https://get-lumic.com/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -6114,7 +6080,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -6125,8 +6091,6 @@ description: "Six steps to implement AI in a small business: pick one job, watch
 canonical: https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/
 last_updated: 2026-12-12
 ---
-
-# How to implement AI in a small business: 6 steps | lumic
 
 > Six steps to implement AI in a small business: pick one job, watch it done by hand, build inside your systems, keep a person approving, keep it working.
 
@@ -6140,7 +6104,7 @@ The short answer: pick the one job that takes the most hours by hand, watch it d
 
 Updated December 2026
 
-[Book a call](https://cal.com/lumic/20-minute-call) The method
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) The method
 
 ## Six steps, in order.
 
@@ -6209,15 +6173,15 @@ Managed AI from $250 to $5,000 a month, depending on scope.
 - [How to choose an AI implementation partner](https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/)
 - [Pricing](https://get-lumic.com/pricing/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -6225,7 +6189,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -6237,8 +6201,6 @@ canonical: https://get-lumic.com/resources/ai-agent-for-accounting/
 last_updated: 2026-12-12
 ---
 
-# AI agents for accounting: what they do, how to start | lumic
-
 > What an AI agent for accounting does: vendor bills, cash receipts, payroll entries and month-end, prepared in your systems for a person to approve.
 
 Source: https://get-lumic.com/resources/ai-agent-for-accounting/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -6249,7 +6211,7 @@ An AI agent for accounting does one job a clerk does today, such as [entering ve
 
 Updated December 2026
 
-[Book a call](https://cal.com/lumic/20-minute-call) The jobs that fit
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) The jobs that fit
 
 ## Repetitive, rule-bound, and checked by a person.
 
@@ -6332,15 +6294,15 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [AI implementation](https://get-lumic.com/ai-implementation/)
 - [AP automation](https://get-lumic.com/services/ap-automation/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -6348,7 +6310,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -6359,8 +6321,6 @@ description: "A buyer's checklist for an AI implementation partner: on site or r
 canonical: https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/
 last_updated: 2026-12-12
 ---
-
-# How to choose an AI implementation partner | lumic
 
 > A buyer's checklist for an AI implementation partner: on site or remote, who approves, what upkeep covers, published prices, ownership and the proposal.
 
@@ -6421,15 +6381,15 @@ lumic, based in St. Louis, is one such partner. Its Forward Deployed Engineers c
 - [Forward Deployed Engineers](https://get-lumic.com/forward-deployed-engineers/)
 - [Guardrails](https://get-lumic.com/guardrails/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -6437,7 +6397,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -6448,8 +6408,6 @@ description: "What to automate first: pick the job that repeats, follows rules a
 canonical: https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/
 last_updated: 2026-12-12
 ---
-
-# What to automate first in a St. Louis business | lumic
 
 > What to automate first: pick the job that repeats, follows rules and moves between systems. Four tests, six common jobs, and how lumic's FDEs choose.
 
@@ -6532,15 +6490,15 @@ Free consultation. A 20‑minute call about one job your people do by hand: [boo
 - [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -6548,7 +6506,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -6559,8 +6517,6 @@ description: "How to choose an AI consultant in St. Louis: five questions about 
 canonical: https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/
 last_updated: 2026-12-12
 ---
-
-# How to choose an AI consultant in St. Louis | lumic
 
 > How to choose an AI consultant in St. Louis: five questions about who builds it, where it runs, who approves it and who keeps it working.
 
@@ -6655,15 +6611,15 @@ A 20-minute call about one job your people do by hand. It is free.
 - [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/)
 - [AI consulting in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -6671,7 +6627,7 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
 
 
 ---
@@ -6683,8 +6639,6 @@ canonical: https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-s
 last_updated: 2026-12-12
 ---
 
-# How much does AI consulting cost in St. Louis? | lumic
-
 > AI consulting in St. Louis: Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope.
 
 Source: https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -6695,7 +6649,7 @@ At lumic, the first step is a 20‑minute call. Free consultation. On-site work 
 
 Updated December 2026
 
-[Book a call](https://cal.com/lumic/20-minute-call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call)
 
 ## What each step buys
 
@@ -6754,15 +6708,15 @@ One job that people do by hand, and someone who can say what a correct result lo
 - [How to choose an AI consultant in St. Louis](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/)
 - [Pricing](https://get-lumic.com/pricing/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -6770,4 +6724,4 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

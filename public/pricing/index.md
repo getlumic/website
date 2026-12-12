@@ -5,8 +5,6 @@ canonical: https://get-lumic.com/pricing/
 last_updated: 2026-12-12
 ---
 
-# Pricing: custom AI implementation and managed AI | lumic
-
 > Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope.
 
 Source: https://get-lumic.com/pricing/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -81,15 +79,15 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Guardrails](https://get-lumic.com/guardrails/)
 - [St. Louis](https://get-lumic.com/st-louis/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -97,4 +95,4 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

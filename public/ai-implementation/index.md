@@ -5,8 +5,6 @@ canonical: https://get-lumic.com/ai-implementation/
 last_updated: 2026-12-12
 ---
 
-# Custom AI implementation for small and mid-size businesses
-
 > lumic's FDEs build custom AI into any process and any system, through an API or the screen, check every document's math and keep it all working.
 
 Source: https://get-lumic.com/ai-implementation/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -15,7 +13,7 @@ Source: https://get-lumic.com/ai-implementation/ | Contact: hello@get-lumic.com 
 
 lumic’s Forward Deployed Engineers find the work your team does by hand, build custom agents, automations and live dashboards for it inside the systems you already run, and keep them working. When an expensive license only does one job, the build can be a custom tool that replaces it: [replacing a software license](https://get-lumic.com/software-license-replacement/). Most builds start with [AI consulting by the hour](https://get-lumic.com/ai-consulting/).
 
-[Book a call](https://cal.com/lumic/20-minute-call) What lumic implements
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) What lumic implements
 
 ## Working software, with AI where it fits.
 
@@ -163,15 +161,15 @@ Free consultation. On-site work $1,500/day, credited toward phase one. Managed A
 - [AI consulting](https://get-lumic.com/ai-consulting/)
 - [Pricing](https://get-lumic.com/pricing/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -179,4 +177,4 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

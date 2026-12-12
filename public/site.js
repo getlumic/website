@@ -1,28 +1,5 @@
-/* get-lumic.com shared script: scroll reveals, and links into closed <details>. Loaded at the end of <body> on every page. */
+/* Shared by the inner pages. No script is needed to reveal page content. */
 (function(){
-  var doc = document.documentElement;
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (!reduce) doc.classList.add('js');
-
-
-  /* Scroll reveals (also reveal anything already passed, so jumps never leave blanks) */
-  var rv = [].slice.call(document.querySelectorAll('.rv'));
-  var ticking = false;
-  function check(){
-    ticking = false;
-    var h = window.innerHeight;
-    rv = rv.filter(function(el){
-      if (el.getBoundingClientRect().top < h * 0.97) { el.classList.add('in'); return false; }
-      return true;
-    });
-  }
-  if (!reduce) {
-    check();
-    window.addEventListener('scroll', function(){ if (!ticking) { ticking = true; requestAnimationFrame(check); } }, {passive:true});
-    window.addEventListener('resize', check);
-  }
-
-
   /* A link to something inside a closed <details> (for example #sources) opens it first */
   function openTarget(){
     var id = location.hash.slice(1), el = id && document.getElementById(decodeURIComponent(id));

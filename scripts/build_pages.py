@@ -6,7 +6,7 @@ page come from src/pages/<id>.jsonld (a JSON list; the string "@AREA" becomes th
 come from its pages.json "faq" list: {{page_faq}} shows them and the same list writes the page's FAQPage.
 
 Also, in place:
-- public/index.html: the header, footer and the four ladder steps between their markers (home has no FAQ section or FAQPage).
+- public/index.html: the header, footer and the four engagement options, systems and FAQ between their markers.
 - Every "<n> live dashboards" (home, the pages, llms.txt): the count from scripts/dashboard_count.py, as a word. The rest of the home
   page stays hand-edited.
 - public/sitemap.xml: home, every page, privacy; lastmod is each source file's last commit date (today if uncommitted).
@@ -33,8 +33,8 @@ def dashboards(text):
     """Every "<number word> live dashboards" gets the counted number, keeping the capital letter of the sentence."""
     return _DASH.sub(lambda m: (dashboard_count.WORD.capitalize() if m.group(1)[0].isupper() else dashboard_count.WORD) + m.group(2), text)
 CAL = "https://cal.com/lumic/20-minute-call"
-# The brand tagline (footer) and the Organization slogan on home (consulting-first shift, Christian 2026-12-12, word for word)
-TAGLINE = "Replacing expensive software licenses with custom solutions."
+# The footer and Organization share the same description of the offer.
+TAGLINE = "AI automation and custom software, built and maintained by lumic."
 # Google Fonts: loaded without blocking render (a preload that turns into the stylesheet once it arrives; noscript fallback).
 # Instrument fonts are served from /fonts/ (self-hosted, hashed, a year immutable); preload the two latin files
 FONTS_LINKS = '<link rel="preload" as="font" type="font/woff2" href="/fonts/instrument-sans-latin.2ee17598a9.woff2" crossorigin>\n<link rel="preload" as="font" type="font/woff2" href="/fonts/instrument-serif-italic-latin.5a51946dff.woff2" crossorigin>'
@@ -45,9 +45,9 @@ AR = ('<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="
       'stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>')
 ARROW = ('<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" '
          'stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>')
-BOOK = f'<a class="btn btn-p" href="{CAL}" target="_blank" rel="noopener">Book a call\n          {ARROW}</a>'
+BOOK = f'<a class="btn btn-p" href="{CAL}" target="_blank" rel="noopener">Book a free 20-minute call\n          {ARROW}</a>'
 # Pricing (Christian 2026-10-12, via the Phase 5 brief): the lines are approved word for word; do not reword them.
-# Free stack evaluation (Christian delta 4, 2026-12-12): the main low-friction CTA on home, /ai-consulting/ and
+# Free stack evaluation (Christian delta 4, 2026-12-12): the main low-friction CTA on /ai-consulting/ and
 # /software-license-replacement/. Body and closing line word for word (voice-gated 0.6811 and 0.7638); the button is the
 # booking link with its own label. No form, no mailto, no rates.
 BOOK_EVAL = f'<a class="btn btn-p" href="{CAL}" target="_blank" rel="noopener">Book a free stack evaluation\n          {ARROW}</a>'
@@ -82,7 +82,6 @@ EVAL_CLOSE_BAND = f"""<!-- ============ START: the closing CTA ============ -->
     </div>
   </div>
 </section>"""
-HOOK_LINE = '\n    <p class="lead rv" style="margin-bottom:32px"><strong>lumic is disrupting bloated legacy software.</strong></p>'
 BOOK_PRICING = f'<a class="btn btn-p" href="{CAL}" target="_blank" rel="noopener">Book a call to talk real pricing\n          {ARROW}</a>'
 PRICE_ONSITE = "On-site work $1,500/day, credited toward phase one."
 PRICE_AGENTS = "Managed AI from $250 to $5,000 a month, depending on scope."  # Christian 2026-11-25: one range, floor $250
@@ -138,13 +137,13 @@ FOUR_STEPS = f"""<ol class="steps s4 rv">
     </ol>"""
 # The shorter home version keeps the approved day rate and managed range beside the relevant service.
 HOME_LADDER = f"""<ol class="steps s4">
-      <li class="step"><h3>Free stack evaluation</h3><p>Send a list of paid tools. Get a written review of what to keep, cut or replace.</p>
+      <li class="step"><h3>Free 20&#8209;minute call</h3><p>Bring one recurring task. If you send your software list, the written review of what to keep, cut or replace is free.</p>
         <a class="more-link" href="/software-license-replacement/#audit">What the review covers →</a></li>
-      <li class="step"><h3>AI consultation</h3><p>Walk through one job on a video call. An engineer helps you decide where AI would save time.</p>
+      <li class="step"><h3>AI consultation</h3><p>Paid work starts when you book a working session by the hour or an on-site day.</p>
         <a class="more-link" href="/ai-consulting/">Hourly consulting →</a></li>
       <li class="step"><h3>On-site review</h3><p>An engineer spends a day working alongside your team.</p><p><strong>{PRICE_ONSITE}</strong></p>
         <a class="more-link" href="/ai-consulting/">On-site consulting →</a></li>
-      <li class="step"><h3>Build and support</h3><p>lumic builds the software and keeps it running.</p><p><strong>{PRICE_AGENTS.replace("Managed AI from", "Managed AI runs", 1)}</strong></p>
+      <li class="step"><h3>Build and support</h3><p>The proposal sets the build price. After launch, lumic checks the software daily, fixes problems and reports monthly.</p><p><strong>{PRICE_AGENTS.replace("Managed AI from", "Managed AI runs", 1)}</strong></p>
         <div class="link-row"><a class="more-link" href="/ai-implementation/">Custom builds →</a><a class="more-link" href="/managed-ai/">Managed AI →</a></div></li>
     </ol>"""
 # The same four steps with their price lines taken out, for a page that shows the prices in one other place
@@ -213,31 +212,42 @@ def nav(current, home=False):
     return (f'<header class="nav">\n  <div class="wrap nav-in">\n'
             f'    <a class="brand" href="{"#top" if home else "/"}" aria-label="lumic home">{BRAND}</a>\n'
             f'    <nav aria-label="Primary">\n      <ul>\n' + "\n".join(items) + '\n      </ul>\n    </nav>\n'
-            f'    <a class="btn btn-p" href="{CAL}" target="_blank" rel="noopener">Book a call {ARROW}</a>\n  </div>\n</header>')
+            f'    <a class="btn btn-p" href="{CAL}" target="_blank" rel="noopener">Book a free 20-minute call {ARROW}</a>\n  </div>\n</header>')
 
 
 def footer(home=False):
-    items = []
+    groups = {"Services": [], "Workflows": [], "Company": [], "Locations": []}
     for n in CFG["footer"]:
+        path = n["href"]
+        if path.startswith("/st-louis/"):
+            group = "Locations"
+        elif path.startswith(("/services/", "/systems/", "/industries/")) and path != "/services/":
+            group = "Workflows"
+        elif path in {"/services/", "/ai-consulting/", "/ai-agent-skills/", "/managed-ai/", "/ai-implementation/",
+                      "/software-license-replacement/", "/pricing/", "/remote-ai-automation/"}:
+            group = "Services"
+        else:
+            group = "Company"
         ext = ' target="_blank" rel="noopener"' if n["href"].startswith("http") else ""
-        items.append(f'          <li><a href="{n["href"]}"{ext}>{esc(n["label"])}</a></li>')
+        groups[group].append(f'<li><a href="{path}"{ext}>{esc(n["label"])}</a></li>')
+    columns = "\n".join(f'        <div><p>{name}</p><ul>{"".join(links)}</ul></div>' for name, links in groups.items())
     return (f'<footer>\n  <div class="wrap">\n    <div class="f-top">\n      <div>\n'
             f'        <a class="brand" href="{"#top" if home else "/"}" aria-label="lumic home">{BRAND}</a>\n'
             f'        <p>{TAGLINE}</p>\n        <p><a href="tel:+16189796837">(618) 979-6837</a></p>\n      </div>\n'
-            f'      <nav aria-label="Footer">\n        <ul class="f-links">\n' + "\n".join(items) + '\n        </ul>\n      </nav>\n    </div>\n'
+            f'      <nav aria-label="Footer" class="f-links">\n{columns}\n      </nav>\n    </div>\n'
             f'    <p class="f-bot"><span>© 2026 lumic</span><a href="/st-louis/">Serving Greater St. Louis, Missouri and Illinois</a><a href="/privacy/">Privacy</a></p>\n'
             f'  </div>\n</footer>')
 
 
-# The home page's contact block; on inner pages the side heading reads "How to start".
+# Shared closing invitation on the inner pages.
 CONTACT = f"""<!-- ============ CONTACT ============ -->
 <section class="contact" id="contact" aria-labelledby="contact-h" style="padding-top:clamp(40px,5vw,64px);padding-bottom:clamp(56px,6vw,88px)">
   <div class="wrap">
     <div class="cc rv">
       <div class="cc-l">
-        <h2 id="contact-h">Based in St.&nbsp;Louis. Start with a <em class="s">conversation.</em></h2>
+        <h2 id="contact-h">Talk through <em class="s">one task.</em></h2>
         <div class="cc-act">
-          <a class="btn btn-p" href="{CAL}" target="_blank" rel="noopener">Book a call {ARROW}</a>
+          <a class="btn btn-p" href="{CAL}" target="_blank" rel="noopener">Book a free 20-minute call {ARROW}</a>
           <span class="or">or write to lumic</span>
           <a class="ce-mail" href="mailto:hello@get-lumic.com?subject=lumic%20intro%20call">hello@get-lumic.com {ARROW}</a>
         </div>
@@ -245,12 +255,12 @@ CONTACT = f"""<!-- ============ CONTACT ============ -->
       <div class="cc-r">
         <div class="who">
           <div class="faces"><img src="/img/founders/christian.jpg" alt="Christian Gonzenbach" width="56" height="56" loading="lazy" decoding="async"><img src="/img/founders/josh.jpg" alt="Joshua Wittenauer" width="56" height="56" loading="lazy" decoding="async"></div>
-          <p>Every engagement is led by <b>a senior FDE</b>.</p>
+          <p>A <b>senior engineer</b> leads each engagement.</p>
         </div>
         <div>
           <p class="cc-k">How to start</p>
           <ol class="nx">
-            <li><span class="n">1</span><div><b>A 20&#8209;minute call.</b><span>You walk the team through the work your people do by hand.</span></div></li>
+            <li><span class="n">1</span><div><b>A 20&#8209;minute call.</b><span>Show an engineer what your team does by hand.</span></div></li>
             <li><span class="n">2</span><div><b>AI consulting by the hour.</b><span>On a video call anywhere in the United States, or a day in your office in Greater St.&nbsp;Louis.</span></div></li>
             <li><span class="n">3</span><div><b>A written proposal.</b><span>What lumic would build, the timeline, and the cost.</span></div></li>
           </ol>
@@ -533,10 +543,19 @@ def top_align(body):
     return re.sub(r'<div class="two-head rv">.*?</p>\s*</div>', one, body, flags=re.S)
 
 
+# Decorative prints for the main destinations. Detailed guides and system pages
+# use the text-only layout, so they do not download an illustration.
+PRINTS = {
+    "bridge": ("ai-consulting", "services", "ai-implementation", "systems", "manufacturing", "metro-east"),
+    "map": ("managed-ai", "remote-ai-automation", "how-lumic-works", "forward-deployed-engineers", "service-firms"),
+    "arch": ("st-louis", "st-louis-ai-automation", "st-louis-ai-consulting"),
+}
+
+
 def build_page(p):
     url = SITE + p["path"]
     body = io.open(SRC / f'{p["id"]}.html', encoding="utf-8").read().rstrip()
-    for k, v in {"{{crumbs}}": crumbs(p), "{{ck}}": CK, "{{lck}}": CK, "{{ar}}": AR, "{{book}}": BOOK, "{{book_eval}}": BOOK_EVAL, "{{stack_eval_audit}}": stack_eval("audit"), "{{stack_eval_hub}}": stack_eval("evaluation", HOOK_LINE), "{{eval_close}}": EVAL_CLOSE_BAND,
+    for k, v in {"{{crumbs}}": crumbs(p), "{{ck}}": CK, "{{lck}}": CK, "{{ar}}": AR, "{{book}}": BOOK, "{{book_eval}}": BOOK_EVAL, "{{stack_eval_audit}}": stack_eval("audit"), "{{stack_eval_hub}}": stack_eval("evaluation"), "{{eval_close}}": EVAL_CLOSE_BAND,
                  "{{book_pricing}}": BOOK_PRICING, "{{pricing_block}}": PRICING_BLOCK, "{{pricing_section}}": PRICING_SECTION, "{{checklist}}": checklist(p["path"]), "{{price_onsite}}": PRICE_ONSITE,
                  "{{price_build}}": PRICE_BUILD, "{{price_agents}}": PRICE_AGENTS, "{{four_steps}}": FOUR_STEPS, "{{four_steps_plain}}": FOUR_STEPS_PLAIN, "{{at_a_glance}}": glance_items(), "{{price_build_line}}": PRICE_BUILD_LINE, "{{fee_covers}}": FEE_COVERS, "{{fee_covers_line}}": FEE_COVERS_LINE, "{{fee_covers_short}}": FEE_COVERS_SHORT, "{{price_final}}": PRICE_FINAL, "{{arrow}}": ARROW,
                  "{{faq_items}}": faq_items(CFG["faq"], "        "),
@@ -546,6 +565,9 @@ def build_page(p):
         body = body.replace(k, v)
     body = re.sub(r"\{\{related ([^}]+)\}\}", lambda m: related(m.group(1).split()), body)
     assert "{{" not in body, f'{p["id"]}: unfilled token {re.search(r"{{.*?}}", body).group(0)}'
+    illustration = next((key for key, pages in PRINTS.items() if p["id"] in pages), None)
+    if illustration:
+        body = body.replace('class="wrap hero-grid solo"', f'class="wrap hero-grid" data-print="{illustration}"', 1)
     body = arrows(dashboards(body))
     body = polish_tables(body)
     if p["id"] in TOP_ALIGN_PAGES:
@@ -621,12 +643,22 @@ def build_home():
     h = stamp(h, "nav", nav("/", home=True))
     h = stamp(h, "footer", footer(home=True))
     h = stamp(h, "steps", "    " + HOME_LADDER)
+    rows = []
+    for label, tools in CFG["home_systems"].items():
+        items = "".join(f"<li>{esc(tool)}</li>" for tool in tools)
+        rows.append(f'      <div><dt>{esc(label)}</dt><dd><ul>{items}</ul></dd></div>')
+    h = stamp(h, "systems", "\n".join(rows))
+    questions = CFG["home_faq"]
+    h = stamp(h, "questions", "\n".join(
+        f'      <details><summary>{esc(curly(item["q"]))}</summary><p>{esc(curly(item["a"]))}</p></details>'
+        for item in questions))
     m = re.search(r'(<script type="application/ld\+json">)(.*?)(</script>)', h, re.S)
     ld = json.loads(m.group(2))
     ld["@graph"] = [g for g in ld["@graph"] if g.get("@type") != "FAQPage"]
     # Reuse the leadership page’s canonical Person IDs, photos and profiles on home.
     people = json.loads((SRC / "how-lumic-works.jsonld").read_text(encoding="utf-8"))
     org = next(g for g in ld["@graph"] if g.get("@id") == SITE + "/#org")
+    org["slogan"] = TAGLINE
     org["founder"] = [person for person in people if person["@type"] == "Person"]
     title = html.unescape(re.search(r"<title>(.*?)</title>", h).group(1))
     desc = html.unescape(re.search(r'<meta name="description" content="(.*?)">', h).group(1))
@@ -635,7 +667,7 @@ def build_home():
                "dateModified": modified}
     website = {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": "lumic", "inLanguage": "en",
                "publisher": {"@id": SITE + "/#org"}}
-    ld["@graph"] = [g for g in ld["@graph"] if g.get("@id") not in (webpage["@id"], website["@id"])] + [website, webpage]
+    ld["@graph"] = [g for g in ld["@graph"] if g.get("@id") not in (webpage["@id"], website["@id"])] + [website, webpage, faq_ld(questions, SITE + "/#faq")]
     h = h[:m.start(2)] + json.dumps(ld, ensure_ascii=False, separators=(",", ":")) + h[m.end(2):]
     h = arrows(dashboards(h))
     io.open(f, "w", encoding="utf-8", newline="\n").write(h)

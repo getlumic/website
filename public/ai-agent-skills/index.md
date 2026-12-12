@@ -5,8 +5,6 @@ canonical: https://get-lumic.com/ai-agent-skills/
 last_updated: 2026-12-12
 ---
 
-# AI agent skills for business: jobs your AI installs | lumic
-
 > One paid job, packaged for the AI assistant your team uses: the written procedure, the tools it needs and the approval steps. A setup fee, then monthly.
 
 Source: https://get-lumic.com/ai-agent-skills/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -15,7 +13,7 @@ Source: https://get-lumic.com/ai-agent-skills/ | Contact: hello@get-lumic.com or
 
 Some teams already use an AI assistant that can run agents, and someone on the team owns it. For them, lumic packages the job so that assistant can install it and run it: the written procedure, the tools the job needs, and the approval steps, fitted to your business.
 
-[Book a call](https://cal.com/lumic/20-minute-call) What’s in a package
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) What’s in a package
 
 ## What’s in a package
 
@@ -70,7 +68,7 @@ A setup fee, then a monthly fee, quoted per job. No per-use charge.
 
 The setup has a start date and an end date: lumic writes your file, installs the job on your AI assistant, and tests it on real work with your team. The monthly fee keeps the package current as your systems and AI models change.
 
-[Book a call](https://cal.com/lumic/20-minute-call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call)
 
 - At a glance
 - Setup Quoted per job, set dates
@@ -100,15 +98,15 @@ A setup fee, then a monthly fee, quoted per job. There is no per-use charge. Det
 - [Pricing](https://get-lumic.com/pricing/)
 - [Order desk and customer service](https://get-lumic.com/services/order-desk-and-customer-service/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -116,4 +114,4 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

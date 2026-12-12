@@ -5,8 +5,6 @@ canonical: https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-s
 last_updated: 2026-12-12
 ---
 
-# How much does AI consulting cost in St. Louis? | lumic
-
 > AI consulting in St. Louis: Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope.
 
 Source: https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -17,7 +15,7 @@ At lumic, the first step is a 20‑minute call. Free consultation. On-site work 
 
 Updated December 2026
 
-[Book a call](https://cal.com/lumic/20-minute-call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call)
 
 ## What each step buys
 
@@ -76,15 +74,15 @@ One job that people do by hand, and someone who can say what a correct result lo
 - [How to choose an AI consultant in St. Louis](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/)
 - [Pricing](https://get-lumic.com/pricing/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -92,4 +90,4 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

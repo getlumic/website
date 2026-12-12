@@ -5,21 +5,17 @@ canonical: https://get-lumic.com/ai-consulting/
 last_updated: 2026-12-12
 ---
 
-# lumic | AI consulting for businesses, St. Louis and remote
-
 > Hire lumic by the hour to see where AI fits your business, on a video call or in your office. Start with a free 20-minute call. A build is optional.
 
 Source: https://get-lumic.com/ai-consulting/ | Contact: hello@get-lumic.com or (618) 979-6837
 
-# lumic does AI consulting by the hour, before you build anything.
+# AI consulting by the hour.
 
-Not every business needs a build right away. Sometimes you need someone to look at the work, say where AI helps and where it doesn’t, and teach your team what to do with it. lumic’s Forward Deployed Engineers do that by the hour, on a video call or in your office. If you want something built afterward, the same people can build it.
+Sometimes all you need is an hour with someone who can tell you whether a job is worth automating. Bring an example from your office. The engineer can also teach your staff how to do the work with the tools they have.
 
 Last reviewed: December 2026
 
-[Book a call](https://cal.com/lumic/20-minute-call) Ways to hire lumic
-
-lumic is disrupting bloated legacy software.
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) Ways to hire lumic
 
 ## Free stack evaluation
 
@@ -110,15 +106,15 @@ Start with the free stack evaluation. If nothing’s worth replacing, lumic will
 
 [Book a free stack evaluation](https://cal.com/lumic/20-minute-call)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -126,4 +122,4 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

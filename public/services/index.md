@@ -1,21 +1,19 @@
 ---
 title: "AI consulting, custom builds and Managed AI | lumic"
-description: "Start with consulting or a free evaluation. Then lumic builds one of two things: custom software in place of an expensive license, or AI automation for back-office work. Managed AI from $250 to $5,000 a month, depending on scope."
+description: "AI consulting, back-office automation and software license replacement for small and midsize businesses. Managed AI from $250 to $5,000 a month, depending on scope."
 canonical: https://get-lumic.com/services/
 last_updated: 2026-12-12
 ---
 
-# AI consulting, custom builds and Managed AI | lumic
-
-> Start with consulting or a free evaluation. Then lumic builds one of two things: custom software in place of an expensive license, or AI automation for back-office work. Managed AI from $250 to $5,000 a month, depending on scope.
+> AI consulting, back-office automation and software license replacement for small and midsize businesses. Managed AI from $250 to $5,000 a month, depending on scope.
 
 Source: https://get-lumic.com/services/ | Contact: hello@get-lumic.com or (618) 979-6837
 
 # Consulting, custom builds and Managed AI.
 
-lumic starts with consulting, training and evaluations. Then it builds two things: custom software that replaces expensive licenses, and AI workflow automation for the order desk, AP and other back-office work inside the ERP you already run. Managed AI keeps both working.
+A customer emails an order. How many times does someone type in the same part number before it ships? That’s the kind of work lumic engineers look for when they sit down with your staff.
 
-[Book a call](https://cal.com/lumic/20-minute-call) [Ways to hire lumic](https://get-lumic.com/ai-consulting/)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) [Ways to hire lumic](https://get-lumic.com/ai-consulting/)
 
 ## Consulting, training and evaluations.
 
@@ -23,9 +21,9 @@ Hire lumic’s FDEs by the hour, on a video call or in your office, for an evalu
 
 - [AI consulting by the hour](https://get-lumic.com/ai-consulting/)
 
-## Custom builds that replace expensive licenses.
+## AI automation and custom software.
 
-When the evaluation finds a license doing a job a custom tool could do on your own systems, lumic can build that tool: [software license replacement](https://get-lumic.com/software-license-replacement/). The builds below are the agents, automations and dashboards lumic makes for the work your team does by hand.
+Below are jobs lumic can automate in the systems your staff already knows. If you’re paying for an add-on just to do one of those jobs, it’s also worth asking about [software license replacement](https://get-lumic.com/software-license-replacement/).
 
 ## AI workflow automation: custom AI agents
 
@@ -184,15 +182,15 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 - [Guardrails](https://get-lumic.com/guardrails/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -200,4 +198,4 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

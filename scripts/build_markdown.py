@@ -178,18 +178,13 @@ def main():
     title = re.search(r"<title>(.*?)</title>", html).group(1)
     desc = re.search(r'<meta name="description" content="(.*?)">', html).group(1)
     body = page_md(html)
-    # The page shows a short systems list; the markdown carries the full one from llms.txt ("Systems lumic works with: a, b, ...").
-    full = re.search(r"^Systems lumic works with: (.+?)\.?$", llms, re.M)
-    if full:
-        names = "\n".join(f"- {n.strip()}" for n in full.group(1).split(", "))
-        body, n = re.subn(r"(Systems lumic works with\n\n(?:.+\n\n){0,2})(?:- .+\n?)+", lambda m: m.group(1) + names + "\n", body)
-        assert n == 1, "systems list not found in the page markdown"
+    # Preserve the rendered homepage groups. The systems hub has the full catalog.
     ld = ld_of(html)
     foot = re.search(r'<p class="f-bot">(.*?)</p>', html, re.S).group(1)
-    foot = re.sub(r"<[^>]+>", "", foot).replace("·", "|").strip()
+    foot = " | ".join(re.findall(r">([^<>]+)</(?:a|span)>", foot))
     front = (f"---\ntitle: \"{title}\"\ndescription: \"{desc}\"\ncanonical: {SITE}/\n"
              f"last_updated: {lastmods.get(SITE + '/', today)}\n---\n\n")
-    page = (front + f"# {title}\n\n> {desc}\n\nSource: {SITE}/ | Contact: hello@get-lumic.com or (618) 979-6837\n\n{body}\n\n"
+    page = (front + f"> {desc}\n\nSource: {SITE}/ | Contact: hello@get-lumic.com or (618) 979-6837\n\n{body}\n\n"
             f"Questions and answers: {SITE}/faq/\n\n---\n\n{foot}\n")
     io.open(PUB / "index.md", "w", encoding="utf-8", newline="\n").write(page)
     copies, graph = [page], list(ld["@graph"])
@@ -201,7 +196,7 @@ def main():
         h = io.open(src, encoding="utf-8").read()
         url = SITE + p["path"]
         md = (f"---\ntitle: \"{p['title']}\"\ndescription: \"{p['description']}\"\ncanonical: {url}\nlast_updated: {lastmods.get(url, today)}\n---\n\n"
-              f"# {p['title']}\n\n> {p['description']}\n\nSource: {url} | Contact: hello@get-lumic.com or (618) 979-6837\n\n{page_md(h)}\n\n---\n\n{foot}\n")
+              f"> {p['description']}\n\nSource: {url} | Contact: hello@get-lumic.com or (618) 979-6837\n\n{page_md(h)}\n\n---\n\n{foot}\n")
         io.open(src.parent / "index.md", "w", encoding="utf-8", newline="\n").write(md)
         copies.append(md)
         seen = {g.get("@id") for g in graph if g.get("@id")}
@@ -214,7 +209,7 @@ def main():
     t = re.search(r"<title>(.*?)</title>", h).group(1)
     d = re.search(r'<meta name="description" content="(.*?)"', h).group(1)
     md = (f"---\ntitle: \"{t}\"\ndescription: \"{d}\"\ncanonical: {SITE}/privacy/\nlast_updated: {lastmods.get(SITE + '/privacy/', today)}\n---\n\n"
-          f"# {t}\n\n> {d}\n\nSource: {SITE}/privacy/ | Contact: hello@get-lumic.com or (618) 979-6837\n\n{page_md(h)}\n")
+          f"> {d}\n\nSource: {SITE}/privacy/ | Contact: hello@get-lumic.com or (618) 979-6837\n\n{page_md(h)}\n")
     io.open(src.parent / "index.md", "w", encoding="utf-8", newline="\n").write(md)
 
     full = f"{llms}\n\n---\n\n# Full site copy\n\n" + "\n\n---\n\n".join(copies)

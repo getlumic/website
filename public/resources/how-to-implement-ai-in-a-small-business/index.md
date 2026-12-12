@@ -5,8 +5,6 @@ canonical: https://get-lumic.com/resources/how-to-implement-ai-in-a-small-busine
 last_updated: 2026-12-12
 ---
 
-# How to implement AI in a small business: 6 steps | lumic
-
 > Six steps to implement AI in a small business: pick one job, watch it done by hand, build inside your systems, keep a person approving, keep it working.
 
 Source: https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -19,7 +17,7 @@ The short answer: pick the one job that takes the most hours by hand, watch it d
 
 Updated December 2026
 
-[Book a call](https://cal.com/lumic/20-minute-call) The method
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) The method
 
 ## Six steps, in order.
 
@@ -88,15 +86,15 @@ Managed AI from $250 to $5,000 a month, depending on scope.
 - [How to choose an AI implementation partner](https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/)
 - [Pricing](https://get-lumic.com/pricing/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -104,4 +102,4 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

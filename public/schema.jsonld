@@ -19,8 +19,8 @@
    "image": "https://get-lumic.com/og-image.png",
    "email": "hello@get-lumic.com",
    "telephone": "+1-618-979-6837",
-   "slogan": "Replacing expensive software licenses with custom solutions.",
-   "description": "lumic is a St. Louis AI consulting firm that can work with businesses anywhere in the United States. Hire its Forward Deployed Engineers by the hour, on a video call or in your office, to find out where AI fits. When a software license costs more than it's worth, lumic builds a custom replacement and keeps it working on a monthly retainer. A person on the client's team approves what matters. Its Forward Deployed Engineers build AI into any process, in any system a business runs. For example, they build AI agents that work with the ERP and accounting systems a small or mid-sized business already runs, including Sage 100, NetSuite and QuickBooks, on jobs such as accounts payable, invoice-to-PO matching, cash receipts and month-end close. A remote engagement starts from a few hours of recorded workflow sessions, which are screen recordings of the client's own process. No on-site work is needed. On-site days are available in Greater St. Louis. lumic helps a business grow with the team it already has.",
+   "slogan": "AI automation and custom software, built and maintained by lumic.",
+   "description": "lumic is a St. Louis AI consulting firm that can work with businesses anywhere in the United States. Its forward-deployed engineers automate order entry, accounts payable and reporting in the systems small and midsize businesses already use. They also review software licenses and build replacements for costly add-ons. By default, a person approves entries before posting. Jobs include matching invoices to purchase orders, entering cash receipts and preparing month-end entries in accounting and ERP systems such as QuickBooks, NetSuite and Sage 100. A remote engagement starts from a few hours of recorded workflow sessions, which are screen recordings of the client's own process. No on-site work is needed. On-site days are available in Greater St. Louis. lumic helps a business grow with the team it already has.",
    "disambiguatingDescription": "lumic (get-lumic.com) is a St. Louis AI automation firm that can work with businesses anywhere in the United States. It is not lumic.ai, LUMIQ (lumiq.ai), Lumicera, Lumico, getlumic.com, LUMIC Sistemas (lumic.com.br) or lumic.fr, and it is not affiliated with Lumic lighting products (trylumic.com).",
    "address": {
     "@type": "PostalAddress",
@@ -468,7 +468,7 @@
    "@id": "https://get-lumic.com/#webpage",
    "url": "https://get-lumic.com/",
    "name": "lumic | AI consulting and custom software, St. Louis",
-   "description": "lumic is a St. Louis AI consulting and forward-deployed engineering firm. Get a free software review, replace costly add-ons and automate work in your ERP.",
+   "description": "lumic is an AI consulting firm in St. Louis. Its engineers automate work your team does by hand, from entering orders to matching bills with purchase orders.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"
@@ -480,6 +480,44 @@
     "@id": "https://get-lumic.com/#website"
    },
    "dateModified": "2026-12-12"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://get-lumic.com/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is a forward-deployed engineer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A forward-deployed engineer works alongside your staff. At an order desk, for example, the engineer follows an order from the inbox to the ERP before writing any software."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who approves an entry?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "By default, someone on your team reviews the draft and approves it before posting. Your team decides who can sign off."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does lumic replace employees?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. An agent can enter a bill, but if the price is wrong, the clerk still calls the vendor and decides what to pay."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How soon can a job go live?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A single workflow can take a few weeks. The written proposal sets the schedule, including time for your team to test the work."
+     }
+    }
+   ]
   },
   {
    "@type": "WebPage",
@@ -883,7 +921,7 @@
    "@id": "https://get-lumic.com/software-license-replacement/#webpage",
    "url": "https://get-lumic.com/software-license-replacement/",
    "name": "Replace software licenses with custom software | lumic",
-   "description": "lumic goes through the software you pay for with you. Some of it stays, and some gets rebuilt as custom software that costs less than the license.",
+   "description": "Start with a free written review of your software list. Compare the cost of renewing a license with a custom replacement before you decide.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"
@@ -1151,7 +1189,7 @@
    "@id": "https://get-lumic.com/services/#webpage",
    "url": "https://get-lumic.com/services/",
    "name": "AI consulting, custom builds and Managed AI | lumic",
-   "description": "Start with consulting or a free evaluation. Then lumic builds one of two things: custom software in place of an expensive license, or AI automation for back-office work. Managed AI from $250 to $5,000 a month, depending on scope.",
+   "description": "AI consulting, back-office automation and software license replacement for small and midsize businesses. Managed AI from $250 to $5,000 a month, depending on scope.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"

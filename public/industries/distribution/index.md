@@ -5,8 +5,6 @@ canonical: https://get-lumic.com/industries/distribution/
 last_updated: 2026-12-12
 ---
 
-# Custom AI for distributors: orders, purchasing, cash | lumic
-
 > Cash receipts keyed, collections drafted, and margin by customer, product and rep, live across companies. Each entry waits for a person's approval.
 
 Source: https://get-lumic.com/industries/distribution/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -15,7 +13,7 @@ Source: https://get-lumic.com/industries/distribution/ | Contact: hello@get-lumi
 
 Cash receipts keyed, collections drafted, and margin by customer, product and rep, live across companies. lumic builds an AI agent for each back-office job a distributor does by hand. Each entry waits for a person’s approval, and lumic keeps it working.
 
-[Book a call](https://cal.com/lumic/20-minute-call) See the jobs
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See the jobs
 
 ## The back-office jobs a distributor does by hand.
 
@@ -125,15 +123,15 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Service firms](https://get-lumic.com/industries/service-firms/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -141,4 +139,4 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

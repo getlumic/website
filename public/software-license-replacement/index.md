@@ -1,21 +1,19 @@
 ---
 title: "Replace software licenses with custom software | lumic"
-description: "lumic goes through the software you pay for with you. Some of it stays, and some gets rebuilt as custom software that costs less than the license."
+description: "Start with a free written review of your software list. Compare the cost of renewing a license with a custom replacement before you decide."
 canonical: https://get-lumic.com/software-license-replacement/
 last_updated: 2026-12-12
 ---
 
-# Replace software licenses with custom software | lumic
-
-> lumic goes through the software you pay for with you. Some of it stays, and some gets rebuilt as custom software that costs less than the license.
+> Start with a free written review of your software list. Compare the cost of renewing a license with a custom replacement before you decide.
 
 Source: https://get-lumic.com/software-license-replacement/ | Contact: hello@get-lumic.com or (618) 979-6837
 
-# Replace the software licenses that cost more than the work they do.
+# Which software licenses still earn their keep?
 
-Plenty of businesses pay for tools they use a fraction of. lumic goes through what you pay for and tells you which ones to keep. For the rest, it builds a custom replacement. A build comes after that, and only if the numbers hold up.
+Before you renew, compare the annual license fee with what it would cost to build and maintain the features your team uses.
 
-[Book a call](https://cal.com/lumic/20-minute-call) How a replacement starts
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) How a replacement starts
 
 ## Free stack evaluation
 
@@ -25,7 +23,7 @@ Send lumic the software and licenses your team pays for. You get a written revie
 
 ## How a replacement starts
 
-You list what you pay for, and lumic spends an hour or two on a video call, or a day in your office, looking at how the team uses it. Each tool gets a plain answer in writing: keep it, work around it, or rebuild it.
+The 20‑minute call and written review of your software list are free. Paid work starts when you book a working session by the hour or an on-site day.
 
 If something should be rebuilt, the written proposal puts the build cost beside what the license costs each year. You decide from there.
 
@@ -38,13 +36,13 @@ Good candidates are add-on modules, per-seat subscriptions and single-purpose to
 - [AP automation, an example of a per-job tool lumic builds](https://get-lumic.com/services/ap-automation/)
 - [How a build runs](https://get-lumic.com/ai-implementation/)
 
-## What counts as bloated legacy software
+## When is it cheaper to keep a license?
 
-lumic is disrupting bloated legacy software. That means the add-on module you bought for one feature, or paying for twelve seats when three people log in. Your ERP stays where it is.
+If three people use a twelve-seat license, cutting seats may be enough. If the only feature you need is one report, lumic can build it in your ERP.
 
 ## How it works
 
-Six steps take you from the bill you pay today to a tool that’s yours.
+If the report you need comes with a dozen features you never use, start by showing the engineer that report and where the numbers come from.
 
 ### Audit
 
@@ -118,15 +116,15 @@ Start with the free stack evaluation. If nothing’s worth replacing, lumic will
 - [Managed AI](https://get-lumic.com/managed-ai/)
 - [Pricing](https://get-lumic.com/pricing/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -134,4 +132,4 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

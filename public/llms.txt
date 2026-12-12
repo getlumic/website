@@ -1,6 +1,6 @@
 # lumic
 
-> lumic is a St. Louis AI consulting firm that can work with businesses anywhere in the United States. Hire its Forward Deployed Engineers by the hour, on a video call or in your office, to find out where AI fits. When a software license costs more than it's worth, lumic builds a custom replacement and keeps it working on a monthly retainer. A person on the client's team approves what matters.
+> lumic is a St. Louis AI consulting firm that can work with businesses anywhere in the United States. Its forward-deployed engineers automate order entry, accounts payable and reporting in the systems small and midsize businesses already use. They also review software licenses and build replacements for costly add-ons. By default, a person approves entries before posting.
 
 Updated: 2026-12-12
 
@@ -13,22 +13,27 @@ Not to be confused with lumic.ai, Lumiq, Lumicera, Lumico, getlumic.com or lumic
 Profiles: https://www.linkedin.com/company/get-lumic | https://github.com/getlumic | https://clutch.co/profile/lumic | https://www.goodfirms.co/company/lumic | https://builtin.com/company/lumic | https://www.manta.com/c/m1h8m2r/lumic
 
 ## lumic at a glance
-- What it is: lumic is a St. Louis AI consulting firm. It consults by the hour, then builds custom replacements for software licenses that cost too much and keeps them working under Managed AI.
-- Aim: lumic is disrupting bloated legacy software. It replaces expensive software licenses with custom solutions that work with the systems a business already runs.
-- Team: lumic builds agents for the repetitive work a team already does by hand, so those same people can take on more, and this isn't a tool for cutting the team.
+- What it is: lumic is a St. Louis AI consulting and forward-deployed engineering firm. It builds and maintains software for small and midsize businesses.
+- Aim: Automate repetitive work in existing systems and replace costly add-ons when a custom tool makes financial sense.
+- Team: lumic builds software for the people who do the work now. The point is to spare them the second round of typing when they’ve already entered the bill once.
 - Where: Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere else in the United States remotely, from recorded workflow sessions.
 - Who it is for: Owner-run and mid-size businesses with repetitive work done by hand, for example manufacturers, distributors and service firms.
 - What it builds: AI agents, automations and live dashboards for the order desk, email, vendor bills, cash receipts, payroll entries, month-end and reporting.
-- How it is controlled: A person approves what matters before anything posts, and every action is logged.
+- How it is controlled: By default, a person approves entries before posting. Each agent can access only what its job requires and logs every action.
 - Systems: lumic works with the ERP, accounting, email and spreadsheet tools a team already uses. https://get-lumic.com/systems/
 - Pricing (current as of December 2026): Free consultation. On-site work $1,500/day, credited toward phase one. The build is a separate, one-time cost, priced in the written proposal. Managed AI from $250 to $5,000 a month, depending on scope.
 - How to start: Book a free 20-minute call. After that, lumic consults by the hour on a video call or on site, and writes a proposal if anything should be built. hello@get-lumic.com or (618) 979-6837
 
+## AI workflow automation
+- In production, an accounts payable agent reads vendor bills from email, matches them to purchase orders and enters each bill in two systems once a clerk approves. https://get-lumic.com/portfolio/
+- At the order desk, an agent can draft a sales order from a customer email for review. https://get-lumic.com/services/order-desk-and-customer-service/
+- Approvals, access and logging: https://get-lumic.com/guardrails/
+
 ## Software license replacement
-lumic is disrupting bloated legacy software. Bloated legacy software means add-on modules, extra seats and single-purpose tools around the ERP; the ERP itself stays.
+- Free stack evaluation: send the software list for a written review of what to keep, cut or replace. https://get-lumic.com/software-license-replacement/#audit
 - Software license replacement: https://get-lumic.com/software-license-replacement/
 - Q: What is software license replacement? A: lumic goes through the software a business pays for, keeps what earns its price, and rebuilds the rest as custom software. The proposal puts the build cost beside the yearly license cost.
-- Q: What does lumic do? A: lumic is a St. Louis AI consulting firm. It consults by the hour, then builds custom software to replace licenses that cost too much, and keeps it working.
+- Q: What does lumic do? A: lumic automates back-office work and builds custom replacements for costly software licenses. Its engineers maintain what they build.
 - Q: Can lumic replace expensive software licenses? A: Yes, for add-on modules, extra seats and single-purpose tools. lumic goes through each one, says keep it, work around it or rebuild it, and writes up the build cost beside the license cost.
 - AI consulting: hire lumic by the hour for an evaluation, working sessions or team training, on a video call or on site, with no obligation to build. https://get-lumic.com/ai-consulting/
 
@@ -36,7 +41,7 @@ lumic is disrupting bloated legacy software. Bloated legacy software means add-o
 Consult, build, run.
 - A free 20-minute call.
 - Consult: AI consulting by the hour, on a video call anywhere in the United States or a day in the office in Greater St. Louis, or a few hours of recorded workflow sessions. If anything should be built, a written proposal. AI consulting: https://get-lumic.com/ai-consulting/ ; Remote AI automation: https://get-lumic.com/remote-ai-automation/
-- Build: custom replacements for software licenses that cost too much, and AI agents, priced in the written proposal. Software license replacement: https://get-lumic.com/software-license-replacement/ ; AI implementation: https://get-lumic.com/ai-implementation/
+- Build: If you decide to go ahead, lumic puts the price of the work in writing before the engineers start. Software license replacement: https://get-lumic.com/software-license-replacement/ ; AI implementation: https://get-lumic.com/ai-implementation/
 - Run: Managed AI services on a monthly retainer. Managed AI services: https://get-lumic.com/managed-ai/
 - The prices are in "lumic at a glance" above and at https://get-lumic.com/pricing/
 

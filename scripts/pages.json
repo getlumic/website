@@ -7,17 +7,16 @@
     },
     {
       "label": "License replacement",
-      "href": "/software-license-replacement/"
+      "href": "/software-license-replacement/",
+      "opt": true
     },
     {
       "label": "Services",
-      "href": "/services/",
-      "opt": true
+      "href": "/services/"
     },
     {
       "label": "Managed AI",
-      "href": "/managed-ai/",
-      "opt": true
+      "href": "/managed-ai/"
     },
     {
       "label": "How lumic works",
@@ -215,7 +214,7 @@
       "title": "lumic | AI consulting for businesses, St. Louis and remote",
       "description": "Hire lumic by the hour to see where AI fits your business, on a video call or in your office. Start with a free 20-minute call. A build is optional.",
       "type": "WebPage",
-      "h1": "lumic does AI consulting by the hour, before you build anything.",
+      "h1": "AI consulting by the hour.",
       "faq": [
         {
           "q": "How does hourly consulting work?",
@@ -242,10 +241,10 @@
       "crumb": "Software license replacement",
       "purpose": "lumic goes through the software a business pays for, keeps what earns its price, and rebuilds the rest as custom software. The proposal puts the build cost beside the yearly license cost.",
       "title": "Replace software licenses with custom software | lumic",
-      "description": "lumic goes through the software you pay for with you. Some of it stays, and some gets rebuilt as custom software that costs less than the license.",
+      "description": "Start with a free written review of your software list. Compare the cost of renewing a license with a custom replacement before you decide.",
       "type": "WebPage",
       "main_service": true,
-      "h1": "Replace the software licenses that cost more than the work they do.",
+      "h1": "Which software licenses still earn their keep?",
       "faq": [
         {
           "q": "When does replacing a license make sense?",
@@ -304,7 +303,7 @@
       "crumb": "Services",
       "purpose": "lumic's services in order, consult, build, run: consulting, training and evaluations up front (links /ai-consulting/ and /software-license-replacement/); custom builds, including tools that replace expensive software licenses: custom AI agents, automations and integrations, live dashboards, the back-office job cards; Managed AI; beyond the books",
       "title": "AI consulting, custom builds and Managed AI | lumic",
-      "description": "Start with consulting or a free evaluation. Then lumic builds one of two things: custom software in place of an expensive license, or AI automation for back-office work. Managed AI from $250 to $5,000 a month, depending on scope.",
+      "description": "AI consulting, back-office automation and software license replacement for small and midsize businesses. Managed AI from $250 to $5,000 a month, depending on scope.",
       "type": "CollectionPage",
       "h1": "Consulting, custom builds and Managed AI."
     },
@@ -1243,18 +1242,29 @@
       ]
     }
   ],
+  "home_systems": {
+    "Accounting and ERP": ["QuickBooks Online", "QuickBooks Desktop", "Sage 100", "Sage Intacct", "NetSuite", "Microsoft Dynamics 365 Business Central", "Acumatica", "Xero"],
+    "Bills and payroll": ["Bill.com", "ADP", "Paychex", "Gusto"],
+    "Sales and office": ["Salesforce", "HubSpot", "Shopify", "Microsoft 365 / Outlook", "Excel", "Google Workspace"]
+  },
+  "home_faq": [
+    {"q": "What is a forward-deployed engineer?", "a": "A forward-deployed engineer works alongside your staff. At an order desk, for example, the engineer follows an order from the inbox to the ERP before writing any software."},
+    {"q": "Who approves an entry?", "a": "By default, someone on your team reviews the draft and approves it before posting. Your team decides who can sign off."},
+    {"q": "Does lumic replace employees?", "a": "No. An agent can enter a bill, but if the price is wrong, the clerk still calls the vendor and decides what to pay."},
+    {"q": "How soon can a job go live?", "a": "A single workflow can take a few weeks. The written proposal sets the schedule, including time for your team to test the work."}
+  ],
   "glance": [
     {
       "q": "What it is",
-      "a": "lumic is a St. Louis AI consulting firm. It consults by the hour, then builds custom replacements for software licenses that cost too much and keeps them working under Managed AI."
+      "a": "lumic is a St. Louis AI consulting and forward-deployed engineering firm. It builds and maintains software for small and midsize businesses."
     },
     {
       "q": "Aim",
-      "a": "lumic is disrupting bloated legacy software. It replaces expensive software licenses with custom solutions that work with the systems a business already runs."
+      "a": "Automate repetitive work in existing systems and replace costly add-ons when a custom tool makes financial sense."
     },
     {
       "q": "Team",
-      "a": "lumic builds agents for the repetitive work a team already does by hand, so those same people can take on more, and this isn't a tool for cutting the team."
+      "a": "lumic builds software for the people who do the work now. The point is to spare them the second round of typing when they’ve already entered the bill once."
     },
     {
       "q": "Where",
@@ -1272,7 +1282,7 @@
     },
     {
       "q": "How it is controlled",
-      "a": "A person approves what matters before anything posts, and every action is logged."
+      "a": "By default, a person approves entries before posting. Each agent can access only what its job requires and logs every action."
     },
     {
       "q": "Systems",

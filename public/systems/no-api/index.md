@@ -5,8 +5,6 @@ canonical: https://get-lumic.com/systems/no-api/
 last_updated: 2026-12-12
 ---
 
-# AI automation for an ERP with no API | lumic
-
 > Who can automate an ERP with no API? lumic builds AI agents that work through the screens your team uses. A person approves each entry before it posts.
 
 Source: https://get-lumic.com/systems/no-api/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -17,7 +15,7 @@ An ERP with no API can still be automated. lumic builds AI agents that work thro
 
 Last reviewed: December 2026
 
-[Book a call](https://cal.com/lumic/20-minute-call) Who does this work
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) Who does this work
 
 ## Who can implement AI automation for an ERP that has no API?
 
@@ -127,15 +125,15 @@ Yes. Your team records a few hours of the job on screen, and lumic builds from t
 - [QuickBooks](https://get-lumic.com/systems/quickbooks/)
 - [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -143,4 +141,4 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

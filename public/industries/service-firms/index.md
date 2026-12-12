@@ -5,8 +5,6 @@ canonical: https://get-lumic.com/industries/service-firms/
 last_updated: 2026-12-12
 ---
 
-# Custom AI for service firms: inbox, billing, close | lumic
-
 > Custom AI for a service firm: the inbox, vendor bills, cash receipts, collections, payroll and month-end entries. A person approves each entry.
 
 Source: https://get-lumic.com/industries/service-firms/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -15,7 +13,7 @@ Source: https://get-lumic.com/industries/service-firms/ | Contact: hello@get-lum
 
 Vendor bills entered, cash receipts keyed, collections drafted, payroll and month-end entries prepared. lumic builds an AI agent for each back-office job a service firm does by hand. Each entry waits for a person’s approval, and lumic keeps it working.
 
-[Book a call](https://cal.com/lumic/20-minute-call) See the jobs
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See the jobs
 
 ## The back-office jobs a service firm does by hand.
 
@@ -133,15 +131,15 @@ One email field. No spam, no trackers.
 - [Distribution](https://get-lumic.com/industries/distribution/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -149,4 +147,4 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

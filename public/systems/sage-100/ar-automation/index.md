@@ -5,8 +5,6 @@ canonical: https://get-lumic.com/systems/sage-100/ar-automation/
 last_updated: 2026-12-12
 ---
 
-# Sage 100 AR automation with an AI agent | lumic
-
 > An agent reads remittances and ACH detail, prepares Sage 100 cash receipts for approval and drafts collections emails. A person approves and sends.
 
 Source: https://get-lumic.com/systems/sage-100/ar-automation/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -15,7 +13,7 @@ Source: https://get-lumic.com/systems/sage-100/ar-automation/ | Contact: hello@g
 
 An agent reads remittances and ACH detail and prepares the cash receipt in Sage 100 for a person to approve. From live Sage 100 aging, it drafts the collections email and the statement for each past-due customer, and a person sends every one. lumic builds it on site and keeps it working.
 
-[Book a call](https://cal.com/lumic/20-minute-call) See the job
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See the job
 
 ## From remittance to cash receipt. A person approves it.
 
@@ -76,15 +74,15 @@ By default, no. A person on your team sends every one. Any agent can be paused, 
 - [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
 - [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -92,4 +90,4 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

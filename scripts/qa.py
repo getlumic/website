@@ -8,9 +8,9 @@ Every page in scripts/pages.json, at the same widths: no horizontal scroll, no f
 one <h1>, canonical and og:url match, a BreadcrumbList. On every page (home included): JSON-LD parses, no we/our/us,
 no size-reveal or gap phrases; on inner pages also no banned term and no product name at all (visible text, title,
 meta and JSON-LD). /st-louis/ carries no street address. The sitemap lists every page and each answers 200 with a
-matching canonical. Home (five sections, 2026-12-12): the title, the restored H1 with the hook as its lead, the two booking buttons,
+matching canonical. Home (six sections): the title, the restored H1 with the hook as its lead, the booking and engagement links,
 the two build pillars, the four-rung ladder with its links, the systems band and the closing line; the tagline in the
-footer and the schema slogan, the nav labels, and no FAQPage. Off localhost: every src/worker.js REDIRECTS path (/about/ and /about -> /how-lumic-works/ among them) answers 301 to its page.
+footer and the schema slogan, the nav labels and the matching FAQPage. Off localhost: every src/worker.js REDIRECTS path (/about/ and /about -> /how-lumic-works/ among them) answers 301 to its page.
 
 Phase 5: the approved pricing lines appear word for word on /pricing/, home and /services/ with the "Book a call to talk
 real pricing" button; each page with an "h1" in pages.json shows it; a page's FAQPage covers exactly the questions it
@@ -52,11 +52,8 @@ PRODUCTS = ["QuickBooks Online", "QuickBooks Desktop", "NetSuite", "Sage Intacct
             "Microsoft Dynamics 365 Business Central", "Xero", "Acumatica", "Bill.com", "Ramp", "Expensify", "ADP",
             "Paychex", "Gusto", "Salesforce", "HubSpot", "Microsoft 365 / Outlook", "Excel", "Power BI", "SQL Server",
             "Google Workspace", "FileMaker", "Shopify"]
-# What the list may show on the page: 15 of them plus the closing pill. All 23 stay in PRODUCT_PATTERNS, so a dropped
-# name (Ramp, Gusto, Shopify ...) still fails anywhere on the page; Power BI survives only in Josh's bio (OUTSIDE_OK).
-LIST_ITEMS = ["QuickBooks Online", "QuickBooks Desktop", "NetSuite", "Sage Intacct", "Sage 100",
-              "Microsoft Dynamics 365 Business Central", "Xero", "Acumatica", "Bill.com", "ADP", "Paychex", "Salesforce",
-              "HubSpot", "Microsoft 365 / Outlook", "Excel", "…and hundreds more."]
+# The homepage highlights a subset of the systems hub. Keep product mentions inside the list.
+LIST_ITEMS = [name for name in PRODUCTS if name != "FileMaker"]
 PRODUCT_PATTERNS = sorted({re.escape(x) for x in PRODUCTS} | {
     r"\bQuickBooks\b", r"\bSage\b", r"\bDynamics 365\b", r"\bBusiness Central\b", r"\bMicrosoft 365\b", r"\bOutlook\b"})
 PRODUCT_PATTERNS = [p if p.startswith(r"\b") else rf"\b{p}\b" for p in PRODUCT_PATTERNS]
@@ -134,32 +131,34 @@ GUARDRAILS_NEW_CLAIMS = [r"\bSOC ?2\b", r"encrypt", r"certif", r"\bISO\b", r"HIP
 HOME_TITLE = "lumic | AI consulting and custom software, St. Louis"
 # Christian delta 4 (2026-12-12): the production hero is back (it is on the business cards); main's value
 HOME_H1 = "Custom AI, built into your business and kept working."
-TAGLINE = "Replacing expensive software licenses with custom solutions."
+TAGLINE = "AI automation and custom software, built and maintained by lumic."
 NAV_LABELS = ["Consulting", "License replacement", "Services", "Managed AI", "How lumic works", "Pricing", "St. Louis"]
 # Home ladder (lumic Ops delta 3): four rungs under the hero, each with its first link (the shared four steps elsewhere are unchanged)
 HOME_LADDER_H2 = "How to start with lumic"
-LADDER = ["Free stack evaluation", "AI consultation", "On-site review", "Build and support"]
+LADDER = ["Free 20-minute call", "AI consultation", "On-site review", "Build and support"]
 STEP_LINKS = ["/software-license-replacement/#audit", "/ai-consulting/", "/ai-consulting/", "/ai-implementation/"]
-# The license page retains its original hooks. Home opens with a plain definition of the firm.
-HOOKS = ["lumic is disrupting bloated legacy software.", "Replacing expensive software licenses with custom solutions."]
+# The free written review and the paid working session must be clearly distinguished.
+REVIEW_TERMS = ["The 20-minute call and written review of your software list are free.",
+                "Paid work starts when you book a working session by the hour or an on-site day."]
 SLR = "/software-license-replacement/"
 # Free stack evaluation: the main low-friction CTA on these pages, body word for word, the booking link labelled as approved.
-# Home carries it as its two buttons and its closing line (HOME_*) rather than the long block.
+# Home invites buyers to discuss a job or request the free software review.
 EVAL_PATHS = ["/ai-consulting/", SLR]
 EVAL_BODY = ("Send lumic the software and licenses your team pays for. You get a written review back of what to keep, "
              "what to cut and what to replace, and some of it will be to keep.")
 EVAL_BUTTON = "Book a free stack evaluation"
 # Home: the short page plus the founders, immediately before the footer.
 HOME_SECTIONS = ["top", "builds", "services", "systems", "start", "founders"]
-HOME_BUTTONS = [[EVAL_BUTTON, CAL], ["How to start", "#services"]]
+HOME_BUTTONS = [["Book a free 20-minute call", CAL], ["How to start", "#services"]]
 HOME_SYSTEMS = "Engineers work on site in Greater St. Louis and remotely anywhere in the United States."
-HOME_CLOSE = "Bring your software list to a free 20-minute call."
-HOME_PILLARS = ["Software license replacement",
-                "If you renew an entire software package for one report, lumic can build that report directly into your accounting system.",
-                "AI workflow automation",
-                "When a customer emails a purchase order, AI drafts the sales order in your ERP. Your team checks it before it posts."]
-HOME_HOOK = ("lumic is a St. Louis AI consulting and forward-deployed engineering firm. Its engineers work alongside your team "
-             "to find software you can drop and jobs you can automate.")
+HOME_CLOSE = "Walk an engineer through one job, or ask about a license you're due to renew."
+HOME_PILLARS = ["AI workflow automation",
+                "A finance team used to type each vendor bill twice.",
+                "By default, your team approves entries before posting.",
+                "Software license replacement", "Free stack evaluation",
+                "lumic prices both options."]
+HOME_HOOK = ("lumic is a St. Louis AI consulting and forward-deployed engineering firm. Its engineers help small and midsize "
+             "businesses automate order entry, vendor bills and month-end reporting in the systems they already use.")
 # No hourly figure anywhere until Christian sets the rate (plan section 0.5)
 HOURLY_FIGURE = r"\$\s?\d[\d,]*(?:\.\d+)?\s*(?:/|an?|per)\s*(?:hr|hour)\b"
 # A schema price is a starting price only (minPrice or "starting" wording); never a fixed "price" field
@@ -374,6 +373,14 @@ def check_geo(b):
         fails += [f"/{name}: reach stated as current clients: {m.group(0)!r}" for pat in CLIENT_REACH for m in re.finditer(pat, t, re.I)]
         if re.search(r"what kept working means", t, re.I):
             fails.append(f"/{name}: leftover 'what kept working means'")
+    # The human and machine-readable versions must name the same systems in the same order.
+    md = fetch(BASE + "/index.md")[1]
+    expected = [name for group in CFG["home_systems"].values() for name in group]
+    systems = md.partition("## Systems lumic works with")[2].partition("\n## ")[0]
+    if re.findall(r"^- (.+)$", systems, re.M) != expected:
+        fails.append("/index.md: systems list does not match the homepage")
+    if len(re.findall(r"^# ", md, re.M)) != 1:
+        fails.append("/index.md: expected one top-level heading")
     # one Organization: every node with @id #org that says more than its @id equals home's node
     def org_nodes(x):
         if isinstance(x, dict):
@@ -554,7 +561,7 @@ def check_pages(b):
     if navl != NAV_LABELS:
         fails.append(f"home nav {navl}, want {NAV_LABELS}")
     steps = pg.evaluate("[...document.querySelectorAll('#services .steps .step')].map(s => [s.querySelector('h3').textContent.trim(), (s.querySelector('a') || {}).getAttribute ? s.querySelector('a').getAttribute('href') : null])")
-    if [x[1] for x in steps] != STEP_LINKS or [x[0] for x in steps] != LADDER:
+    if [x[1] for x in steps] != STEP_LINKS or [norm(x[0]) for x in steps] != LADDER:
         fails.append(f"home: ladder {steps}, want {LADDER} linking {STEP_LINKS}")
     if HOME_LADDER_H2 not in home:
         fails.append(f"home: ladder heading {HOME_LADDER_H2!r} missing")
@@ -573,14 +580,18 @@ def check_pages(b):
         fails.append(f"home: hero lead {lead!r}, want the hook word for word")
     t = re.sub(r"\s+", " ", norm(pg.evaluate(OPEN_DETAILS_TEXT))).replace("’", "'")
     fails += [f"home: {x[:40]!r}... missing or reworded" for x in HOME_PILLARS + [HOME_SYSTEMS, HOME_CLOSE] if x not in t]
+    shown = pg.evaluate("""[...document.querySelectorAll('#faq details')].map(d =>
+        [d.querySelector('summary').textContent, d.querySelector('p').textContent])""")
+    questions = [[q["name"], q["acceptedAnswer"]["text"]] for blk in ld_blocks(home) if isinstance(blk, dict)
+                 for g in blk.get("@graph", []) if g.get("@type") == "FAQPage" for q in g["mainEntity"]]
+    if len(questions) != 4 or questions != shown:
+        fails.append("home: FAQPage must match all four displayed questions and answers")
     pg.close()
-    if any(g.get("@type") == "FAQPage" for blk in ld_blocks(home) if isinstance(blk, dict) for g in blk.get("@graph", [])):
-        fails.append("home: carries a FAQPage (home has no FAQ; the questions live on /faq/)")
     pg = b.new_page(viewport={"width": 1440, "height": 900})
     pg.goto(BASE + SLR, wait_until="load")
     ctext = norm(pg.evaluate(OPEN_DETAILS_TEXT))
     pg.close()
-    fails += [f"{SLR}: hook {x!r} not shown word for word" for x in HOOKS if x.lower() not in ctext.lower()]
+    fails += [f"{SLR}: review term {x!r} missing" for x in REVIEW_TERMS if x.lower() not in ctext.lower()]
     shtml = fetch(BASE + SLR)[1]
     if any("offers" in g for blk in ld_blocks(shtml) if isinstance(blk, dict) for g in blk.get("@graph", [])
            if g.get("@id") == SITE + SLR + "#service"):
@@ -747,7 +758,8 @@ def main():
                 })()""")
                 if n_sys > 1:
                     fails.append(f"{n_sys} [data-systems-list] elements (the product-name exception is for one section only)")
-                fails += [f"systems list item not on the allowlist: {x!r}" for x in items if x not in LIST_ITEMS]
+                if items != [name for group in CFG["home_systems"].values() for name in group] or not set(items) <= set(LIST_ITEMS):
+                    fails.append(f"home: expected the selected systems in buyer order, got {items}")
                 for x in OUTSIDE_OK:
                     text = text.replace(x, " ")
                 for where, t in (("on page", text), ("in the systems list label/note", other)):

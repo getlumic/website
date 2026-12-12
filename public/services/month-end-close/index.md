@@ -5,8 +5,6 @@ canonical: https://get-lumic.com/services/month-end-close/
 last_updated: 2026-12-12
 ---
 
-# Month-end close automation | lumic
-
 > An agent reads the month from your ERP, prepares the recurring entries and runs the tie-outs. Every entry lands unposted until the controller posts it.
 
 Source: https://get-lumic.com/services/month-end-close/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -17,7 +15,7 @@ An agent reads the month’s activity from your ERP, prepares the recurring entr
 
 Works with: [the ERP and accounting systems your team runs](https://get-lumic.com/systems/), including [systems with no API](https://get-lumic.com/systems/no-api/).
 
-[Book a call](https://cal.com/lumic/20-minute-call) How it works
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) How it works
 
 ## Read, prepare, tie out. A person posts.
 
@@ -109,15 +107,15 @@ One email field. No spam, no trackers.
 - [Portfolio](https://get-lumic.com/portfolio/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -125,4 +123,4 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

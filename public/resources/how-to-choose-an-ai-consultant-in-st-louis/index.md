@@ -5,8 +5,6 @@ canonical: https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-
 last_updated: 2026-12-12
 ---
 
-# How to choose an AI consultant in St. Louis | lumic
-
 > How to choose an AI consultant in St. Louis: five questions about who builds it, where it runs, who approves it and who keeps it working.
 
 Source: https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -100,15 +98,15 @@ A 20-minute call about one job your people do by hand. It is free.
 - [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/)
 - [AI consulting in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -116,4 +114,4 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

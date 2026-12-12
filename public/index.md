@@ -1,47 +1,67 @@
 ---
 title: "lumic | AI consulting and custom software, St. Louis"
-description: "lumic is a St. Louis AI consulting and forward-deployed engineering firm. Get a free software review, replace costly add-ons and automate work in your ERP."
+description: "lumic is an AI consulting firm in St. Louis. Its engineers automate work your team does by hand, from entering orders to matching bills with purchase orders."
 canonical: https://get-lumic.com/
 last_updated: 2026-12-12
 ---
 
-# lumic | AI consulting and custom software, St. Louis
-
-> lumic is a St. Louis AI consulting and forward-deployed engineering firm. Get a free software review, replace costly add-ons and automate work in your ERP.
+> lumic is an AI consulting firm in St. Louis. Its engineers automate work your team does by hand, from entering orders to matching bills with purchase orders.
 
 Source: https://get-lumic.com/ | Contact: hello@get-lumic.com or (618) 979-6837
 
 # Custom AI, built into your business and kept working.
 
-lumic is a St. Louis AI consulting and forward-deployed engineering firm. Its engineers work alongside your team to find software you can drop and jobs you can automate.
+lumic is a St. Louis AI consulting and forward-deployed engineering firm. Its engineers help small and midsize businesses automate order entry, vendor bills and month-end reporting in the systems they already use.
 
-[Book a free stack evaluation](https://cal.com/lumic/20-minute-call) How to start
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) How to start
 
 ## What lumic builds
 
 ### AI workflow automation
 
-When a customer emails a purchase order, AI drafts the sales order in your ERP. Your team checks it before it posts.
+A customer sends a purchase order by email. Instead of typing it all in again, your order desk checks the quantities and prices on a draft that AI prepared in your ERP.
 
-[Services](https://get-lumic.com/services/) [Systems](https://get-lumic.com/systems/) [Managed AI](https://get-lumic.com/managed-ai/)
+[Order entry](https://get-lumic.com/services/order-desk-and-customer-service/)
 
 ### Software license replacement
 
-If you renew an entire software package for one report, lumic can build that report directly into your accounting system.
+If you renew a software package every year for one report, what would it cost to run that report in your accounting system instead? lumic prices both options.
 
-[What to replace](https://get-lumic.com/software-license-replacement/)
+[Free stack evaluation](https://get-lumic.com/software-license-replacement/#audit)
+
+## One bill, two systems
+
+A finance team used to type each vendor bill twice. Here’s how the accounts payable agent handles it today.
+
+[See what runs in production](https://get-lumic.com/portfolio/)
+
+Match
+
+The agent reads the bill from email and checks it against the purchase order.
+
+Review
+
+If a price differs or the order is missing, the clerk gets the bill and the reason.
+
+Enter
+
+Once the clerk approves, the agent enters the bill in both systems.
+
+By default, your team approves entries before posting. Each agent has its own login, can reach only what it needs for the job and keeps a log of every action.
+
+[How approvals work](https://get-lumic.com/guardrails/)
 
 ## How to start with lumic
 
-### Free stack evaluation
+### Free 20‑minute call
 
-Send a list of paid tools. Get a written review of what to keep, cut or replace.
+Bring one recurring task. If you send your software list, the written review of what to keep, cut or replace is free.
 
 - [What the review covers](https://get-lumic.com/software-license-replacement/#audit)
 
 ### AI consultation
 
-Walk through one job on a video call. An engineer helps you decide where AI would save time.
+Paid work starts when you book a working session by the hour or an on-site day.
 
 - [Hourly consulting](https://get-lumic.com/ai-consulting/)
 
@@ -55,7 +75,7 @@ On-site work $1,500/day, credited toward phase one.
 
 ### Build and support
 
-lumic builds the software and keeps it running.
+The proposal sets the build price. After launch, lumic checks the software daily, fixes problems and reports monthly.
 
 Managed AI runs $250 to $5,000 a month, depending on scope.
 
@@ -65,42 +85,66 @@ Managed AI runs $250 to $5,000 a month, depending on scope.
 
 Engineers work on site in Greater St. Louis and remotely anywhere in the United States.
 
+Accounting and ERP
+
 - QuickBooks Online
 - QuickBooks Desktop
-- NetSuite
-- Sage Intacct
 - Sage 100
+- Sage Intacct
+- NetSuite
 - Microsoft Dynamics 365 Business Central
-- Xero
 - Acumatica
+- Xero
+
+Bills and payroll
+
 - Bill.com
-- Ramp
-- Expensify
 - ADP
 - Paychex
 - Gusto
+
+Sales and office
+
 - Salesforce
 - HubSpot
+- Shopify
 - Microsoft 365 / Outlook
 - Excel
-- Power BI
-- SQL Server
 - Google Workspace
-- Shopify
 
-[Portfolio](https://get-lumic.com/portfolio/) [Pricing](https://get-lumic.com/pricing/) [St. Louis AI consulting](https://get-lumic.com/st-louis/ai-consulting/) [FAQ](https://get-lumic.com/faq/)
+[All systems](https://get-lumic.com/systems/)
 
-## What’s up for renewal?
+## Common questions
 
-Bring your software list to a free 20‑minute call.
+[All questions](https://get-lumic.com/faq/)
 
-[Book a free stack evaluation](https://cal.com/lumic/20-minute-call)
+### What is a forward-deployed engineer?
+
+A forward-deployed engineer works alongside your staff. At an order desk, for example, the engineer follows an order from the inbox to the ERP before writing any software.
+
+### Who approves an entry?
+
+By default, someone on your team reviews the draft and approves it before posting. Your team decides who can sign off.
+
+### Does lumic replace employees?
+
+No. An agent can enter a bill, but if the price is wrong, the clerk still calls the vendor and decides what to pay.
+
+### How soon can a job go live?
+
+A single workflow can take a few weeks. The written proposal sets the schedule, including time for your team to test the work.
+
+## What does your team still do by hand?
+
+Walk an engineer through one job, or ask about a license you’re due to renew.
+
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call)
 
 ## Meet the founders
 
 ### Christian Gonzenbach
 
-Christian designed lumic’s accounts payable, payroll and month-end agents. He reviews their work before they go live.
+Christian designed lumic’s accounts payable, payroll and month-end agents. He reviews their work before it goes live.
 
 [LinkedIn](https://www.linkedin.com/in/christian-gonzenbach/)
 
@@ -114,4 +158,4 @@ Questions and answers: https://get-lumic.com/faq/
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

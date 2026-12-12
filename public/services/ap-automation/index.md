@@ -5,8 +5,6 @@ canonical: https://get-lumic.com/services/ap-automation/
 last_updated: 2026-12-12
 ---
 
-# AI agent for accounts payable and PO matching | lumic
-
 > An AI agent reads each vendor bill from email, matches it to the PO and enters it once a person approves. AP automation as a service, live in weeks.
 
 Source: https://get-lumic.com/services/ap-automation/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -19,7 +17,7 @@ Last reviewed: December 2026
 
 Works with: [the ERP and accounting systems your team runs](https://get-lumic.com/systems/), including [systems with no API](https://get-lumic.com/systems/no-api/).
 
-[Book a call](https://cal.com/lumic/20-minute-call) See the proof
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See the proof
 
 ## One agent, one job. Done every day.
 
@@ -162,15 +160,15 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Pricing](https://get-lumic.com/pricing/)
 - [Guardrails](https://get-lumic.com/guardrails/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -178,4 +176,4 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

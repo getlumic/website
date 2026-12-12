@@ -5,8 +5,6 @@ canonical: https://get-lumic.com/st-louis/ai-automation/
 last_updated: 2026-12-12
 ---
 
-# AI automation in St. Louis: built on site | lumic
-
 > AI automation in St. Louis: lumic's FDEs come on site, build agents into the systems a business runs, and keep them working. A person approves each step.
 
 Source: https://get-lumic.com/st-louis/ai-automation/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -15,7 +13,7 @@ Source: https://get-lumic.com/st-louis/ai-automation/ | Contact: hello@get-lumic
 
 lumic is a St. Louis AI automation firm for back-office work. Its Forward Deployed Engineers come on site, watch one job done by hand, build an AI agent for it inside the systems the business already runs, and keep it working. A person on the client’s team approves what matters before anything posts, and every action is logged.
 
-[Book a call](https://cal.com/lumic/20-minute-call) What it can take over
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) What it can take over
 
 ## What AI automation can take over
 
@@ -122,15 +120,15 @@ With a 20-minute call that costs nothing. After that comes a day on site and a w
 - [How to choose an AI consultant in St. Louis](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/)
 - [What to automate first](https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -138,4 +136,4 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

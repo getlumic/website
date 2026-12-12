@@ -5,8 +5,6 @@ canonical: https://get-lumic.com/remote-ai-automation/
 last_updated: 2026-12-12
 ---
 
-# Remote AI automation for small businesses | lumic
-
 > lumic builds AI agents for businesses anywhere in the United States. Your team records the work on screen, and a person approves each entry.
 
 Source: https://get-lumic.com/remote-ai-automation/ | Contact: hello@get-lumic.com or (618) 979-6837
@@ -17,7 +15,7 @@ lumic builds AI automation for small and mid‑size businesses anywhere in the U
 
 Last reviewed: December 2026
 
-[Book a call](https://cal.com/lumic/20-minute-call) See how it works
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See how it works
 
 ## How does remote AI automation work?
 
@@ -153,15 +151,15 @@ In St. Louis, Missouri. lumic works on site across Greater St. Louis, including 
 - [FDEs for small and mid-size businesses](https://get-lumic.com/forward-deployed-engineers/small-business/)
 - [Pricing](https://get-lumic.com/pricing/)
 
-## Based in St. Louis. Start with a conversation.
+## Talk through one task.
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
 How to start
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+A 20‑minute call. Show an engineer what your team does by hand.
 
 AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
@@ -169,4 +167,4 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
