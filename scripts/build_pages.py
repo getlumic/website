@@ -83,8 +83,7 @@ EVAL_CLOSE_BAND = f"""<!-- ============ START: the closing CTA ============ -->
   </div>
 </section>"""
 # Home front door (Christian delta 5, word for word, voice-gated 0.5317): the first thing under the hook
-FRONT_DOOR = ('<p class="lead"><strong>Not sure where to start?</strong> Book a free stack evaluation, an hour on Zoom, or a day in your '
-              'office. lumic tells you plainly what&rsquo;s worth fixing.</p>\n        ')
+FRONT_DOOR = ('<p class="lead"><strong>Not sure where to start?</strong> The 20-minute call is free, and lumic reviews the software you send in writing at no charge.</p>\n        ')
 HOOK_LINE = '\n    <p class="lead rv" style="margin-bottom:32px"><strong>lumic is disrupting bloated legacy software.</strong></p>'
 BOOK_PRICING = f'<a class="btn btn-p" href="{CAL}" target="_blank" rel="noopener">Book a call to talk real pricing\n          {ARROW}</a>'
 PRICE_ONSITE = "On-site work $1,500/day, credited toward phase one."
@@ -144,10 +143,10 @@ FOUR_STEPS = f"""<ol class="steps s4 rv">
 # home price lines ride on the rungs they price: the day in the office, and Managed AI.
 HOME_LADDER = f"""<ol class="steps s4 rv">
       <li class="track" aria-hidden="true"><i></i></li>
-      <li class="step"><h3>Talk</h3><p>An hour of consulting on video.</p><a class="founder-link" {_STEP_LINK} href="/ai-consulting/">AI consulting →</a></li>
-      <li class="step"><h3>Learn</h3><p>A day in your office with your team.</p><p style="margin-top:10px"><strong>{PRICE_ONSITE}</strong></p><a class="founder-link" {_STEP_LINK} href="/ai-consulting/">AI consulting →</a></li>
-      <li class="step"><h3>Free stack evaluation</h3><p>A written review of the licenses you pay for.</p><a class="founder-link" {_STEP_LINK} href="/software-license-replacement/#audit">What you get back →</a></li>
-      <li class="step"><h3>Build</h3><p>Custom software that replaces the ones that do not earn their cost, then Managed AI to keep it running.</p><p style="margin-top:10px"><strong>{PRICE_AGENTS}</strong></p><a class="founder-link" {_STEP_LINK} href="/ai-implementation/">Custom builds →</a><a class="founder-link" style="margin-top:6px" href="/managed-ai/">Managed AI →</a></li>
+      <li class="step"><h3>Free stack evaluation</h3><p>Send over the software you pay for. You get back a short written review of what to keep, cut or replace.</p><a class="founder-link" {_STEP_LINK} href="/software-license-replacement/#audit">What you get back →</a></li>
+      <li class="step"><h3>Talk</h3><p>Not sure what AI can do for the business? Grab an hour on video and ask.</p><a class="founder-link" {_STEP_LINK} href="/ai-consulting/">AI consulting →</a></li>
+      <li class="step"><h3>Learn</h3><p>Want it in person? Have an engineer spend a day in your office, working alongside your team.</p><p style="margin-top:10px"><strong>{PRICE_ONSITE}</strong></p><a class="founder-link" {_STEP_LINK} href="/ai-consulting/">AI consulting →</a></li>
+      <li class="step"><h3>Build</h3><p>Custom software that replaces the ones that do not earn their cost, then Managed AI to keep it running.</p><p style="margin-top:10px"><strong>{PRICE_AGENTS.replace("Managed AI from", "Managed AI runs", 1)}</strong></p><a class="founder-link" {_STEP_LINK} href="/ai-implementation/">Custom builds →</a><a class="founder-link" style="margin-top:6px" href="/managed-ai/">Managed AI →</a></li>
     </ol>"""
 # The same four steps with their price lines taken out, for a page that shows the prices in one other place
 # (/how-lumic-works/: its "lumic at a glance" block carries all four price lines). {{four_steps_plain}}

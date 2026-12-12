@@ -43,7 +43,7 @@ Bring a problem. An engineer works through it with your team on a video call, or
 
 ### Teaching
 
-Your team learns to use AI on the work they already do, with an engineer beside them on a video call or in your office. The session covers what to hand it, what to check, and when a person steps in.
+Your team learns to use AI on the work they already do, with an engineer beside them on a video call or in your office.
 
 ## The questions an owner actually has.
 

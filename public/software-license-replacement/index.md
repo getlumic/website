@@ -44,7 +44,7 @@ lumic is disrupting bloated legacy software. That means the add-on module you bo
 
 ## How it works
 
-Six steps, from the bill you pay today to a tool that’s yours.
+Six steps take you from the bill you pay today to a tool that’s yours.
 
 ### Audit
 
@@ -70,7 +70,7 @@ Before any code gets written, the build plan is saved where you can read it, so 
 
 After that comes the build, done in small pieces with a check on each one, so problems are caught early.
 
-You own what lumic builds. If you’re paying per seat for a reporting tool, lumic can build dashboards on your own data that you keep outright, with no license to renew.
+You’ll see who owns what in the written proposal, before anything starts. If you’re paying per seat for a reporting tool, lumic can build dashboards on your own data, with no license to renew.
 
 - [Managed AI keeps it running](https://get-lumic.com/managed-ai/)
 
@@ -81,7 +81,7 @@ Custom software needs someone watching it. lumic checks it every day under Manag
 - [Managed AI](https://get-lumic.com/managed-ai/)
 - [Pricing](https://get-lumic.com/pricing/)
 
-## Software license replacement, in plain answers.
+## Replacing a software license: your questions
 
 ### When does replacing a license make sense?
 
@@ -89,11 +89,11 @@ A replacement makes sense when you use a small slice of an expensive tool, when 
 
 ### Will lumic swap out my ERP?
 
-No. lumic doesn’t replace your ERP. It replaces add-on licenses, per-seat subscriptions and bolt-on tools around it. The custom software works with the ERP you run.
+No, lumic leaves your ERP alone. It’s the add-on licenses, per-seat subscriptions and bolt-on tools around it that get replaced, and whatever replaces them works with your ERP.
 
 ### What does consulting cost?
 
-A day on site is $1,500, and that counts toward phase one if you build. The 20-minute call is free. Video consulting is billed hourly, at a rate lumic will post.
+A day on site is $1,500, and that counts toward phase one if you build. The 20-minute call before it is free.
 
 ### Can lumic just advise, without building anything?
 

@@ -493,7 +493,7 @@
    "@id": "https://get-lumic.com/#webpage",
    "url": "https://get-lumic.com/",
    "name": "lumic | AI consulting and custom software, St. Louis",
-   "description": "lumic is a St. Louis AI consulting firm. It replaces pricey software licenses with tools you own and automates order desk and AP work in your ERP. You can start with a free stack evaluation.",
+   "description": "lumic is a St. Louis AI consulting firm. It replaces pricey software licenses with custom software and automates order desk and AP work in your ERP. You can start with a free stack evaluation.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"
@@ -1011,7 +1011,7 @@
      "name": "Will lumic swap out my ERP?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. lumic doesn’t replace your ERP. It replaces add-on licenses, per-seat subscriptions and bolt-on tools around it. The custom software works with the ERP you run."
+      "text": "No, lumic leaves your ERP alone. It’s the add-on licenses, per-seat subscriptions and bolt-on tools around it that get replaced, and whatever replaces them works with your ERP."
      }
     },
     {
@@ -1019,7 +1019,7 @@
      "name": "What does consulting cost?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "A day on site is $1,500, and that counts toward phase one if you build. The 20-minute call is free. Video consulting is billed hourly, at a rate lumic will post."
+      "text": "A day on site is $1,500, and that counts toward phase one if you build. The 20-minute call before it is free."
      }
     },
     {

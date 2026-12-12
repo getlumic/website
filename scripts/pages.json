@@ -257,11 +257,11 @@
         },
         {
           "q": "Will lumic swap out my ERP?",
-          "a": "No. lumic doesn't replace your ERP. It replaces add-on licenses, per-seat subscriptions and bolt-on tools around it. The custom software works with the ERP you run."
+          "a": "No, lumic leaves your ERP alone. It's the add-on licenses, per-seat subscriptions and bolt-on tools around it that get replaced, and whatever replaces them works with your ERP."
         },
         {
           "q": "What does consulting cost?",
-          "a": "A day on site is $1,500, and that counts toward phase one if you build. The 20-minute call is free. Video consulting is billed hourly, at a rate lumic will post."
+          "a": "A day on site is $1,500, and that counts toward phase one if you build. The 20-minute call before it is free."
         },
         {
           "q": "Can lumic just advise, without building anything?",
