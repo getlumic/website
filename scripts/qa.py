@@ -1,21 +1,16 @@
 """QA for get-lumic.com before and after a deploy.
 
 Checks, at widths 1440 / 1024 / 768 / 390 / 360: no horizontal page scroll, every in-page #link has a target,
-no banned public term in the visible text, every <video> source and poster answers 200, no phone-only (4:5) film is
-referenced, every dashboard film link answers 200, both 16:9 film players fit the screen. At 1440: the hero film
-("Why lumic") autoplays muted and its Sound button restarts it from 0 with sound; the overview film in #demo autoplays
-muted when scrolled to, takes the sound from the hero film, and never two films play with sound; "Watch each dashboard
-on its own" opens and a film plays with sound in a lightbox that closes on Esc; "How the data flows" opens and the
-flow chart lays out with its lines.
+no banned public term in the visible text, no film player and no /video/ reference (films removed, Christian
+2026-12-12).
 
-Every page in scripts/pages.json, at the same widths: no horizontal scroll, its declared film players fit (and autoplay
-muted, take the sound, carry the sample-data note), in-page links have targets, internal links and media answer 200,
+Every page in scripts/pages.json, at the same widths: no horizontal scroll, no film player, in-page links have targets, internal links and media answer 200,
 one <h1>, canonical and og:url match, a BreadcrumbList. On every page (home included): JSON-LD parses, no we/our/us,
 no size-reveal or gap phrases; on inner pages also no banned term and no product name at all (visible text, title,
 meta and JSON-LD). /st-louis/ carries no street address. The sitemap lists every page and each answers 200 with a
-matching canonical. Home: the revamp title, H1, tagline in the footer and the schema slogan, the nav labels, and the
-four offer steps with their links. Off localhost: every src/worker.js REDIRECTS path (/about/ and /about -> /how-lumic-works/ among them) answers 301 to its page. Home's FAQPage covers exactly
-the questions it shows.
+matching canonical. Home (five sections, 2026-12-12): the title, the restored H1 with the hook as its lead, the two booking buttons,
+the two build pillars, the four-rung ladder with its links, the systems band and the closing line; the tagline in the
+footer and the schema slogan, the nav labels, and no FAQPage. Off localhost: every src/worker.js REDIRECTS path (/about/ and /about -> /how-lumic-works/ among them) answers 301 to its page.
 
 Phase 5: the approved pricing lines appear word for word on /pricing/, home and /services/ with the "Book a call to talk
 real pricing" button; each page with an "h1" in pages.json shows it; a page's FAQPage covers exactly the questions it
@@ -117,7 +112,10 @@ PRICING_BLOCK_LINES = ["On-site work $1,500/day, credited toward phase one.", "M
 # Audit 2026-11-24 (P2-5): a page that shows the four steps carries their three lines and no separate pricing card
 STEP_PRICE_LINES = ["Free consultation.", "On-site work $1,500/day, credited toward phase one.",
                     "Managed AI from $250 to $5,000 a month, depending on scope."]
-PRICING_LINES = {"/": STEP_PRICE_LINES, "/services/": PRICING_BLOCK_LINES,
+# home (2026-12-12 cut): the ladder rungs carry the day rate and the Managed AI range ("runs", as approved for home)
+HOME_PRICE_LINES = ["On-site work $1,500/day, credited toward phase one.", "Managed AI runs $250 to $5,000 a month, depending on scope."]
+PRICING_LINES = {"/": HOME_PRICE_LINES,
+                 "/services/": PRICING_BLOCK_LINES,
                  "/pricing/": ["Free consultation."] + PRICING_BLOCK_LINES,
                  # revamp 2026-11-24: the four offer steps (home, /how-lumic-works/) and the Managed AI page carry their lines too
                  "/how-lumic-works/": STEP_PRICE_LINES,  # GEO round: shown in its at-a-glance block (the steps there carry no price) "/ai-implementation/": STEP_PRICE_LINES, "/st-louis/": STEP_PRICE_LINES,
@@ -132,11 +130,40 @@ OLD_PRICE_LINES_BUILD = ["scoped after the free consultation", "Scoped after the
 GUARDRAILS_NEW_CLAIMS = [r"\bSOC ?2\b", r"encrypt", r"certif", r"\bISO\b", r"HIPAA", r"\bGDPR\b", r"penetration",
                          r"zero[- ]trust", r"compliant"]
 # Revamp 2026-11-24 (CEO brief): home title, H1 (with its kicker), the brand tagline under it, the nav, the four offer steps
-HOME_TITLE = "lumic | AI agents for ERP and accounting systems, St. Louis"
-HOME_H1 = "Custom AI, built into your business and kept working."  # audit P2-2: the kicker moved out of the h1 into the eyebrow
-TAGLINE = "AI that works with your systems and keeps working."
-NAV_LABELS = ["Services", "Managed AI", "How lumic works", "Pricing", "St. Louis"]
-STEP_LINKS = [CAL, "/ai-consulting/", "/ai-implementation/", "/managed-ai/"]
+# Consulting-first shift (Christian 2026-12-12; SEO & AEO plan 2026-12-12, approved for preview): consult, build, run
+HOME_TITLE = "lumic | AI consulting and custom software, St. Louis"
+# Christian delta 4 (2026-12-12): the production hero is back (it is on the business cards); main's value
+HOME_H1 = "Custom AI, built into your business and kept working."
+TAGLINE = "Replacing expensive software licenses with custom solutions."
+NAV_LABELS = ["Consulting", "License replacement", "Services", "Managed AI", "How lumic works", "Pricing", "St. Louis"]
+# Home ladder (lumic Ops delta 3): four rungs under the hero, each with its first link (the shared four steps elsewhere are unchanged)
+HOME_LADDER_H2 = "How to start with lumic"
+LADDER = ["Free stack evaluation", "Talk", "Learn", "Build"]
+STEP_LINKS = ["/software-license-replacement/#audit", "/ai-consulting/", "/ai-consulting/", "/ai-implementation/"]
+# Both hooks on home and the license page (Christian 2026-12-12; the hook in its scored sentence form, the other as the tagline)
+HOOKS = ["lumic is disrupting bloated legacy software.", "Replacing expensive software licenses with custom solutions."]
+SLR = "/software-license-replacement/"
+# Free stack evaluation: the main low-friction CTA on these pages, body word for word, the booking link labelled as approved.
+# Home carries it as its two buttons and its closing line (HOME_*) rather than the long block.
+EVAL_PATHS = ["/ai-consulting/", SLR]
+EVAL_BODY = ("Send lumic the software and licenses your team pays for. You get a written review back of what to keep, "
+             "what to cut and what to replace, and some of it will be to keep.")
+EVAL_BUTTON = "Book a free stack evaluation"
+# Home, five sections (2026-12-12 cut): hero (H1 + the hook as its lead + two booking buttons), the two build pillars, the
+# ladder, the systems band, the closing line. Word for word where approved; no FAQ, no FAQPage.
+HOME_SECTIONS = ["top", "builds", "services", "systems", "start"]
+HOME_BUTTONS = ["Book a free stack evaluation", "Book a call"]
+HOME_SYSTEMS = ("lumic works with the systems your team already runs. It's based in St. Louis, on site across Greater St. Louis and "
+                "remote anywhere in the United States.")
+HOME_CLOSE = "Start with the free stack evaluation. If nothing's worth replacing, lumic will tell you that too."
+HOME_PILLARS = ["Replacing expensive software licenses with custom solutions",
+                "If you're paying every year for an add-on or a pile of seats nobody really uses, lumic can build a custom tool that does the same job.",
+                "AI workflow automation",
+                "lumic also automates the repetitive back-office work, like order entry and vendor bills, inside the ERP you already run. Someone on your team still signs off before anything posts."]
+HOME_HOOK = ("lumic is disrupting bloated legacy software. Replacing expensive software licenses with custom solutions sounds big, but it "
+             "usually starts with one add-on nobody likes paying for.")
+# No hourly figure anywhere until Christian sets the rate (plan section 0.5)
+HOURLY_FIGURE = r"\$\s?\d[\d,]*(?:\.\d+)?\s*(?:/|an?|per)\s*(?:hr|hour)\b"
 # A schema price is a starting price only (minPrice or "starting" wording); never a fixed "price" field
 FIXED_PRICE_KEYS = ("price",)
 OPEN_DETAILS_TEXT = """(() => { const c = [...document.querySelectorAll('details:not([open])')]; c.forEach(d => { d.open = true; });
@@ -150,7 +177,7 @@ ORG_DISAMBIG = ("lumic (get-lumic.com) is a St. Louis AI automation firm that ca
 # current clients ("across the United States", "nationwide" fail on any page or llms file)
 GLANCE_WHERE = ("Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere "
                 "else in the United States remotely, from recorded workflow sessions.")
-LLMS_LEAD = "lumic is a St. Louis AI automation firm that can work with businesses anywhere in the United States."
+LLMS_LEAD = "lumic is a St. Louis AI consulting firm that can work with businesses anywhere in the United States."
 CLIENT_REACH = [r"across the United States", r"\bnationwide\b"]
 ORG_SAMEAS = ["https://www.linkedin.com/company/get-lumic", "https://clutch.co/profile/lumic"]
 # The Manifest profile is left out until its text is corrected (it states a size, a founding year and a different category)
@@ -318,7 +345,7 @@ def check_phase5(b):
     home = fetch(BASE + "/")[1]
     foot = re.search(r"<footer>.*?</footer>", home, re.S)
     for href in ("/st-louis/ai-consulting/", "/forward-deployed-engineers/", "/guardrails/", "/pricing/",
-                 "/ai-implementation/", "/managed-ai/", "/ai-consulting/", "/st-louis/metro-east/"):
+                 "/ai-implementation/", "/managed-ai/", "/ai-consulting/", "/st-louis/metro-east/", "/software-license-replacement/"):
         if not foot or f'href="{href}"' not in foot.group(0):
             fails.append(f"footer: no link to {href}")
     # /privacy/ (hand-written, outside pages.json): third person, and it names what the checklist form stores. It is exempt
@@ -423,7 +450,6 @@ FAQ_MAX_PAGES = 3  # (b) the same question text may not appear on 3 or more page
 # Older pages these rules caught, kept as they are until the partners pick the fix (listed in the GEO review report):
 # Each needs a new fact from the partners, not a one-line edit. Rule (b) caught nothing that a one-line rename did not fix.
 FAQ_RUN_EXEMPT_PAGES = {
-    "/": {"What is an FDE?", "Who approves what the agent does?"},
     "/ai-implementation/": {"What does AI implementation mean for a small business?"},
     "/managed-ai/": {"What is a managed AI agent?", "Can an agent be paused?"},
     "/ai-consulting/": {"How is lumic different from an AI consultant?", "What comes out of the on-site day?"},
@@ -483,7 +509,6 @@ def check_pages(b):
     pg.goto(BASE + "/", wait_until="load")
     text = pg.evaluate(OPEN_DETAILS_TEXT)
     fails += content_checks("home", text, home, home=True)
-    shown = pg.evaluate("[...document.querySelectorAll('#faq .wl h3')].map(h => h.textContent.trim())")
     # revamp 2026-11-24: the home hero, the nav and the four offer steps
     if f"<title>{HOME_TITLE}</title>" not in home:
         fails.append(f"home: title is not {HOME_TITLE!r}")
@@ -514,19 +539,56 @@ def check_pages(b):
     if not any(g.get("@id") == SITE + "/#webpage" and re.fullmatch(r"\d{4}-\d\d-\d\d", g.get("dateModified", ""))
                for blk in ld_blocks(home) if isinstance(blk, dict) for g in blk.get("@graph", [])):
         fails.append("home: no WebPage node with a build-stamped dateModified")
+    fails += [f"home: hook {x!r} not shown word for word" for x in HOOKS if x.lower() not in norm(text).lower()]
     if [n["label"] for n in CFG["nav"]] != NAV_LABELS:
         fails.append(f"pages.json nav {[n['label'] for n in CFG['nav']]}, want {NAV_LABELS}")
     navl = pg.evaluate("[...document.querySelectorAll('header.nav nav li a')].map(a => a.textContent.trim())")
     if navl != NAV_LABELS:
         fails.append(f"home nav {navl}, want {NAV_LABELS}")
     steps = pg.evaluate("[...document.querySelectorAll('#services .steps .step')].map(s => [s.querySelector('h3').textContent.trim(), (s.querySelector('a') || {}).getAttribute ? s.querySelector('a').getAttribute('href') : null])")
-    if [x[1] for x in steps] != STEP_LINKS:
-        fails.append(f"home: four steps {steps}, want links {STEP_LINKS}")
+    if [x[1] for x in steps] != STEP_LINKS or [x[0] for x in steps] != LADDER:
+        fails.append(f"home: ladder {steps}, want {LADDER} linking {STEP_LINKS}")
+    if HOME_LADDER_H2 not in home:
+        fails.append(f"home: ladder heading {HOME_LADDER_H2!r} missing")
+    # the five sections, in order, and nothing else; the hero's two buttons go to the booking page
+    secs = pg.evaluate("[...document.querySelectorAll('main > section')].map(s => s.id)")
+    if secs != HOME_SECTIONS:
+        fails.append(f"home: sections {secs}, want {HOME_SECTIONS}")
+    hero = pg.evaluate("[...document.querySelectorAll('#top .cta a')].map(a => [a.textContent.trim(), a.href])")
+    if [x[0] for x in hero] != HOME_BUTTONS or any(x[1] != CAL for x in hero):
+        fails.append(f"home: hero buttons {hero}, want {HOME_BUTTONS} to {CAL}")
+    lead = re.sub(r"\s+", " ", norm(pg.evaluate("(e => e ? e.innerText : '')(document.querySelector('#top .lead'))")))
+    if lead != HOME_HOOK:
+        fails.append(f"home: hero lead {lead!r}, want the hook word for word")
+    t = re.sub(r"\s+", " ", norm(pg.evaluate(OPEN_DETAILS_TEXT))).replace("’", "'")
+    fails += [f"home: {x[:40]!r}... missing or reworded" for x in HOME_PILLARS + [HOME_SYSTEMS, HOME_CLOSE] if x not in t]
     pg.close()
-    faqld = [q["name"] for blk in ld_blocks(home) if isinstance(blk, dict) for g in blk.get("@graph", []) if g.get("@type") == "FAQPage"
-             for q in g["mainEntity"]]
-    if faqld != shown:
-        fails.append(f"home: FAQPage JSON-LD {faqld} does not match the questions shown {shown}")
+    if any(g.get("@type") == "FAQPage" for blk in ld_blocks(home) if isinstance(blk, dict) for g in blk.get("@graph", [])):
+        fails.append("home: carries a FAQPage (home has no FAQ; the questions live on /faq/)")
+    pg = b.new_page(viewport={"width": 1440, "height": 900})
+    pg.goto(BASE + SLR, wait_until="load")
+    ctext = norm(pg.evaluate(OPEN_DETAILS_TEXT))
+    pg.close()
+    fails += [f"{SLR}: hook {x!r} not shown word for word" for x in HOOKS if x.lower() not in ctext.lower()]
+    shtml = fetch(BASE + SLR)[1]
+    if any("offers" in g for blk in ld_blocks(shtml) if isinstance(blk, dict) for g in blk.get("@graph", [])
+           if g.get("@id") == SITE + SLR + "#service"):
+        fails.append(f"{SLR}: its Service carries an Offer (no approved price for the review)")
+    for path in ["/"] + [p["path"] for p in CFG["pages"]]:
+        for m in re.finditer(HOURLY_FIGURE, fetch(BASE + path)[1], re.I):
+            fails.append(f"{path}: an hourly figure {m.group(0)!r} (no hourly rate is approved)")
+    for path in EVAL_PATHS:
+        pg = b.new_page(viewport={"width": 1440, "height": 900})
+        pg.goto(BASE + path, wait_until="load")
+        t = re.sub(r"\s+", " ", norm(pg.evaluate(OPEN_DETAILS_TEXT)))
+        if "Free stack evaluation" not in t or EVAL_BODY not in t:
+            fails.append(f"{path}: the free stack evaluation block is missing or reworded")
+        hrefs = pg.evaluate(f"[...document.querySelectorAll('a')].filter(a => a.textContent.trim() === {json.dumps(EVAL_BUTTON)}).map(a => a.href)")
+        if not hrefs or any(h != CAL for h in hrefs):
+            fails.append(f"{path}: {EVAL_BUTTON!r} button missing or not the booking link ({hrefs})")
+        pg.close()
+    if "/consulting/" in [p["path"] for p in CFG["pages"]]:
+        fails.append("/consulting/ is not a page (the hub is /ai-consulting/)")
     for p in CFG["pages"]:
         url, where = BASE + p["path"], p["path"]
         try:
@@ -555,10 +617,9 @@ def check_pages(b):
             sw = pg.evaluate("[document.documentElement.scrollWidth, document.documentElement.clientWidth]")
             if sw[0] > sw[1]:
                 fails.append(f"{where} {w}px: horizontal scroll ({sw[0]} > {sw[1]})")
-            fit = pg.evaluate("[...document.querySelectorAll('.fp')].map(f => { const r = f.getBoundingClientRect(); return [f.id, Math.round(r.left), Math.round(r.right), document.documentElement.clientWidth]; })")
-            fails += [f"{where} {w}px: film {i} does not fit ({l}..{r} of {cw})" for i, l, r, cw in fit if l < 0 or r > cw]
-            if sorted(x[0] for x in fit) != sorted(p["films"]):
-                fails.append(f"{where} {w}px: film players {[x[0] for x in fit]}, pages.json declares {p['films']}")
+            # Christian 2026-12-12 (delta 4): no films anywhere; the files stay in public/video/ but nothing links them
+            if pg.evaluate("!!document.querySelector('video, .fp, dialog.lb') || document.documentElement.outerHTML.includes('/video/')"):
+                fails.append(f"{where} {w}px: a film player or a /video/ reference")
             if w == 1440:
                 bad = pg.evaluate("""[...document.querySelectorAll('a[href^="#"]')].map(a => a.getAttribute('href'))
                     .filter(h => h.length > 1 && !document.getElementById(h.slice(1)))""")
@@ -590,7 +651,7 @@ def check_pages(b):
                 fails += content_checks(where, ptext, html, allow=allow)
                 # internal links answer 200 (fragments dropped), media answers 200
                 links = pg.evaluate("[...document.querySelectorAll('a[href^=\"/\"]')].map(a => a.href.split('#')[0])")
-                media = pg.evaluate("[...document.querySelectorAll('video source, video[poster], img[src]')].map(e => e.src || e.poster)")
+                media = pg.evaluate("[...document.querySelectorAll('img[src]')].map(e => e.src)")
                 for s in sorted(set(links + media)):
                     try:
                         code = urllib.request.urlopen(urllib.request.Request(s, method="HEAD", headers={"User-Agent": UA}), timeout=20).status
@@ -598,21 +659,6 @@ def check_pages(b):
                         code = str(e)
                     if code != 200:
                         fails.append(f"{where}: {s}: {code}")
-                # a declared film autoplays muted on screen; its Sound button gives it the one voice on the page
-                for fid in p["films"]:
-                    pg.evaluate(f"document.getElementById('{fid}').scrollIntoView({{block:'center'}})")
-                    pg.wait_for_timeout(2500)
-                    stt = pg.evaluate(f"(v => [v.readyState, v.paused, v.muted, v.currentTime])(document.querySelector('#{fid} video'))")
-                    if stt[0] < 2 or stt[1] or not stt[2] or stt[3] <= 0:
-                        fails.append(f"{where}: film {fid} did not autoplay muted ({stt})")
-                    pg.click(f"#{fid} .snd")
-                    pg.wait_for_timeout(400)
-                    stt = pg.evaluate(f"(v => [v.paused, v.muted])(document.querySelector('#{fid} video'))")
-                    if stt != [False, False]:
-                        fails.append(f"{where}: film {fid} Sound button: paused/muted = {stt}")
-                    note = pg.evaluate(f"(f => f && f.innerText)(document.getElementById('{fid}').closest('figure').querySelector('figcaption'))")
-                    if not note or "Every figure is sample data." not in note:
-                        fails.append(f"{where}: film {fid} has no 'Every figure is sample data.' note under it")
             pg.close()
     # sitemap: every URL answers 200 here and its page names itself as canonical
     try:
@@ -658,7 +704,7 @@ def main():
         b = p.chromium.launch(channel="chrome")
         for w in WIDTHS:
             pg = b.new_page(viewport={"width": w, "height": 900})
-            pg.goto(BASE + "/", wait_until="load")  # not networkidle: the hero film streams, so the network never goes idle
+            pg.goto(BASE + "/", wait_until="load")
             pg.wait_for_timeout(2000)
             sw = pg.evaluate("[document.documentElement.scrollWidth, document.documentElement.clientWidth]")
             if sw[0] > sw[1]:
@@ -706,16 +752,8 @@ def main():
                         continue
                     for m in re.finditer(pat, "\n".join(items), re.I):
                         fails.append(f"banned term in the systems list: {m.group(0)!r}")
-                srcs = pg.evaluate("[...document.querySelectorAll('video source, video[poster]')].map(e => e.src || e.poster)")
-                srcs += pg.evaluate("[...document.querySelectorAll('video[data-poster]')].map(v => new URL(v.dataset.poster, location.href).href)")
-                # phones play the same 16:9 films: no 4:5 phone cut may be referenced
-                if pg.evaluate("document.documentElement.outerHTML.includes('-vertical')"):
-                    fails.append("page references a phone-only (-vertical) film")
-                # the dashboard film links (behind "Watch each tool on its own") open real files
-                films = pg.evaluate("[...document.querySelectorAll('#films .pfilms a')].map(a => a.href)")
-                if not films:
-                    fails.append("no dashboard film links (#films .pfilms a)")
-                srcs += films
+                # home images answer 200 (a browser User-Agent: the CDN 403s urllib's default)
+                srcs = pg.evaluate("[...document.querySelectorAll('img[src]')].map(e => e.src)")
                 for s in sorted(set(srcs)):
                     try:
                         code = urllib.request.urlopen(urllib.request.Request(s, method="HEAD", headers={"User-Agent": UA}), timeout=20).status
@@ -723,76 +761,9 @@ def main():
                         code = str(e)
                     if code != 200:
                         fails.append(f"media {s}: {code}")
-                # film players: [readyState, paused, muted, currentTime]
-                def film(i):
-                    return pg.evaluate(f"(v => [v.readyState, v.paused, v.muted, v.currentTime])(document.querySelector('#{i} video'))")
-                def loud():
-                    return pg.evaluate("[...document.querySelectorAll('video')].filter(v => !v.paused && !v.muted).length")
-                # the "Why lumic" film in the hero autoplays muted
-                pg.evaluate("window.scrollTo(0,0)")
-                pg.wait_for_timeout(2500)
-                st = film("why-film")
-                if st[0] < 2 or st[1] or not st[2] or st[3] <= 0:
-                    fails.append(f"hero film did not autoplay muted (readyState {st[0]}, paused {st[1]}, muted {st[2]}, t {st[3]:.2f})")
-                # Sound on: the film starts again from 0 with sound
-                before = st[3]
-                pg.click("#why-film .snd")
-                pg.wait_for_timeout(400)
-                st = film("why-film")
-                if st[1] or st[2] or st[3] > 1.5 or before <= st[3]:
-                    fails.append(f"hero Sound button: paused {st[1]}, muted {st[2]}, t {before:.2f} -> {st[3]:.2f} (want playing, unmuted, back at 0)")
-                if pg.get_attribute("#why-film .snd", "aria-pressed") != "true":
-                    fails.append("hero Sound button not pressed after click")
-                # the overview film in #demo autoplays muted when scrolled to; the hero film pauses off screen
-                pg.evaluate("document.getElementById('overview-film').scrollIntoView({block:'center'})")
-                pg.wait_for_timeout(2500)
-                st = film("overview-film")
-                if st[0] < 2 or st[1] or not st[2] or st[3] <= 0:
-                    fails.append(f"overview film did not autoplay muted (readyState {st[0]}, paused {st[1]}, muted {st[2]}, t {st[3]:.2f})")
-                if not film("why-film")[1]:
-                    fails.append("hero film still plays when scrolled off screen")
-                before = st[3]
-                pg.click("#overview-film .snd")
-                pg.wait_for_timeout(400)
-                st = film("overview-film")
-                if st[1] or st[2] or st[3] > 1.5 or before <= st[3]:
-                    fails.append(f"overview Sound button: paused {st[1]}, muted {st[2]}, t {before:.2f} -> {st[3]:.2f} (want playing, unmuted, back at 0)")
-                if not film("why-film")[2]:
-                    fails.append("hero film kept its sound after the overview film took it (one voice at a time)")
-                if loud() > 1:
-                    fails.append(f"{loud()} films playing with sound at once")
-                # "Watch each tool on its own": opens, and a film plays with sound in the lightbox; Esc closes it
-                pg.click("#films > summary")
-                pg.wait_for_timeout(300)
-                if not pg.evaluate("document.getElementById('films').open"):
-                    fails.append("'Watch each tool on its own' does not open")
-                pg.click("#films .pfilms a >> nth=0")
-                pg.wait_for_timeout(2500)
-                lb = pg.evaluate("(v => [document.getElementById('film').open, !v.paused, v.muted, v.readyState])(document.getElementById('filmVideo'))")
-                if lb[:3] != [True, True, False] or lb[3] < 2:
-                    fails.append(f"dashboard film lightbox: open/playing/muted/readyState = {lb}")
-                if loud() > 1:
-                    fails.append(f"dashboard film lightbox: {loud()} films playing with sound at once")
-                pg.keyboard.press("Escape")
-                pg.wait_for_timeout(400)
-                if pg.evaluate("document.getElementById('film').open"):
-                    fails.append("dashboard film lightbox does not close on Esc")
-                # "How the data flows": opens, and the flow chart lays out with its lines
-                pg.click("#sources > summary")
-                pg.evaluate("document.getElementById('flow').scrollIntoView({block:'center'})")
-                pg.wait_for_timeout(2500)
-                fl = pg.evaluate("""[document.getElementById('sources').open, document.getElementById('flow').offsetHeight,
-                    document.querySelectorAll('#flowLines path.fln[d]').length, document.getElementById('flow').classList.contains('in')]""")
-                if not fl[0] or fl[1] < 200 or fl[2] < 12 or not fl[3]:
-                    fails.append(f"'How the data flows': open {fl[0]}, height {fl[1]}, lines {fl[2]}, shown {fl[3]}")
-                sw = pg.evaluate("[document.documentElement.scrollWidth, document.documentElement.clientWidth]")
-                if sw[0] > sw[1]:
-                    fails.append(f"{w}px: horizontal scroll with the details open ({sw[0]} > {sw[1]})")
-            # both 16:9 players fit the screen
-            fit = pg.evaluate("[...document.querySelectorAll('.fp')].map(f => { const r = f.getBoundingClientRect(); return [f.id, Math.round(r.left), Math.round(r.right), document.documentElement.clientWidth]; })")
-            fails += [f"{w}px: film {i} does not fit ({l}..{r} of {cw})" for i, l, r, cw in fit if l < 0 or r > cw]
-            if len(fit) != 2:
-                fails.append(f"{w}px: expected 2 film players (.fp), found {len(fit)}")
+            # Christian 2026-12-12 (delta 4): no films anywhere; the files stay in public/video/ but nothing links them
+            if pg.evaluate("!!document.querySelector('video, .fp, dialog.lb') || document.documentElement.outerHTML.includes('/video/')"):
+                fails.append(f"home {w}px: a film player or a /video/ reference")
             pg.close()
         fails += check_pages(b)
         b.close()

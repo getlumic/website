@@ -2,7 +2,7 @@
 title: "AI for ERP: agents for the ERP you already run | lumic"
 description: "AI for ERP without replacing it. lumic builds AI agents that work with QuickBooks, NetSuite, Sage 100, Sage Intacct and more. A person approves each entry."
 canonical: https://get-lumic.com/systems/
-last_updated: 2026-12-04
+last_updated: 2026-12-12
 ---
 
 # AI for ERP: agents for the ERP you already run | lumic
@@ -172,7 +172,7 @@ How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

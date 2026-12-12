@@ -1,23 +1,33 @@
 ---
-title: "Custom AI solutions: agents, automations, dashboards | lumic"
-description: "Custom AI dashboards, agents and automations, built on site and kept working. Managed AI from $250 to $5,000 a month, depending on scope."
+title: "AI consulting, custom builds and Managed AI | lumic"
+description: "Start with consulting or a free evaluation. Then lumic builds one of two things: custom software in place of an expensive license, or AI automation for back-office work. Managed AI from $250 to $5,000 a month, depending on scope."
 canonical: https://get-lumic.com/services/
-last_updated: 2026-12-06
+last_updated: 2026-12-12
 ---
 
-# Custom AI solutions: agents, automations, dashboards | lumic
+# AI consulting, custom builds and Managed AI | lumic
 
-> Custom AI dashboards, agents and automations, built on site and kept working. Managed AI from $250 to $5,000 a month, depending on scope.
+> Start with consulting or a free evaluation. Then lumic builds one of two things: custom software in place of an expensive license, or AI automation for back-office work. Managed AI from $250 to $5,000 a month, depending on scope.
 
 Source: https://get-lumic.com/services/ | Contact: hello@get-lumic.com or (618) 979-6837
 
-# Custom AI solutions, one process at a time.
+# Consulting, custom builds and Managed AI.
 
-lumic builds custom AI agents, automations and live dashboards for any process your team does by hand, from orders and email to bills and month-end. The work happens inside the systems you already run, and lumic keeps it working. A person approves before anything posts.
+lumic starts with consulting, training and evaluations. Then it builds two things: custom software that replaces expensive licenses, and AI workflow automation for the order desk, AP and other back-office work inside the ERP you already run. Managed AI keeps both working.
 
-[Book a call](https://cal.com/lumic/20-minute-call) See what lumic builds
+[Book a call](https://cal.com/lumic/20-minute-call) [Ways to hire lumic](https://get-lumic.com/ai-consulting/)
 
-## Custom AI agents
+## Consulting, training and evaluations.
+
+Hire lumic’s FDEs by the hour, on a video call or in your office, for an evaluation, working sessions or team training. A build is optional.
+
+- [AI consulting by the hour](https://get-lumic.com/ai-consulting/)
+
+## Custom builds that replace expensive licenses.
+
+When the evaluation finds a license doing a job a custom tool could do on your own systems, lumic can build that tool: [software license replacement](https://get-lumic.com/software-license-replacement/). The builds below are the agents, automations and dashboards lumic makes for the work your team does by hand.
+
+## AI workflow automation: custom AI agents
 
 Each agent does one job end to end, the same records a person would key. lumic’s FDEs start beside the person who does it today, then build the agent around how the work is really done.
 
@@ -132,7 +142,7 @@ Custom AI is not only for accounting. lumic builds agents for production, purcha
 
 [See the full portfolio](https://get-lumic.com/portfolio/)
 
-## An agent on the job, and a team behind it.
+## Managed AI: a team behind every build.
 
 lumic builds each agent on site, one job at a time, then runs it on a dedicated computer and keeps it working for a monthly fee. A person on your team approves anything before it posts.
 
@@ -184,7 +194,7 @@ How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

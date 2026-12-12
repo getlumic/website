@@ -2,7 +2,7 @@
 title: "Remote AI automation for small businesses | lumic"
 description: "lumic builds AI agents for businesses anywhere in the United States. Your team records the work on screen, and a person approves each entry."
 canonical: https://get-lumic.com/remote-ai-automation/
-last_updated: 2026-12-06
+last_updated: 2026-12-12
 ---
 
 # Remote AI automation for small businesses | lumic
@@ -21,7 +21,7 @@ Last reviewed: December 2026
 
 ## How does remote AI automation work?
 
-Remote delivery follows the same path as lumic’s on-site work. Only the mapping step changes: recorded workflow sessions take the place of the on-site day.
+Remote delivery follows the same path as lumic’s on-site work. Only the mapping step changes: recorded workflow sessions take the place of the on-site day. [Hourly AI consulting](https://get-lumic.com/ai-consulting/) and [software license replacement](https://get-lumic.com/software-license-replacement/) can happen remotely too, over a video call, the same way.
 
 ### A 20‑minute call.
 
@@ -163,7 +163,7 @@ How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

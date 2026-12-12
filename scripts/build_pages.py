@@ -6,7 +6,7 @@ page come from src/pages/<id>.jsonld (a JSON list; the string "@AREA" becomes th
 come from its pages.json "faq" list: {{page_faq}} shows them and the same list writes the page's FAQPage.
 
 Also, in place:
-- public/index.html: the header, footer, FAQ (list and FAQPage JSON-LD), the pricing section and the four steps between their markers.
+- public/index.html: the header, footer and the four ladder steps between their markers (home has no FAQ section or FAQPage).
 - Every "<n> live dashboards" (home, the pages, llms.txt): the count from scripts/dashboard_count.py, as a word. The rest of the home
   page stays hand-edited.
 - public/sitemap.xml: home, every page, privacy; lastmod is each source file's last commit date (today if uncommitted).
@@ -33,6 +33,8 @@ def dashboards(text):
     """Every "<number word> live dashboards" gets the counted number, keeping the capital letter of the sentence."""
     return _DASH.sub(lambda m: (dashboard_count.WORD.capitalize() if m.group(1)[0].isupper() else dashboard_count.WORD) + m.group(2), text)
 CAL = "https://cal.com/lumic/20-minute-call"
+# The brand tagline (footer) and the Organization slogan on home (consulting-first shift, Christian 2026-12-12, word for word)
+TAGLINE = "Replacing expensive software licenses with custom solutions."
 # Google Fonts: loaded without blocking render (a preload that turns into the stylesheet once it arrives; noscript fallback).
 # Instrument fonts are served from /fonts/ (self-hosted, hashed, a year immutable); preload the two latin files
 FONTS_LINKS = '<link rel="preload" as="font" type="font/woff2" href="/fonts/instrument-sans-latin.2ee17598a9.woff2" crossorigin>\n<link rel="preload" as="font" type="font/woff2" href="/fonts/instrument-serif-italic-latin.5a51946dff.woff2" crossorigin>'
@@ -45,6 +47,42 @@ ARROW = ('<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-widt
          'stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>')
 BOOK = f'<a class="btn btn-p" href="{CAL}" target="_blank" rel="noopener">Book a call\n          {ARROW}</a>'
 # Pricing (Christian 2026-10-12, via the Phase 5 brief): the lines are approved word for word; do not reword them.
+# Free stack evaluation (Christian delta 4, 2026-12-12): the main low-friction CTA on home, /ai-consulting/ and
+# /software-license-replacement/. Body and closing line word for word (voice-gated 0.6811 and 0.7638); the button is the
+# booking link with its own label. No form, no mailto, no rates.
+BOOK_EVAL = f'<a class="btn btn-p" href="{CAL}" target="_blank" rel="noopener">Book a free stack evaluation\n          {ARROW}</a>'
+EVAL_BODY = ("Send lumic the software and licenses your team pays for. You get a written review back of what to keep, what to cut and "
+             "what to replace, and some of it will be to keep.")
+EVAL_CLOSE = "Start with the free stack evaluation. If nothing&rsquo;s worth replacing, lumic will tell you that too."
+
+
+def stack_eval(sid, pre="", lead=""):
+    """The free stack evaluation block (h2 + body + button); `pre` is an optional paragraph above it, `lead` an
+    optional first paragraph in the right column (home: the consulting front door line, delta 5)."""
+    return f"""<!-- ============ FREE STACK EVALUATION ============ -->
+<section id="{sid}" aria-labelledby="{sid}-h" style="padding-top:clamp(24px,3vw,48px)">
+  <div class="wrap">{pre}
+    <div class="two-head rv">
+      <h2 id="{sid}-h">Free stack evaluation</h2>
+      <div>
+        {lead}<p class="lead"{' style="margin-top:16px"' if lead else ''}>{EVAL_BODY}</p>
+        <div class="cta" style="margin-top:24px">{BOOK_EVAL}</div>
+      </div>
+    </div>
+  </div>
+</section>"""
+
+
+EVAL_CLOSE_BAND = f"""<!-- ============ START: the closing CTA ============ -->
+<section id="start" class="band" aria-label="Start with the free stack evaluation">
+  <div class="wrap">
+    <div class="rv page-narrow">
+      <p class="lead">{EVAL_CLOSE}</p>
+      <div class="cta" style="margin-top:24px">{BOOK_EVAL}</div>
+    </div>
+  </div>
+</section>"""
+HOOK_LINE = '\n    <p class="lead rv" style="margin-bottom:32px"><strong>lumic is disrupting bloated legacy software.</strong></p>'
 BOOK_PRICING = f'<a class="btn btn-p" href="{CAL}" target="_blank" rel="noopener">Book a call to talk real pricing\n          {ARROW}</a>'
 PRICE_ONSITE = "On-site work $1,500/day, credited toward phase one."
 PRICE_AGENTS = "Managed AI from $250 to $5,000 a month, depending on scope."  # Christian 2026-11-25: one range, floor $250
@@ -87,16 +125,26 @@ PRICING_BLOCK = f"""<article class="keep rv" id="pricing">
         <li><span>Running and support</span><span class="st">Monthly</span></li>
       </ul>
     </article>"""
-# The four steps (revamp 2026-11-24): the same wording on home (between its steps markers) and /how-lumic-works/
+# The four steps (revamp 2026-11-24; delta 2 2026-12-12: the build and managed detail from main restored in .ph-x, custom builds keep their link; consulting-first 2026-12-12: the funnel lines are the SEO & AEO plan's gate-scored blocks, word for word): the same wording on home (between its steps markers) and /how-lumic-works/
 # ({{four_steps}}). Each step links its own page and carries its approved pricing line word for word. Reuses .steps
 # (.s4: four columns on wide screens).
 _STEP_LINK = 'style="margin-top:14px"'
 FOUR_STEPS = f"""<ol class="steps s4 rv">
       <li class="track" aria-hidden="true"><i></i></li>
-      <li class="step"><h3>Free consultation.</h3><p>A 20&#8209;minute call.<span class="ph-x"> You walk the team through the work your people do by hand.</span></p><a class="founder-link" {_STEP_LINK} href="{CAL}" target="_blank" rel="noopener">Book a call →</a></li>
-      <li class="step"><h3>On-site day or recorded sessions, then a written proposal.</h3><p>In Greater St.&nbsp;Louis, lumic&rsquo;s FDEs work beside your team for a day.</p><p style="margin-top:10px"><strong>{PRICE_ONSITE}</strong></p><p style="margin-top:10px">Everywhere else, your team records the work on screen.<span class="ph-x"> The proposal says what lumic would build, the timeline and the cost.</span></p><a class="founder-link" {_STEP_LINK} href="/ai-consulting/">AI consulting →</a></li>
-      <li class="step"><h3>Build.</h3><p>The team builds the agents, automations and dashboards inside your systems and sets up the approval step.<span class="ph-x"> Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.</span></p><p style="margin-top:10px"><strong>Priced in the written proposal.</strong></p><a class="founder-link" {_STEP_LINK} href="/ai-implementation/">AI implementation →</a></li>
-      <li class="step"><h3>Managed AI.</h3><p>The managed part is simple. lumic checks the agent every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves what matters.</p><p style="margin-top:10px"><strong>{PRICE_AGENTS}</strong></p><a class="founder-link" {_STEP_LINK} href="/managed-ai/">Managed AI →</a></li>
+      <li class="step"><h3>Free consultation.</h3><p>lumic starts with a free 20&#8209;minute call about the work you want help with and the software you pay for.</p><a class="founder-link" {_STEP_LINK} href="{CAL}" target="_blank" rel="noopener">Book a call →</a></li>
+      <li class="step"><h3>AI consulting by the hour.</h3><p>lumic consults by the hour, on video or in your office, and writes down a plain answer on each tool you pay for.<span class="ph-x"> In Greater St.&nbsp;Louis, lumic&rsquo;s FDEs work beside your team for a day; everywhere else, your team records the work on screen.</span></p><p style="margin-top:10px"><strong>{PRICE_ONSITE}</strong></p><a class="founder-link" {_STEP_LINK} href="/ai-consulting/">AI consulting by the hour →</a></li>
+      <li class="step"><h3>The build.</h3><p>lumic builds custom replacements for the software licenses that cost too much, and works with the systems you run.<span class="ph-x"> lumic also builds the agents, automations and dashboards inside your systems and sets up the approval step. Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.</span></p><p style="margin-top:10px"><strong>Priced in the written proposal.</strong></p><a class="founder-link" {_STEP_LINK} href="/software-license-replacement/">Replacing software licenses →</a><a class="founder-link" style="margin-top:6px" href="/ai-implementation/">Custom builds →</a></li>
+      <li class="step"><h3>Managed AI.</h3><p>lumic checks the software every day and sends a report each month, under Managed AI.<span class="ph-x"> lumic keeps the logs and uses them to improve the agent. It fixes anything that breaks and upgrades it when better models come out. A person on your team approves what matters.</span></p><p style="margin-top:10px"><strong>{PRICE_AGENTS}</strong></p><a class="founder-link" {_STEP_LINK} href="/managed-ai/">Managed AI →</a></li>
+    </ol>"""
+# Home only (lumic Ops delta 3, 2026-12-12): the four-rung ladder directly under the hero, merged into the home funnel it
+# duplicated. Rung text is lumic Ops's voice-gated line, split at each colon (label as the h3, the rest as the body). The two
+# home price lines ride on the rungs they price: the day in the office, and Managed AI.
+HOME_LADDER = f"""<ol class="steps s4 rv">
+      <li class="track" aria-hidden="true"><i></i></li>
+      <li class="step"><h3>Free stack evaluation</h3><p>Send over the software you pay for. You get back a short written review of what to keep, cut or replace.</p><a class="founder-link" {_STEP_LINK} href="/software-license-replacement/#audit">What you get back →</a></li>
+      <li class="step"><h3>Talk</h3><p>Not sure what AI can do for the business? Grab an hour on video and ask.</p><a class="founder-link" {_STEP_LINK} href="/ai-consulting/">AI consulting →</a></li>
+      <li class="step"><h3>Learn</h3><p>Want it in person? Have an engineer spend a day in your office, working alongside your team.</p><p style="margin-top:10px"><strong>{PRICE_ONSITE}</strong></p><a class="founder-link" {_STEP_LINK} href="/ai-consulting/">AI consulting →</a></li>
+      <li class="step"><h3>Build</h3><p>Once you know what to replace, lumic builds it and keeps it running. <strong>{PRICE_AGENTS.replace("Managed AI from", "Managed AI runs", 1)}</strong></p><a class="founder-link" {_STEP_LINK} href="/ai-implementation/">Custom builds →</a><a class="founder-link" style="margin-top:6px" href="/managed-ai/">Managed AI →</a></li>
     </ol>"""
 # The same four steps with their price lines taken out, for a page that shows the prices in one other place
 # (/how-lumic-works/: its "lumic at a glance" block carries all four price lines). {{four_steps_plain}}
@@ -145,43 +193,6 @@ def checklist(path):
 
 
 BRAND = 'lum<span class="idot">&#305;<span class="idot-dot"></span></span>c'
-SND = ('<button class="snd" type="button" aria-label="Sound" aria-pressed="false" title="Turn sound on"><svg class="off" viewBox="0 0 24 24" '
-       'fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6.5 9H3.5v6h3l4.5 4z"/>'
-       '<path d="M16 9.5l5 5M21 9.5l-5 5"/></svg><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" '
-       'stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6.5 9H3.5v6h3l4.5 4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11"/></svg></button>')
-PLAY = ('<span class="fp-pp" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/>'
-        '</svg></span>')
-# The overview film from the home page (#demo), reused (same files), with its sample-data note under the player. Its
-# poster and its two sources (with their ?v= content versions) are read from the home page's player, which
-# scripts/publish_keynote.py keeps current, so a new film render reaches the inner pages on the next build.
-def overview_media():
-    h = io.open(PUB / "index.html", encoding="utf-8").read()
-    m = re.search(r'<div class="fp" id="overview-film"[^>]*>\s*<video [^>]*?data-poster="([^"]+)"[^>]*>\s*'
-                  r'<source src="([^"]+)" type="video/webm"><source src="([^"]+)" type="video/mp4">', h)
-    assert m, "index.html: the overview player (#overview-film) not found"
-    return m.groups()
-
-
-OV_POSTER, OV_WEBM, OV_MP4 = overview_media()
-OVERVIEW_ALT = ("The lumic overview: AI reads a vendor bill, matches it to its purchase orders and flags a price difference for approval. "
-                "It drafts a purchase order, sends a statement, and answers a question with a drafted follow-up. Then live sales, cash and margin, "
-                "all from one set of data.")
-FILM_OVERVIEW = f"""<figure class="hero-fig">
-        <div class="orbit" aria-hidden="true">
-          <svg viewBox="0 0 400 400" fill="none">
-            <g class="ring r1"><circle cx="200" cy="200" r="150" stroke="rgba(94,92,230,.22)" stroke-width=".8"/><circle cx="350" cy="200" r="2.6" fill="#7a78f0"/></g>
-            <g class="ring r2"><circle cx="200" cy="200" r="104" stroke="rgba(94,92,230,.2)" stroke-width=".8" stroke-dasharray="1 4"/><circle cx="200" cy="96" r="2" fill="#5e5ce6"/></g>
-          </svg>
-          <span class="orb"></span>
-        </div>
-      <div class="fp" id="overview-film" data-voice="overview">
-        <video muted playsinline preload="none" poster="{OV_POSTER}" aria-label="{OVERVIEW_ALT}">
-          <source src="{OV_WEBM}" type="video/webm"><source src="{OV_MP4}" type="video/mp4"></video>
-        {PLAY}
-        {SND}
-      </div>
-      <figcaption class="fp-cap"><b>See it running.</b> Every figure is sample data. Turn sound on for the narration.</figcaption>
-    </figure>"""
 AREA = [{"@type": "City", "name": "St. Louis, Missouri"}] + [
     {"@type": "AdministrativeArea", "name": n} for n in (
         "St. Louis County, Missouri", "St. Charles County, Missouri", "Jefferson County, Missouri", "Franklin County, Missouri",
@@ -211,7 +222,7 @@ def footer(home=False):
         items.append(f'          <li><a href="{n["href"]}"{ext}>{esc(n["label"])}</a></li>')
     return (f'<footer>\n  <div class="wrap">\n    <div class="f-top">\n      <div>\n'
             f'        <a class="brand" href="{"#top" if home else "/"}" aria-label="lumic home">{BRAND}</a>\n'
-            f'        <p>AI that works with your systems and keeps working.</p>\n        <p><a href="tel:+16189796837">(618) 979-6837</a></p>\n      </div>\n'
+            f'        <p>{TAGLINE}</p>\n        <p><a href="tel:+16189796837">(618) 979-6837</a></p>\n      </div>\n'
             f'      <nav aria-label="Footer">\n        <ul class="f-links">\n' + "\n".join(items) + '\n        </ul>\n      </nav>\n    </div>\n'
             f'    <p class="f-bot"><span>© 2026 lumic</span><a href="/st-louis/">Serving Greater St. Louis, Missouri and Illinois</a><a href="/privacy/">Privacy</a></p>\n'
             f'  </div>\n</footer>')
@@ -239,7 +250,7 @@ CONTACT = f"""<!-- ============ CONTACT ============ -->
           <p class="cc-k">How to start</p>
           <ol class="nx">
             <li><span class="n">1</span><div><b>A 20&#8209;minute call.</b><span>You walk the team through the work your people do by hand.</span></div></li>
-            <li><span class="n">2</span><div><b>An on-site day or recorded workflow sessions.</b><span>In Greater St.&nbsp;Louis, lumic&rsquo;s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.</span></div></li>
+            <li><span class="n">2</span><div><b>AI consulting by the hour.</b><span>On a video call anywhere in the United States, or a day in your office in Greater St.&nbsp;Louis.</span></div></li>
             <li><span class="n">3</span><div><b>A written proposal.</b><span>What lumic would build, the timeline, and the cost.</span></div></li>
           </ol>
         </div>
@@ -276,7 +287,7 @@ def ld_text(f):
 
 
 # One "Related" list per page (at most 4 links, placed last, before the contact block): {{related /a/ /b/ ...}}
-LABELS = {"/services/": "Services", "/ai-implementation/": "AI implementation", "/managed-ai/": "Managed AI",
+LABELS = {"/software-license-replacement/": "Software license replacement", "/services/": "Services", "/ai-implementation/": "AI implementation", "/managed-ai/": "Managed AI",
           "/ai-consulting/": "AI consulting", "/ai-agent-skills/": "AI agent skills", "/pricing/": "Pricing",
           "/how-lumic-works/": "How lumic works", "/guardrails/": "Guardrails", "/portfolio/": "Portfolio",
           "/systems/": "AI for ERP: systems lumic works with", "/faq/": "Common questions", "/st-louis/": "St.\u00a0Louis",
@@ -472,13 +483,6 @@ def page_ld(p):
     return {"@context": "https://schema.org", "@graph": fill(graph)}
 
 
-def films_list():
-    """The tool films list from the home page (between its films markers), reused as is."""
-    h = io.open(PUB / "index.html", encoding="utf-8").read()
-    m = re.search(r"<!-- films:start.*?-->\n(.*?)\n\s*<!-- films:end -->", h, re.S)
-    return m.group(1) if m else ""
-
-
 def arrows(text):
     """One arrow on every link (audit P3-3): a text arrow at the end of a link becomes the SVG arrow."""
     return text.replace('<span aria-hidden="true">→</span>', ARROW).replace(' →</a>', f' {ARROW}</a>')
@@ -531,10 +535,10 @@ def top_align(body):
 def build_page(p):
     url = SITE + p["path"]
     body = io.open(SRC / f'{p["id"]}.html', encoding="utf-8").read().rstrip()
-    for k, v in {"{{crumbs}}": crumbs(p), "{{ck}}": CK, "{{lck}}": CK, "{{ar}}": AR, "{{book}}": BOOK,
+    for k, v in {"{{crumbs}}": crumbs(p), "{{ck}}": CK, "{{lck}}": CK, "{{ar}}": AR, "{{book}}": BOOK, "{{book_eval}}": BOOK_EVAL, "{{stack_eval_audit}}": stack_eval("audit"), "{{stack_eval_hub}}": stack_eval("evaluation", HOOK_LINE), "{{eval_close}}": EVAL_CLOSE_BAND,
                  "{{book_pricing}}": BOOK_PRICING, "{{pricing_block}}": PRICING_BLOCK, "{{pricing_section}}": PRICING_SECTION, "{{checklist}}": checklist(p["path"]), "{{price_onsite}}": PRICE_ONSITE,
                  "{{price_build}}": PRICE_BUILD, "{{price_agents}}": PRICE_AGENTS, "{{four_steps}}": FOUR_STEPS, "{{four_steps_plain}}": FOUR_STEPS_PLAIN, "{{at_a_glance}}": glance_items(), "{{price_build_line}}": PRICE_BUILD_LINE, "{{fee_covers}}": FEE_COVERS, "{{fee_covers_line}}": FEE_COVERS_LINE, "{{fee_covers_short}}": FEE_COVERS_SHORT, "{{price_final}}": PRICE_FINAL, "{{arrow}}": ARROW,
-                 "{{film_overview}}": FILM_OVERVIEW, "{{films_list}}": films_list(), "{{faq_items}}": faq_items(CFG["faq"], "        "),
+                 "{{faq_items}}": faq_items(CFG["faq"], "        "),
                  "{{page_faq}}": faq_items(p.get("faq", []), "        "),
                  "{{updated}}": '<p class="pf-meta">Updated ' + datetime.date.fromisoformat(page_lastmod(p)).strftime("%B %Y") + "</p>",
                  "{{reviewed}}": '<p class="pf-meta">Last reviewed: ' + datetime.date.fromisoformat(page_lastmod(p)).strftime("%B %Y") + "</p>"}.items():
@@ -615,13 +619,12 @@ def build_home():
     h = io.open(f, encoding="utf-8").read()
     h = stamp(h, "nav", nav("/", home=True))
     h = stamp(h, "footer", footer(home=True))
-    home_faq = [x for x in CFG["faq"] if x.get("home")]
-    h = stamp(h, "faq", faq_items(home_faq))
-    h = stamp(h, "pricing", "")  # the four steps on home carry the price lines; no separate pricing card (audit P2-5)
-    h = stamp(h, "steps", "    " + FOUR_STEPS)
+    # Home is five short sections (2026-12-12 cut): no FAQ (the questions live on /faq/), no pricing card (the ladder
+    # rungs carry the two price lines), no separate stack-evaluation block (the hero and closing buttons carry it).
+    h = stamp(h, "steps", "    " + HOME_LADDER)
     m = re.search(r'(<script type="application/ld\+json">)(.*?)(</script>)', h, re.S)
     ld = json.loads(m.group(2))
-    ld["@graph"] = [faq_ld(home_faq, SITE + "/#faq") if g.get("@type") == "FAQPage" else g for g in ld["@graph"]]
+    ld["@graph"] = [g for g in ld["@graph"] if g.get("@type") != "FAQPage"]
     title = html.unescape(re.search(r"<title>(.*?)</title>", h).group(1))
     desc = html.unescape(re.search(r'<meta name="description" content="(.*?)">', h).group(1))
     webpage = {"@type": "WebPage", "@id": SITE + "/#webpage", "url": SITE + "/", "name": title, "description": desc, "inLanguage": "en",
@@ -671,7 +674,7 @@ def main():
     build_home()
     build_sitemap()
     build_worker()
-    print("home nav/footer/faq, sitemap.xml, worker md-pages stamped")
+    print("home nav/footer/steps, sitemap.xml, worker md-pages stamped")
 
 
 if __name__ == "__main__":

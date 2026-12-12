@@ -2,7 +2,7 @@
 title: "How lumic works: FDEs, approvals and data security | lumic"
 description: "lumic's FDEs work on site, build one agent per job and keep it working. Each agent touches only its job, every action is logged, and a person approves."
 canonical: https://get-lumic.com/how-lumic-works/
-last_updated: 2026-12-06
+last_updated: 2026-12-12
 ---
 
 # How lumic works: FDEs, approvals and data security | lumic
@@ -13,7 +13,7 @@ Source: https://get-lumic.com/how-lumic-works/ | Contact: hello@get-lumic.com or
 
 # How lumic works: Forward Deployed Engineers, one job at a time.
 
-FDE stands for Forward Deployed Engineer. lumic’s FDEs are engineers with finance backgrounds who come to you, learn how the work is really done, build AI into one job at a time, and keep it working. lumic does not sell software to configure yourself; the team stays to run what it builds.
+lumic starts with [AI consulting by the hour](https://get-lumic.com/ai-consulting/), on a video call or in your office. Then its Forward Deployed Engineers (FDEs), engineers with finance backgrounds, build AI into one job at a time and keep it working. Where a costly license only does one job, the build can be a custom replacement: see [software license replacement](https://get-lumic.com/software-license-replacement/).
 
 Last reviewed: December 2026
 
@@ -41,31 +41,29 @@ Free consultation. On-site work $1,500/day, credited toward phase one. The build
 
 lumic wants a business to grow with the team it already has, so those people can do more work without adding to payroll. Agents take the repetitive work, and a person on that team approves what matters.
 
-## lumic starts where the work happens. Live in weeks, not quarters.
+## Consulting, then the build. Live in weeks, not quarters.
 
 ### Free consultation.
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+lumic starts with a free 20‑minute call about the work you want help with and the software you pay for.
 
 - [Book a call](https://cal.com/lumic/20-minute-call)
 
-### On-site day or recorded sessions, then a written proposal.
+### AI consulting by the hour.
 
-In Greater St. Louis, lumic’s FDEs work beside your team for a day.
+lumic consults by the hour, on video or in your office, and writes down a plain answer on each tool you pay for. In Greater St. Louis, lumic’s FDEs work beside your team for a day; everywhere else, your team records the work on screen.
 
-Everywhere else, your team records the work on screen. The proposal says what lumic would build, the timeline and the cost.
+- [AI consulting by the hour](https://get-lumic.com/ai-consulting/)
 
-- [AI consulting](https://get-lumic.com/ai-consulting/)
+### The build.
 
-### Build.
+lumic builds custom replacements for the software licenses that cost too much, and works with the systems you run. lumic also builds the agents, automations and dashboards inside your systems and sets up the approval step. Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.
 
-The team builds the agents, automations and dashboards inside your systems and sets up the approval step. Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.
-
-- [AI implementation](https://get-lumic.com/ai-implementation/)
+- [Replacing software licenses](https://get-lumic.com/software-license-replacement/) [Custom builds](https://get-lumic.com/ai-implementation/)
 
 ### Managed AI.
 
-The managed part is simple. lumic checks the agent every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves what matters.
+lumic checks the software every day and sends a report each month, under Managed AI. lumic keeps the logs and uses them to improve the agent. It fixes anything that breaks and upgrades it when better models come out. A person on your team approves what matters.
 
 - [Managed AI](https://get-lumic.com/managed-ai/)
 
@@ -173,7 +171,7 @@ How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

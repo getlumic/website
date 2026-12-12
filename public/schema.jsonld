@@ -19,8 +19,8 @@
    "image": "https://get-lumic.com/og-image.png",
    "email": "hello@get-lumic.com",
    "telephone": "+1-618-979-6837",
-   "slogan": "AI that works with your systems and keeps working.",
-   "description": "lumic is a St. Louis AI automation firm that can work with businesses anywhere in the United States. Its Forward Deployed Engineers build AI into any process, in any system a business runs. For example, they build AI agents that work with the ERP and accounting systems a small or mid-sized business already runs, including Sage 100, NetSuite and QuickBooks, on jobs such as accounts payable, invoice-to-PO matching, cash receipts and month-end close. A remote engagement starts from a few hours of recorded workflow sessions, which are screen recordings of the client's own process. No on-site work is needed. On-site days are available in Greater St. Louis. A person on the client's team approves what matters. lumic helps a business grow with the team it already has.",
+   "slogan": "Replacing expensive software licenses with custom solutions.",
+   "description": "lumic is a St. Louis AI consulting firm that can work with businesses anywhere in the United States. Hire its Forward Deployed Engineers by the hour, on a video call or in your office, to find out where AI fits. When a software license costs more than it's worth, lumic builds a custom replacement and keeps it working on a monthly retainer. A person on the client's team approves what matters. Its Forward Deployed Engineers build AI into any process, in any system a business runs. For example, they build AI agents that work with the ERP and accounting systems a small or mid-sized business already runs, including Sage 100, NetSuite and QuickBooks, on jobs such as accounts payable, invoice-to-PO matching, cash receipts and month-end close. A remote engagement starts from a few hours of recorded workflow sessions, which are screen recordings of the client's own process. No on-site work is needed. On-site days are available in Greater St. Louis. lumic helps a business grow with the team it already has.",
    "disambiguatingDescription": "lumic (get-lumic.com) is a St. Louis AI automation firm that can work with businesses anywhere in the United States. It is not lumic.ai, LUMIQ (lumiq.ai), Lumicera, Lumico, getlumic.com, LUMIC Sistemas (lumic.com.br) or lumic.fr, and it is not affiliated with Lumic lighting products (trylumic.com).",
    "address": {
     "@type": "PostalAddress",
@@ -79,6 +79,12 @@
    "knowsAbout": [
     "AI automation",
     "AI consulting",
+    "AI consulting by the hour",
+    "Software license replacement",
+    "Custom software development",
+    "Build versus buy analysis",
+    "Replacing SaaS with custom software",
+    "AI training for teams",
     "Custom AI solutions",
     "Custom AI implementation",
     "AI implementation services",
@@ -330,64 +336,57 @@
     "itemListElement": [
      {
       "@type": "Offer",
-      "name": "Free consultation",
-      "description": "Free consultation.",
-      "priceSpecification": {
-       "@type": "PriceSpecification",
-       "minPrice": 0,
-       "priceCurrency": "USD"
-      },
+      "name": "Free stack evaluation",
+      "description": "Send lumic the software and licenses your team pays for. You get a written review back of what to keep, what to cut and what to replace.",
+      "itemOffered": {
+       "@type": "Service",
+       "@id": "https://get-lumic.com/software-license-replacement/#service",
+       "name": "Software license replacement",
+       "url": "https://get-lumic.com/software-license-replacement/"
+      }
+     },
+     {
+      "@type": "Offer",
+      "name": "AI consulting",
+      "description": "AI consulting by the hour, on a video call or in your office: evaluations, working sessions and team training.",
       "itemOffered": {
        "@type": "Service",
        "@id": "https://get-lumic.com/ai-consulting/#service",
-       "name": "AI consulting, on site",
+       "name": "AI consulting, by the hour",
        "url": "https://get-lumic.com/ai-consulting/"
       }
      },
      {
       "@type": "Offer",
-      "name": "On-site day",
-      "description": "On-site work $1,500/day, credited toward phase one.",
-      "priceSpecification": {
-       "@type": "UnitPriceSpecification",
-       "minPrice": 1500,
-       "priceCurrency": "USD",
-       "unitCode": "DAY"
-      },
+      "name": "Software license replacement",
+      "description": "lumic builds custom software that replaces an expensive add-on, per-seat subscription or single-purpose tool. The ERP stays, and who owns what is set out in the written proposal.",
       "itemOffered": {
        "@type": "Service",
-       "@id": "https://get-lumic.com/ai-consulting/#service",
-       "name": "AI consulting, on site",
-       "url": "https://get-lumic.com/ai-consulting/"
+       "@id": "https://get-lumic.com/software-license-replacement/#service",
+       "name": "Software license replacement",
+       "url": "https://get-lumic.com/software-license-replacement/"
+      }
+     },
+     {
+      "@type": "Offer",
+      "name": "AI workflow automation",
+      "description": "AI agents and automations for the order desk, vendor bills and other back-office work, inside the ERP the business already runs. A person signs off before anything posts.",
+      "itemOffered": {
+       "@type": "Service",
+       "@id": "https://get-lumic.com/ai-implementation/#service",
+       "name": "AI implementation",
+       "url": "https://get-lumic.com/ai-implementation/"
       }
      },
      {
       "@type": "Offer",
       "name": "Managed AI",
-      "description": "Managed AI from $250 to $5,000 a month, depending on scope.",
-      "priceSpecification": {
-       "@type": "UnitPriceSpecification",
-       "minPrice": 250,
-       "maxPrice": 5000,
-       "priceCurrency": "USD",
-       "unitCode": "MON"
-      },
+      "description": "lumic checks what it built every day, fixes and upgrades it, and sends a report each month.",
       "itemOffered": {
        "@type": "Service",
        "@id": "https://get-lumic.com/managed-ai/#service",
-       "name": "Managed AI agents",
+       "name": "Managed AI services",
        "url": "https://get-lumic.com/managed-ai/"
-      }
-     },
-     {
-      "@type": "Offer",
-      "name": "A job installed on your own AI",
-      "description": "A lumic job packaged for the AI assistant the customer's team already uses: a setup fee, then a monthly fee, quoted per job.",
-      "itemOffered": {
-       "@type": "Service",
-       "@id": "https://get-lumic.com/ai-agent-skills/#service",
-       "name": "AI agent skills",
-       "url": "https://get-lumic.com/ai-agent-skills/"
       }
      }
     ]
@@ -442,44 +441,6 @@
    "description": "lumic learns how one job is really done, then builds custom AI for it, such as drafting sales orders from customer emails, entering vendor bills or preparing month-end entries. It works in the systems the team already uses, whether that's an ERP, accounting software, email, spreadsheets or cloud apps, on its own dedicated computer, wherever fits the business. A person approves what it enters, every action is logged, and the team keeps it working for a monthly fee."
   },
   {
-   "@type": "FAQPage",
-   "@id": "https://get-lumic.com/#faq",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "What is an FDE?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "FDE stands for Forward Deployed Engineer. lumic’s FDEs are engineers who come to you, learn how the work is really done, build AI into one job at a time, and keep it working."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Who approves what the agent does?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "A person on your team. The agent makes the entry, and a person checks it and approves it before anything posts. The final post stays in your hands."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Does lumic replace employees?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "lumic’s aim isn’t to help a business run with a smaller team. The people already there can take on more work, and a person on that team still approves what the agent does."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "How long does it take to go live?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Weeks, not quarters. After the on-site day, lumic builds and tests the agent in your systems, then it goes live and lumic keeps it working."
-     }
-    }
-   ]
-  },
-  {
    "@type": "WebSite",
    "@id": "https://get-lumic.com/#website",
    "url": "https://get-lumic.com/",
@@ -493,8 +454,8 @@
    "@type": "WebPage",
    "@id": "https://get-lumic.com/#webpage",
    "url": "https://get-lumic.com/",
-   "name": "lumic | AI agents for ERP and accounting systems, St. Louis",
-   "description": "lumic (get-lumic.com) is a St. Louis AI automation firm. Its AI agents work with the ERP and accounting systems you run, on site or remotely.",
+   "name": "lumic | AI consulting and custom software, St. Louis",
+   "description": "lumic is a St. Louis AI consulting firm. It replaces pricey software licenses with custom software and automates order desk and AP work in your ERP. You can start with a free stack evaluation.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"
@@ -505,7 +466,7 @@
    "isPartOf": {
     "@id": "https://get-lumic.com/#website"
    },
-   "dateModified": "2026-12-10"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "WebPage",
@@ -526,7 +487,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/ai-implementation/#breadcrumb"
    },
-   "dateModified": "2026-12-06"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -656,7 +617,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/managed-ai/#breadcrumb"
    },
-   "dateModified": "2026-12-06"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -771,8 +732,8 @@
    "@type": "WebPage",
    "@id": "https://get-lumic.com/ai-consulting/#webpage",
    "url": "https://get-lumic.com/ai-consulting/",
-   "name": "AI consulting for small businesses, on site | lumic",
-   "description": "lumic's FDEs spend a day on site, map where AI fits your business and write the proposal. On-site work $1,500/day, credited toward phase one.",
+   "name": "lumic | AI consulting for businesses, St. Louis and remote",
+   "description": "Hire lumic by the hour to see where AI fits your business, on a video call or in your office. Start with a free 20-minute call. A build is optional.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"
@@ -786,7 +747,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/ai-consulting/#breadcrumb"
    },
-   "dateModified": "2026-12-06"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -809,7 +770,7 @@
   {
    "@type": "Service",
    "@id": "https://get-lumic.com/ai-consulting/#service",
-   "name": "AI consulting, on site",
+   "name": "AI consulting, by the hour",
    "serviceType": "AI consulting",
    "provider": {
     "@id": "https://get-lumic.com/#org"
@@ -853,7 +814,7 @@
     "name": "Small and mid-sized businesses"
    },
    "url": "https://get-lumic.com/ai-consulting/",
-   "description": "lumic's Forward Deployed Engineers spend a day on site, map where AI fits the business, and write a proposal: what to build, the timeline, and the cost. Then the same team builds it and keeps it working.",
+   "description": "Hire lumic by the hour to see where AI fits your business, on a video call or in your office. Start with a free 20-minute call. A build is optional.",
    "offers": {
     "@type": "Offer",
     "name": "On-site day",
@@ -872,10 +833,26 @@
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "How is lumic different from an AI consultant?",
+     "name": "How does hourly consulting work?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "A consultant advises and leaves. lumic’s FDEs build the agent inside your own systems and stay to run it after launch, for a monthly fee."
+      "text": "You book a block of time. An engineer joins your video call, or comes to your office, and works through the questions you brought. You leave with written notes on what was decided."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I have to hire lumic to build afterward?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Plenty of teams only want the evaluation. If a build makes sense, lumic writes a proposal with the scope, timeline and cost, and you can say no."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does lumic only work in St. Louis?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "lumic is based in St. Louis and goes on site across Greater St. Louis. Everywhere else in the United States, the work happens over video, from recorded sessions of how your team does the job."
      }
     },
     {
@@ -885,13 +862,150 @@
       "@type": "Answer",
       "text": "On-site work $1,500/day, credited toward phase one. The consultation before it is free. Details: Pricing."
      }
+    }
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://get-lumic.com/software-license-replacement/#webpage",
+   "url": "https://get-lumic.com/software-license-replacement/",
+   "name": "Replace software licenses with custom software | lumic",
+   "description": "lumic goes through the software you pay for with you. Some of it stays, and some gets rebuilt as custom software that costs less than the license.",
+   "inLanguage": "en",
+   "about": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "publisher": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
+   "breadcrumb": {
+    "@id": "https://get-lumic.com/software-license-replacement/#breadcrumb"
+   },
+   "dateModified": "2026-12-12",
+   "mainEntity": {
+    "@id": "https://get-lumic.com/software-license-replacement/#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://get-lumic.com/software-license-replacement/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://get-lumic.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Software license replacement",
+     "item": "https://get-lumic.com/software-license-replacement/"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://get-lumic.com/software-license-replacement/#service",
+   "name": "Software license replacement",
+   "serviceType": "Custom software development",
+   "provider": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "United States"
+    },
+    {
+     "@type": "City",
+     "name": "St. Louis, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "St. Louis County, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "St. Charles County, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Jefferson County, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Franklin County, Missouri"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Madison County, Illinois"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "St. Clair County, Illinois"
+    }
+   ],
+   "audience": {
+    "@type": "BusinessAudience",
+    "name": "Small and mid-sized businesses"
+   },
+   "url": "https://get-lumic.com/software-license-replacement/",
+   "description": "lumic goes through the software a business pays for. It keeps what earns its price and builds custom software to replace the rest. The work starts with AI consulting by the hour, on a video call or on site."
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://get-lumic.com/software-license-replacement/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "When does replacing a license make sense?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A replacement makes sense when you use a small slice of an expensive tool, when the price keeps climbing, or when your team works around the tool with spreadsheets. If the tool does its job at a fair price, lumic will tell you to keep it."
+     }
     },
     {
      "@type": "Question",
-     "name": "What comes out of the on-site day?",
+     "name": "Will lumic swap out my ERP?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "A written proposal: what lumic would build, the timeline, and the cost."
+      "text": "No, lumic leaves your ERP alone. It’s the add-on licenses, per-seat subscriptions and bolt-on tools around it that get replaced, and whatever replaces them works with your ERP."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does consulting cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A day on site is $1,500, and that counts toward phase one if you build. The 20-minute call before it is free."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can lumic just advise, without building anything?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Some teams only want the review and a straight answer on each tool. The written findings are yours to keep, and nothing has to be built."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who owns the software afterward?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "That gets written into the proposal before anything starts, so you know exactly what you’re getting and what upkeep it needs. Ask for it on the call."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does bloated legacy software mean?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It means software that costs more than the work it does. Think add-on modules, per-seat licenses and old tools kept alive for one feature. Your ERP or accounting system is not what lumic is after. The add-ons around it are."
      }
     }
    ]
@@ -915,7 +1029,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/ai-agent-skills/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -1023,8 +1137,8 @@
    "@type": "CollectionPage",
    "@id": "https://get-lumic.com/services/#webpage",
    "url": "https://get-lumic.com/services/",
-   "name": "Custom AI solutions: agents, automations, dashboards | lumic",
-   "description": "Custom AI dashboards, agents and automations, built on site and kept working. Managed AI from $250 to $5,000 a month, depending on scope.",
+   "name": "AI consulting, custom builds and Managed AI | lumic",
+   "description": "Start with consulting or a free evaluation. Then lumic builds one of two things: custom software in place of an expensive license, or AI automation for back-office work. Managed AI from $250 to $5,000 a month, depending on scope.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"
@@ -1038,7 +1152,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/#breadcrumb"
    },
-   "dateModified": "2026-12-06"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -1174,7 +1288,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/ap-automation/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -1250,18 +1364,6 @@
    "description": "The agent reads each vendor bill from email, matches it to the purchase order, and flags a price difference before anyone pays. A person approves it, and it lands in the client's accounting software, ready to post. lumic keeps it running for a monthly fee. An AP agent reads each vendor bill from email, matches it to the purchase order and enters it once a person approves. The bills it can't match go to a person with the reason. Live in weeks, not quarters."
   },
   {
-   "@type": "VideoObject",
-   "@id": "https://get-lumic.com/services/ap-automation/#overview-film",
-   "name": "lumic overview: an AI agent enters a vendor bill",
-   "description": "AI reads a vendor bill, matches it to its purchase orders and flags a price difference for approval. It drafts a purchase order, sends a statement, and answers a question with a drafted follow-up. Then live sales, cash and margin, all from one set of data. Every figure is sample data.",
-   "thumbnailUrl": "https://get-lumic.com/video/demos/lumic-keynote-overview-poster.jpg",
-   "contentUrl": "https://get-lumic.com/video/demos/lumic-keynote-overview.mp4",
-   "uploadDate": "2026-10-10",
-   "publisher": {
-    "@id": "https://get-lumic.com/#org"
-   }
-  },
-  {
    "@type": "FAQPage",
    "@id": "https://get-lumic.com/services/ap-automation/#faq",
    "mainEntity": [
@@ -1326,7 +1428,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/ap-automation/po-matching/#breadcrumb"
    },
-   "dateModified": "2026-12-03"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -1456,7 +1558,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/cash-receipts-and-collections/#breadcrumb"
    },
-   "dateModified": "2026-12-03"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -1564,7 +1666,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/payroll/#breadcrumb"
    },
-   "dateModified": "2026-12-03"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -1658,7 +1760,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/month-end-close/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -1752,7 +1854,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/dashboards-and-reporting/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -1868,7 +1970,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/services/order-desk-and-customer-service/#breadcrumb"
    },
-   "dateModified": "2026-12-03"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -1992,7 +2094,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/portfolio/#breadcrumb"
    },
-   "dateModified": "2026-12-06",
+   "dateModified": "2026-12-12",
    "mainEntity": {
     "@id": "https://get-lumic.com/portfolio/#items"
    }
@@ -2245,7 +2347,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/how-lumic-works/#breadcrumb"
    },
-   "dateModified": "2026-12-06"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -2309,7 +2411,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/remote-ai-automation/#breadcrumb"
    },
-   "dateModified": "2026-12-06",
+   "dateModified": "2026-12-12",
    "mainEntity": {
     "@id": "https://get-lumic.com/remote-ai-automation/#service"
    }
@@ -2430,7 +2532,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/guardrails/#breadcrumb"
    },
-   "dateModified": "2026-12-06"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -2469,7 +2571,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/pricing/#breadcrumb"
    },
-   "dateModified": "2026-12-06"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -2593,7 +2695,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/industries/manufacturing/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -2681,7 +2783,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/industries/distribution/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -2769,7 +2871,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/industries/service-firms/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -2857,7 +2959,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/st-louis/#breadcrumb"
    },
-   "dateModified": "2026-12-06"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -2974,7 +3076,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/st-louis/ai-consulting/#breadcrumb"
    },
-   "dateModified": "2026-12-10"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -3102,7 +3204,7 @@
      "name": "How is lumic different from an AI consultant?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "A consultant advises and leaves. lumic’s FDEs build the agent inside your own systems and stay to run it after launch, for a monthly fee."
+      "text": "lumic sells advice too, by the hour or the day. Unlike a typical consultant, its FDEs can also build the agent inside your own systems and stay to run it after launch, for a monthly fee."
      }
     },
     {
@@ -3142,7 +3244,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/st-louis/ai-automation/#breadcrumb"
    },
-   "dateModified": "2026-12-06",
+   "dateModified": "2026-12-12",
    "mainEntity": {
     "@id": "https://get-lumic.com/st-louis/ai-automation/#service"
    }
@@ -3277,7 +3379,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/st-louis/metro-east/#breadcrumb"
    },
-   "dateModified": "2026-12-06"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -3369,7 +3471,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/forward-deployed-engineers/#breadcrumb"
    },
-   "dateModified": "2026-12-06"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -3503,7 +3605,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/forward-deployed-engineers/small-business/#breadcrumb"
    },
-   "dateModified": "2026-12-06"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -3627,7 +3729,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/faq/#breadcrumb"
    },
-   "dateModified": "2026-12-06"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -3746,6 +3848,22 @@
       "@type": "Answer",
       "text": "lumic fits a business with people doing repetitive work by hand, that wants it done inside the systems the team already uses, with a person approving what matters. lumic may not be the right fit for buyers who want a self-serve software license to set up themselves, or an agent that acts with no person approving."
      }
+    },
+    {
+     "@type": "Question",
+     "name": "What does bloated legacy software mean?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It means software that costs more than the work it does. Think add-on modules, per-seat licenses and old tools kept alive for one feature. Your ERP or accounting system is not what lumic is after. The add-ons around it are."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does lumic replace the ERP?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No, your ERP stays. What lumic replaces are the add-on licenses, per-seat subscriptions and bolt-on tools people bought around it, and the custom software plugs into the ERP you already run."
+     }
     }
    ]
   },
@@ -3768,7 +3886,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/#breadcrumb"
    },
-   "dateModified": "2026-12-04",
+   "dateModified": "2026-12-12",
    "mainEntity": {
     "@id": "https://get-lumic.com/systems/#service"
    }
@@ -3933,7 +4051,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/quickbooks/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -4041,7 +4159,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/netsuite/#breadcrumb"
    },
-   "dateModified": "2026-12-04"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -4142,7 +4260,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/sage-100/#breadcrumb"
    },
-   "dateModified": "2026-12-06",
+   "dateModified": "2026-12-12",
    "mainEntity": {
     "@id": "https://get-lumic.com/systems/sage-100/#service"
    }
@@ -4285,7 +4403,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/sage-100/ap-automation/#breadcrumb"
    },
-   "dateModified": "2026-12-06"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -4407,7 +4525,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/sage-100/ar-automation/#breadcrumb"
    },
-   "dateModified": "2026-12-03"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -4529,7 +4647,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/sage-intacct/#breadcrumb"
    },
-   "dateModified": "2026-12-04"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -4630,7 +4748,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/business-central/#breadcrumb"
    },
-   "dateModified": "2026-12-04"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -4769,7 +4887,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/acumatica/#breadcrumb"
    },
-   "dateModified": "2026-12-04"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -4908,7 +5026,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/xero/#breadcrumb"
    },
-   "dateModified": "2026-12-04"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -5040,7 +5158,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/systems/no-api/#breadcrumb"
    },
-   "dateModified": "2026-12-06",
+   "dateModified": "2026-12-12",
    "mainEntity": {
     "@id": "https://get-lumic.com/systems/no-api/#service"
    }
@@ -5155,7 +5273,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/resources/month-end-red-flags/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -5194,7 +5312,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/#breadcrumb"
    },
-   "dateModified": "2026-12-06"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -5230,7 +5348,7 @@
    },
    "datePublished": "2026-11-24",
    "inLanguage": "en",
-   "dateModified": "2026-12-06"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "WebPage",
@@ -5251,7 +5369,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/resources/ai-agent-for-accounting/#breadcrumb"
    },
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -5287,7 +5405,7 @@
    },
    "datePublished": "2026-11-24",
    "inLanguage": "en",
-   "dateModified": "2026-12-02"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "WebPage",
@@ -5308,7 +5426,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/#breadcrumb"
    },
-   "dateModified": "2026-12-06"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -5344,7 +5462,7 @@
    },
    "datePublished": "2026-11-25",
    "inLanguage": "en",
-   "dateModified": "2026-12-06"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "WebPage",
@@ -5365,7 +5483,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/#breadcrumb"
    },
-   "dateModified": "2026-12-10"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -5405,7 +5523,7 @@
    },
    "datePublished": "2026-12-03",
    "inLanguage": "en",
-   "dateModified": "2026-12-10"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "FAQPage",
@@ -5456,7 +5574,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/#breadcrumb"
    },
-   "dateModified": "2026-12-06"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -5499,7 +5617,7 @@
    },
    "datePublished": "2026-12-01",
    "inLanguage": "en",
-   "dateModified": "2026-12-06"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "FAQPage",
@@ -5550,7 +5668,7 @@
    "breadcrumb": {
     "@id": "https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/#breadcrumb"
    },
-   "dateModified": "2026-12-06"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "BreadcrumbList",
@@ -5590,7 +5708,7 @@
    },
    "datePublished": "2026-12-03",
    "inLanguage": "en",
-   "dateModified": "2026-12-06"
+   "dateModified": "2026-12-12"
   },
   {
    "@type": "FAQPage",

@@ -2,7 +2,7 @@
 title: "AI consultant in St. Louis: AI consulting firm | lumic"
 description: "AI consultant in St. Louis: lumic's FDEs come on site, build AI automation into the systems a business runs, and keep it working. Free consultation."
 canonical: https://get-lumic.com/st-louis/ai-consulting/
-last_updated: 2026-12-10
+last_updated: 2026-12-12
 ---
 
 # AI consultant in St. Louis: AI consulting firm | lumic
@@ -19,7 +19,7 @@ lumic is a St. Louis AI automation and consulting firm. Its Forward Deployed Eng
 
 ## Looking for an AI consultant in St. Louis?
 
-A consultant can tell you where AI fits. lumic also builds it, inside your own systems, and stays to run it.
+A consultant can tell you where AI fits. lumic also builds it, inside your own systems, and stays to run it. For advice alone, see [AI consulting by the hour](https://get-lumic.com/ai-consulting/). For a tool that costs too much, see [software license replacement](https://get-lumic.com/software-license-replacement/).
 
 ## Advice that ends in a working agent.
 
@@ -148,7 +148,7 @@ Back-office jobs, one agent per job: vendor bills and PO matching, cash receipts
 
 ### How is lumic different from an AI consultant?
 
-A consultant advises and leaves. lumic’s FDEs build the agent inside your own systems and stay to run it after launch, for a monthly fee.
+lumic sells advice too, by the hour or the day. Unlike a typical consultant, its FDEs can also build the agent inside your own systems and stay to run it after launch, for a monthly fee.
 
 ### Who approves what the agent does?
 
@@ -175,7 +175,7 @@ How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

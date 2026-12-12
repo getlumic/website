@@ -2,7 +2,7 @@
 title: "Pricing: custom AI implementation and managed AI | lumic"
 description: "Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope."
 canonical: https://get-lumic.com/pricing/
-last_updated: 2026-12-06
+last_updated: 2026-12-12
 ---
 
 # Pricing: custom AI implementation and managed AI | lumic
@@ -54,6 +54,8 @@ A setup fee, then a monthly fee, quoted per job.
 
 [AI agent skills](https://get-lumic.com/ai-agent-skills/)
 
+Before any build, you can hire lumic for [AI consulting by the hour](https://get-lumic.com/ai-consulting/), or have it go through the software you pay for and look at [replacing software licenses](https://get-lumic.com/software-license-replacement/) that cost too much.
+
 ### What the monthly fee covers.
 
 Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
@@ -89,7 +91,7 @@ How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

@@ -143,7 +143,7 @@ def main():
     llms_path = PUB / "llms.txt"
     llms = io.open(llms_path, encoding="utf-8").read()
     # llms.txt "## Pages": generated from pages.json (the rest of llms.txt is hand-written)
-    pages_md = ["## Pages", f"- [Home]({SITE}/): what lumic does, the demo film, services, lead portfolio, systems, contact ([markdown]({SITE}/index.md))"]
+    pages_md = ["## Pages", f"- [Home]({SITE}/): the two things lumic builds (software license replacement, AI workflow automation), how to start (free stack evaluation, talk, learn, build) with the two price lines, systems lumic works with ([markdown]({SITE}/index.md))"]
     pages_md += [f"- [{p['crumb']}]({SITE}{p['path']}): {p['purpose']} ([markdown]({SITE}{p['path']}index.md))" for p in cfg["pages"]]
     pages_md += [f"- [Full site copy for AI agents]({SITE}/llms-full.txt)", f"- [Privacy]({SITE}/privacy/)"]
     llms, n = re.subn(r"## Pages\n.*\Z", lambda m: "\n".join(pages_md) + "\n", llms, flags=re.S)
@@ -185,14 +185,12 @@ def main():
         body, n = re.subn(r"(Systems lumic works with\n\n(?:.+\n\n){0,2})(?:- .+\n?)+", lambda m: m.group(1) + names + "\n", body)
         assert n == 1, "systems list not found in the page markdown"
     ld = ld_of(html)
-    faq = next(g for g in ld["@graph"] if g["@type"] == "FAQPage")
-    faq_md = "\n\n".join(f"### {q['name']}\n\n{q['acceptedAnswer']['text']}" for q in faq["mainEntity"])
     foot = re.search(r'<p class="f-bot">(.*?)</p>', html, re.S).group(1)
     foot = re.sub(r"<[^>]+>", "", foot).replace("·", "|").strip()
     front = (f"---\ntitle: \"{title}\"\ndescription: \"{desc}\"\ncanonical: {SITE}/\n"
              f"last_updated: {lastmods.get(SITE + '/', today)}\n---\n\n")
-    page = (front + f"# {title}\n\n> {desc}\n\nSource: {SITE}/ | Contact: hello@get-lumic.com or (618) 979-6837\n\n{body}\n\n## Questions\n\n{faq_md}\n\n"
-            f"All questions: {SITE}/faq/\n\n---\n\n{foot}\n")
+    page = (front + f"# {title}\n\n> {desc}\n\nSource: {SITE}/ | Contact: hello@get-lumic.com or (618) 979-6837\n\n{body}\n\n"
+            f"Questions and answers: {SITE}/faq/\n\n---\n\n{foot}\n")
     io.open(PUB / "index.md", "w", encoding="utf-8", newline="\n").write(page)
     copies, graph = [page], list(ld["@graph"])
     print("index.md", len(page), "chars")
@@ -220,6 +218,8 @@ def main():
     io.open(src.parent / "index.md", "w", encoding="utf-8", newline="\n").write(md)
 
     full = f"{llms}\n\n---\n\n# Full site copy\n\n" + "\n\n---\n\n".join(copies)
+    # R1 P2 (2026-12-12): leave the off-message "Build-and-ghost consultants" row out of the full-site copy for AI agents.
+    full = "".join(l for l in full.splitlines(keepends=True) if "Build-and-ghost consultants" not in l)
     io.open(PUB / "llms-full.txt", "w", encoding="utf-8", newline="\n").write(full)
     print("llms-full.txt", len(full), "chars")
 

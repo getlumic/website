@@ -58,7 +58,16 @@
    "type": "text/markdown",
    "url": "https://get-lumic.com/ai-consulting/index.md",
    "representativeQueries": [
-    "AI consulting for small businesses, on site"
+    "lumic"
+   ]
+  },
+  {
+   "identifier": "urn:air:get-lumic.com:docs:software-license-replacement-markdown",
+   "displayName": "Software license replacement as markdown",
+   "type": "text/markdown",
+   "url": "https://get-lumic.com/software-license-replacement/index.md",
+   "representativeQueries": [
+    "Replace software licenses with custom software"
    ]
   },
   {
@@ -76,7 +85,7 @@
    "type": "text/markdown",
    "url": "https://get-lumic.com/services/index.md",
    "representativeQueries": [
-    "Custom AI solutions: agents, automations, dashboards"
+    "AI consulting, custom builds and Managed AI"
    ]
   },
   {
