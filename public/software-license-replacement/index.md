@@ -38,6 +38,38 @@ lumic is disrupting bloated legacy software.
 
 Think of the add-on module bought for one feature, or the twelve-seat license when three people log in. That’s the software lumic goes after. The ERP itself stays.
 
+## How it works
+
+Six steps, from the bill you pay today to a tool that’s yours.
+
+### Audit
+
+lumic goes through the software you pay for, seat by seat, and asks what your team really uses it for. You keep that list either way.
+
+### Map the work
+
+Then lumic sits with your team while they do the work and writes every step, rule and report into one spec you can actually read.
+
+### Design
+
+lumic designs the new tool from a blank page, with its own screens and colors. Nothing gets copied from the old vendor.
+
+### Plan the build
+
+After that, lumic splits the work into small pieces with a clear check for each one, so progress is easy to see.
+
+### Lock the plan
+
+Before any code gets written, the build plan is saved where you can read it, so there are no surprises later.
+
+### Build
+
+After that comes the build, done in small pieces with a check on each one, so problems are caught early.
+
+You own what lumic builds. If you’re paying per seat for a reporting tool, lumic can build dashboards on your own data that you keep outright, with no license to renew.
+
+- [Managed AI keeps it running](https://get-lumic.com/managed-ai/)
+
 ## After the build
 
 Custom software needs someone watching it. lumic checks it every day under Managed AI, which runs from $250 to $5,000 a month depending on scope. That’s a real number to set against the license you’re dropping, so lumic puts both on the page before you commit.

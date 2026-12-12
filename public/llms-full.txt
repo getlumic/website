@@ -237,7 +237,7 @@ lumic starts with a free 20‑minute call about the work you want help with and 
 
 ### AI consulting by the hour.
 
-lumic consults by the hour, on video or in your office, and writes down a plain answer on each tool you pay for.
+lumic consults by the hour, on video or in your office, and writes down a plain answer on each tool you pay for. In Greater St. Louis, lumic’s FDEs work beside your team for a day; everywhere else, your team records the work on screen.
 
 On-site work $1,500/day, credited toward phase one.
 
@@ -245,15 +245,15 @@ On-site work $1,500/day, credited toward phase one.
 
 ### The build.
 
-lumic builds custom replacements for the software licenses that cost too much, and works with the systems you run.
+lumic builds custom replacements for the software licenses that cost too much, and works with the systems you run. lumic also builds the agents, automations and dashboards inside your systems and sets up the approval step. Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.
 
 Priced in the written proposal.
 
-- [Replacing software licenses](https://get-lumic.com/software-license-replacement/)
+- [Replacing software licenses](https://get-lumic.com/software-license-replacement/) [Custom builds](https://get-lumic.com/ai-implementation/)
 
 ### Managed AI.
 
-lumic checks the software every day and sends a report each month, under Managed AI.
+lumic checks the software every day and sends a report each month, under Managed AI. lumic keeps the logs and uses them to improve the agent. It fixes anything that breaks and upgrades it when better models come out. A person on your team approves what matters.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
 
@@ -571,7 +571,7 @@ lumic starts with a free 20‑minute call about the work you want help with and 
 
 ### AI consulting by the hour.
 
-lumic consults by the hour, on video or in your office, and writes down a plain answer on each tool you pay for.
+lumic consults by the hour, on video or in your office, and writes down a plain answer on each tool you pay for. In Greater St. Louis, lumic’s FDEs work beside your team for a day; everywhere else, your team records the work on screen.
 
 On-site work $1,500/day, credited toward phase one.
 
@@ -579,15 +579,15 @@ On-site work $1,500/day, credited toward phase one.
 
 ### The build.
 
-lumic builds custom replacements for the software licenses that cost too much, and works with the systems you run.
+lumic builds custom replacements for the software licenses that cost too much, and works with the systems you run. lumic also builds the agents, automations and dashboards inside your systems and sets up the approval step. Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.
 
 Priced in the written proposal.
 
-- [Replacing software licenses](https://get-lumic.com/software-license-replacement/)
+- [Replacing software licenses](https://get-lumic.com/software-license-replacement/) [Custom builds](https://get-lumic.com/ai-implementation/)
 
 ### Managed AI.
 
-lumic checks the software every day and sends a report each month, under Managed AI.
+lumic checks the software every day and sends a report each month, under Managed AI. lumic keeps the logs and uses them to improve the agent. It fixes anything that breaks and upgrades it when better models come out. A person on your team approves what matters.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
 
@@ -976,6 +976,38 @@ Good candidates are add-on modules, per-seat subscriptions and single-purpose to
 lumic is disrupting bloated legacy software.
 
 Think of the add-on module bought for one feature, or the twelve-seat license when three people log in. That’s the software lumic goes after. The ERP itself stays.
+
+## How it works
+
+Six steps, from the bill you pay today to a tool that’s yours.
+
+### Audit
+
+lumic goes through the software you pay for, seat by seat, and asks what your team really uses it for. You keep that list either way.
+
+### Map the work
+
+Then lumic sits with your team while they do the work and writes every step, rule and report into one spec you can actually read.
+
+### Design
+
+lumic designs the new tool from a blank page, with its own screens and colors. Nothing gets copied from the old vendor.
+
+### Plan the build
+
+After that, lumic splits the work into small pieces with a clear check for each one, so progress is easy to see.
+
+### Lock the plan
+
+Before any code gets written, the build plan is saved where you can read it, so there are no surprises later.
+
+### Build
+
+After that comes the build, done in small pieces with a check on each one, so problems are caught early.
+
+You own what lumic builds. If you’re paying per seat for a reporting tool, lumic can build dashboards on your own data that you keep outright, with no license to renew.
+
+- [Managed AI keeps it running](https://get-lumic.com/managed-ai/)
 
 ## After the build
 
@@ -2684,19 +2716,19 @@ lumic starts with a free 20‑minute call about the work you want help with and 
 
 ### AI consulting by the hour.
 
-lumic consults by the hour, on video or in your office, and writes down a plain answer on each tool you pay for.
+lumic consults by the hour, on video or in your office, and writes down a plain answer on each tool you pay for. In Greater St. Louis, lumic’s FDEs work beside your team for a day; everywhere else, your team records the work on screen.
 
 - [AI consulting by the hour](https://get-lumic.com/ai-consulting/)
 
 ### The build.
 
-lumic builds custom replacements for the software licenses that cost too much, and works with the systems you run.
+lumic builds custom replacements for the software licenses that cost too much, and works with the systems you run. lumic also builds the agents, automations and dashboards inside your systems and sets up the approval step. Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.
 
-- [Replacing software licenses](https://get-lumic.com/software-license-replacement/)
+- [Replacing software licenses](https://get-lumic.com/software-license-replacement/) [Custom builds](https://get-lumic.com/ai-implementation/)
 
 ### Managed AI.
 
-lumic checks the software every day and sends a report each month, under Managed AI.
+lumic checks the software every day and sends a report each month, under Managed AI. lumic keeps the logs and uses them to improve the agent. It fixes anything that breaks and upgrades it when better models come out. A person on your team approves what matters.
 
 - [Managed AI](https://get-lumic.com/managed-ai/)
 
@@ -3694,7 +3726,7 @@ lumic starts with a free 20‑minute call about the work you want help with and 
 
 ### AI consulting by the hour.
 
-lumic consults by the hour, on video or in your office, and writes down a plain answer on each tool you pay for.
+lumic consults by the hour, on video or in your office, and writes down a plain answer on each tool you pay for. In Greater St. Louis, lumic’s FDEs work beside your team for a day; everywhere else, your team records the work on screen.
 
 On-site work $1,500/day, credited toward phase one.
 
@@ -3702,15 +3734,15 @@ On-site work $1,500/day, credited toward phase one.
 
 ### The build.
 
-lumic builds custom replacements for the software licenses that cost too much, and works with the systems you run.
+lumic builds custom replacements for the software licenses that cost too much, and works with the systems you run. lumic also builds the agents, automations and dashboards inside your systems and sets up the approval step. Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.
 
 Priced in the written proposal.
 
-- [Replacing software licenses](https://get-lumic.com/software-license-replacement/)
+- [Replacing software licenses](https://get-lumic.com/software-license-replacement/) [Custom builds](https://get-lumic.com/ai-implementation/)
 
 ### Managed AI.
 
-lumic checks the software every day and sends a report each month, under Managed AI.
+lumic checks the software every day and sends a report each month, under Managed AI. lumic keeps the logs and uses them to improve the agent. It fixes anything that breaks and upgrades it when better models come out. A person on your team approves what matters.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
 
@@ -6322,7 +6354,7 @@ lumic starts with a free 20‑minute call about the work you want help with and 
 
 ### AI consulting by the hour.
 
-lumic consults by the hour, on video or in your office, and writes down a plain answer on each tool you pay for.
+lumic consults by the hour, on video or in your office, and writes down a plain answer on each tool you pay for. In Greater St. Louis, lumic’s FDEs work beside your team for a day; everywhere else, your team records the work on screen.
 
 On-site work $1,500/day, credited toward phase one.
 
@@ -6330,15 +6362,15 @@ On-site work $1,500/day, credited toward phase one.
 
 ### The build.
 
-lumic builds custom replacements for the software licenses that cost too much, and works with the systems you run.
+lumic builds custom replacements for the software licenses that cost too much, and works with the systems you run. lumic also builds the agents, automations and dashboards inside your systems and sets up the approval step. Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.
 
 Priced in the written proposal.
 
-- [Replacing software licenses](https://get-lumic.com/software-license-replacement/)
+- [Replacing software licenses](https://get-lumic.com/software-license-replacement/) [Custom builds](https://get-lumic.com/ai-implementation/)
 
 ### Managed AI.
 
-lumic checks the software every day and sends a report each month, under Managed AI.
+lumic checks the software every day and sends a report each month, under Managed AI. lumic keeps the logs and uses them to improve the agent. It fixes anything that breaks and upgrades it when better models come out. A person on your team approves what matters.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
 
