@@ -120,6 +120,9 @@ def test_at_list_does_not_swallow_other_flags(tmp_path, name, times, out_parts, 
     the --out value is used untouched as the output directory."""
     scratch = tmp_path / f"ex{next(_counter)}"
     out = scratch.joinpath("out", *out_parts)
+    # Match the parser's timing. On Windows, resolving "0." after mkdir
+    # returns "0" even though resolve() kept the dot before it existed.
+    expected_out = out.resolve()
     at_args = ["--at", *map(str, times)]
     out_args = ["--out", str(out)] if with_out else []
     argv = [name, *(out_args + at_args if out_first else at_args + out_args)]
@@ -130,7 +133,7 @@ def test_at_list_does_not_swallow_other_flags(tmp_path, name, times, out_parts, 
     assert log["seeks"] == [float(t) for t in times]
     assert log["subprocess"] == [], "ffmpeg must not be invoked in --at mode"
     if with_out:
-        assert log["parsed_out"] == out.resolve()
+        assert log["parsed_out"] == expected_out
         assert out.is_dir()
         for t in times:
             assert (out / f"t{float(t):05.2f}.png").exists()
