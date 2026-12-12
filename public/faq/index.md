@@ -37,15 +37,15 @@ lumic’s aim isn’t to help a business run with a smaller team. The people alr
 
 ### How long does it take to go live?
 
-Weeks, not quarters. After the on-site day, lumic builds and tests the agent in your systems, then it goes live and lumic keeps it working.
+For a single job, it may be a matter of weeks. Your written proposal gives you the rate for the build and the dates your team can plan around.
 
 ### What does it cost?
 
-It depends on the job. The consultation is free, and on-site work is $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope. The build is a separate, one-time cost, priced in the written proposal. These figures are starting points, not quotes. Details: [Pricing](https://get-lumic.com/pricing/).
+It depends on the job. Free consultation. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Managed AI from $250 to $5,000 a month, depending on scope. These figures are starting points, not quotes. Details: [Pricing](https://get-lumic.com/pricing/).
 
 ### Do you work outside St. Louis?
 
-Yes. lumic is based in St. Louis and can work with businesses anywhere in the United States. On-site days are in person across Greater St. Louis. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+Yes. You can work with lumic by video anywhere in the United States. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ### Does lumic sell software?
 
@@ -53,7 +53,7 @@ No. lumic does not sell software to configure yourself; the team stays to run wh
 
 ### What happens after an agent goes live?
 
-lumic runs it for a monthly fee. The managed part is simple. lumic checks the agent every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves anything before it posts.
+Once it’s live, lumic checks the software every day, fixes what breaks and sends you a report each month. By default, someone on your team approves entries before they post. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 ### What systems does lumic work with?
 
@@ -87,7 +87,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

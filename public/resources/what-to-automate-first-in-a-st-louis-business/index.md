@@ -55,7 +55,7 @@ Work with no clear right answer, and work where nobody can check the output, is 
 
 lumic’s FDEs start beside the team and watch one job done by hand: the screens, the checks and the exceptions. They then build an agent for that one job inside the systems already in use. Your team tests it on real work before it goes live.
 
-In Greater St. Louis that first look happens on site, at your place of business, on either side of the river: St. Louis City and County, St. Charles, Jefferson and Franklin counties in Missouri, and [Madison and St. Clair counties in Illinois](https://get-lumic.com/st-louis/metro-east/). Anywhere else in the United States it starts from a few hours of recorded workflow sessions.
+In Greater St. Louis that first look happens on site, at your place of business, on either side of the river: St. Louis City and County, St. Charles, Jefferson and Franklin counties in Missouri, and [Madison and St. Clair counties in Illinois](https://get-lumic.com/st-louis/metro-east/). On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ## After the first job
 
@@ -96,7 +96,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

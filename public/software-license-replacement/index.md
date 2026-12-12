@@ -9,7 +9,7 @@ last_updated: 2026-12-12
 
 Source: https://get-lumic.com/software-license-replacement/ | Contact: hello@get-lumic.com or (618) 979-6837
 
-# Which software licenses still earn their keep?
+# Replacing expensive software licenses with custom solutions.
 
 Before you renew, compare the annual license fee with what it would cost to build and maintain the features your team uses.
 
@@ -23,13 +23,13 @@ Send lumic the software and licenses your team pays for. You get a written revie
 
 ## How a replacement starts
 
-The 20‑minute call and written review of your software list are free. Paid work starts when you book a working session by the hour or an on-site day.
+The 20‑minute call and written review of your software list are free. Paid work starts when you book a working session by the hour or an on-site day. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 If something should be rebuilt, the written proposal puts the build cost beside what the license costs each year. You decide from there.
 
 - [Start with consulting by the hour](https://get-lumic.com/ai-consulting/)
 
-## Replacing expensive software licenses with custom solutions.
+## Which software licenses still earn their keep?
 
 Good candidates are add-on modules, per-seat subscriptions and single-purpose tools your team only half uses. Your ERP or accounting system stays where it is. The custom software works with whatever you already run: [systems lumic works with](https://get-lumic.com/systems/).
 
@@ -74,7 +74,7 @@ You’ll see who owns what in the written proposal, before anything starts. If y
 
 ## After the build
 
-Custom software needs someone watching it. lumic checks it every day under Managed AI, which runs from $250 to $5,000 a month depending on scope. That’s a real number to set against the license you’re dropping, so lumic puts both on the page before you commit.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Managed AI from $250 to $5,000 a month, depending on scope. Compare both costs with your annual license renewal.
 
 - [Managed AI](https://get-lumic.com/managed-ai/)
 - [Pricing](https://get-lumic.com/pricing/)
@@ -91,7 +91,7 @@ No, lumic leaves your ERP alone. It’s the add-on licenses, per-seat subscripti
 
 ### What does consulting cost?
 
-A day on site is $1,500, and that counts toward phase one if you build. The 20-minute call before it is free.
+The 20-minute call is free. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 ### Can lumic just advise, without building anything?
 
@@ -126,7 +126,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

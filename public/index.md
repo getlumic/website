@@ -1,17 +1,17 @@
 ---
 title: "lumic | AI consulting and custom software, St. Louis"
-description: "lumic is an AI consulting firm in St. Louis. Its engineers automate work your team does by hand, from entering orders to matching bills with purchase orders."
+description: "lumic is a St. Louis AI consulting firm. Its engineers connect your systems, automate work across departments and build custom software for your team."
 canonical: https://get-lumic.com/
 last_updated: 2026-12-12
 ---
 
-> lumic is an AI consulting firm in St. Louis. Its engineers automate work your team does by hand, from entering orders to matching bills with purchase orders.
+> lumic is a St. Louis AI consulting firm. Its engineers connect your systems, automate work across departments and build custom software for your team.
 
 Source: https://get-lumic.com/ | Contact: hello@get-lumic.com or (618) 979-6837
 
 # Custom AI, built into your business and kept working.
 
-lumic is a St. Louis AI consulting and forward-deployed engineering firm. Its engineers help small and midsize businesses automate order entry, vendor bills and month-end reporting in the systems they already use.
+lumic is a St. Louis AI consulting and forward-deployed engineering firm. Its engineers connect the systems you already run, automate work across operations and finance, and build custom tools to replace costly software licenses.
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) How to start
 
@@ -19,19 +19,19 @@ lumic is a St. Louis AI consulting and forward-deployed engineering firm. Its en
 
 ### AI workflow automation
 
-A customer sends a purchase order by email. Instead of typing it all in again, your order desk checks the quantities and prices on a draft that AI prepared in your ERP.
+How often does someone copy the same information from an email to a spreadsheet and then into another system? An AI agent can carry it through, flag exceptions and leave approvals with your team.
 
-[Order entry](https://get-lumic.com/services/order-desk-and-customer-service/)
+[Explore AI services](https://get-lumic.com/services/)
 
 ### Software license replacement
 
-If you renew a software package every year for one report, what would it cost to run that report in your accounting system instead? lumic prices both options.
+Before you renew, look at what your staff actually uses. If you pay for a whole package to get one or two features, lumic can price a custom tool against the cost of keeping the license.
 
 [Free stack evaluation](https://get-lumic.com/software-license-replacement/#audit)
 
 ## One bill, two systems
 
-A finance team used to type each vendor bill twice. Here’s how the accounts payable agent handles it today.
+For one finance team, every vendor bill meant typing the same details into two systems. The clerk now checks the bill once and lets the agent do the typing.
 
 [See what runs in production](https://get-lumic.com/portfolio/)
 
@@ -41,76 +41,85 @@ The agent reads the bill from email and checks it against the purchase order.
 
 Review
 
-If a price differs or the order is missing, the clerk gets the bill and the reason.
+Say the price went up since the order was placed. The agent sends that bill to the clerk and explains what changed.
 
 Enter
 
 Once the clerk approves, the agent enters the bill in both systems.
 
-By default, your team approves entries before posting. Each agent has its own login, can reach only what it needs for the job and keeps a log of every action.
+By default, someone on your team has to approve each entry before it posts. The agent has a login of its own, sees only what it needs for that job and leaves a record of every action.
 
 [How approvals work](https://get-lumic.com/guardrails/)
 
-## How to start with lumic
+## How do you get started?
 
 ### Free 20‑minute call
 
-Bring one recurring task. If you send your software list, the written review of what to keep, cut or replace is free.
+Bring one job your team does by hand. Send your software list and you’ll get a written note on what to keep, cut or replace, free of charge.
 
-- [What the review covers](https://get-lumic.com/software-license-replacement/#audit)
+- [Free stack evaluation](https://get-lumic.com/software-license-replacement/#audit)
 
 ### AI consultation
 
-Find out which parts of the job to automate and what to leave alone. Working sessions are billed by the hour.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
 - [Hourly consulting](https://get-lumic.com/ai-consulting/)
 
 ### On-site review
 
-An engineer spends a day working alongside your team.
-
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 - [On-site consulting](https://get-lumic.com/ai-consulting/)
 
 ### Build and support
 
-The proposal sets the build price. After launch, lumic checks the software daily, fixes problems and reports monthly.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
-Managed AI runs $250 to $5,000 a month, depending on scope.
+Managed AI from $250 to $5,000 a month, depending on scope.
 
 [Custom builds](https://get-lumic.com/ai-implementation/) [Managed AI](https://get-lumic.com/managed-ai/)
 
 ## Systems lumic works with
 
-Engineers work on site in Greater St. Louis and remotely anywhere in the United States.
+If you’re in Greater St. Louis, an engineer can work with you in person. You can also meet by video anywhere in the United States.
 
-Accounting and ERP
+Payroll & HR
 
-- QuickBooks Online
-- QuickBooks Desktop
-- Sage 100
-- Sage Intacct
-- NetSuite
-- Microsoft Dynamics 365 Business Central
-- Acumatica
-- Xero
-
-Bills and payroll
-
-- Bill.com
+- Paylocity
 - ADP
 - Paychex
 - Gusto
+- UKG
 
-Sales and office
+Accounting & ERP
 
+- [QuickBooks Online](https://get-lumic.com/systems/quickbooks/)
+- [QuickBooks Desktop](https://get-lumic.com/systems/quickbooks/)
+- [NetSuite](https://get-lumic.com/systems/netsuite/)
+- [Sage 100](https://get-lumic.com/systems/sage-100/)
+- [Sage Intacct](https://get-lumic.com/systems/sage-intacct/)
+- Sage 300 CRE
+- [Microsoft Dynamics 365 Business Central](https://get-lumic.com/systems/business-central/)
+- [Acumatica](https://get-lumic.com/systems/acumatica/)
+- [Xero](https://get-lumic.com/systems/xero/)
+- Deltek Vantagepoint
+- FileMaker
+- Odoo
+- Fishbowl
+
+Spend, CRM & operations
+
+- Excel
+- Bill.com
+- Ramp
+- Expensify
 - Salesforce
 - HubSpot
 - Shopify
 - Microsoft 365 / Outlook
-- Excel
 - Google Workspace
+- Power BI
+- SQL Server
 
 [All systems](https://get-lumic.com/systems/)
 
@@ -118,13 +127,13 @@ Sales and office
 
 [All questions](https://get-lumic.com/faq/)
 
-### What is a forward-deployed engineer?
+### What does a forward-deployed engineer do?
 
 A forward-deployed engineer works alongside your staff. At an order desk, for example, the engineer follows an order from the inbox to the ERP before writing any software.
 
-### Who approves an entry?
+### Who decides whether an entry can be posted?
 
-By default, someone on your team reviews the draft and approves it before posting. Your team decides who can sign off.
+Your team picks who can sign off. By default, the agent leaves the entry in draft until that person has checked it and approved it for posting.
 
 ### Does lumic replace employees?
 
@@ -132,11 +141,11 @@ No. An agent can enter a bill, but if the price is wrong, the clerk still calls 
 
 ### How soon can a job go live?
 
-A single workflow can take a few weeks. The written proposal sets the schedule, including time for your team to test the work.
+For one job, it can be a matter of weeks. Before you agree to the build, you’ll see the dates in writing, including time for your staff to try it out.
 
 ## What does your team still do by hand?
 
-Walk an engineer through one job, or ask about a license you’re due to renew.
+Bring one example of work your staff has to do twice. If a software license is up for renewal, an engineer can go through that with you, too.
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call)
 
@@ -144,7 +153,7 @@ Walk an engineer through one job, or ask about a license you’re due to renew.
 
 ### Christian Gonzenbach
 
-Christian designed lumic’s accounts payable, payroll and month-end agents. He reviews their work before it goes live.
+Finance-trained, Christian designed lumic’s accounts payable, payroll and month-end agents. He reviews each agent’s work before it goes live.
 
 [LinkedIn](https://www.linkedin.com/in/christian-gonzenbach/)
 

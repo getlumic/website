@@ -15,6 +15,13 @@
   var EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
   document.querySelectorAll('form.ck-form').forEach(function(f){
     var msg = f.parentNode.querySelector('[data-ck-msg]');
+    var hint = msg.textContent;
+    f.email.addEventListener('input', function(){
+      if (f.email.hasAttribute('aria-invalid') && EMAIL.test(f.email.value.trim())) {
+        f.email.removeAttribute('aria-invalid');
+        msg.textContent = hint;
+      }
+    });
     f.addEventListener('submit', function(e){
       e.preventDefault();
       var email = f.email.value.trim();

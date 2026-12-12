@@ -1,36 +1,39 @@
 ---
 title: "Pricing: custom AI implementation and managed AI | lumic"
-description: "Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope."
+description: "Where would you like to start? The first 20 minutes are free. See what a day with an engineer costs and what goes toward the build."
 canonical: https://get-lumic.com/pricing/
 last_updated: 2026-12-12
 ---
 
-> Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope.
+> Where would you like to start? The first 20 minutes are free. See what a day with an engineer costs and what goes toward the build.
 
 Source: https://get-lumic.com/pricing/ | Contact: hello@get-lumic.com or (618) 979-6837
 
 # Pricing, in plain numbers.
 
-Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope. These figures are starting points, not quotes.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
-[Book a call to talk real pricing](https://cal.com/lumic/20-minute-call) The figures
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
+
+Managed AI from $250 to $5,000 a month, depending on scope.
+
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) What’s included
 
 ## Starting prices, before the proposal.
 
-Each figure is where a conversation starts. The written proposal sets the price of the build.
+You’ll get a price in writing before the build starts. See what a day with an engineer costs and what you’ll pay each month after launch.
 
 ### Consultation
 
-Free. A 20‑minute call.
+Free consultation. What does your team still do by hand? Start there on a 20-minute call with an engineer.
 
 - You walk the team through the work your people do by hand
 
 ### The on-site day
 
-On-site work $1,500/day, credited toward phase one.
+On the review day, show the engineer how the work gets done. Which screens do you use? Where do you have to stop and check the figures?
 
-- lumic’s FDEs at your place of business
-- Maps the job, the systems and the data
+[On-site consulting](https://get-lumic.com/ai-consulting/)
 
 ### Managed AI
 
@@ -39,13 +42,13 @@ Managed AI from $250 to $5,000 a month, depending on scope.
 Watched every day, with a report each month.
 
 - lumic runs and supports the agents
-- A person approves every entry
+- By default, your team approves each entry
 
 [Managed AI](https://get-lumic.com/managed-ai/)
 
 ### A job installed on your own AI
 
-A setup fee, then a monthly fee, quoted per job.
+If you already use an AI assistant, what would it cost to give it one more job? Each job has a setup rate of its own. After that, you pay a monthly retainer.
 
 - Packaged for the AI assistant your team already uses
 - A person approves what matters
@@ -56,7 +59,7 @@ Before any build, you can hire lumic for [AI consulting by the hour](https://get
 
 ### What the monthly fee covers.
 
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -89,7 +92,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

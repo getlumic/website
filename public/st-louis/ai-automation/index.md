@@ -65,13 +65,13 @@ A 20‑minute call. You walk lumic through the work your people do by hand.
 
 lumic’s FDEs work beside your team where the work happens. The proposal says what to build, the timeline and the cost.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ### Build.
 
 The agent is built inside your systems, with an approval step. Your team tests it on real work before it goes live.
 
-The build is a separate, one-time cost, priced in the written proposal.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 ### Managed AI.
 
@@ -81,7 +81,7 @@ Managed AI from $250 to $5,000 a month, depending on scope.
 
 ## Where lumic works
 
-On site across Greater St. Louis: St. Louis City and County, St. Charles, Jefferson and Franklin counties in Missouri, and Madison and St. Clair counties in Illinois. lumic can work with businesses anywhere in the United States, remotely outside Greater St. Louis.
+On site across Greater St. Louis: St. Louis City and County, St. Charles, Jefferson and Franklin counties in Missouri, and Madison and St. Clair counties in Illinois.
 
 The on-site day is in person on either side of the river. On the Illinois side, see [AI automation in the Metro East](https://get-lumic.com/st-louis/metro-east/); for who lumic is in St. Louis and the full area served, see [St. Louis](https://get-lumic.com/st-louis/).
 
@@ -107,11 +107,11 @@ No. The agent works inside the software a team already runs, using its API where
 
 ### Can lumic come on site?
 
-Yes. On-site days are in person, and the Metro East in Illinois counts as home territory. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+Yes. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ### How does a project start?
 
-With a 20-minute call that costs nothing. After that comes a day on site and a written proposal covering the build, the schedule and the price.
+With a 20-minute call that costs nothing. An engineer reviews the work with your staff and writes a proposal covering the build, the schedule and the price.
 
 ## Related
 
@@ -130,7 +130,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

@@ -1,6 +1,6 @@
 # lumic
 
-> lumic is a St. Louis AI consulting firm that can work with businesses anywhere in the United States. Its forward-deployed engineers automate order entry, accounts payable and reporting in the systems small and midsize businesses already use. They also review software licenses and build replacements for costly add-ons. By default, a person approves entries before posting.
+> lumic is a St. Louis AI consulting firm that can work with businesses anywhere in the United States. Its forward-deployed engineers connect business systems, automate work across operations, finance and reporting, and build custom tools to replace costly software licenses. By default, your team approves entries before posting.
 
 Updated: 2026-12-12
 
@@ -15,14 +15,14 @@ Profiles: https://www.linkedin.com/company/get-lumic | https://github.com/getlum
 ## lumic at a glance
 - What it is: lumic is a St. Louis AI consulting and forward-deployed engineering firm. It builds and maintains software for small and midsize businesses.
 - Aim: Automate repetitive work in existing systems and replace costly add-ons when a custom tool makes financial sense.
-- Team: lumic builds software for the people who do the work now. The point is to spare them the second round of typing when they’ve already entered the bill once.
-- Where: Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere else in the United States remotely, from recorded workflow sessions.
+- Consulting options: You can start with a free stack evaluation or pay for an hour of consulting. Ask about a day on site if that suits the work better. After a custom build, Managed AI covers the upkeep.
+- Where: Based in St. Louis, Missouri. An engineer can join you by video anywhere in the United States.
 - Who it is for: Owner-run and mid-size businesses with repetitive work done by hand, for example manufacturers, distributors and service firms.
 - What it builds: AI agents, automations and live dashboards for the order desk, email, vendor bills, cash receipts, payroll entries, month-end and reporting.
 - How it is controlled: By default, a person approves entries before posting. Each agent can access only what its job requires and logs every action.
 - Systems: lumic works with the ERP, accounting, email and spreadsheet tools a team already uses. https://get-lumic.com/systems/
-- Pricing (current as of December 2026): Free consultation. On-site work $1,500/day, credited toward phase one. The build is a separate, one-time cost, priced in the written proposal. Managed AI from $250 to $5,000 a month, depending on scope.
-- How to start: Book a free 20-minute call. After that, lumic consults by the hour on a video call or on site, and writes a proposal if anything should be built. hello@get-lumic.com or (618) 979-6837
+- Pricing (current as of December 2026): Free consultation. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Managed AI from $250 to $5,000 a month, depending on scope.
+- How to start: Book a free 20-minute call. Bring one job your team does by hand. Send your software list and you’ll get a written note on what to keep, cut or replace, free of charge. hello@get-lumic.com or (618) 979-6837
 
 ## AI workflow automation
 - In production, an accounts payable agent reads vendor bills from email, matches them to purchase orders and enters each bill in two systems once a clerk approves. https://get-lumic.com/portfolio/
@@ -35,14 +35,14 @@ Profiles: https://www.linkedin.com/company/get-lumic | https://github.com/getlum
 - Q: What is software license replacement? A: lumic goes through the software a business pays for, keeps what earns its price, and rebuilds the rest as custom software. The proposal puts the build cost beside the yearly license cost.
 - Q: What does lumic do? A: lumic automates back-office work and builds custom replacements for costly software licenses. Its engineers maintain what they build.
 - Q: Can lumic replace expensive software licenses? A: Yes, for add-on modules, extra seats and single-purpose tools. lumic goes through each one, says keep it, work around it or rebuild it, and writes up the build cost beside the license cost.
-- AI consulting: hire lumic by the hour for an evaluation, working sessions or team training, on a video call or on site, with no obligation to build. https://get-lumic.com/ai-consulting/
+- AI consulting: What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there. https://get-lumic.com/ai-consulting/
 
 ## How an engagement runs
 Consult, build, run.
 - A free 20-minute call.
-- Consult: AI consulting by the hour, on a video call anywhere in the United States or a day in the office in Greater St. Louis, or a few hours of recorded workflow sessions. If anything should be built, a written proposal. AI consulting: https://get-lumic.com/ai-consulting/ ; Remote AI automation: https://get-lumic.com/remote-ai-automation/
-- Build: If you decide to go ahead, lumic puts the price of the work in writing before the engineers start. Software license replacement: https://get-lumic.com/software-license-replacement/ ; AI implementation: https://get-lumic.com/ai-implementation/
-- Run: Managed AI services on a monthly retainer. Managed AI services: https://get-lumic.com/managed-ai/
+- Consult: You can start with a free stack evaluation or pay for an hour of consulting. Ask about a day on site if that suits the work better. After a custom build, Managed AI covers the upkeep. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. AI consulting: https://get-lumic.com/ai-consulting/ ; Remote AI automation: https://get-lumic.com/remote-ai-automation/
+- Build: lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Software license replacement: https://get-lumic.com/software-license-replacement/ ; AI implementation: https://get-lumic.com/ai-implementation/
+- Run: After launch, the Managed AI retainer is the monthly fee for ongoing support. Managed AI services: https://get-lumic.com/managed-ai/
 - The prices are in "lumic at a glance" above and at https://get-lumic.com/pricing/
 
 ## St. Louis
@@ -53,6 +53,11 @@ lumic, a St. Louis AI consulting firm, works on site across Greater St. Louis, i
 - What to automate first: https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/
 - How to choose an AI consultant in St. Louis: https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/
 - What AI consulting costs in St. Louis: https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/
+
+## Systems
+Systems lumic works with: Paylocity, ADP, Paychex, Gusto, UKG, QuickBooks Online, QuickBooks Desktop, NetSuite, Sage 100, Sage Intacct, Sage 300 CRE, Microsoft Dynamics 365 Business Central, Acumatica, Xero, Deltek Vantagepoint, FileMaker, Odoo, Fishbowl, Excel, Bill.com, Ramp, Expensify, Salesforce, HubSpot, Shopify, Microsoft 365 / Outlook, Google Workspace, Power BI, SQL Server.
+
+Client names stay private.
 
 ## AI for ERP
 lumic builds AI agents that work inside the ERP and accounting systems a business already runs, through an API where one exists and through the screens where it does not. A person approves each entry before it posts.
@@ -67,7 +72,7 @@ lumic builds AI agents that work inside the ERP and accounting systems a busines
 - An ERP with no API: https://get-lumic.com/systems/no-api/
 
 ## Remote delivery
-A remote engagement starts from a few hours of recorded workflow sessions, which are screen recordings of the client's own process. No on-site work is needed. On-site days are available in Greater St. Louis.
+A remote engagement starts from a few hours of recorded workflow sessions, which are screen recordings of the client's own process.
 - Remote AI automation: https://get-lumic.com/remote-ai-automation/
 
 ## How lumic keeps it working
@@ -104,7 +109,7 @@ A remote engagement starts from a few hours of recorded workflow sessions, which
 - Each agent gets access only to the screens and records its job needs. Every action it takes is logged.
 - A person on the client's team approves what the agent enters before it posts. The final post stays with the client.
 - Once an agent is live, lumic checks it every day and keeps the logs, then uses those logs to improve the agent, for a monthly fee. It fixes anything that breaks and upgrades it when better models come out, and the client gets a report each month on how it went.
-- lumic runs each job for the client on a dedicated computer, or packages it for the AI assistant the client's team already uses: the written procedure, the tools when the job needs them, and the approval steps, bundled as a plugin. A packaged job is a setup fee, then a monthly fee, quoted per job: https://get-lumic.com/ai-agent-skills/
+- lumic runs each job for the client on a dedicated computer, or packages it for the AI assistant the client's team already uses: the written procedure, the tools when the job needs them, and the approval steps, bundled as a plugin. Setup is billed at its own rate for each job. The retainer is the monthly fee after setup. https://get-lumic.com/ai-agent-skills/
 
 ## Portfolio
 Eighteen live dashboards and the agents behind them run in production every day, inside the accounting, ERP and order systems of the businesses they serve. Clients are kept private; everything shown runs in production.
@@ -131,34 +136,30 @@ Live dashboards in production:
 - PTO tracking (HR data): balances and requests.
 - Ask your data (AI): plain-English questions over the same live data.
 
-## Systems
-Systems lumic works with: QuickBooks Online, QuickBooks Desktop, NetSuite, Sage Intacct, Sage 100, Microsoft Dynamics 365 Business Central, Xero, Acumatica, Bill.com, Ramp, Expensify, ADP, Paychex, Gusto, Salesforce, HubSpot, Microsoft 365 / Outlook, Excel, Power BI, SQL Server, Google Workspace, Shopify.
-
-Client names stay private.
-
 ## Who leads lumic
-lumic's leadership is finance trained and based in St. Louis. They have done these back-office jobs by hand, so they know which ones are worth automating. Senior people lead every engagement, on site, from scoping to support.
+lumic's leadership is finance trained and based in St. Louis. They have done these back-office jobs by hand, so they know which ones are worth automating. Senior people lead every engagement, from scoping to support.
 
 - Christian Gonzenbach, Forward Deployed Engineer. Finance trained. Designed the AP, payroll and month-end agents lumic builds, and reviews their work before it goes live.
 - Joshua Wittenauer, CFP®, Forward Deployed Engineer. Corporate-finance trained, with Power BI and SQL by trade. Leads lumic's AI-agent work and how each agent handles client data.
 - Every engagement is led by a senior FDE.
 
 ## On-site area
-On site in Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. Outside Greater St. Louis, lumic works remotely and no on-site visit is needed.
+On site in Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ## Pricing details
-- The monthly fee: The monthly fee covers the work after go-live, including the monthly tests. The managed part is simple. lumic checks the agent every day and keeps the logs, then uses what it sees to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You'll get a report each month on how it went.
+- The monthly fee: lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. The monthly fee covers the work after go-live, including the monthly tests. The managed part is simple. lumic checks the agent every day and keeps the logs, then uses what it sees to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You'll get a report each month on how it went.
 - Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 - Details: https://get-lumic.com/pricing/ | Book a call to talk real pricing: https://cal.com/lumic/20-minute-call
 
 ## How to start
-Book a free 20-minute call. After that, lumic consults by the hour on a video call or on site, and writes a proposal if anything should be built. Contact: hello@get-lumic.com or (618) 979-6837
+Book a free 20-minute call. If you hire an engineer by the hour, you can show the work on a video call and ask for a written proposal. Contact: hello@get-lumic.com or (618) 979-6837
 
 ## Pages
 - [Home](https://get-lumic.com/): St. Louis AI consulting, workflow automation, software license replacement, engagement options and pricing, supported systems and founders ([markdown](https://get-lumic.com/index.md))
 - [AI implementation](https://get-lumic.com/ai-implementation/): custom AI implementation for small and mid-size businesses: what lumic implements (agents, workflow automation, system connections, live dashboards, workflow redesign), the four steps, proof, approval, starting prices; any process, any system: math checks, API or screen, two systems in one job, beyond the books, the action log ([markdown](https://get-lumic.com/ai-implementation/index.md))
 - [Managed AI](https://get-lumic.com/managed-ai/): managed AI services on a monthly retainer: what the retainer covers, why AI needs upkeep, pause or revoke any time, starting prices; what upkeep covers: night releases with rollback, a watchdog on every app, feedback and Updates in every dashboard, a ticketed support desk; on site across Greater St. Louis ([markdown](https://get-lumic.com/managed-ai/index.md))
-- [AI consulting](https://get-lumic.com/ai-consulting/): You can hire lumic by the hour for an evaluation, working sessions or team training, on a video call or on site, and you don't have to buy a build after. lumic goes through the software a business pays for, keeps what earns its price, and rebuilds the rest as custom software. ([markdown](https://get-lumic.com/ai-consulting/index.md))
+- [AI consulting](https://get-lumic.com/ai-consulting/): What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there. ([markdown](https://get-lumic.com/ai-consulting/index.md))
 - [Software license replacement](https://get-lumic.com/software-license-replacement/): lumic goes through the software a business pays for, keeps what earns its price, and rebuilds the rest as custom software. The proposal puts the build cost beside the yearly license cost. ([markdown](https://get-lumic.com/software-license-replacement/index.md))
 - [AI agent skills](https://get-lumic.com/ai-agent-skills/): AI agent skills: a lumic job packaged for the AI assistant a team already uses (the written procedure, the tools when the job needs them, the approval steps, one file for the business, bundled as a plugin); the jobs lumic packages; a setup fee then a monthly fee; or lumic runs it ([markdown](https://get-lumic.com/ai-agent-skills/index.md))
 - [Services](https://get-lumic.com/services/): lumic's services in order, consult, build, run: consulting, training and evaluations up front (links /ai-consulting/ and /software-license-replacement/); custom builds, including tools that replace expensive software licenses: custom AI agents, automations and integrations, live dashboards, the back-office job cards; Managed AI; beyond the books ([markdown](https://get-lumic.com/services/index.md))
@@ -211,18 +212,18 @@ Book a free 20-minute call. After that, lumic consults by the hour on a video ca
 
 ---
 title: "lumic | AI consulting and custom software, St. Louis"
-description: "lumic is an AI consulting firm in St. Louis. Its engineers automate work your team does by hand, from entering orders to matching bills with purchase orders."
+description: "lumic is a St. Louis AI consulting firm. Its engineers connect your systems, automate work across departments and build custom software for your team."
 canonical: https://get-lumic.com/
 last_updated: 2026-12-12
 ---
 
-> lumic is an AI consulting firm in St. Louis. Its engineers automate work your team does by hand, from entering orders to matching bills with purchase orders.
+> lumic is a St. Louis AI consulting firm. Its engineers connect your systems, automate work across departments and build custom software for your team.
 
 Source: https://get-lumic.com/ | Contact: hello@get-lumic.com or (618) 979-6837
 
 # Custom AI, built into your business and kept working.
 
-lumic is a St. Louis AI consulting and forward-deployed engineering firm. Its engineers help small and midsize businesses automate order entry, vendor bills and month-end reporting in the systems they already use.
+lumic is a St. Louis AI consulting and forward-deployed engineering firm. Its engineers connect the systems you already run, automate work across operations and finance, and build custom tools to replace costly software licenses.
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) How to start
 
@@ -230,19 +231,19 @@ lumic is a St. Louis AI consulting and forward-deployed engineering firm. Its en
 
 ### AI workflow automation
 
-A customer sends a purchase order by email. Instead of typing it all in again, your order desk checks the quantities and prices on a draft that AI prepared in your ERP.
+How often does someone copy the same information from an email to a spreadsheet and then into another system? An AI agent can carry it through, flag exceptions and leave approvals with your team.
 
-[Order entry](https://get-lumic.com/services/order-desk-and-customer-service/)
+[Explore AI services](https://get-lumic.com/services/)
 
 ### Software license replacement
 
-If you renew a software package every year for one report, what would it cost to run that report in your accounting system instead? lumic prices both options.
+Before you renew, look at what your staff actually uses. If you pay for a whole package to get one or two features, lumic can price a custom tool against the cost of keeping the license.
 
 [Free stack evaluation](https://get-lumic.com/software-license-replacement/#audit)
 
 ## One bill, two systems
 
-A finance team used to type each vendor bill twice. Here’s how the accounts payable agent handles it today.
+For one finance team, every vendor bill meant typing the same details into two systems. The clerk now checks the bill once and lets the agent do the typing.
 
 [See what runs in production](https://get-lumic.com/portfolio/)
 
@@ -252,76 +253,85 @@ The agent reads the bill from email and checks it against the purchase order.
 
 Review
 
-If a price differs or the order is missing, the clerk gets the bill and the reason.
+Say the price went up since the order was placed. The agent sends that bill to the clerk and explains what changed.
 
 Enter
 
 Once the clerk approves, the agent enters the bill in both systems.
 
-By default, your team approves entries before posting. Each agent has its own login, can reach only what it needs for the job and keeps a log of every action.
+By default, someone on your team has to approve each entry before it posts. The agent has a login of its own, sees only what it needs for that job and leaves a record of every action.
 
 [How approvals work](https://get-lumic.com/guardrails/)
 
-## How to start with lumic
+## How do you get started?
 
 ### Free 20‑minute call
 
-Bring one recurring task. If you send your software list, the written review of what to keep, cut or replace is free.
+Bring one job your team does by hand. Send your software list and you’ll get a written note on what to keep, cut or replace, free of charge.
 
-- [What the review covers](https://get-lumic.com/software-license-replacement/#audit)
+- [Free stack evaluation](https://get-lumic.com/software-license-replacement/#audit)
 
 ### AI consultation
 
-Find out which parts of the job to automate and what to leave alone. Working sessions are billed by the hour.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
 - [Hourly consulting](https://get-lumic.com/ai-consulting/)
 
 ### On-site review
 
-An engineer spends a day working alongside your team.
-
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 - [On-site consulting](https://get-lumic.com/ai-consulting/)
 
 ### Build and support
 
-The proposal sets the build price. After launch, lumic checks the software daily, fixes problems and reports monthly.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
-Managed AI runs $250 to $5,000 a month, depending on scope.
+Managed AI from $250 to $5,000 a month, depending on scope.
 
 [Custom builds](https://get-lumic.com/ai-implementation/) [Managed AI](https://get-lumic.com/managed-ai/)
 
 ## Systems lumic works with
 
-Engineers work on site in Greater St. Louis and remotely anywhere in the United States.
+If you’re in Greater St. Louis, an engineer can work with you in person. You can also meet by video anywhere in the United States.
 
-Accounting and ERP
+Payroll & HR
 
-- QuickBooks Online
-- QuickBooks Desktop
-- Sage 100
-- Sage Intacct
-- NetSuite
-- Microsoft Dynamics 365 Business Central
-- Acumatica
-- Xero
-
-Bills and payroll
-
-- Bill.com
+- Paylocity
 - ADP
 - Paychex
 - Gusto
+- UKG
 
-Sales and office
+Accounting & ERP
 
+- [QuickBooks Online](https://get-lumic.com/systems/quickbooks/)
+- [QuickBooks Desktop](https://get-lumic.com/systems/quickbooks/)
+- [NetSuite](https://get-lumic.com/systems/netsuite/)
+- [Sage 100](https://get-lumic.com/systems/sage-100/)
+- [Sage Intacct](https://get-lumic.com/systems/sage-intacct/)
+- Sage 300 CRE
+- [Microsoft Dynamics 365 Business Central](https://get-lumic.com/systems/business-central/)
+- [Acumatica](https://get-lumic.com/systems/acumatica/)
+- [Xero](https://get-lumic.com/systems/xero/)
+- Deltek Vantagepoint
+- FileMaker
+- Odoo
+- Fishbowl
+
+Spend, CRM & operations
+
+- Excel
+- Bill.com
+- Ramp
+- Expensify
 - Salesforce
 - HubSpot
 - Shopify
 - Microsoft 365 / Outlook
-- Excel
 - Google Workspace
+- Power BI
+- SQL Server
 
 [All systems](https://get-lumic.com/systems/)
 
@@ -329,13 +339,13 @@ Sales and office
 
 [All questions](https://get-lumic.com/faq/)
 
-### What is a forward-deployed engineer?
+### What does a forward-deployed engineer do?
 
 A forward-deployed engineer works alongside your staff. At an order desk, for example, the engineer follows an order from the inbox to the ERP before writing any software.
 
-### Who approves an entry?
+### Who decides whether an entry can be posted?
 
-By default, someone on your team reviews the draft and approves it before posting. Your team decides who can sign off.
+Your team picks who can sign off. By default, the agent leaves the entry in draft until that person has checked it and approved it for posting.
 
 ### Does lumic replace employees?
 
@@ -343,11 +353,11 @@ No. An agent can enter a bill, but if the price is wrong, the clerk still calls 
 
 ### How soon can a job go live?
 
-A single workflow can take a few weeks. The written proposal sets the schedule, including time for your team to test the work.
+For one job, it can be a matter of weeks. Before you agree to the build, you’ll see the dates in writing, including time for your staff to try it out.
 
 ## What does your team still do by hand?
 
-Walk an engineer through one job, or ask about a license you’re due to renew.
+Bring one example of work your staff has to do twice. If a software license is up for renewal, an engineer can go through that with you, too.
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call)
 
@@ -355,7 +365,7 @@ Walk an engineer through one job, or ask about a license you’re due to renew.
 
 ### Christian Gonzenbach
 
-Christian designed lumic’s accounts payable, payroll and month-end agents. He reviews their work before it goes live.
+Finance-trained, Christian designed lumic’s accounts payable, payroll and month-end agents. He reviews each agent’s work before it goes live.
 
 [LinkedIn](https://www.linkedin.com/in/christian-gonzenbach/)
 
@@ -375,7 +385,7 @@ Questions and answers: https://get-lumic.com/faq/
 ---
 
 ---
-title: "Custom AI implementation for small and mid-size businesses"
+title: "Custom AI implementation for small and midsize firms | lumic"
 description: "lumic's FDEs build custom AI into any process and any system, through an API or the screen, check every document's math and keep it all working."
 canonical: https://get-lumic.com/ai-implementation/
 last_updated: 2026-12-12
@@ -455,23 +465,23 @@ lumic starts with a free 20‑minute call about the work you want help with and 
 
 ### AI consulting by the hour.
 
-lumic consults by the hour, on video or in your office, and writes down a plain answer on each tool you pay for. In Greater St. Louis, lumic’s FDEs work beside your team for a day; everywhere else, your team records the work on screen.
+You can book an engineer by the hour for a video call anywhere in the United States.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 - [AI consulting by the hour](https://get-lumic.com/ai-consulting/)
 
 ### The build.
 
-lumic builds custom replacements for the software licenses that cost too much, and works with the systems you run. lumic also builds the agents, automations and dashboards inside your systems and sets up the approval step. Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.
+Before you start relying on it, put the software through a day’s work. Your team checks the results and makes sure the right person can approve each entry.
 
-Priced in the written proposal.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 - [Replacing software licenses](https://get-lumic.com/software-license-replacement/) [Custom builds](https://get-lumic.com/ai-implementation/)
 
 ### Managed AI.
 
-lumic checks the software every day and sends a report each month, under Managed AI. lumic keeps the logs and uses them to improve the agent. It fixes anything that breaks and upgrades it when better models come out. A person on your team approves what matters.
+lumic checks the agent daily and sends you a report each month.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
 
@@ -524,11 +534,11 @@ Putting AI to work inside the systems the business already runs, not buying a ne
 
 ### How long does an AI implementation take?
 
-Weeks, not quarters. After the on-site day, lumic builds and tests the agent in your systems, then it goes live and lumic keeps it working.
+For a single job, it may be a matter of weeks. Your written proposal gives you the rate for the build and the dates your team can plan around.
 
 ### What does an AI implementation cost?
 
-Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope. Final pricing depends on your workflow and systems. These figures are starting points, not quotes. Details: [Pricing](https://get-lumic.com/pricing/).
+Free consultation. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Managed AI from $250 to $5,000 a month, depending on scope. Final pricing depends on your workflow and systems. These figures are starting points, not quotes. Details: [Pricing](https://get-lumic.com/pricing/).
 
 ## Related
 
@@ -547,7 +557,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -560,12 +570,12 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 title: "Managed AI services: monitored and supported | lumic"
-description: "The managed part is simple. lumic checks each agent every day and keeps the logs, then sends a report each month on how it went. Managed AI from $250 to $5,000 a month, depending on scope."
+description: "Who looks after your AI once it’s live? With Managed AI, lumic checks it every day, fixes what breaks and sends you a report each month."
 canonical: https://get-lumic.com/managed-ai/
 last_updated: 2026-12-12
 ---
 
-> The managed part is simple. lumic checks each agent every day and keeps the logs, then sends a report each month on how it went. Managed AI from $250 to $5,000 a month, depending on scope.
+> Who looks after your AI once it’s live? With Managed AI, lumic checks it every day, fixes what breaks and sends you a report each month.
 
 Source: https://get-lumic.com/managed-ai/ | Contact: hello@get-lumic.com or (618) 979-6837
 
@@ -577,13 +587,13 @@ Managed AI is what happens after [the consulting](https://get-lumic.com/ai-consu
 
 ## A team that stays on, every month.
 
-Each agent does one role, such as AP clerk, payroll, or month-end entries, on its own dedicated computer. Once it is live, lumic runs it for a monthly fee.
+Where does the agent work? On its own computer, doing one job. By default, a person on your team approves each entry before it posts.
 
 ### Watched every day, with a report each month.
 
 The managed part is simple. Once an agent is live, lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. When your team is ready, the same team builds the agent for another job.
 
-A report each month on how it went. A person on your team approves anything before it posts.
+lumic checks the agent daily and sends you a report each month.
 
 - Each managed agent Covered
 - Watching Every day
@@ -603,19 +613,19 @@ Changes ship after hours, when nobody is working in the system. Before the day s
 
 ### A watchdog on every app.
 
-It checks each app around the clock and restarts what stops. If the watchdog itself goes quiet, an outside alarm goes off.
+How do you know if an app stopped overnight? A watchdog checks it day and night and starts it again if it stops. A separate alarm tells lumic if the watchdog stops.
 
 ### Feedback and Updates, inside the dashboard.
 
-Every lumic dashboard has Send feedback and an Updates page with plain-word release notes.
+If you spot a problem, use Send feedback on the dashboard you’re looking at. Open Updates on that same dashboard to see what’s changed.
 
 ### A support desk with ticket numbers.
 
-Every request gets a number and an owner. A ticket closes when the fix is live in your system.
+If you need to follow up, use the number on your ticket. One person owns it until the fix is running in your system.
 
 ## AI looks simple from the outside. It takes upkeep underneath.
 
-An agent depends on connections, rules and checks. The work around it changes: a vendor sends a new bill layout, a system updates its screens, a new kind of exception comes up. AI models improve too. Left alone, an agent drifts; kept up, it gets better.
+What happens when a vendor changes the layout of a bill? Someone has to check that the agent can still find the right amount. The same goes for a software update that moves a field your staff uses.
 
 - Instead of → With lumic
 - A tool that breaks when a system changes → Watched daily, logged, fixed and upgraded by lumic
@@ -627,49 +637,49 @@ An agent depends on connections, rules and checks. The work around it changes: a
 
 Any agent can be paused, or its access revoked, at any time.
 
-### A person approves every entry.
+### Who approves the work
 
-The agent prepares each entry. A person on your team checks it and approves it before anything posts, and the final post stays in your hands.
+Your team picks who can sign off. By default, the agent leaves the entry in draft until that person has checked it and approved it for posting.
 
 ### An approval queue for every entry.
 
-Each entry the agent prepares waits in an approval queue, ready for a person to approve.
+What does a person see in the approval queue? The entries the agent has prepared, ready for someone on your team to check and approve.
 
 ### A log of every action.
 
-Every action an agent takes is logged: what it did, and who approved it.
+You can look up a bill in the log later to see exactly what the agent did and who approved it.
 
 ### The monthly retainer.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
 
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
 [Book a call to talk real pricing](https://cal.com/lumic/20-minute-call) [See pricing](https://get-lumic.com/pricing/)
 
 - At a glance
-- Managed AI Monthly, by scope
-- The build One-time, in the proposal
+- Managed AI Monthly retainer
+- The build Own rate, billed separately
 
 ## Managed AI services for St. Louis businesses.
 
-lumic is based in St. Louis. Its FDEs come on site across [Greater St. Louis](https://get-lumic.com/st-louis/), in Missouri and the Metro East, to build each agent, then keep it working every month: watched every day, logged, fixed and upgraded. Outside Greater St. Louis, lumic works remotely, and no on-site visit is needed.
+lumic is based in St. Louis. Its FDEs come on site across [Greater St. Louis](https://get-lumic.com/st-louis/), in Missouri and the Metro East, to build each agent, then keep it working every month: watched every day, logged, fixed and upgraded. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ## Managed AI, in plain answers.
 
-### What is a managed AI agent?
+### What does lumic do for you once an AI agent goes live?
 
-An AI agent that lumic built for one job and runs for a monthly fee. The managed part is simple. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves anything before it posts.
+An AI agent that lumic built for one job and runs. The managed part is simple. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves anything before it posts. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
-### Can an agent be paused?
+### Can you stop the agent if something goes wrong?
 
 Yes. Any agent can be paused, or its access revoked, at any time.
 
 ### What does the retainer cost?
 
-Managed AI from $250 to $5,000 a month, depending on scope. The build is a separate, one-time cost, priced in the written proposal. These figures are starting points, not quotes. Details: [Pricing](https://get-lumic.com/pricing/).
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Managed AI from $250 to $5,000 a month, depending on scope. These figures are starting points, not quotes. Details: [Pricing](https://get-lumic.com/pricing/).
 
 ## Related
 
@@ -688,7 +698,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -700,13 +710,13 @@ A written proposal. What lumic would build, the timeline, and the cost.
 ---
 
 ---
-title: "lumic | AI consulting for businesses, St. Louis and remote"
-description: "Hire lumic by the hour to see where AI fits your business, on a video call or in your office. Start with a free 20-minute call. A build is optional."
+title: "AI consulting for businesses, St. Louis and remote | lumic"
+description: "What could your staff get done with an hour of an engineer’s time? Bring a job you do by hand to a video call. There’s no obligation to buy a build."
 canonical: https://get-lumic.com/ai-consulting/
 last_updated: 2026-12-12
 ---
 
-> Hire lumic by the hour to see where AI fits your business, on a video call or in your office. Start with a free 20-minute call. A build is optional.
+> What could your staff get done with an hour of an engineer’s time? Bring a job you do by hand to a video call. There’s no obligation to buy a build.
 
 Source: https://get-lumic.com/ai-consulting/ | Contact: hello@get-lumic.com or (618) 979-6837
 
@@ -734,7 +744,7 @@ In an evaluation, lumic looks at how one process really runs, or the whole back 
 
 ### Working sessions
 
-Bring a problem. An engineer works through it with your team on a video call, or sits beside them for a day. On-site work is $1,500 a day in Greater St. Louis, credited toward phase one if a build follows.
+Anywhere in the United States, you can bring an engineer into a video call to work through a job with you.
 
 [Pricing](https://get-lumic.com/pricing/)
 
@@ -748,30 +758,30 @@ Your team learns to use AI on the work they already do, with an engineer beside 
 
 ### Which job is worth automating?
 
-The job that takes the most hours by hand, and where a mistake costs the most.
+Look for the work that takes your staff the most time by hand. What would it cost to get one entry wrong?
 
 ### Does it work with the systems the team already runs?
 
-Whether that’s an ERP, accounting software, email, spreadsheets or cloud apps: what the agent would read, and what it would enter.
+Where does an order come in, and where does your staff enter it? That tells the engineer what the agent would read and write in your ERP, accounting software, email, spreadsheets or cloud apps.
 
 ### Who approves what the agent does?
 
 Where the approval step goes, and who on your team checks each entry before anything posts.
 
-### What does it cost, and how long does it take?
+### How much time and money should you set aside for the build?
 
-The build, the timeline, and the monthly fee to keep it working, in writing.
+Before you agree to the build, you’ll see what it costs and how long it will take, in writing.
 
 ## Based in St. Louis. On site in person.
 
-lumic’s FDEs come on site across Greater St. Louis, Missouri and Illinois. Outside Greater St. Louis, lumic works remotely, and no on-site visit is needed.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 - [AI consultant in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
 - [After the evaluation: AI implementation](https://get-lumic.com/ai-implementation/)
 - [How to implement AI in a small business](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/)
 - [How to choose an AI implementation partner](https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/)
 
-## Is lumic an AI consulting firm for ERP automation?
+## Can lumic help you automate work in your ERP?
 
 Yes, with one difference: lumic builds what it recommends. lumic is a Forward Deployed Engineering firm for small and mid-size businesses. Its engineers map one job in your ERP or accounting system, build an AI agent for that job, and keep it working every month. The systems are listed on [AI for ERP: systems lumic works with](https://get-lumic.com/systems/). A person on your team approves before anything posts.
 
@@ -780,16 +790,16 @@ Yes, with one difference: lumic builds what it recommends. lumic is a Forward De
 - Does the ERP have to be replaced or upgraded? → No. The agent works inside the system you already run.
 - What if the ERP has no API? → The agent works through the screens your team uses. See [ERP with no API](https://get-lumic.com/systems/no-api/).
 - Who approves the agent’s work? → A person on your team, before anything posts.
-- Who keeps it working? → lumic, under Managed AI. Managed AI from $250 to $5,000 a month, depending on scope.
+- Who keeps it working? → lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Managed AI from $250 to $5,000 a month, depending on scope.
 - Does the firm have to be local? → No. lumic is based in St. Louis and works remotely with businesses anywhere in the United States, from recorded workflow sessions. See [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
-Use the AI built into your ERP where it covers the job. A custom agent fits when your edition is not covered, the job crosses two systems, or the rule is specific to your business.
+Can the AI in your ERP already do the job? Use it if you can. A custom agent may help if your edition doesn’t include that feature, you work across two systems or you have a rule of your own.
 
 ## AI consulting, in plain answers.
 
 ### How does hourly consulting work?
 
-You book a block of time. An engineer joins your video call, or comes to your office, and works through the questions you brought. You leave with written notes on what was decided.
+What could your staff get done with an hour of an engineer’s time? Bring a job you do by hand to a video call. You’ll get the notes in writing.
 
 ### Do I have to hire lumic to build afterward?
 
@@ -797,11 +807,11 @@ No. Plenty of teams only want the evaluation. If a build makes sense, lumic writ
 
 ### Does lumic only work in St. Louis?
 
-lumic is based in St. Louis and goes on site across Greater St. Louis. Everywhere else in the United States, the work happens over video, from recorded sessions of how your team does the job.
+No. You can work with lumic by video anywhere in the United States. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
-### What does the on-site day cost?
+### What will you pay for a day with an engineer?
 
-On-site work $1,500/day, credited toward phase one. The consultation before it is free. Details: [Pricing](https://get-lumic.com/pricing/).
+The consultation before it is free. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Details: [Pricing](https://get-lumic.com/pricing/).
 
 Start with the free stack evaluation. If nothing’s worth replacing, lumic will tell you that too.
 
@@ -817,7 +827,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -839,7 +849,7 @@ last_updated: 2026-12-12
 
 Source: https://get-lumic.com/software-license-replacement/ | Contact: hello@get-lumic.com or (618) 979-6837
 
-# Which software licenses still earn their keep?
+# Replacing expensive software licenses with custom solutions.
 
 Before you renew, compare the annual license fee with what it would cost to build and maintain the features your team uses.
 
@@ -853,13 +863,13 @@ Send lumic the software and licenses your team pays for. You get a written revie
 
 ## How a replacement starts
 
-The 20‑minute call and written review of your software list are free. Paid work starts when you book a working session by the hour or an on-site day.
+The 20‑minute call and written review of your software list are free. Paid work starts when you book a working session by the hour or an on-site day. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 If something should be rebuilt, the written proposal puts the build cost beside what the license costs each year. You decide from there.
 
 - [Start with consulting by the hour](https://get-lumic.com/ai-consulting/)
 
-## Replacing expensive software licenses with custom solutions.
+## Which software licenses still earn their keep?
 
 Good candidates are add-on modules, per-seat subscriptions and single-purpose tools your team only half uses. Your ERP or accounting system stays where it is. The custom software works with whatever you already run: [systems lumic works with](https://get-lumic.com/systems/).
 
@@ -904,7 +914,7 @@ You’ll see who owns what in the written proposal, before anything starts. If y
 
 ## After the build
 
-Custom software needs someone watching it. lumic checks it every day under Managed AI, which runs from $250 to $5,000 a month depending on scope. That’s a real number to set against the license you’re dropping, so lumic puts both on the page before you commit.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Managed AI from $250 to $5,000 a month, depending on scope. Compare both costs with your annual license renewal.
 
 - [Managed AI](https://get-lumic.com/managed-ai/)
 - [Pricing](https://get-lumic.com/pricing/)
@@ -921,7 +931,7 @@ No, lumic leaves your ERP alone. It’s the add-on licenses, per-seat subscripti
 
 ### What does consulting cost?
 
-A day on site is $1,500, and that counts toward phase one if you build. The 20-minute call before it is free.
+The 20-minute call is free. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 ### Can lumic just advise, without building anything?
 
@@ -956,7 +966,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -1033,7 +1043,7 @@ Stock inquiries read as they arrive, checked for the details your team requires,
 
 ### A setup fee, then monthly.
 
-A setup fee, then a monthly fee, quoted per job. No per-use charge.
+How much of the bill is for setup? You’ll see that rate for each job in your proposal. Once the job is running, the retainer is what you pay each month.
 
 The setup has a start date and an end date: lumic writes your file, installs the job on your AI assistant, and tests it on real work with your team. The monthly fee keeps the package current as your systems and AI models change.
 
@@ -1058,7 +1068,7 @@ Packages are built for agents that load skills and plugins. lumic confirms the f
 
 ### What does it cost?
 
-A setup fee, then a monthly fee, quoted per job. There is no per-use charge. Details: [Pricing](https://get-lumic.com/pricing/).
+If you already use an AI assistant, what would it cost to give it one more job? Each job has a setup rate of its own. After that, you pay a monthly retainer. There’s no per-use charge. Details: [Pricing](https://get-lumic.com/pricing/).
 
 ## Related
 
@@ -1077,7 +1087,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -1090,12 +1100,12 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 title: "AI consulting, custom builds and Managed AI | lumic"
-description: "AI consulting, back-office automation and software license replacement for small and midsize businesses. Managed AI from $250 to $5,000 a month, depending on scope."
+description: "Which jobs are worth automating? Talk them through with an engineer at lumic, from the first hour of consulting to the build and ongoing support."
 canonical: https://get-lumic.com/services/
 last_updated: 2026-12-12
 ---
 
-> AI consulting, back-office automation and software license replacement for small and midsize businesses. Managed AI from $250 to $5,000 a month, depending on scope.
+> Which jobs are worth automating? Talk them through with an engineer at lumic, from the first hour of consulting to the build and ongoing support.
 
 Source: https://get-lumic.com/services/ | Contact: hello@get-lumic.com or (618) 979-6837
 
@@ -1107,7 +1117,7 @@ A customer emails an order. How many times does someone type in the same part nu
 
 ## Consulting, training and evaluations.
 
-Hire lumic’s FDEs by the hour, on a video call or in your office, for an evaluation, working sessions or team training. A build is optional.
+Want a second opinion on a job before you build anything? Book an engineer by the hour for an evaluation, a working session or team training by video. You can stop there.
 
 - [AI consulting by the hour](https://get-lumic.com/ai-consulting/)
 
@@ -1117,11 +1127,11 @@ Below are jobs lumic can automate in the systems your staff already knows. If yo
 
 ## AI workflow automation: custom AI agents
 
-Each agent does one job end to end, the same records a person would key. lumic’s FDEs start beside the person who does it today, then build the agent around how the work is really done.
+Ask the person who enters the order to show you every step. That’s where lumic’s engineers start. They build one agent to do that job, down to the records your staff would enter by hand.
 
 ### Order desk and customer service
 
-The agent reads each purchase order and customer email, drafts the sales order and the reply. A person checks each one and sends it.
+Do you type up a sales order every time a purchase order comes in by email? An agent can read both the email and the purchase order, leaving you a draft sales order and a reply to check and send.
 
 - Orders and replies drafted
 - A person sends every reply
@@ -1130,14 +1140,14 @@ The agent reads each purchase order and customer email, drafts the sales order a
 
 ### Ask your data
 
-An AI assistant answers questions from your ERP, email and files, and drafts entries for a person to approve.
+How much did the customer pay last time? An AI assistant can look that up in your ERP, email and files. It can also draft an entry for you to approve.
 
 - Plain-English questions
 - A person approves each entry
 
 ### AI agent skills
 
-A lumic job, packaged for the AI assistant your team already uses: the written procedure, the tools when the job needs them, and the approval steps.
+What would it take to give your AI assistant one of these jobs? lumic writes out the steps, supplies any tools the job needs and sets out what a person has to approve.
 
 - A setup fee, then a monthly fee
 - A person approves what matters
@@ -1146,18 +1156,18 @@ A lumic job, packaged for the AI assistant your team already uses: the written p
 
 ## Automations, integrations and dashboards
 
-Each automation runs inside the tools your team already uses: an ERP, accounting software, email, spreadsheets or cloud apps. No new system to learn, and no new software seats.
+Your staff can keep working in the same ERP, accounting software, email, spreadsheets and cloud apps. There’s no new system to learn and no need to buy more seats.
 
 ### Workflow automation
 
-The steps between people and systems, done for them: reading a document, matching it, routing it for approval, and filing the result.
+How often does someone copy the same information from an email to a spreadsheet and then into another system? An AI agent can carry it through, flag exceptions and leave approvals with your team.
 
 - Approval queues
 - A log of every step it takes
 
 ### System connections
 
-A live connection to the systems the work touches, so the same record is never typed twice.
+Do your staff enter an order in one system and type it all over again in another? A live connection lets them enter it once.
 
 - Reads and enters the same records a person would
 - No new software seats
@@ -1173,7 +1183,7 @@ Vendor bills, remittances and ACH detail, purchase orders and customer emails: r
 
 ### Live dashboards
 
-Sales and margin, receivables, purchasing, job costing and consolidated financials, read live from your ERP. No more morning export. Dashboards only read.
+Do you start the morning with an ERP export? A read-only dashboard shows sales and margin, receivables, purchasing, job costs and consolidated financials as they stand now.
 
 - Live, on your own data
 - Nothing posts from a dashboard
@@ -1182,22 +1192,22 @@ Sales and margin, receivables, purchasing, job costing and consolidated financia
 
 ## Back office
 
-Pick the job that takes the most hours. Each agent does one back-office job end to end, and a person approves before anything posts.
+Start with the job that takes your staff the most time. Give the agent that one job and have someone check its work before it posts.
 
 ### AP automation
 
-The agent reads each vendor bill from email, matches it to the purchase order ( [invoice-to-PO matching](https://get-lumic.com/services/ap-automation/po-matching/)), and flags a price difference before anyone pays. A person approves it, and nobody retypes it.
+The agent reads the bill from email and checks it against the purchase order.
 
 Runs in: the inbox and accounting software
 
-- Vendor bills and PO matching
+- [Invoice-to-PO matching](https://get-lumic.com/services/ap-automation/po-matching/)
 - A person approves each entry
 
 [AP automation](https://get-lumic.com/services/ap-automation/)
 
 ### Cash receipts and collections
 
-Remittances and ACH detail, read and keyed into the ERP. Collections emails and statements drafted from live aging, ready when the day starts.
+Which customers still owe you money this morning? The agent enters remittance and ACH details in your ERP and uses the current aging report to draft statements and collection emails.
 
 Runs in: the ERP and the bank
 
@@ -1208,7 +1218,7 @@ Runs in: the ERP and the bank
 
 ### Payroll preparation
 
-The agent prepares the payroll entries, and the controller approves them.
+Your controller can check the payroll journal entry against the original reports before posting. The agent has already gone through it line by line.
 
 Runs in: payroll and accounting software
 
@@ -1218,7 +1228,7 @@ Runs in: payroll and accounting software
 
 ### Month-end close entries
 
-An agent prepares the month-end entries, and the controller approves them before anything posts.
+By the time the controller opens the books, the recurring month-end entries are ready to check. The agent prepares them and leaves them for the controller to post.
 
 Runs in: the ERP
 
@@ -1226,13 +1236,13 @@ Runs in: the ERP
 
 [Month-end close](https://get-lumic.com/services/month-end-close/)
 
-Custom AI is not only for accounting. lumic builds agents for production, purchasing, the order desk and freight, and joins systems that were never built to talk. If a person does it by hand every day, it is a candidate.
+What happens to an order after your customer places it? lumic can carry the details from the order desk through purchasing, production and freight, even if those systems don’t talk to one another.
 
 [See the full portfolio](https://get-lumic.com/portfolio/)
 
 ## Managed AI: a team behind every build.
 
-lumic builds each agent on site, one job at a time, then runs it on a dedicated computer and keeps it working for a monthly fee. A person on your team approves anything before it posts.
+Where does the agent work? On its own computer, doing one job. By default, a person on your team approves each entry before it posts.
 
 ### Built on site, then kept working.
 
@@ -1249,11 +1259,11 @@ The team starts beside yours and watches the job done by hand: the screens, the 
 
 ### Free consultation.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
-
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -1262,8 +1272,8 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - At a glance
 - Consultation Free
 - On-site work $1,500/day
-- The build One-time, in the proposal
-- Running and support Monthly
+- The build Own rate, billed separately
+- Managed AI Monthly retainer
 
 ## Related
 
@@ -1282,7 +1292,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -1411,7 +1421,7 @@ lumic’s FDEs set up AP automation on site across Greater St. Louis, including 
 
 ### How long does it take to go live?
 
-Weeks, not quarters. After the on-site day, lumic builds and tests the agent in your systems, then it goes live and lumic keeps it working.
+For a single job, it may be a matter of weeks. Your written proposal gives you the rate for the build and the dates your team can plan around.
 
 ### Who approves each bill?
 
@@ -1423,7 +1433,7 @@ The accounting software or ERP, the email inbox and the system that holds the pu
 
 ### Is lumic accounts payable automation software?
 
-No. There is no license to buy and nothing to migrate. lumic builds the agent into the accounting software and PO system a team already runs, then runs it as a service for a monthly fee.
+No. There is no license to buy and nothing to migrate. lumic builds the agent into the accounting software and PO system a team already runs, then runs it as a service. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 ### Does lumic’s AP agent use machine learning?
 
@@ -1431,11 +1441,11 @@ Yes. A machine-learning model reads each vendor bill, and the agent checks the m
 
 ### Free consultation.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
-
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -1444,8 +1454,8 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - At a glance
 - Consultation Free
 - On-site work $1,500/day
-- The build One-time, in the proposal
-- Running and support Monthly
+- The build Own rate, billed separately
+- Managed AI Monthly retainer
 
 ## Related
 
@@ -1464,7 +1474,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -1575,11 +1585,11 @@ The person on your team who approves bills today. By default, the agent only pre
 
 ### Free consultation.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
-
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -1588,8 +1598,8 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - At a glance
 - Consultation Free
 - On-site work $1,500/day
-- The build One-time, in the proposal
-- Running and support Monthly
+- The build Own rate, billed separately
+- Managed AI Monthly retainer
 
 ## Related
 
@@ -1607,7 +1617,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -1722,11 +1732,11 @@ Yes, in draft. Dunning means the reminder emails and statements that go to past-
 
 ### Free consultation.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
-
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -1735,8 +1745,8 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - At a glance
 - Consultation Free
 - On-site work $1,500/day
-- The build One-time, in the proposal
-- Running and support Monthly
+- The build Own rate, billed separately
+- Managed AI Monthly retainer
 
 ## Related
 
@@ -1753,7 +1763,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -1796,6 +1806,14 @@ It builds the payroll journal entry with posting rules drawn from your own poste
 ### The controller posts it.
 
 The controller reviews the entry and posts it with one click. By default, nothing is written to the books before that click.
+
+Payroll systems lumic works with
+
+- Paylocity
+- ADP
+- Paychex
+- Gusto
+- UKG
 
 ## Every line checked before anyone posts.
 
@@ -1845,11 +1863,11 @@ When a pay period reaches back into the previous month, the agent builds the acc
 
 ### Free consultation.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
-
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -1858,8 +1876,8 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - At a glance
 - Consultation Free
 - On-site work $1,500/day
-- The build One-time, in the proposal
-- Running and support Monthly
+- The build Own rate, billed separately
+- Managed AI Monthly retainer
 
 ## Related
 
@@ -1877,7 +1895,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -1920,6 +1938,8 @@ It prepares the recurring entries and runs the tie-outs before anything is appro
 ### The controller posts.
 
 Every entry lands unposted. The controller reviews each one and posts it. Posting stays a human action, every month.
+
+- [Month-End Red Flags Service Firms Usually Miss](https://get-lumic.com/resources/month-end-red-flags/)
 
 ## The entries a controller builds by hand every month.
 
@@ -1969,11 +1989,11 @@ A live income statement, consolidated where there is more than one company, show
 
 ### Free consultation.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
-
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -1982,8 +2002,8 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - At a glance
 - Consultation Free
 - On-site work $1,500/day
-- The build One-time, in the proposal
-- Running and support Monthly
+- The build Own rate, billed separately
+- Managed AI Monthly retainer
 
 ## Month-End Red Flags Service Firms Usually Miss
 
@@ -2007,7 +2027,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -2154,11 +2174,11 @@ The ERP or accounting software your team already runs, and the spreadsheets and 
 
 ### Free consultation.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
-
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -2167,8 +2187,8 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - At a glance
 - Consultation Free
 - On-site work $1,500/day
-- The build One-time, in the proposal
-- Running and support Monthly
+- The build Own rate, billed separately
+- Managed AI Monthly retainer
 
 ## Related
 
@@ -2185,7 +2205,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -2279,11 +2299,11 @@ Yes. The agent drafts each sales order in your systems from the purchase order, 
 
 ### Free consultation.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
-
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -2292,8 +2312,8 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - At a glance
 - Consultation Free
 - On-site work $1,500/day
-- The build One-time, in the proposal
-- Running and support Monthly
+- The build Own rate, billed separately
+- Managed AI Monthly retainer
 
 ## Related
 
@@ -2312,7 +2332,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -2370,6 +2390,8 @@ Runs in: the ERP and the inbox
 
 - Drafts from live aging
 - A person sends every one
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 ## More in production.
 
@@ -2507,7 +2529,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -2531,7 +2553,7 @@ Source: https://get-lumic.com/how-lumic-works/ | Contact: hello@get-lumic.com or
 
 # How lumic works: Forward Deployed Engineers, one job at a time.
 
-lumic starts with [AI consulting by the hour](https://get-lumic.com/ai-consulting/), on a video call or in your office. Then its Forward Deployed Engineers (FDEs), engineers with finance backgrounds, build AI into one job at a time and keep it working. Where a costly license only does one job, the build can be a custom replacement: see [software license replacement](https://get-lumic.com/software-license-replacement/).
+lumic starts with [AI consulting by the hour](https://get-lumic.com/ai-consulting/) on a video call. Then its Forward Deployed Engineers (FDEs), engineers with finance backgrounds, build AI into one job at a time and keep it working. Where a costly license only does one job, the build can be a custom replacement: see [software license replacement](https://get-lumic.com/software-license-replacement/).
 
 Last reviewed: December 2026
 
@@ -2541,7 +2563,7 @@ Last reviewed: December 2026
 
 Where
 
-Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere else in the United States remotely, from recorded workflow sessions.
+Based in St. Louis, Missouri. An engineer can join you by video anywhere in the United States.
 
 Who it is for
 
@@ -2553,7 +2575,7 @@ lumic works with the ERP, accounting, email and spreadsheet tools a team already
 
 Pricing
 
-Free consultation. On-site work $1,500/day, credited toward phase one. The build is a separate, one-time cost, priced in the written proposal. Managed AI from $250 to $5,000 a month, depending on scope.
+Free consultation. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Managed AI from $250 to $5,000 a month, depending on scope.
 
 ## What lumic is for, in short.
 
@@ -2569,29 +2591,29 @@ lumic starts with a free 20‑minute call about the work you want help with and 
 
 ### AI consulting by the hour.
 
-lumic consults by the hour, on video or in your office, and writes down a plain answer on each tool you pay for. In Greater St. Louis, lumic’s FDEs work beside your team for a day; everywhere else, your team records the work on screen.
+You can book an engineer by the hour for a video call anywhere in the United States.
 
 - [AI consulting by the hour](https://get-lumic.com/ai-consulting/)
 
 ### The build.
 
-lumic builds custom replacements for the software licenses that cost too much, and works with the systems you run. lumic also builds the agents, automations and dashboards inside your systems and sets up the approval step. Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.
+Before you start relying on it, put the software through a day’s work. Your team checks the results and makes sure the right person can approve each entry.
 
 - [Replacing software licenses](https://get-lumic.com/software-license-replacement/) [Custom builds](https://get-lumic.com/ai-implementation/)
 
 ### Managed AI.
 
-lumic checks the software every day and sends a report each month, under Managed AI. lumic keeps the logs and uses them to improve the agent. It fixes anything that breaks and upgrades it when better models come out. A person on your team approves what matters.
+lumic checks the agent daily and sends you a report each month.
 
 - [Managed AI](https://get-lumic.com/managed-ai/)
 
 ## On site or remote?
 
-Both follow the same path, and only the mapping step differs. The build, the approval step and the monthly upkeep are the same either way. See [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+You can work with lumic by video anywhere in the United States. See the on-site review and travel terms for a visit to your office. The build, the approval step and the monthly upkeep are the same either way. See [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ## An agent on the job, and a team behind it.
 
-Each agent does one role, such as AP clerk, payroll or month-end entries, on its own dedicated computer. Once it is live, lumic runs it for a monthly fee. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out, and you’ll get a report each month on how it went.
+Each agent does one role, such as AP clerk, payroll or month-end entries, on its own dedicated computer. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out, and you’ll get a report each month on how it went.
 
 ### One job at a time.
 
@@ -2600,7 +2622,7 @@ The team starts beside yours and watches the job done by hand: the screens, the 
 - AI agents
 - System connections
 - Approval queues
-- Dashboards
+- Read-only dashboards
 - Workflow redesign
 - Every deployment covers
 - One job, mapped with your team
@@ -2615,7 +2637,7 @@ The team starts beside yours and watches the job done by hand: the screens, the 
 
 ### The final post stays with your team.
 
-An agent prepares the work. The people on your team who know it approve it before it posts. Dashboards only read.
+Your team picks who can sign off. By default, the agent leaves the entry in draft until that person has checked it and approved it for posting.
 
 ### It touches only its job.
 
@@ -2627,7 +2649,7 @@ Each agent works on its own dedicated computer, wherever fits your business, und
 
 ### It makes the entry itself.
 
-The agent enters the work in your systems, the same records a clerk would key. A person approves it, and nobody retypes it.
+Every time a bill came in, the clerk had to enter it in two systems. The accounts payable agent now does both entries once the clerk approves the bill.
 
 lumic builds it, and keeps it working.
 
@@ -2641,11 +2663,11 @@ lumic builds it, and keeps it working.
 
 lumic’s FDEs have finance backgrounds. They don’t just deploy agents; they know which back-office jobs are worth automating because they’ve done them.
 
-Every engagement is run by FDEs with finance training, backed by a bench of agents that do the volume.
+A senior engineer leads each engagement.
 
 ### Finance people who code.
 
-Most FDE teams are engineers who learn finance on the job. lumic’s team knows the work: it has done these back-office jobs by hand, then built the agents that do them.
+The engineers who built lumic’s accounts payable and month-end agents used to do that work by hand.
 
 ### Where lumic fits, and where it does not.
 
@@ -2653,13 +2675,13 @@ lumic fits a business with people doing repetitive work by hand, that wants it d
 
 ### Finance first. Engineers second.
 
-lumic’s leadership is finance trained and based in St. Louis. They have done these back-office jobs by hand, so they know which ones are worth automating. Senior people lead every engagement, on site, from scoping to support.
+lumic’s leadership is finance trained and based in St. Louis. They have done these back-office jobs by hand, so they know which ones are worth automating. Senior people lead every engagement from scoping to support.
 
 CG
 
 ### Christian Gonzenbach
 
-Forward Deployed Engineer. Finance trained. Designed the AP, payroll and month-end agents lumic builds, and reviews their work before it goes live.
+Finance-trained, Christian designed lumic’s accounts payable, payroll and month-end agents. He reviews each agent’s work before it goes live.
 
 [LinkedIn](https://www.linkedin.com/in/christian-gonzenbach/)
 
@@ -2667,7 +2689,7 @@ JW
 
 ### Joshua Wittenauer, CFP®
 
-Forward Deployed Engineer. CFP®, corporate-finance trained, with Power BI and SQL by trade. Leads lumic’s AI-agent work and how each agent handles client data.
+Joshua trained in corporate finance. He leads development of lumic’s AI agents and oversees how they handle client data.
 
 [LinkedIn](https://www.linkedin.com/in/joshua-wittenauer-890339191/)
 
@@ -2688,7 +2710,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -2732,7 +2754,7 @@ The person who does the job records the screen while doing it, the way it is rea
 
 ### A written proposal.
 
-It says what lumic would build, the timeline and the cost.
+The proposal sets out what lumic would build and how long it would take. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 ### The build.
 
@@ -2751,7 +2773,7 @@ lumic’s Forward Deployed Engineers (FDEs) work from those recordings instead o
 ## Remote or on site: what changes, and what stays the same?
 
 - Step → Remote → On site
-- Where → Anywhere in the United States → Greater St. Louis, Missouri and Illinois
+- Where → Anywhere in the United States → Greater St. Louis or elsewhere by request
 - How the job is mapped → A few hours of recorded workflow sessions → An FDE works beside your team for the day
 - Who builds it → lumic’s FDEs → lumic’s FDEs
 - Where the agent works → Inside the systems you already run, under its own login → The same
@@ -2759,9 +2781,11 @@ lumic’s Forward Deployed Engineers (FDEs) work from those recordings instead o
 - Record of the work → Every action is logged → The same
 - After go-live → Watched daily, logged, fixed and upgraded by lumic → The same
 
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
 ## Which jobs fit remote delivery?
 
-Work that is done on a screen can be recorded on a screen. That covers most back-office jobs lumic automates. A business in Greater St. Louis can still choose an on-site day: see [AI automation in St. Louis](https://get-lumic.com/st-louis/ai-automation/).
+Work that is done on a screen can be recorded on a screen. That covers most back-office jobs lumic automates. See [AI automation in St. Louis](https://get-lumic.com/st-louis/ai-automation/).
 
 ### [Vendor bills and PO matching.](https://get-lumic.com/services/ap-automation/)
 
@@ -2817,13 +2841,13 @@ You’ll get a report each month on how it went, with more on the [Managed AI](h
 
 ## Based in St. Louis. Working with businesses anywhere in the United States.
 
-lumic is a Forward Deployed Engineering firm based in St. Louis, Missouri. Its FDEs have finance backgrounds and build one back-office AI agent at a time. In Greater St. Louis, on both sides of the river, they work on site. Everywhere else in the United States, they work remotely from recorded workflow sessions.
+lumic is a Forward Deployed Engineering firm based in St. Louis, Missouri. Its FDEs have finance backgrounds and build one back-office AI agent at a time.
 
 ## Remote AI automation, in plain answers.
 
 ### Does lumic need to visit in person?
 
-No. For a remote client, lumic maps the job from screen recordings instead of a visit, then builds the agent and stays in touch through the build. Businesses in Greater St. Louis can still book an on-site day.
+No. A few hours of screen recordings let the engineer follow the work without coming to your office. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ### What does your team need to record?
 
@@ -2843,7 +2867,7 @@ No. lumic does not sell software for you to configure. Its FDEs build the agent 
 
 ### Where is lumic based?
 
-In St. Louis, Missouri. lumic works on site across Greater St. Louis, including the Metro East in Illinois, and remotely with businesses anywhere else in the United States.
+In St. Louis, Missouri. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ## Related
 
@@ -2862,7 +2886,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -2953,7 +2977,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -2966,37 +2990,40 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 title: "Pricing: custom AI implementation and managed AI | lumic"
-description: "Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope."
+description: "Where would you like to start? The first 20 minutes are free. See what a day with an engineer costs and what goes toward the build."
 canonical: https://get-lumic.com/pricing/
 last_updated: 2026-12-12
 ---
 
-> Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope.
+> Where would you like to start? The first 20 minutes are free. See what a day with an engineer costs and what goes toward the build.
 
 Source: https://get-lumic.com/pricing/ | Contact: hello@get-lumic.com or (618) 979-6837
 
 # Pricing, in plain numbers.
 
-Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope. These figures are starting points, not quotes.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
-[Book a call to talk real pricing](https://cal.com/lumic/20-minute-call) The figures
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
+
+Managed AI from $250 to $5,000 a month, depending on scope.
+
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) What’s included
 
 ## Starting prices, before the proposal.
 
-Each figure is where a conversation starts. The written proposal sets the price of the build.
+You’ll get a price in writing before the build starts. See what a day with an engineer costs and what you’ll pay each month after launch.
 
 ### Consultation
 
-Free. A 20‑minute call.
+Free consultation. What does your team still do by hand? Start there on a 20-minute call with an engineer.
 
 - You walk the team through the work your people do by hand
 
 ### The on-site day
 
-On-site work $1,500/day, credited toward phase one.
+On the review day, show the engineer how the work gets done. Which screens do you use? Where do you have to stop and check the figures?
 
-- lumic’s FDEs at your place of business
-- Maps the job, the systems and the data
+[On-site consulting](https://get-lumic.com/ai-consulting/)
 
 ### Managed AI
 
@@ -3005,13 +3032,13 @@ Managed AI from $250 to $5,000 a month, depending on scope.
 Watched every day, with a report each month.
 
 - lumic runs and supports the agents
-- A person approves every entry
+- By default, your team approves each entry
 
 [Managed AI](https://get-lumic.com/managed-ai/)
 
 ### A job installed on your own AI
 
-A setup fee, then a monthly fee, quoted per job.
+If you already use an AI assistant, what would it cost to give it one more job? Each job has a setup rate of its own. After that, you pay a monthly retainer.
 
 - Packaged for the AI assistant your team already uses
 - A person approves what matters
@@ -3022,7 +3049,7 @@ Before any build, you can hire lumic for [AI consulting by the hour](https://get
 
 ### What the monthly fee covers.
 
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -3055,7 +3082,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -3167,11 +3194,11 @@ lumic builds it, and keeps it working.
 
 ### Free consultation.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
-
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -3180,8 +3207,8 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - At a glance
 - Consultation Free
 - On-site work $1,500/day
-- The build One-time, in the proposal
-- Running and support Monthly
+- The build Own rate, billed separately
+- Managed AI Monthly retainer
 
 ## Related
 
@@ -3200,7 +3227,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -3312,11 +3339,11 @@ lumic builds it, and keeps it working.
 
 ### Free consultation.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
-
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -3325,8 +3352,8 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - At a glance
 - Consultation Free
 - On-site work $1,500/day
-- The build One-time, in the proposal
-- Running and support Monthly
+- The build Own rate, billed separately
+- Managed AI Monthly retainer
 
 ## Related
 
@@ -3345,7 +3372,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -3459,11 +3486,11 @@ lumic builds it, and keeps it working.
 
 ### Free consultation.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
-
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -3472,8 +3499,8 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - At a glance
 - Consultation Free
 - On-site work $1,500/day
-- The build One-time, in the proposal
-- Running and support Monthly
+- The build Own rate, billed separately
+- Managed AI Monthly retainer
 
 ## Month-End Red Flags Service Firms Usually Miss
 
@@ -3498,7 +3525,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -3511,24 +3538,24 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 title: "St. Louis AI automation firm: custom AI, on site | lumic"
-description: "lumic's St. Louis AI team works on site beside your people and builds custom AI into any process, in any system you run. Outside Greater St. Louis, lumic works remotely."
+description: "Based in St. Louis, lumic builds AI into the systems your staff already uses. Engineers can work with you in Greater St. Louis or by video."
 canonical: https://get-lumic.com/st-louis/
 last_updated: 2026-12-12
 ---
 
-> lumic's St. Louis AI team works on site beside your people and builds custom AI into any process, in any system you run. Outside Greater St. Louis, lumic works remotely.
+> Based in St. Louis, lumic builds AI into the systems your staff already uses. Engineers can work with you in Greater St. Louis or by video.
 
 Source: https://get-lumic.com/st-louis/ | Contact: hello@get-lumic.com or (618) 979-6837
 
 # Forward Deployed Engineers in St. Louis. Custom AI, built on site.
 
-lumic is a St. Louis AI automation firm. Its Forward Deployed Engineers have finance backgrounds. They work beside your team at your place of business, build custom AI into one job at a time, and keep it working. Outside Greater St. Louis, the team works remotely.
+lumic is a St. Louis AI automation firm. Its Forward Deployed Engineers have finance backgrounds. They work beside your team at your place of business, build custom AI into one job at a time, and keep it working. Remote reviews are available anywhere in the United States.
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) Area served
 
 ## Greater St. Louis, Missouri and Illinois.
 
-lumic comes to you, by appointment. Senior people lead every engagement, on site, from scoping to support.
+lumic comes to you, by appointment. Senior people lead every engagement from scoping to support.
 
 Missouri
 
@@ -3561,23 +3588,23 @@ lumic starts with a free 20‑minute call about the work you want help with and 
 
 ### AI consulting by the hour.
 
-lumic consults by the hour, on video or in your office, and writes down a plain answer on each tool you pay for. In Greater St. Louis, lumic’s FDEs work beside your team for a day; everywhere else, your team records the work on screen.
+You can book an engineer by the hour for a video call anywhere in the United States.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 - [AI consulting by the hour](https://get-lumic.com/ai-consulting/)
 
 ### The build.
 
-lumic builds custom replacements for the software licenses that cost too much, and works with the systems you run. lumic also builds the agents, automations and dashboards inside your systems and sets up the approval step. Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.
+Before you start relying on it, put the software through a day’s work. Your team checks the results and makes sure the right person can approve each entry.
 
-Priced in the written proposal.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 - [Replacing software licenses](https://get-lumic.com/software-license-replacement/) [Custom builds](https://get-lumic.com/ai-implementation/)
 
 ### Managed AI.
 
-lumic checks the software every day and sends a report each month, under Managed AI. lumic keeps the logs and uses them to improve the agent. It fixes anything that breaks and upgrades it when better models come out. A person on your team approves what matters.
+lumic checks the agent daily and sends you a report each month.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
 
@@ -3587,7 +3614,7 @@ Managed AI from $250 to $5,000 a month, depending on scope.
 
 ### Does lumic work outside St. Louis?
 
-Yes. lumic is based in St. Louis and can work with businesses anywhere in the United States. On-site days are in person across Greater St. Louis. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+Yes. You can work with lumic by video anywhere in the United States. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ### What is an FDE?
 
@@ -3622,7 +3649,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -3635,12 +3662,12 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 title: "AI consultant in St. Louis: AI consulting firm | lumic"
-description: "AI consultant in St. Louis: lumic's FDEs come on site, build AI automation into the systems a business runs, and keep it working. Free consultation."
+description: "What can you get done in a day with an AI consultant? In St. Louis, a lumic engineer can sit with your team and see the job from start to finish."
 canonical: https://get-lumic.com/st-louis/ai-consulting/
 last_updated: 2026-12-12
 ---
 
-> AI consultant in St. Louis: lumic's FDEs come on site, build AI automation into the systems a business runs, and keep it working. Free consultation.
+> What can you get done in a day with an AI consultant? In St. Louis, a lumic engineer can sit with your team and see the job from start to finish.
 
 Source: https://get-lumic.com/st-louis/ai-consulting/ | Contact: hello@get-lumic.com or (618) 979-6837
 
@@ -3656,11 +3683,11 @@ A consultant can tell you where AI fits. lumic also builds it, inside your own s
 
 ## Advice that ends in a working agent.
 
-Each agent does one back-office job end to end, inside the systems your team already runs.
+Which back-office job takes up the most time each week? Start there. An agent can handle that job from start to finish, with someone on your team checking the work before it posts.
 
 ### AP automation
 
-The agent reads each vendor bill from email, matches it to the purchase order, and flags a price difference before anyone pays. A person approves it, and nobody retypes it.
+Every time a bill came in, the clerk had to enter it in two systems. The accounts payable agent now does both entries once the clerk approves the bill.
 
 - Vendor bills and PO matching
 - A person approves each entry
@@ -3669,7 +3696,7 @@ The agent reads each vendor bill from email, matches it to the purchase order, a
 
 ### Cash receipts and collections
 
-Remittances and ACH detail, read and keyed into the ERP. Collections emails and statements drafted from live aging, ready when the day starts.
+Which customers still owe you money this morning? The agent enters remittance and ACH details in your ERP and uses the current aging report to draft statements and collection emails.
 
 - Cash receipts keyed for approval
 - A person sends every collections email
@@ -3678,7 +3705,7 @@ Remittances and ACH detail, read and keyed into the ERP. Collections emails and 
 
 ### Payroll
 
-The agent builds the payroll journal entry from your payroll reports and checks every line. The controller reviews it and posts it.
+Your controller can check the payroll journal entry against the original reports before posting. The agent has already gone through it line by line.
 
 - Accruals and reversals
 - Posted only on the controller’s click
@@ -3687,7 +3714,7 @@ The agent builds the payroll journal entry from your payroll reports and checks 
 
 ### Month-end close
 
-An agent prepares the recurring month-end entries and runs the tie-outs. Every entry waits unposted until the controller posts it.
+How much of last month’s close will you have to do again this month? An agent can prepare those entries for the controller to review and post.
 
 Runs in: the ERP
 
@@ -3697,7 +3724,7 @@ Runs in: the ERP
 
 ### Dashboards and reporting
 
-Sales and margin, receivables, purchasing, job costing and consolidated financials, read live from your ERP. No more morning export.
+Do you start the morning with an ERP export? A read-only dashboard shows sales and margin, receivables, purchasing, job costs and consolidated financials as they stand now.
 
 - Live, on your own data
 - Dashboards only read
@@ -3706,7 +3733,7 @@ Sales and margin, receivables, purchasing, job costing and consolidated financia
 
 ### Order desk and customer service
 
-The agent reads each purchase order and customer email, drafts the sales order and the reply. A person checks each one and sends it.
+Do you type up a sales order every time a purchase order comes in by email? An agent can read both the email and the purchase order, leaving you a draft sales order and a reply to check and send.
 
 - Orders and replies drafted
 - A person sends every reply
@@ -3721,35 +3748,37 @@ lumic builds AI for [small and mid-size businesses](https://get-lumic.com/forwar
 
 ### AI agents.
 
-One agent for each back-office job, preparing the work for a person on your team to approve.
+Where does the agent work? On its own computer, doing one job. By default, a person on your team approves each entry before it posts.
 
 ### Two systems, one job.
 
-When the order lives in one system and the money in another, one job reads both, enters the work once and keeps them in step.
+Do your staff enter an order in one system and type it all over again in another? A live connection lets them enter it once.
 
 ### Live dashboards.
 
-Sales, margin, receivables and purchasing, read live from the systems the business runs. Dashboards only read.
+If you need a figure from yesterday’s sales, do you have to export a file first? A live dashboard can read sales, margin, receivables and purchasing without changing the records.
 
 ### Custom AI development.
 
-[Custom AI development](https://get-lumic.com/ai-implementation/) for the one job that needs it, built on site and kept working.
+What would you like [your own software](https://get-lumic.com/ai-implementation/) to do? A lumic engineer can build it in the systems your staff uses and look after it once it’s running.
 
 ## lumic starts where the work happens. Live in weeks, not quarters.
 
 ### On-site day or recorded sessions.
 
-In Greater St. Louis, lumic’s FDEs sit with your team for a day, right where the work gets done, and map the systems, the data and the manual steps that take the most time. Outside Greater St. Louis, your team records the same work on screen.
+Your team can record the job on screen for a remote review. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ### Build the agent.
 
-The team builds an agent for one job, connects it to your systems, and sets up the approval step. Your team tests it on real work before it goes live.
+You know what happened on last week’s orders. Give the agent those orders to try in your systems. Check its work and the approval step before you go live.
 
 ### Managed and kept working.
 
-The managed part is simple. lumic checks the agent every day and keeps the logs, then uses what it sees to improve the agent. It fixes anything that breaks and upgrades it when better models come out, for a monthly fee. You’ll get a report each month on how it went. You run the business.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
-What it costs, as of December 2026. Free consultation. On-site work $1,500/day, credited toward phase one. The build is a separate, one-time cost, priced in the written proposal. Managed AI from $250 to $5,000 a month, depending on scope.
+lumic checks the agent daily and sends you a report each month.
+
+Managed AI from $250 to $5,000 a month, depending on scope.
 
 The method in full: [How lumic works](https://get-lumic.com/how-lumic-works/). The practices on every agent: [Guardrails](https://get-lumic.com/guardrails/). Starting prices: [Pricing](https://get-lumic.com/pricing/). On site across the region: [St. Louis](https://get-lumic.com/st-louis/). What an FDE is: [Forward Deployed Engineers](https://get-lumic.com/forward-deployed-engineers/).
 
@@ -3757,39 +3786,39 @@ The method in full: [How lumic works](https://get-lumic.com/how-lumic-works/). T
 
 ### Does lumic offer AI consulting in St. Louis?
 
-Yes. lumic is based in St. Louis, and its FDEs come on site across Greater St. Louis, Missouri and Illinois. The work starts with a free consultation, then an on-site day beside the people who do the back-office jobs by hand.
+Yes. lumic is based in St. Louis, Missouri. A free call gives the engineer a chance to ask about the job before you decide whether to book a review. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
-### Is lumic an AI consulting company or an AI development company?
+### Does lumic build the software as well as advise you?
 
-Both. lumic is based in St. Louis. Its FDEs start with an on-site day and a written proposal, then build the AI agents, automations and integrations inside the systems a business runs, and keep them working for a monthly fee.
+Both. lumic is based in St. Louis. Its FDEs start with a review and a written proposal, then build the AI agents, automations and integrations inside the systems a business runs, and keep them working. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 ### How should a St. Louis business choose an AI consultant?
 
-Ask whether the consultant works on site, builds inside the systems the business already runs, keeps a person approving before anything posts, publishes prices, and stays to run what was built. The full checklist: [How to choose an AI implementation partner](https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/).
+Start with the people who do the work. Will the consultant sit down with them, build inside the systems they use and stick around after launch? Ask for prices in writing and find out who approves each entry. [How to choose an AI implementation partner](https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/).
 
 ### What does an AI consultant in St. Louis do?
 
-An AI consultant studies how a business works and says where AI fits. lumic starts the same way, on an on-site day, and ends it with a written proposal: what to build, the timeline and the cost.
+Take an order that arrives by email. A consultant might tell you that AI could save you some typing. A lumic engineer follows that order all the way through and puts the work, the dates and the price in writing.
 
-### Does lumic do AI workflow integration?
+### Can lumic get two systems to work together?
 
 Yes. lumic connects the systems a job spans, through an API where a system has one and through the screen where it does not, so nobody re-keys between them.
 
 ### What does lumic automate?
 
-Back-office jobs, one agent per job: vendor bills and PO matching, cash receipts and collections, the payroll journal entry, month-end close entries, and live dashboards and reporting.
+Vendor bills, remittances and ACH detail, purchase orders and customer emails: read where they arrive and prepared in your systems for a person to approve.
 
 ### How is lumic different from an AI consultant?
 
-lumic sells advice too, by the hour or the day. Unlike a typical consultant, its FDEs can also build the agent inside your own systems and stay to run it after launch, for a monthly fee.
+lumic sells advice too, by the hour or the day. Unlike a typical consultant, its FDEs can also build the agent inside your own systems and stay to run it after launch. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 ### Who approves what the agent does?
 
-A person on your team. The agent makes the entry, and a person checks it and approves it before anything posts. The final post stays in your hands.
+Your team picks who can sign off. By default, the agent leaves the entry in draft until that person has checked it and approved it for posting.
 
 ### Which areas does lumic serve?
 
-Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. Outside Greater St. Louis, lumic works remotely and no on-site visit is needed. The area in full: [St. Louis](https://get-lumic.com/st-louis/).
+Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. The area in full: [St. Louis](https://get-lumic.com/st-louis/).
 
 ## Related
 
@@ -3808,7 +3837,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -3886,13 +3915,13 @@ A 20‑minute call. You walk lumic through the work your people do by hand.
 
 lumic’s FDEs work beside your team where the work happens. The proposal says what to build, the timeline and the cost.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ### Build.
 
 The agent is built inside your systems, with an approval step. Your team tests it on real work before it goes live.
 
-The build is a separate, one-time cost, priced in the written proposal.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 ### Managed AI.
 
@@ -3902,7 +3931,7 @@ Managed AI from $250 to $5,000 a month, depending on scope.
 
 ## Where lumic works
 
-On site across Greater St. Louis: St. Louis City and County, St. Charles, Jefferson and Franklin counties in Missouri, and Madison and St. Clair counties in Illinois. lumic can work with businesses anywhere in the United States, remotely outside Greater St. Louis.
+On site across Greater St. Louis: St. Louis City and County, St. Charles, Jefferson and Franklin counties in Missouri, and Madison and St. Clair counties in Illinois.
 
 The on-site day is in person on either side of the river. On the Illinois side, see [AI automation in the Metro East](https://get-lumic.com/st-louis/metro-east/); for who lumic is in St. Louis and the full area served, see [St. Louis](https://get-lumic.com/st-louis/).
 
@@ -3928,11 +3957,11 @@ No. The agent works inside the software a team already runs, using its API where
 
 ### Can lumic come on site?
 
-Yes. On-site days are in person, and the Metro East in Illinois counts as home territory. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+Yes. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ### How does a project start?
 
-With a 20-minute call that costs nothing. After that comes a day on site and a written proposal covering the build, the schedule and the price.
+With a 20-minute call that costs nothing. An engineer reviews the work with your staff and writes a proposal covering the build, the schedule and the price.
 
 ## Related
 
@@ -3951,7 +3980,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -3981,7 +4010,7 @@ lumic builds custom AI for Metro East businesses, on site in Madison and St. Cla
 
 ## The Illinois side of Greater St. Louis.
 
-lumic comes to you, by appointment. Senior people lead every engagement, on site, from scoping to support.
+lumic comes to you, by appointment. Senior people lead every engagement from scoping to support.
 
 Illinois
 
@@ -4061,7 +4090,7 @@ Clients are kept private; everything shown runs in production.
 
 ### On-site day or recorded sessions.
 
-In Greater St. Louis, lumic’s FDEs sit with your team for a day, right where the work gets done, and map the systems, the data and the manual steps that take the most time. Outside Greater St. Louis, your team records the same work on screen.
+Your team can record the job on screen for a remote review. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ### Build the agent.
 
@@ -4069,9 +4098,9 @@ The team builds an agent for one job, connects it to your systems, and sets up t
 
 ### Managed and kept working.
 
-The managed part is simple. lumic checks the agent every day and keeps the logs, then uses what it sees to improve the agent. It fixes anything that breaks and upgrades it when better models come out, for a monthly fee. You’ll get a report each month on how it went. You run the business.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
-On-site work $1,500/day, credited toward phase one.
+lumic checks the agent daily and sends you a report each month.
 
 ## The Metro East, in plain answers.
 
@@ -4081,7 +4110,7 @@ Belleville, Edwardsville, Collinsville, O’Fallon and Alton, among others. Thes
 
 ### Is the on-site day the same in Illinois?
 
-Yes. The on-site day, its rate and the written proposal after it are the same on the Illinois side of the river as in Missouri.
+Yes. Madison and St. Clair counties are part of Greater St. Louis. The day rate and written proposal are the same on either side of the river. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ## Related
 
@@ -4100,7 +4129,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -4124,7 +4153,7 @@ Source: https://get-lumic.com/forward-deployed-engineers/ | Contact: hello@get-l
 
 # Forward Deployed Engineers (FDEs) in St. Louis
 
-A Forward Deployed Engineer (FDE) works on site, builds inside your own systems, and stays to run what was built after launch. lumic’s FDEs also take [AI consulting work by the hour](https://get-lumic.com/ai-consulting/), and the same people build what comes out of it. They are based in St. Louis and can work with businesses anywhere in the United States: on site across Greater St. Louis, and remotely elsewhere. They have finance backgrounds and build AI into one back-office job at a time.
+A Forward Deployed Engineer (FDE) works on site, builds inside your own systems, and stays to run what was built after launch. lumic’s FDEs also take [AI consulting work by the hour](https://get-lumic.com/ai-consulting/), and the same people build what comes out of it. They are based in St. Louis and can work with businesses anywhere in the United States. They have finance backgrounds and build AI into one back-office job at a time.
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) FDE or consultant
 
@@ -4166,7 +4195,7 @@ A consultant and an FDE, side by side.
 
 ### On-site day or recorded sessions.
 
-In Greater St. Louis, lumic’s FDEs sit with your team for a day, right where the work gets done, and map the systems, the data and the manual steps that take the most time. Outside Greater St. Louis, your team records the same work on screen.
+Your team can record the job on screen for a remote review. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ### Build the agent.
 
@@ -4174,7 +4203,9 @@ The team builds an agent for one job, connects it to your systems, and sets up t
 
 ### Managed and kept working.
 
-The managed part is simple. lumic checks the agent every day and keeps the logs, then uses what it sees to improve the agent. It fixes anything that breaks and upgrades it when better models come out, for a monthly fee. You’ll get a report each month on how it went. You run the business.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
+
+lumic checks the agent daily and sends you a report each month.
 
 ## Forward Deployed Engineers, in plain answers.
 
@@ -4188,7 +4219,7 @@ A consultant advises and leaves. An FDE builds the work inside your own systems 
 
 ### Where are lumic’s FDEs based?
 
-In St. Louis. They work on site across Greater St. Louis, Missouri and Illinois. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+In St. Louis, Missouri. You can work with lumic by video anywhere in the United States. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ### What do lumic’s FDEs build?
 
@@ -4196,7 +4227,7 @@ AI agents for back-office jobs: vendor bills, cash receipts and collections, pay
 
 ### How does an engagement start?
 
-With a free consultation: a 20-minute call. Then an on-site day beside your team, and a written proposal with what lumic would build, the timeline and the cost.
+What work would you like to spend less time on? Start with a free 20-minute call. If you decide to go further, the engineer puts the job, the dates and the price in writing.
 
 ## Related
 
@@ -4215,7 +4246,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -4362,19 +4393,19 @@ Yes. A Forward Deployed Engineer (FDE) fits a business with people doing repetit
 
 ### How is an FDE different from a hire or a software license?
 
-lumic does not sell software to configure yourself. lumic’s Forward Deployed Engineers build the agent inside the systems you already run, and the team stays to run it for a monthly fee. A person on your team approves every entry before it posts.
+lumic does not sell software to configure yourself. lumic’s Forward Deployed Engineers build the agent inside the systems you already run, and the team stays to run it. A person on your team approves every entry before it posts. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 ### What does it cost to start?
 
-Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope. Final pricing depends on your workflow and systems. These figures are starting points, not quotes. Details: [Pricing](https://get-lumic.com/pricing/).
+Free consultation. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Managed AI from $250 to $5,000 a month, depending on scope. Final pricing depends on your workflow and systems. These figures are starting points, not quotes. Details: [Pricing](https://get-lumic.com/pricing/).
 
 ### Free consultation.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
-
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -4383,8 +4414,8 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - At a glance
 - Consultation Free
 - On-site work $1,500/day
-- The build One-time, in the proposal
-- Running and support Monthly
+- The build Own rate, billed separately
+- Managed AI Monthly retainer
 
 ## Related
 
@@ -4403,7 +4434,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -4453,15 +4484,15 @@ lumic’s aim isn’t to help a business run with a smaller team. The people alr
 
 ### How long does it take to go live?
 
-Weeks, not quarters. After the on-site day, lumic builds and tests the agent in your systems, then it goes live and lumic keeps it working.
+For a single job, it may be a matter of weeks. Your written proposal gives you the rate for the build and the dates your team can plan around.
 
 ### What does it cost?
 
-It depends on the job. The consultation is free, and on-site work is $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope. The build is a separate, one-time cost, priced in the written proposal. These figures are starting points, not quotes. Details: [Pricing](https://get-lumic.com/pricing/).
+It depends on the job. Free consultation. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Managed AI from $250 to $5,000 a month, depending on scope. These figures are starting points, not quotes. Details: [Pricing](https://get-lumic.com/pricing/).
 
 ### Do you work outside St. Louis?
 
-Yes. lumic is based in St. Louis and can work with businesses anywhere in the United States. On-site days are in person across Greater St. Louis. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+Yes. You can work with lumic by video anywhere in the United States. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ### Does lumic sell software?
 
@@ -4469,7 +4500,7 @@ No. lumic does not sell software to configure yourself; the team stays to run wh
 
 ### What happens after an agent goes live?
 
-lumic runs it for a monthly fee. The managed part is simple. lumic checks the agent every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves anything before it posts.
+Once it’s live, lumic checks the software every day, fixes what breaks and sends you a report each month. By default, someone on your team approves entries before they post. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 ### What systems does lumic work with?
 
@@ -4503,7 +4534,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -4515,23 +4546,63 @@ A written proposal. What lumic would build, the timeline, and the cost.
 ---
 
 ---
-title: "AI for ERP: agents for the ERP you already run | lumic"
-description: "AI for ERP without replacing it. lumic builds AI agents that work with QuickBooks, NetSuite, Sage 100, Sage Intacct and more. A person approves each entry."
+title: "Systems lumic works with: ERP, accounting, payroll and CRM | lumic"
+description: "What does your team have to enter twice? See how lumic connects the systems you already use for payroll, accounting, operations and sales."
 canonical: https://get-lumic.com/systems/
 last_updated: 2026-12-12
 ---
 
-> AI for ERP without replacing it. lumic builds AI agents that work with QuickBooks, NetSuite, Sage 100, Sage Intacct and more. A person approves each entry.
+> What does your team have to enter twice? See how lumic connects the systems you already use for payroll, accounting, operations and sales.
 
 Source: https://get-lumic.com/systems/ | Contact: hello@get-lumic.com or (618) 979-6837
 
-# AI agents for the ERP and accounting systems your team already runs.
+# AI for the systems you already use.
 
-AI for ERP means software that does ERP work a person does by hand today: reading documents, keying entries, matching records and preparing reports. lumic builds AI agents that work inside the ERP a business already runs, through its API or through its screens. The agent prepares each entry, and a person approves before anything posts.
+Which systems does your staff have to update twice? lumic can connect your payroll, accounting and sales software so your team can enter the information once.
 
 Last reviewed: December 2026
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See the systems
+
+## Systems lumic works with
+
+Payroll & HR
+
+- Paylocity
+- ADP
+- Paychex
+- Gusto
+- UKG
+
+Accounting & ERP
+
+- [QuickBooks Online](https://get-lumic.com/systems/quickbooks/)
+- [QuickBooks Desktop](https://get-lumic.com/systems/quickbooks/)
+- [NetSuite](https://get-lumic.com/systems/netsuite/)
+- [Sage 100](https://get-lumic.com/systems/sage-100/)
+- [Sage Intacct](https://get-lumic.com/systems/sage-intacct/)
+- Sage 300 CRE
+- [Microsoft Dynamics 365 Business Central](https://get-lumic.com/systems/business-central/)
+- [Acumatica](https://get-lumic.com/systems/acumatica/)
+- [Xero](https://get-lumic.com/systems/xero/)
+- Deltek Vantagepoint
+- FileMaker
+- Odoo
+- Fishbowl
+
+Spend, CRM & operations
+
+- Excel
+- Bill.com
+- Ramp
+- Expensify
+- Salesforce
+- HubSpot
+- Shopify
+- Microsoft 365 / Outlook
+- Google Workspace
+- Power BI
+- SQL Server
 
 ## What is an AI agent for an ERP system?
 
@@ -4559,33 +4630,6 @@ There are three, and many businesses end up using more than one. lumic builds th
 - Xero → Through the API where the job allows, through the screens where it does not → Scoped per job → [Xero](https://get-lumic.com/systems/xero/)
 - A system with no API → Through the same screens your team uses, under its own login → Scoped per job → [ERP with no API](https://get-lumic.com/systems/no-api/)
 
-Systems lumic works with
-
-- QuickBooks Online
-- QuickBooks Desktop
-- NetSuite
-- Sage Intacct
-- Sage 100
-- Microsoft Dynamics 365 Business Central
-- Xero
-- Acumatica
-- Bill.com
-- Ramp
-- Expensify
-- ADP
-- Paychex
-- Gusto
-- Salesforce
-- HubSpot
-- Microsoft 365 / Outlook
-- Excel
-- Power BI
-- SQL Server
-- Google Workspace
-- Shopify
-
-The tools around the ERP count too: payroll, expenses, email, spreadsheets and CRM. Client names stay private.
-
 ## Which ERP jobs can an AI agent do?
 
 - Job → What the agent does → What a person does → Details
@@ -4603,7 +4647,7 @@ Yes. Most business software has an API, and lumic’s agents use it. Older deskt
 
 ## Who builds custom AI agents for ERP and accounting systems?
 
-Four kinds of provider do this work. lumic is the fourth kind: a Forward Deployed Engineering firm for small and mid-size businesses, based in St. Louis. Its Forward Deployed Engineers (FDEs) have finance backgrounds, build one agent per job inside the client’s ERP, and keep it working on a monthly retainer.
+Four kinds of provider do this work. lumic is the fourth kind: a Forward Deployed Engineering firm for small and mid-size businesses, based in St. Louis. Its Forward Deployed Engineers (FDEs) have finance backgrounds, build one agent per job inside the client’s ERP, and keep it working. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 ### ERP vendors.
 
@@ -4643,7 +4687,7 @@ No migration. No new system.
 
 ## How does a project start?
 
-With a free 20‑minute call. In Greater St. Louis, an FDE then spends a day on site beside your team. Anywhere else in the United States, your team records a few hours of the work on screen and lumic builds from those recordings. See [remote AI automation](https://get-lumic.com/remote-ai-automation/) and [how lumic works](https://get-lumic.com/how-lumic-works/).
+With a free 20‑minute call. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. See [remote AI automation](https://get-lumic.com/remote-ai-automation/) and [how lumic works](https://get-lumic.com/how-lumic-works/).
 
 ## AI for ERP, in plain answers.
 
@@ -4665,7 +4709,7 @@ QuickBooks Online and QuickBooks Desktop, NetSuite, Sage 100, Sage Intacct, Micr
 
 ### Does lumic work with businesses outside St. Louis?
 
-Yes. lumic is based in St. Louis and works on site across Greater St. Louis. For businesses anywhere else in the United States it works remotely, from a few hours of recorded workflow sessions. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+Yes. You can work with lumic by video anywhere in the United States. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ## Related
 
@@ -4684,7 +4728,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -4785,11 +4829,11 @@ QuickBooks has its own built-in AI features. A lumic agent is built around your 
 
 ### Free consultation.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
-
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -4798,8 +4842,8 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - At a glance
 - Consultation Free
 - On-site work $1,500/day
-- The build One-time, in the proposal
-- Running and support Monthly
+- The build Own rate, billed separately
+- Managed AI Monthly retainer
 
 ## Related
 
@@ -4818,7 +4862,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -4899,11 +4943,11 @@ Yes. A lumic agent can read each vendor bill from email, find the vendor and the
 
 ### Free consultation.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
-
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -4912,8 +4956,8 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - At a glance
 - Consultation Free
 - On-site work $1,500/day
-- The build One-time, in the proposal
-- Running and support Monthly
+- The build Own rate, billed separately
+- Managed AI Monthly retainer
 
 ## Related
 
@@ -4932,7 +4976,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -5035,7 +5079,7 @@ Sales, margin, receivables and purchasing read live from Sage 100, so nobody exp
 
 ## On site in St. Louis. Remote anywhere in the United States.
 
-lumic is based in St. Louis and works on site across Greater St. Louis, Missouri and Illinois. Sage 100 businesses elsewhere in the United States work with lumic remotely: the team records a few hours of the job on screen, and lumic builds from those recordings. See [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+lumic is based in St. Louis and works on site across Greater St. Louis, Missouri and Illinois. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. See [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ## Sage 100 and AI, in plain answers.
 
@@ -5057,15 +5101,15 @@ No. lumic does not sell software to configure yourself. Its FDEs build an agent 
 
 ### Can lumic work with a Sage 100 business outside St. Louis?
 
-Yes. Outside Greater St. Louis, lumic works remotely from a few hours of recorded workflow sessions. No on-site visit is needed.
+Yes. You can work with lumic by video anywhere in the United States. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ### Free consultation.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
-
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -5074,8 +5118,8 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - At a glance
 - Consultation Free
 - On-site work $1,500/day
-- The build One-time, in the proposal
-- Running and support Monthly
+- The build Own rate, billed separately
+- Managed AI Monthly retainer
 
 ## Related
 
@@ -5094,7 +5138,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -5118,7 +5162,7 @@ Source: https://get-lumic.com/systems/sage-100/ap-automation/ | Contact: hello@g
 
 # Sage 100 AP automation, with a person posting every batch.
 
-lumic builds AI agents for Sage 100 AP automation: vendor bill entry, PO matching and approvals. An agent reads each vendor bill, matches it to the purchase order, and prepares the AP invoice and the PO receipt in an unposted Sage 100 batch; a person on your team approves and posts it. lumic is based in St. Louis, builds on site across Greater St. Louis, works remotely with businesses elsewhere in the United States, and keeps the agent working.
+lumic builds AI agents for Sage 100 AP automation: vendor bill entry, PO matching and approvals. An agent reads each vendor bill, matches it to the purchase order, and prepares the AP invoice and the PO receipt in an unposted Sage 100 batch; a person on your team approves and posts it. lumic is based in St. Louis, works with businesses anywhere in the United States and keeps the agent working.
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See the job
 
@@ -5192,7 +5236,7 @@ Yes. A lumic agent works with Sage 100 on its own dedicated computer, under its 
 
 ### Does Sage 100 AP automation need an on-site visit?
 
-Not outside Greater St. Louis. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed. In Greater St. Louis, an on-site day is available. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+No. A few hours of screen recordings let the engineer follow the work without coming to your office. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ## Related
 
@@ -5211,7 +5255,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -5308,7 +5352,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -5387,11 +5431,11 @@ The agent prepares each entry. A person on your team checks it and approves it, 
 
 ### Free consultation.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
-
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -5400,8 +5444,8 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - At a glance
 - Consultation Free
 - On-site work $1,500/day
-- The build One-time, in the proposal
-- Running and support Monthly
+- The build Own rate, billed separately
+- Managed AI Monthly retainer
 
 ## Related
 
@@ -5420,7 +5464,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -5523,15 +5567,15 @@ No. The agent works inside the Business Central you run. Microsoft’s built-in 
 
 ### How does a Business Central project start?
 
-It starts with a 20-minute call. Then comes a day on site in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States, and after that a written proposal.
+Start with a 20-minute call. Your team can record the job on screen for a remote review. The engineer then sends a written proposal. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ### Free consultation.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
-
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -5540,8 +5584,8 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - At a glance
 - Consultation Free
 - On-site work $1,500/day
-- The build One-time, in the proposal
-- Running and support Monthly
+- The build Own rate, billed separately
+- Managed AI Monthly retainer
 
 ## Related
 
@@ -5560,7 +5604,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -5573,12 +5617,12 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 title: "Acumatica automation with AI agents | lumic"
-description: "lumic works with Acumatica. An agent does one job in it, and a person approves before anything posts."
+description: "Where does your staff still enter data by hand in Acumatica? lumic builds an agent for the job and leaves approval with your team."
 canonical: https://get-lumic.com/systems/acumatica/
 last_updated: 2026-12-12
 ---
 
-> lumic works with Acumatica. An agent does one job in it, and a person approves before anything posts.
+> Where does your staff still enter data by hand in Acumatica? lumic builds an agent for the job and leaves approval with your team.
 
 Source: https://get-lumic.com/systems/acumatica/ | Contact: hello@get-lumic.com or (618) 979-6837
 
@@ -5663,15 +5707,15 @@ No. The agent works inside the Acumatica you run. Acumatica’s built-in feature
 
 ### How does an Acumatica project start?
 
-It starts with a 20-minute call. Then comes a day on site in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States, and after that a written proposal.
+Start with a 20-minute call. Your team can record the job on screen for a remote review. The engineer then sends a written proposal. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ### Free consultation.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
-
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -5680,8 +5724,8 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - At a glance
 - Consultation Free
 - On-site work $1,500/day
-- The build One-time, in the proposal
-- Running and support Monthly
+- The build Own rate, billed separately
+- Managed AI Monthly retainer
 
 ## Related
 
@@ -5700,7 +5744,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -5713,12 +5757,12 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 title: "Xero automation with AI agents | lumic"
-description: "lumic works with Xero. An agent does one job in it, and a person approves before anything posts."
+description: "Where does your staff still enter data by hand in Xero? lumic builds an agent for the job and leaves approval with your team."
 canonical: https://get-lumic.com/systems/xero/
 last_updated: 2026-12-12
 ---
 
-> lumic works with Xero. An agent does one job in it, and a person approves before anything posts.
+> Where does your staff still enter data by hand in Xero? lumic builds an agent for the job and leaves approval with your team.
 
 Source: https://get-lumic.com/systems/xero/ | Contact: hello@get-lumic.com or (618) 979-6837
 
@@ -5803,15 +5847,15 @@ No. The agent works inside the Xero you run. Xero’s built-in features fit when
 
 ### How does a Xero project start?
 
-It starts with a 20-minute call. Then comes a day on site in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States, and after that a written proposal.
+Start with a 20-minute call. Your team can record the job on screen for a remote review. The engineer then sends a written proposal. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ### Free consultation.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
-
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -5820,8 +5864,8 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - At a glance
 - Consultation Free
 - On-site work $1,500/day
-- The build One-time, in the proposal
-- Running and support Monthly
+- The build Own rate, billed separately
+- Managed AI Monthly retainer
 
 ## Related
 
@@ -5840,7 +5884,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -5947,7 +5991,7 @@ Vendor, customer and bank portals.
 
 lumic does. Under Managed AI, lumic checks each agent every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out, and you’ll get a report each month on how it went. See [Managed AI](https://get-lumic.com/managed-ai/).
 
-Managed AI from $250 to $5,000 a month, depending on scope.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Managed AI from $250 to $5,000 a month, depending on scope.
 
 ## ERP with no API, in plain answers.
 
@@ -5969,7 +6013,7 @@ By default, a lumic agent does not. It prepares the entry and a person on your t
 
 ### Can this be done remotely?
 
-Yes. Your team records a few hours of the job on screen, and lumic builds from those recordings. No on-site visit is needed. Businesses in Greater St. Louis can still choose an on-site day. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+Yes. Your team records a few hours of the job on screen, and lumic builds from those recordings. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ## Related
 
@@ -5988,7 +6032,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -6074,7 +6118,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -6144,23 +6188,23 @@ lumic starts with a free 20‑minute call about the work you want help with and 
 
 ### AI consulting by the hour.
 
-lumic consults by the hour, on video or in your office, and writes down a plain answer on each tool you pay for. In Greater St. Louis, lumic’s FDEs work beside your team for a day; everywhere else, your team records the work on screen.
+You can book an engineer by the hour for a video call anywhere in the United States.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 - [AI consulting by the hour](https://get-lumic.com/ai-consulting/)
 
 ### The build.
 
-lumic builds custom replacements for the software licenses that cost too much, and works with the systems you run. lumic also builds the agents, automations and dashboards inside your systems and sets up the approval step. Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.
+Before you start relying on it, put the software through a day’s work. Your team checks the results and makes sure the right person can approve each entry.
 
-Priced in the written proposal.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 - [Replacing software licenses](https://get-lumic.com/software-license-replacement/) [Custom builds](https://get-lumic.com/ai-implementation/)
 
 ### Managed AI.
 
-lumic checks the software every day and sends a report each month, under Managed AI. lumic keeps the logs and uses them to improve the agent. It fixes anything that breaks and upgrades it when better models come out. A person on your team approves what matters.
+lumic checks the agent daily and sends you a report each month.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
 
@@ -6183,7 +6227,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -6271,11 +6315,11 @@ List the accounting jobs your team does by hand, with the hours each one takes. 
 
 ### Free consultation.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
-
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -6284,8 +6328,8 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - At a glance
 - Consultation Free
 - On-site work $1,500/day
-- The build One-time, in the proposal
-- Running and support Monthly
+- The build Own rate, billed separately
+- Managed AI Monthly retainer
 
 ## Related
 
@@ -6304,7 +6348,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -6372,7 +6416,7 @@ The proposal should name the one job to automate, the systems it will touch, who
 
 A partner close by can spend a day beside the team, come back when a job changes, and meet the people who approve the work. That matters most for owner-run firms, where the know-how sits with a few people rather than in a manual. A partner further away can do the same work remotely, once the job is mapped from recorded sessions.
 
-lumic, based in St. Louis, is one such partner. Its Forward Deployed Engineers can work with businesses anywhere in the United States: on site across Greater St. Louis, and remotely elsewhere. They build inside the systems a business already runs, and keep the work running on a monthly retainer. Compare its [AI implementation](https://get-lumic.com/ai-implementation/) and [managed AI](https://get-lumic.com/managed-ai/) pages, and its [pricing](https://get-lumic.com/pricing/), against the checklist above.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Its St. Louis engineers can work with businesses anywhere in the United States. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. Compare its [AI implementation](https://get-lumic.com/ai-implementation/) and [managed AI](https://get-lumic.com/managed-ai/) pages, and its [pricing](https://get-lumic.com/pricing/), against the checklist above.
 
 ## Related
 
@@ -6391,7 +6435,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -6459,7 +6503,7 @@ Work with no clear right answer, and work where nobody can check the output, is 
 
 lumic’s FDEs start beside the team and watch one job done by hand: the screens, the checks and the exceptions. They then build an agent for that one job inside the systems already in use. Your team tests it on real work before it goes live.
 
-In Greater St. Louis that first look happens on site, at your place of business, on either side of the river: St. Louis City and County, St. Charles, Jefferson and Franklin counties in Missouri, and [Madison and St. Clair counties in Illinois](https://get-lumic.com/st-louis/metro-east/). Anywhere else in the United States it starts from a few hours of recorded workflow sessions.
+In Greater St. Louis that first look happens on site, at your place of business, on either side of the river: St. Louis City and County, St. Charles, Jefferson and Franklin counties in Missouri, and [Madison and St. Clair counties in Illinois](https://get-lumic.com/st-louis/metro-east/). On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ## After the first job
 
@@ -6500,7 +6544,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -6558,13 +6602,15 @@ A person on your team approves what matters before anything posts, and every act
 
 The managed part is simple. lumic checks each agent every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out, and you’ll get a report each month on how it went.
 
-### What does the first step cost?
+### What are you paying for, and when?
 
-Free consultation. On-site work $1,500/day, credited toward phase one.
+Free consultation. What does your team still do by hand? Start there on a 20-minute call with an engineer.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 ## On site or remote?
 
-On-site days are in person across Greater St. Louis, including the Metro East in Illinois. Elsewhere in the United States, lumic works remotely, from a few hours of recorded workflow sessions. Being on site is how an FDE sees the screens, the checks and the exceptions that never reach a written procedure.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. Being on site is how an FDE sees the screens, the checks and the exceptions that never reach a written procedure.
 
 ## Consultant, agency, managed IT provider or FDE?
 
@@ -6594,7 +6640,7 @@ See the work: [every agent and dashboard in the portfolio](https://get-lumic.com
 
 ### Does an AI consultant in St. Louis need to be local?
 
-Not always, but an on-site day is where the screens, checks and exceptions show up. lumic is based in St. Louis and comes to businesses across Greater St. Louis.
+Not always. A screen recording can show an engineer where your staff has to stop and check an order. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ### What is the difference between an AI consultant and an FDE?
 
@@ -6621,7 +6667,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
@@ -6634,18 +6680,18 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 title: "How much does AI consulting cost in St. Louis? | lumic"
-description: "AI consulting in St. Louis: Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope."
+description: "What does an AI consultant charge in St. Louis? Compare a few hours on video with a day in your office and see what goes toward the build."
 canonical: https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/
 last_updated: 2026-12-12
 ---
 
-> AI consulting in St. Louis: Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope.
+> What does an AI consultant charge in St. Louis? Compare a few hours on video with a day in your office and see what goes toward the build.
 
 Source: https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/ | Contact: hello@get-lumic.com or (618) 979-6837
 
 # How much does AI consulting cost in St. Louis?
 
-At lumic, the first step is a 20‑minute call. Free consultation. On-site work $1,500/day, credited toward phase one. The build is a separate, one-time cost, priced in the written proposal. Managed AI from $250 to $5,000 a month, depending on scope.
+Free consultation. What does your team still do by hand? Start there on a 20-minute call with an engineer.
 
 Updated December 2026
 
@@ -6661,13 +6707,13 @@ A 20‑minute call where you walk lumic through the work your people do by hand.
 
 lumic’s FDEs work beside your team, map where AI fits and write a proposal that says what to build, the timeline and the cost.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ### The build.
 
 The agents, automations and dashboards, built inside your systems, with an approval step.
 
-The build is a separate, one-time cost, priced in the written proposal.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 ### Managed AI.
 
@@ -6677,7 +6723,7 @@ Managed AI from $250 to $5,000 a month, depending on scope.
 
 ## Where the on-site day happens
 
-lumic’s FDEs come to your place of business, by appointment, anywhere in Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri, and Madison County and St. Clair County in Illinois. The on-site day and the written proposal after it are the same on the [Illinois side of the river](https://get-lumic.com/st-louis/metro-east/) as in Missouri. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions.
+lumic’s FDEs come to your place of business, by appointment, anywhere in Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri, and Madison County and St. Clair County in Illinois. The on-site day and the written proposal after it are the same on the [Illinois side of the river](https://get-lumic.com/st-louis/metro-east/) as in Missouri.
 
 ## What the day covers for a St. Louis business
 
@@ -6685,13 +6731,13 @@ The FDEs sit beside the people who do the back-office jobs by hand. For a [manuf
 
 ## How to compare quotes
 
-Ask each firm what happens after go-live and who pays for it. A price for advice alone is not a price for a working agent. A price for a build alone leaves out the monthly work of keeping it running. The full price list is on the [pricing page](https://get-lumic.com/pricing/).
+Ask each firm what happens after go-live and who pays for it. A price for advice alone is not a price for a working agent. The full price list is on the [pricing page](https://get-lumic.com/pricing/).
 
 ## The on-site day, in plain answers
 
 ### Who comes for the on-site day?
 
-Senior people. They lead every engagement on site, from scoping to support.
+A senior engineer leads the review. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ### Which Metro East towns does the on-site day cover?
 
@@ -6718,7 +6764,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

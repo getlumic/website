@@ -1,4 +1,8 @@
 {
+  "billing": {
+    "sha": "ba7fac28d2cd3b98",
+    "date": "2026-12-12"
+  },
   "fee_covers": {
     "sha": "0f62716ffff14865",
     "date": "2026-12-06"
@@ -12,11 +16,19 @@
     "date": "2026-12-06"
   },
   "four_steps": {
-    "sha": "99f9a7444c294715",
+    "sha": "49d024acf17e6162",
     "date": "2026-12-12"
   },
   "four_steps_plain": {
-    "sha": "ef4e4e2ae9d56251",
+    "sha": "df35cc25bf9d64d9",
+    "date": "2026-12-12"
+  },
+  "onsite": {
+    "sha": "465d122399f40d45",
+    "date": "2026-12-12"
+  },
+  "payroll_items": {
+    "sha": "ca984ef74aa191eb",
     "date": "2026-12-12"
   },
   "price_agents": {
@@ -34,5 +46,17 @@
   "price_final": {
     "sha": "584e80a0ec8a7511",
     "date": "2000-01-01"
+  },
+  "pricing_block": {
+    "sha": "74bc13a3154036f9",
+    "date": "2026-12-12"
+  },
+  "pricing_section": {
+    "sha": "74bc13a3154036f9",
+    "date": "2026-12-12"
+  },
+  "system_items": {
+    "sha": "768b5c64091b6509",
+    "date": "2026-12-12"
   }
 }

@@ -90,7 +90,7 @@ Sales, margin, receivables and purchasing read live from Sage 100, so nobody exp
 
 ## On site in St. Louis. Remote anywhere in the United States.
 
-lumic is based in St. Louis and works on site across Greater St. Louis, Missouri and Illinois. Sage 100 businesses elsewhere in the United States work with lumic remotely: the team records a few hours of the job on screen, and lumic builds from those recordings. See [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+lumic is based in St. Louis and works on site across Greater St. Louis, Missouri and Illinois. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. See [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ## Sage 100 and AI, in plain answers.
 
@@ -112,15 +112,15 @@ No. lumic does not sell software to configure yourself. Its FDEs build an agent 
 
 ### Can lumic work with a Sage 100 business outside St. Louis?
 
-Yes. Outside Greater St. Louis, lumic works remotely from a few hours of recorded workflow sessions. No on-site visit is needed.
+Yes. You can work with lumic by video anywhere in the United States. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ### Free consultation.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
-
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -129,8 +129,8 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - At a glance
 - Consultation Free
 - On-site work $1,500/day
-- The build One-time, in the proposal
-- Running and support Monthly
+- The build Own rate, billed separately
+- Managed AI Monthly retainer
 
 ## Related
 
@@ -149,7 +149,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

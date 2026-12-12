@@ -76,8 +76,7 @@
 #systems .systems-copy{align-self:end}
 #systems .wrap:first-child{grid-template-rows:auto 1fr;row-gap:0}
 #systems dl>div{grid-template-columns:27% 1fr}
-#systems ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none}
-#systems li{font-size:.9375rem}
+#systems .wrap:first-child dl>div:last-child{border-bottom:var(--hair)}
 #faq{margin-top:var(--pad)}
 #faq details{border-top:var(--hair)}
 #faq details:last-child{border-bottom:var(--hair)}

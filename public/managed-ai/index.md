@@ -1,11 +1,11 @@
 ---
 title: "Managed AI services: monitored and supported | lumic"
-description: "The managed part is simple. lumic checks each agent every day and keeps the logs, then sends a report each month on how it went. Managed AI from $250 to $5,000 a month, depending on scope."
+description: "Who looks after your AI once it’s live? With Managed AI, lumic checks it every day, fixes what breaks and sends you a report each month."
 canonical: https://get-lumic.com/managed-ai/
 last_updated: 2026-12-12
 ---
 
-> The managed part is simple. lumic checks each agent every day and keeps the logs, then sends a report each month on how it went. Managed AI from $250 to $5,000 a month, depending on scope.
+> Who looks after your AI once it’s live? With Managed AI, lumic checks it every day, fixes what breaks and sends you a report each month.
 
 Source: https://get-lumic.com/managed-ai/ | Contact: hello@get-lumic.com or (618) 979-6837
 
@@ -17,13 +17,13 @@ Managed AI is what happens after [the consulting](https://get-lumic.com/ai-consu
 
 ## A team that stays on, every month.
 
-Each agent does one role, such as AP clerk, payroll, or month-end entries, on its own dedicated computer. Once it is live, lumic runs it for a monthly fee.
+Where does the agent work? On its own computer, doing one job. By default, a person on your team approves each entry before it posts.
 
 ### Watched every day, with a report each month.
 
 The managed part is simple. Once an agent is live, lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. When your team is ready, the same team builds the agent for another job.
 
-A report each month on how it went. A person on your team approves anything before it posts.
+lumic checks the agent daily and sends you a report each month.
 
 - Each managed agent Covered
 - Watching Every day
@@ -43,19 +43,19 @@ Changes ship after hours, when nobody is working in the system. Before the day s
 
 ### A watchdog on every app.
 
-It checks each app around the clock and restarts what stops. If the watchdog itself goes quiet, an outside alarm goes off.
+How do you know if an app stopped overnight? A watchdog checks it day and night and starts it again if it stops. A separate alarm tells lumic if the watchdog stops.
 
 ### Feedback and Updates, inside the dashboard.
 
-Every lumic dashboard has Send feedback and an Updates page with plain-word release notes.
+If you spot a problem, use Send feedback on the dashboard you’re looking at. Open Updates on that same dashboard to see what’s changed.
 
 ### A support desk with ticket numbers.
 
-Every request gets a number and an owner. A ticket closes when the fix is live in your system.
+If you need to follow up, use the number on your ticket. One person owns it until the fix is running in your system.
 
 ## AI looks simple from the outside. It takes upkeep underneath.
 
-An agent depends on connections, rules and checks. The work around it changes: a vendor sends a new bill layout, a system updates its screens, a new kind of exception comes up. AI models improve too. Left alone, an agent drifts; kept up, it gets better.
+What happens when a vendor changes the layout of a bill? Someone has to check that the agent can still find the right amount. The same goes for a software update that moves a field your staff uses.
 
 - Instead of → With lumic
 - Build-and-ghost consultants → A team that stays on
@@ -68,49 +68,49 @@ An agent depends on connections, rules and checks. The work around it changes: a
 
 Any agent can be paused, or its access revoked, at any time.
 
-### A person approves every entry.
+### Who approves the work
 
-The agent prepares each entry. A person on your team checks it and approves it before anything posts, and the final post stays in your hands.
+Your team picks who can sign off. By default, the agent leaves the entry in draft until that person has checked it and approved it for posting.
 
 ### An approval queue for every entry.
 
-Each entry the agent prepares waits in an approval queue, ready for a person to approve.
+What does a person see in the approval queue? The entries the agent has prepared, ready for someone on your team to check and approve.
 
 ### A log of every action.
 
-Every action an agent takes is logged: what it did, and who approved it.
+You can look up a bill in the log later to see exactly what the agent did and who approved it.
 
 ### The monthly retainer.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
 
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
 [Book a call to talk real pricing](https://cal.com/lumic/20-minute-call) [See pricing](https://get-lumic.com/pricing/)
 
 - At a glance
-- Managed AI Monthly, by scope
-- The build One-time, in the proposal
+- Managed AI Monthly retainer
+- The build Own rate, billed separately
 
 ## Managed AI services for St. Louis businesses.
 
-lumic is based in St. Louis. Its FDEs come on site across [Greater St. Louis](https://get-lumic.com/st-louis/), in Missouri and the Metro East, to build each agent, then keep it working every month: watched every day, logged, fixed and upgraded. Outside Greater St. Louis, lumic works remotely, and no on-site visit is needed.
+lumic is based in St. Louis. Its FDEs come on site across [Greater St. Louis](https://get-lumic.com/st-louis/), in Missouri and the Metro East, to build each agent, then keep it working every month: watched every day, logged, fixed and upgraded. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ## Managed AI, in plain answers.
 
-### What is a managed AI agent?
+### What does lumic do for you once an AI agent goes live?
 
-An AI agent that lumic built for one job and runs for a monthly fee. The managed part is simple. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves anything before it posts.
+An AI agent that lumic built for one job and runs. The managed part is simple. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves anything before it posts. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
-### Can an agent be paused?
+### Can you stop the agent if something goes wrong?
 
 Yes. Any agent can be paused, or its access revoked, at any time.
 
 ### What does the retainer cost?
 
-Managed AI from $250 to $5,000 a month, depending on scope. The build is a separate, one-time cost, priced in the written proposal. These figures are starting points, not quotes. Details: [Pricing](https://get-lumic.com/pricing/).
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Managed AI from $250 to $5,000 a month, depending on scope. These figures are starting points, not quotes. Details: [Pricing](https://get-lumic.com/pricing/).
 
 ## Related
 
@@ -129,7 +129,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

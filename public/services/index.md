@@ -1,11 +1,11 @@
 ---
 title: "AI consulting, custom builds and Managed AI | lumic"
-description: "AI consulting, back-office automation and software license replacement for small and midsize businesses. Managed AI from $250 to $5,000 a month, depending on scope."
+description: "Which jobs are worth automating? Talk them through with an engineer at lumic, from the first hour of consulting to the build and ongoing support."
 canonical: https://get-lumic.com/services/
 last_updated: 2026-12-12
 ---
 
-> AI consulting, back-office automation and software license replacement for small and midsize businesses. Managed AI from $250 to $5,000 a month, depending on scope.
+> Which jobs are worth automating? Talk them through with an engineer at lumic, from the first hour of consulting to the build and ongoing support.
 
 Source: https://get-lumic.com/services/ | Contact: hello@get-lumic.com or (618) 979-6837
 
@@ -17,7 +17,7 @@ A customer emails an order. How many times does someone type in the same part nu
 
 ## Consulting, training and evaluations.
 
-Hire lumic’s FDEs by the hour, on a video call or in your office, for an evaluation, working sessions or team training. A build is optional.
+Want a second opinion on a job before you build anything? Book an engineer by the hour for an evaluation, a working session or team training by video. You can stop there.
 
 - [AI consulting by the hour](https://get-lumic.com/ai-consulting/)
 
@@ -27,11 +27,11 @@ Below are jobs lumic can automate in the systems your staff already knows. If yo
 
 ## AI workflow automation: custom AI agents
 
-Each agent does one job end to end, the same records a person would key. lumic’s FDEs start beside the person who does it today, then build the agent around how the work is really done.
+Ask the person who enters the order to show you every step. That’s where lumic’s engineers start. They build one agent to do that job, down to the records your staff would enter by hand.
 
 ### Order desk and customer service
 
-The agent reads each purchase order and customer email, drafts the sales order and the reply. A person checks each one and sends it.
+Do you type up a sales order every time a purchase order comes in by email? An agent can read both the email and the purchase order, leaving you a draft sales order and a reply to check and send.
 
 - Orders and replies drafted
 - A person sends every reply
@@ -40,14 +40,14 @@ The agent reads each purchase order and customer email, drafts the sales order a
 
 ### Ask your data
 
-An AI assistant answers questions from your ERP, email and files, and drafts entries for a person to approve.
+How much did the customer pay last time? An AI assistant can look that up in your ERP, email and files. It can also draft an entry for you to approve.
 
 - Plain-English questions
 - A person approves each entry
 
 ### AI agent skills
 
-A lumic job, packaged for the AI assistant your team already uses: the written procedure, the tools when the job needs them, and the approval steps.
+What would it take to give your AI assistant one of these jobs? lumic writes out the steps, supplies any tools the job needs and sets out what a person has to approve.
 
 - A setup fee, then a monthly fee
 - A person approves what matters
@@ -56,18 +56,18 @@ A lumic job, packaged for the AI assistant your team already uses: the written p
 
 ## Automations, integrations and dashboards
 
-Each automation runs inside the tools your team already uses: an ERP, accounting software, email, spreadsheets or cloud apps. No new system to learn, and no new software seats.
+Your staff can keep working in the same ERP, accounting software, email, spreadsheets and cloud apps. There’s no new system to learn and no need to buy more seats.
 
 ### Workflow automation
 
-The steps between people and systems, done for them: reading a document, matching it, routing it for approval, and filing the result.
+How often does someone copy the same information from an email to a spreadsheet and then into another system? An AI agent can carry it through, flag exceptions and leave approvals with your team.
 
 - Approval queues
 - A log of every step it takes
 
 ### System connections
 
-A live connection to the systems the work touches, so the same record is never typed twice.
+Do your staff enter an order in one system and type it all over again in another? A live connection lets them enter it once.
 
 - Reads and enters the same records a person would
 - No new software seats
@@ -83,7 +83,7 @@ Vendor bills, remittances and ACH detail, purchase orders and customer emails: r
 
 ### Live dashboards
 
-Sales and margin, receivables, purchasing, job costing and consolidated financials, read live from your ERP. No more morning export. Dashboards only read.
+Do you start the morning with an ERP export? A read-only dashboard shows sales and margin, receivables, purchasing, job costs and consolidated financials as they stand now.
 
 - Live, on your own data
 - Nothing posts from a dashboard
@@ -92,22 +92,22 @@ Sales and margin, receivables, purchasing, job costing and consolidated financia
 
 ## Back office
 
-Pick the job that takes the most hours. Each agent does one back-office job end to end, and a person approves before anything posts.
+Start with the job that takes your staff the most time. Give the agent that one job and have someone check its work before it posts.
 
 ### AP automation
 
-The agent reads each vendor bill from email, matches it to the purchase order ( [invoice-to-PO matching](https://get-lumic.com/services/ap-automation/po-matching/)), and flags a price difference before anyone pays. A person approves it, and nobody retypes it.
+The agent reads the bill from email and checks it against the purchase order.
 
 Runs in: the inbox and accounting software
 
-- Vendor bills and PO matching
+- [Invoice-to-PO matching](https://get-lumic.com/services/ap-automation/po-matching/)
 - A person approves each entry
 
 [AP automation](https://get-lumic.com/services/ap-automation/)
 
 ### Cash receipts and collections
 
-Remittances and ACH detail, read and keyed into the ERP. Collections emails and statements drafted from live aging, ready when the day starts.
+Which customers still owe you money this morning? The agent enters remittance and ACH details in your ERP and uses the current aging report to draft statements and collection emails.
 
 Runs in: the ERP and the bank
 
@@ -118,7 +118,7 @@ Runs in: the ERP and the bank
 
 ### Payroll preparation
 
-The agent prepares the payroll entries, and the controller approves them.
+Your controller can check the payroll journal entry against the original reports before posting. The agent has already gone through it line by line.
 
 Runs in: payroll and accounting software
 
@@ -128,7 +128,7 @@ Runs in: payroll and accounting software
 
 ### Month-end close entries
 
-An agent prepares the month-end entries, and the controller approves them before anything posts.
+By the time the controller opens the books, the recurring month-end entries are ready to check. The agent prepares them and leaves them for the controller to post.
 
 Runs in: the ERP
 
@@ -136,13 +136,13 @@ Runs in: the ERP
 
 [Month-end close](https://get-lumic.com/services/month-end-close/)
 
-Custom AI is not only for accounting. lumic builds agents for production, purchasing, the order desk and freight, and joins systems that were never built to talk. If a person does it by hand every day, it is a candidate.
+What happens to an order after your customer places it? lumic can carry the details from the order desk through purchasing, production and freight, even if those systems don’t talk to one another.
 
 [See the full portfolio](https://get-lumic.com/portfolio/)
 
 ## Managed AI: a team behind every build.
 
-lumic builds each agent on site, one job at a time, then runs it on a dedicated computer and keeps it working for a monthly fee. A person on your team approves anything before it posts.
+Where does the agent work? On its own computer, doing one job. By default, a person on your team approves each entry before it posts.
 
 ### Built on site, then kept working.
 
@@ -159,11 +159,11 @@ The team starts beside yours and watches the job done by hand: the screens, the 
 
 ### Free consultation.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
-
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -172,8 +172,8 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - At a glance
 - Consultation Free
 - On-site work $1,500/day
-- The build One-time, in the proposal
-- Running and support Monthly
+- The build Own rate, billed separately
+- Managed AI Monthly retainer
 
 ## Related
 
@@ -192,7 +192,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

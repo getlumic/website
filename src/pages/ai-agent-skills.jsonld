@@ -17,7 +17,7 @@
   "offers": {
    "@type": "Offer",
    "name": "A job installed on your own AI",
-   "description": "A setup fee, then a monthly fee, quoted per job. No per-use charge."
+   "description": "{{skills_billing}}"
   }
  }
 ]

@@ -11,7 +11,7 @@ Source: https://get-lumic.com/how-lumic-works/ | Contact: hello@get-lumic.com or
 
 # How lumic works: Forward Deployed Engineers, one job at a time.
 
-lumic starts with [AI consulting by the hour](https://get-lumic.com/ai-consulting/), on a video call or in your office. Then its Forward Deployed Engineers (FDEs), engineers with finance backgrounds, build AI into one job at a time and keep it working. Where a costly license only does one job, the build can be a custom replacement: see [software license replacement](https://get-lumic.com/software-license-replacement/).
+lumic starts with [AI consulting by the hour](https://get-lumic.com/ai-consulting/) on a video call. Then its Forward Deployed Engineers (FDEs), engineers with finance backgrounds, build AI into one job at a time and keep it working. Where a costly license only does one job, the build can be a custom replacement: see [software license replacement](https://get-lumic.com/software-license-replacement/).
 
 Last reviewed: December 2026
 
@@ -21,7 +21,7 @@ Last reviewed: December 2026
 
 Where
 
-Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere else in the United States remotely, from recorded workflow sessions.
+Based in St. Louis, Missouri. An engineer can join you by video anywhere in the United States.
 
 Who it is for
 
@@ -33,7 +33,7 @@ lumic works with the ERP, accounting, email and spreadsheet tools a team already
 
 Pricing
 
-Free consultation. On-site work $1,500/day, credited toward phase one. The build is a separate, one-time cost, priced in the written proposal. Managed AI from $250 to $5,000 a month, depending on scope.
+Free consultation. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Managed AI from $250 to $5,000 a month, depending on scope.
 
 ## What lumic is for, in short.
 
@@ -49,29 +49,29 @@ lumic starts with a free 20‑minute call about the work you want help with and 
 
 ### AI consulting by the hour.
 
-lumic consults by the hour, on video or in your office, and writes down a plain answer on each tool you pay for. In Greater St. Louis, lumic’s FDEs work beside your team for a day; everywhere else, your team records the work on screen.
+You can book an engineer by the hour for a video call anywhere in the United States.
 
 - [AI consulting by the hour](https://get-lumic.com/ai-consulting/)
 
 ### The build.
 
-lumic builds custom replacements for the software licenses that cost too much, and works with the systems you run. lumic also builds the agents, automations and dashboards inside your systems and sets up the approval step. Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.
+Before you start relying on it, put the software through a day’s work. Your team checks the results and makes sure the right person can approve each entry.
 
 - [Replacing software licenses](https://get-lumic.com/software-license-replacement/) [Custom builds](https://get-lumic.com/ai-implementation/)
 
 ### Managed AI.
 
-lumic checks the software every day and sends a report each month, under Managed AI. lumic keeps the logs and uses them to improve the agent. It fixes anything that breaks and upgrades it when better models come out. A person on your team approves what matters.
+lumic checks the agent daily and sends you a report each month.
 
 - [Managed AI](https://get-lumic.com/managed-ai/)
 
 ## On site or remote?
 
-Both follow the same path, and only the mapping step differs. The build, the approval step and the monthly upkeep are the same either way. See [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+You can work with lumic by video anywhere in the United States. See the on-site review and travel terms for a visit to your office. The build, the approval step and the monthly upkeep are the same either way. See [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ## An agent on the job, and a team behind it.
 
-Each agent does one role, such as AP clerk, payroll or month-end entries, on its own dedicated computer. Once it is live, lumic runs it for a monthly fee. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out, and you’ll get a report each month on how it went.
+Each agent does one role, such as AP clerk, payroll or month-end entries, on its own dedicated computer. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out, and you’ll get a report each month on how it went.
 
 ### One job at a time.
 
@@ -80,7 +80,7 @@ The team starts beside yours and watches the job done by hand: the screens, the 
 - AI agents
 - System connections
 - Approval queues
-- Dashboards
+- Read-only dashboards
 - Workflow redesign
 - Every deployment covers
 - One job, mapped with your team
@@ -95,7 +95,7 @@ The team starts beside yours and watches the job done by hand: the screens, the 
 
 ### The final post stays with your team.
 
-An agent prepares the work. The people on your team who know it approve it before it posts. Dashboards only read.
+Your team picks who can sign off. By default, the agent leaves the entry in draft until that person has checked it and approved it for posting.
 
 ### It touches only its job.
 
@@ -107,7 +107,7 @@ Each agent works on its own dedicated computer, wherever fits your business, und
 
 ### It makes the entry itself.
 
-The agent enters the work in your systems, the same records a clerk would key. A person approves it, and nobody retypes it.
+Every time a bill came in, the clerk had to enter it in two systems. The accounts payable agent now does both entries once the clerk approves the bill.
 
 lumic builds it, and keeps it working.
 
@@ -122,11 +122,11 @@ lumic builds it, and keeps it working.
 
 lumic’s FDEs have finance backgrounds. They don’t just deploy agents; they know which back-office jobs are worth automating because they’ve done them.
 
-Every engagement is run by FDEs with finance training, backed by a bench of agents that do the volume.
+A senior engineer leads each engagement.
 
 ### Finance people who code.
 
-Most FDE teams are engineers who learn finance on the job. lumic’s team knows the work: it has done these back-office jobs by hand, then built the agents that do them.
+The engineers who built lumic’s accounts payable and month-end agents used to do that work by hand.
 
 ### Where lumic fits, and where it does not.
 
@@ -134,13 +134,13 @@ lumic fits a business with people doing repetitive work by hand, that wants it d
 
 ### Finance first. Engineers second.
 
-lumic’s leadership is finance trained and based in St. Louis. They have done these back-office jobs by hand, so they know which ones are worth automating. Senior people lead every engagement, on site, from scoping to support.
+lumic’s leadership is finance trained and based in St. Louis. They have done these back-office jobs by hand, so they know which ones are worth automating. Senior people lead every engagement from scoping to support.
 
 CG
 
 ### Christian Gonzenbach
 
-Forward Deployed Engineer. Finance trained. Designed the AP, payroll and month-end agents lumic builds, and reviews their work before it goes live.
+Finance-trained, Christian designed lumic’s accounts payable, payroll and month-end agents. He reviews each agent’s work before it goes live.
 
 [LinkedIn](https://www.linkedin.com/in/christian-gonzenbach/)
 
@@ -148,7 +148,7 @@ JW
 
 ### Joshua Wittenauer, CFP®
 
-Forward Deployed Engineer. CFP®, corporate-finance trained, with Power BI and SQL by trade. Leads lumic’s AI-agent work and how each agent handles client data.
+Joshua trained in corporate finance. He leads development of lumic’s AI agents and oversees how they handle client data.
 
 [LinkedIn](https://www.linkedin.com/in/joshua-wittenauer-890339191/)
 
@@ -169,7 +169,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

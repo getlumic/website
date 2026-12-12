@@ -9,8 +9,6 @@ last_updated: 2026-12-12
 
 Source: https://get-lumic.com/privacy/ | Contact: hello@get-lumic.com or (618) 979-6837
 
-[](https://get-lumic.com/)
-
 # Privacy, in plain words.
 
 Last updated 3 December 2026

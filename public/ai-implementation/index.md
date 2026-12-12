@@ -1,5 +1,5 @@
 ---
-title: "Custom AI implementation for small and mid-size businesses"
+title: "Custom AI implementation for small and midsize firms | lumic"
 description: "lumic's FDEs build custom AI into any process and any system, through an API or the screen, check every document's math and keep it all working."
 canonical: https://get-lumic.com/ai-implementation/
 last_updated: 2026-12-12
@@ -79,23 +79,23 @@ lumic starts with a free 20‑minute call about the work you want help with and 
 
 ### AI consulting by the hour.
 
-lumic consults by the hour, on video or in your office, and writes down a plain answer on each tool you pay for. In Greater St. Louis, lumic’s FDEs work beside your team for a day; everywhere else, your team records the work on screen.
+You can book an engineer by the hour for a video call anywhere in the United States.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 - [AI consulting by the hour](https://get-lumic.com/ai-consulting/)
 
 ### The build.
 
-lumic builds custom replacements for the software licenses that cost too much, and works with the systems you run. lumic also builds the agents, automations and dashboards inside your systems and sets up the approval step. Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.
+Before you start relying on it, put the software through a day’s work. Your team checks the results and makes sure the right person can approve each entry.
 
-Priced in the written proposal.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 - [Replacing software licenses](https://get-lumic.com/software-license-replacement/) [Custom builds](https://get-lumic.com/ai-implementation/)
 
 ### Managed AI.
 
-lumic checks the software every day and sends a report each month, under Managed AI. lumic keeps the logs and uses them to improve the agent. It fixes anything that breaks and upgrades it when better models come out. A person on your team approves what matters.
+lumic checks the agent daily and sends you a report each month.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
 
@@ -148,11 +148,11 @@ Putting AI to work inside the systems the business already runs, not buying a ne
 
 ### How long does an AI implementation take?
 
-Weeks, not quarters. After the on-site day, lumic builds and tests the agent in your systems, then it goes live and lumic keeps it working.
+For a single job, it may be a matter of weeks. Your written proposal gives you the rate for the build and the dates your team can plan around.
 
 ### What does an AI implementation cost?
 
-Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope. Final pricing depends on your workflow and systems. These figures are starting points, not quotes. Details: [Pricing](https://get-lumic.com/pricing/).
+Free consultation. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Managed AI from $250 to $5,000 a month, depending on scope. Final pricing depends on your workflow and systems. These figures are starting points, not quotes. Details: [Pricing](https://get-lumic.com/pricing/).
 
 ## Related
 
@@ -171,7 +171,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

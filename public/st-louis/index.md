@@ -1,23 +1,23 @@
 ---
 title: "St. Louis AI automation firm: custom AI, on site | lumic"
-description: "lumic's St. Louis AI team works on site beside your people and builds custom AI into any process, in any system you run. Outside Greater St. Louis, lumic works remotely."
+description: "Based in St. Louis, lumic builds AI into the systems your staff already uses. Engineers can work with you in Greater St. Louis or by video."
 canonical: https://get-lumic.com/st-louis/
 last_updated: 2026-12-12
 ---
 
-> lumic's St. Louis AI team works on site beside your people and builds custom AI into any process, in any system you run. Outside Greater St. Louis, lumic works remotely.
+> Based in St. Louis, lumic builds AI into the systems your staff already uses. Engineers can work with you in Greater St. Louis or by video.
 
 Source: https://get-lumic.com/st-louis/ | Contact: hello@get-lumic.com or (618) 979-6837
 
 # Forward Deployed Engineers in St. Louis. Custom AI, built on site.
 
-lumic is a St. Louis AI automation firm. Its Forward Deployed Engineers have finance backgrounds. They work beside your team at your place of business, build custom AI into one job at a time, and keep it working. Outside Greater St. Louis, the team works remotely.
+lumic is a St. Louis AI automation firm. Its Forward Deployed Engineers have finance backgrounds. They work beside your team at your place of business, build custom AI into one job at a time, and keep it working. Remote reviews are available anywhere in the United States.
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) Area served
 
 ## Greater St. Louis, Missouri and Illinois.
 
-lumic comes to you, by appointment. Senior people lead every engagement, on site, from scoping to support.
+lumic comes to you, by appointment. Senior people lead every engagement from scoping to support.
 
 Missouri
 
@@ -50,23 +50,23 @@ lumic starts with a free 20‑minute call about the work you want help with and 
 
 ### AI consulting by the hour.
 
-lumic consults by the hour, on video or in your office, and writes down a plain answer on each tool you pay for. In Greater St. Louis, lumic’s FDEs work beside your team for a day; everywhere else, your team records the work on screen.
+You can book an engineer by the hour for a video call anywhere in the United States.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 - [AI consulting by the hour](https://get-lumic.com/ai-consulting/)
 
 ### The build.
 
-lumic builds custom replacements for the software licenses that cost too much, and works with the systems you run. lumic also builds the agents, automations and dashboards inside your systems and sets up the approval step. Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.
+Before you start relying on it, put the software through a day’s work. Your team checks the results and makes sure the right person can approve each entry.
 
-Priced in the written proposal.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 - [Replacing software licenses](https://get-lumic.com/software-license-replacement/) [Custom builds](https://get-lumic.com/ai-implementation/)
 
 ### Managed AI.
 
-lumic checks the software every day and sends a report each month, under Managed AI. lumic keeps the logs and uses them to improve the agent. It fixes anything that breaks and upgrades it when better models come out. A person on your team approves what matters.
+lumic checks the agent daily and sends you a report each month.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
 
@@ -76,7 +76,7 @@ Managed AI from $250 to $5,000 a month, depending on scope.
 
 ### Does lumic work outside St. Louis?
 
-Yes. lumic is based in St. Louis and can work with businesses anywhere in the United States. On-site days are in person across Greater St. Louis. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+Yes. You can work with lumic by video anywhere in the United States. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ### What is an FDE?
 
@@ -111,7 +111,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

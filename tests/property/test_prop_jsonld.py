@@ -182,3 +182,28 @@ def test_price_checker_flags_bare_price(price, nest):
     for _ in range(nest):
         node = {"@graph": [{"@type": "OfferCatalog", "itemListElement": [node]}]}
     assert ("bare price", "Vendor A") in bare_price_problems([node])
+
+
+def test_build_is_not_the_monthly_offer():
+    """An answer engine must not quote the monthly retainer as the build price."""
+    def service(slug):
+        nodes = walk(ld_blocks_of_html(PUBLIC / slug / "index.html"))
+        return next(n for n in nodes if n.get("@type") == "Service" and n.get("@id") == bp.SITE + f"/{slug}/#service")
+
+    build = service("ai-implementation")
+    managed = service("managed-ai")
+    assert build["isRelatedTo"]["@id"] == managed["@id"]
+    assert bp.PRICE_BUILD_LINE in build["description"]
+    assert not any(node.get("unitCode") == "MON" for node in walk(build))
+    assert managed["offers"]["priceSpecification"]["unitCode"] == "MON"
+    assert bp.PRICE_BUILD_LINE in managed["offers"]["description"]
+
+
+def test_day_offers_include_region_and_conditions():
+    for slug in ("pricing", "ai-consulting"):
+        nodes = walk(ld_blocks_of_html(PUBLIC / slug / "index.html"))
+        days = [n for n in nodes if n.get("@type") == "Offer" and n.get("name") in ("On-site day", "On-site work")]
+        assert days
+        for offer in days:
+            assert offer["eligibleRegion"]["name"] == "Greater St. Louis"
+            assert bp.PRICE_ONSITE in offer["description"]

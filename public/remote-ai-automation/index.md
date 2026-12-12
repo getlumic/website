@@ -31,7 +31,7 @@ The person who does the job records the screen while doing it, the way it is rea
 
 ### A written proposal.
 
-It says what lumic would build, the timeline and the cost.
+The proposal sets out what lumic would build and how long it would take. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 ### The build.
 
@@ -50,7 +50,7 @@ lumic’s Forward Deployed Engineers (FDEs) work from those recordings instead o
 ## Remote or on site: what changes, and what stays the same?
 
 - Step → Remote → On site
-- Where → Anywhere in the United States → Greater St. Louis, Missouri and Illinois
+- Where → Anywhere in the United States → Greater St. Louis or elsewhere by request
 - How the job is mapped → A few hours of recorded workflow sessions → An FDE works beside your team for the day
 - Who builds it → lumic’s FDEs → lumic’s FDEs
 - Where the agent works → Inside the systems you already run, under its own login → The same
@@ -58,9 +58,11 @@ lumic’s Forward Deployed Engineers (FDEs) work from those recordings instead o
 - Record of the work → Every action is logged → The same
 - After go-live → Watched daily, logged, fixed and upgraded by lumic → The same
 
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
 ## Which jobs fit remote delivery?
 
-Work that is done on a screen can be recorded on a screen. That covers most back-office jobs lumic automates. A business in Greater St. Louis can still choose an on-site day: see [AI automation in St. Louis](https://get-lumic.com/st-louis/ai-automation/).
+Work that is done on a screen can be recorded on a screen. That covers most back-office jobs lumic automates. See [AI automation in St. Louis](https://get-lumic.com/st-louis/ai-automation/).
 
 ### [Vendor bills and PO matching.](https://get-lumic.com/services/ap-automation/)
 
@@ -116,13 +118,13 @@ You’ll get a report each month on how it went, with more on the [Managed AI](h
 
 ## Based in St. Louis. Working with businesses anywhere in the United States.
 
-lumic is a Forward Deployed Engineering firm based in St. Louis, Missouri. Its FDEs have finance backgrounds and build one back-office AI agent at a time. In Greater St. Louis, on both sides of the river, they work on site. Everywhere else in the United States, they work remotely from recorded workflow sessions.
+lumic is a Forward Deployed Engineering firm based in St. Louis, Missouri. Its FDEs have finance backgrounds and build one back-office AI agent at a time.
 
 ## Remote AI automation, in plain answers.
 
 ### Does lumic need to visit in person?
 
-No. For a remote client, lumic maps the job from screen recordings instead of a visit, then builds the agent and stays in touch through the build. Businesses in Greater St. Louis can still book an on-site day.
+No. A few hours of screen recordings let the engineer follow the work without coming to your office. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ### What does your team need to record?
 
@@ -142,7 +144,7 @@ No. lumic does not sell software for you to configure. Its FDEs build the agent 
 
 ### Where is lumic based?
 
-In St. Louis, Missouri. lumic works on site across Greater St. Louis, including the Metro East in Illinois, and remotely with businesses anywhere else in the United States.
+In St. Louis, Missouri. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ## Related
 
@@ -161,7 +163,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

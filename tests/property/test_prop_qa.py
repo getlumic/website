@@ -42,6 +42,33 @@ media_url = st.builds(lambda parts, ext: FAKE_HOST + "/" + "/".join(parts) + "."
 media_urls = st.lists(media_url, min_size=1, max_size=8, unique=True)
 
 
+@given(path=st.sampled_from(tuple(qa.CATALOGS)), data=st.data())
+def test_systems_catalog_rejects_missing_reordered_or_mislinked_items(path, data):
+    rows = qa.expected_catalog(path)
+    assert rows[0] == ["Paylocity", []]
+    assert not qa.check_catalog(path, rows, 1)
+    assert qa.check_catalog(path, rows, 2)
+    i = data.draw(st.integers(0, len(rows) - 1))
+    assert qa.check_catalog(path, rows[:i] + rows[i + 1:], 1)
+    assert qa.check_catalog(path, rows[:i] + [rows[i]] + rows[i:], 1)
+    assert qa.check_catalog(path, rows[1:] + rows[:1], 1)
+    rows[i][1] = ["/pricing/"]
+    assert qa.check_catalog(path, rows, 1)
+
+
+def test_review_and_build_terms():
+    assert qa.ONSITE.startswith("On-site work $1,500/day, credited toward phase one.")
+    assert "Greater St. Louis" in qa.ONSITE
+    assert "also pay for travel" in qa.ONSITE
+    assert "The day fee counts toward the build, but travel doesn’t." in qa.ONSITE
+    assert "bills the build at its own rate" in qa.BILLING
+    assert "Once the software is live, the retainer is the monthly fee" in qa.BILLING
+    assert not qa.check_terms("page", "\n".join(qa.STEP_PRICE_LINES))
+    assert qa.check_terms("page", qa.ONSITE.partition(".")[0] + ".")
+    assert qa.check_terms("page", qa.MONTHLY)
+    assert qa.check_terms("page", "{{billing}}")
+
+
 class _Resp:
     status = 200
     headers = {}

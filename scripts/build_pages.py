@@ -24,6 +24,51 @@ ROOT = Path(__file__).resolve().parent.parent
 PUB, SRC = ROOT / "public", ROOT / "src" / "pages"
 SITE = "https://get-lumic.com"
 CFG = json.loads(io.open(ROOT / "scripts" / "pages.json", encoding="utf-8").read())
+# Expand the same terms in page text, FAQ answers, metadata and the service offers.
+def shared_copy(text):
+    for key, value in CFG["shared_copy"].items():
+        text = text.replace("{{" + key + "}}", value)
+    return text
+
+
+def expand_copy(value):
+    if isinstance(value, str):
+        return shared_copy(value)
+    if isinstance(value, list):
+        return [expand_copy(v) for v in value]
+    if isinstance(value, dict):
+        return {k: expand_copy(v) for k, v in value.items()}
+    return value
+
+
+CFG = expand_copy(CFG)
+SYSTEMS = [name for group in CFG["systems"].values() for name in group]
+PAYROLL = CFG["systems"]["Payroll & HR"]
+SYSTEM_LINKS = {
+    "QuickBooks Online": "quickbooks", "QuickBooks Desktop": "quickbooks", "Sage 100": "sage-100",
+    "Sage Intacct": "sage-intacct", "NetSuite": "netsuite", "Acumatica": "acumatica",
+    "Microsoft Dynamics 365 Business Central": "business-central", "Xero": "xero",
+}
+assert len(set(SYSTEMS)) == len(SYSTEMS)
+
+
+def system_items(names):
+    items = []
+    for name in names:
+        label = html.escape(name)
+        if name in SYSTEM_LINKS:
+            label = f'<a href="/systems/{SYSTEM_LINKS[name]}/">{label}</a>'
+        items.append(f"<li>{label}</li>")
+    return "".join(items)
+
+
+def system_rows():
+    return "\n".join(
+        f'      <div><dt>{html.escape(label)}</dt><dd><ul>{system_items(tools)}</ul></dd></div>'
+        for label, tools in CFG["systems"].items()
+    )
+
+
 import sys; sys.path.insert(0, str(ROOT / "scripts"))
 import dashboard_count  # the live dashboard count, counted from the code (scripts/dashboard_count.py)
 _DASH = re.compile(r"\b(" + "|".join(sorted(dashboard_count.NUMBER_WORDS, key=len, reverse=True)) + r")( live dashboards)\b", re.I)
@@ -83,10 +128,10 @@ EVAL_CLOSE_BAND = f"""<!-- ============ START: the closing CTA ============ -->
   </div>
 </section>"""
 BOOK_PRICING = f'<a class="btn btn-p" href="{CAL}" target="_blank" rel="noopener">Book a call to talk real pricing\n          {ARROW}</a>'
-PRICE_ONSITE = "On-site work $1,500/day, credited toward phase one."
+PRICE_ONSITE = CFG["shared_copy"]["onsite"]
 PRICE_AGENTS = "Managed AI from $250 to $5,000 a month, depending on scope."  # Christian 2026-11-25: one range, floor $250
-PRICE_BUILD_LINE = "The build is a separate, one-time cost, priced in the written proposal."  # the approved build line on its own
-PRICE_BUILD = "Monthly pricing covers running and supporting your agents. " + PRICE_BUILD_LINE  # Christian 2026-11-24: the build is priced in the proposal, after the on-site day
+PRICE_BUILD_LINE = CFG["shared_copy"]["billing"]
+PRICE_BUILD = PRICE_BUILD_LINE
 PRICE_FINAL = "Final pricing depends on your workflow and systems. These figures are starting points, not quotes."
 # What the monthly fee covers: one list, the same on /managed-ai/ and /pricing/ ({{fee_covers}}), and one sentence for the
 # Managed AI price card and llms.txt ({{fee_covers_line}}).
@@ -108,8 +153,8 @@ PRICING_BLOCK = f"""<article class="keep rv" id="pricing">
       <div>
         <h3>Free consultation.</h3>
         <p>{PRICE_ONSITE}</p>
-        <p>{PRICE_AGENTS}</p>
         <p>{PRICE_BUILD}</p>
+        <p>{PRICE_AGENTS}</p>
         <p>{PRICE_FINAL}</p>
         <div class="cta">
           {BOOK_PRICING}
@@ -120,8 +165,8 @@ PRICING_BLOCK = f"""<article class="keep rv" id="pricing">
         <li class="hd"><span>At a glance</span></li>
         <li><span>Consultation</span><span class="st">Free</span></li>
         <li><span>On-site work</span><span class="st">$1,500/day</span></li>
-        <li><span>The build</span><span class="st">One-time, in the proposal</span></li>
-        <li><span>Running and support</span><span class="st">Monthly</span></li>
+        <li><span>The build</span><span class="st">Own rate, billed separately</span></li>
+        <li><span>Managed AI</span><span class="st">Monthly retainer</span></li>
       </ul>
     </article>"""
 # The four steps (revamp 2026-11-24; delta 2 2026-12-12: the build and managed detail from main restored in .ph-x, custom builds keep their link; consulting-first 2026-12-12: the funnel lines are the SEO & AEO plan's gate-scored blocks, word for word): the same wording on home (between its steps markers) and /how-lumic-works/
@@ -131,26 +176,28 @@ _STEP_LINK = 'style="margin-top:14px"'
 FOUR_STEPS = f"""<ol class="steps s4 rv">
       <li class="track" aria-hidden="true"><i></i></li>
       <li class="step"><h3>Free consultation.</h3><p>lumic starts with a free 20&#8209;minute call about the work you want help with and the software you pay for.</p><a class="founder-link" {_STEP_LINK} href="{CAL}" target="_blank" rel="noopener">Book a call →</a></li>
-      <li class="step"><h3>AI consulting by the hour.</h3><p>lumic consults by the hour, on video or in your office, and writes down a plain answer on each tool you pay for.<span class="ph-x"> In Greater St.&nbsp;Louis, lumic&rsquo;s FDEs work beside your team for a day; everywhere else, your team records the work on screen.</span></p><p style="margin-top:10px"><strong>{PRICE_ONSITE}</strong></p><a class="founder-link" {_STEP_LINK} href="/ai-consulting/">AI consulting by the hour →</a></li>
-      <li class="step"><h3>The build.</h3><p>lumic builds custom replacements for the software licenses that cost too much, and works with the systems you run.<span class="ph-x"> lumic also builds the agents, automations and dashboards inside your systems and sets up the approval step. Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.</span></p><p style="margin-top:10px"><strong>Priced in the written proposal.</strong></p><a class="founder-link" {_STEP_LINK} href="/software-license-replacement/">Replacing software licenses →</a><a class="founder-link" style="margin-top:6px" href="/ai-implementation/">Custom builds →</a></li>
-      <li class="step"><h3>Managed AI.</h3><p>lumic checks the software every day and sends a report each month, under Managed AI.<span class="ph-x"> lumic keeps the logs and uses them to improve the agent. It fixes anything that breaks and upgrades it when better models come out. A person on your team approves what matters.</span></p><p style="margin-top:10px"><strong>{PRICE_AGENTS}</strong></p><a class="founder-link" {_STEP_LINK} href="/managed-ai/">Managed AI →</a></li>
+      <li class="step"><h3>AI consulting by the hour.</h3><p>You can book an engineer by the hour for a video call anywhere in the United States.</p><p style="margin-top:10px"><strong>{PRICE_ONSITE}</strong></p><a class="founder-link" {_STEP_LINK} href="/ai-consulting/">AI consulting by the hour →</a></li>
+      <li class="step"><h3>The build.</h3><p>Before you start relying on it, put the software through a day’s work. Your team checks the results and makes sure the right person can approve each entry.</p><p style="margin-top:10px"><strong>{PRICE_BUILD_LINE}</strong></p><a class="founder-link" {_STEP_LINK} href="/software-license-replacement/">Replacing software licenses →</a><a class="founder-link" style="margin-top:6px" href="/ai-implementation/">Custom builds →</a></li>
+      <li class="step"><h3>Managed AI.</h3><p>lumic checks the agent daily and sends you a report each month.</p><p style="margin-top:10px"><strong>{PRICE_AGENTS}</strong></p><a class="founder-link" {_STEP_LINK} href="/managed-ai/">Managed AI →</a></li>
     </ol>"""
 # The shorter home version keeps the approved day rate and managed range beside the relevant service.
 HOME_LADDER = f"""<ol class="steps s4">
-      <li class="step"><h3>Free 20&#8209;minute call</h3><p>Bring one recurring task. If you send your software list, the written review of what to keep, cut or replace is free.</p>
-        <a class="more-link" href="/software-license-replacement/#audit">What the review covers →</a></li>
-      <li class="step"><h3>AI consultation</h3><p>Find out which parts of the job to automate and what to leave alone. Working sessions are billed by the hour.</p>
+      <li class="step"><h3>Free 20&#8209;minute call</h3><p>Bring one job your team does by hand. Send your software list and you’ll get a written note on what to keep, cut or replace, free of charge.</p>
+        <a class="more-link" href="/software-license-replacement/#audit">Free stack evaluation →</a></li>
+      <li class="step"><h3>AI consultation</h3><p>{CFG["shared_copy"]["hourly"]}</p>
         <a class="more-link" href="/ai-consulting/">Hourly consulting →</a></li>
-      <li class="step"><h3>On-site review</h3><p>An engineer spends a day working alongside your team.</p><p><strong>{PRICE_ONSITE}</strong></p>
+      <li class="step"><h3>On-site review</h3><p>{PRICE_ONSITE}</p>
         <a class="more-link" href="/ai-consulting/">On-site consulting →</a></li>
-      <li class="step"><h3>Build and support</h3><p>The proposal sets the build price. After launch, lumic checks the software daily, fixes problems and reports monthly.</p><p><strong>{PRICE_AGENTS.replace("Managed AI from", "Managed AI runs", 1)}</strong></p>
+      <li class="step"><h3>Build and support</h3><p>{PRICE_BUILD_LINE}</p><p><strong>{PRICE_AGENTS}</strong></p>
         <div class="link-row"><a class="more-link" href="/ai-implementation/">Custom builds →</a><a class="more-link" href="/managed-ai/">Managed AI →</a></div></li>
     </ol>"""
 # The same four steps with their price lines taken out, for a page that shows the prices in one other place
 # (/how-lumic-works/: its "lumic at a glance" block carries all four price lines). {{four_steps_plain}}
 FOUR_STEPS_PLAIN = re.sub(r'<p style="margin-top:10px"><strong>.*?</strong></p>', "", FOUR_STEPS)
 # Shared blocks a page can render; a page's date moves when one it renders changes (shared_block_date).
-SHARED_BLOCKS = {"four_steps": FOUR_STEPS, "four_steps_plain": FOUR_STEPS_PLAIN, "fee_covers": FEE_COVERS, "fee_covers_line": FEE_COVERS_LINE,
+SHARED_BLOCKS = {**CFG["shared_copy"], "pricing_block": PRICING_BLOCK, "pricing_section": PRICING_BLOCK,
+                 "system_items": system_rows(), "payroll_items": system_items(PAYROLL),
+                 "four_steps": FOUR_STEPS, "four_steps_plain": FOUR_STEPS_PLAIN, "fee_covers": FEE_COVERS, "fee_covers_line": FEE_COVERS_LINE,
                  "fee_covers_short": FEE_COVERS_SHORT, "price_build": PRICE_BUILD, "price_agents": PRICE_AGENTS,
                  "price_build_line": PRICE_BUILD_LINE, "price_final": PRICE_FINAL}
 assert FOUR_STEPS_PLAIN.count("$") == 0 and FOUR_STEPS_PLAIN.count('class="step"') == 4
@@ -261,7 +308,7 @@ CONTACT = f"""<!-- ============ CONTACT ============ -->
           <p class="cc-k">How to start</p>
           <ol class="nx">
             <li><span class="n">1</span><div><b>A 20&#8209;minute call.</b><span>Show an engineer what your team does by hand.</span></div></li>
-            <li><span class="n">2</span><div><b>AI consulting by the hour.</b><span>On a video call anywhere in the United States, or a day in your office in Greater St.&nbsp;Louis.</span></div></li>
+            <li><span class="n">2</span><div><b>AI consulting by the hour.</b><span>Show an engineer how your team does the job on a video call.</span></div></li>
             <li><span class="n">3</span><div><b>A written proposal.</b><span>What lumic would build, the timeline, and the cost.</span></div></li>
           </ol>
         </div>
@@ -455,7 +502,7 @@ def page_ld(p):
     ]
     extra = SRC / f'{p["id"]}.jsonld'
     if extra.exists():
-        graph += json.loads(io.open(extra, encoding="utf-8").read())
+        graph += expand_copy(json.loads(io.open(extra, encoding="utf-8").read()))
         for g in graph:  # an Article carries the same build-stamped date as its page (never hand-typed)
             if isinstance(g, dict) and g.get("@type") == "Article":
                 g["dateModified"] = modified
@@ -487,6 +534,8 @@ def page_ld(p):
         if x == "@AREA":
             return AREA if p["path"].startswith("/st-louis/") else AREA_US
         if isinstance(x, dict):
+            if x.get("@type") == "Offer" and x.get("name") in ("On-site work", "On-site day"):
+                x = {**x, "eligibleRegion": {"@type": "Place", "name": "Greater St. Louis"}}
             return {k: fill(v) for k, v in x.items()}
         if isinstance(x, list):
             return [fill(v) for v in x]
@@ -543,19 +592,23 @@ def top_align(body):
     return re.sub(r'<div class="two-head rv">.*?</p>\s*</div>', one, body, flags=re.S)
 
 
-# Decorative prints for the main destinations. Detailed guides and system pages
-# use the text-only layout, so they do not download an illustration.
-PRINTS = {
-    "bridge": ("ai-consulting", "services", "ai-implementation", "systems", "manufacturing", "metro-east"),
-    "map": ("managed-ai", "remote-ai-automation", "how-lumic-works", "forward-deployed-engineers", "service-firms"),
-    "arch": ("st-louis", "st-louis-ai-automation", "st-louis-ai-consulting"),
-}
+# One family of riverfront prints. The Arch is reserved for the city and home.
+def hero_print(page):
+    if page["id"] == "st-louis":
+        return "arch"
+    if page["path"].startswith(("/resources/", "/st-louis/", "/systems/")) or page["id"] in {
+        "pricing", "managed-ai", "remote-ai-automation", "how-lumic-works", "forward-deployed-engineers",
+        "service-firms", "faq", "guardrails", "ai-consulting",
+    }:
+        return "map"
+    return "bridge"
 
 
 def build_page(p):
     url = SITE + p["path"]
     body = io.open(SRC / f'{p["id"]}.html', encoding="utf-8").read().rstrip()
-    for k, v in {"{{crumbs}}": crumbs(p), "{{ck}}": CK, "{{lck}}": CK, "{{ar}}": AR, "{{book}}": BOOK, "{{book_eval}}": BOOK_EVAL, "{{stack_eval_audit}}": stack_eval("audit"), "{{stack_eval_hub}}": stack_eval("evaluation"), "{{eval_close}}": EVAL_CLOSE_BAND,
+    for k, v in {"{{system_items}}": system_rows(), "{{payroll_items}}": system_items(PAYROLL),
+                 "{{crumbs}}": crumbs(p), "{{ck}}": CK, "{{lck}}": CK, "{{ar}}": AR, "{{book}}": BOOK, "{{book_eval}}": BOOK_EVAL, "{{stack_eval_audit}}": stack_eval("audit"), "{{stack_eval_hub}}": stack_eval("evaluation"), "{{eval_close}}": EVAL_CLOSE_BAND,
                  "{{book_pricing}}": BOOK_PRICING, "{{pricing_block}}": PRICING_BLOCK, "{{pricing_section}}": PRICING_SECTION, "{{checklist}}": checklist(p["path"]), "{{price_onsite}}": PRICE_ONSITE,
                  "{{price_build}}": PRICE_BUILD, "{{price_agents}}": PRICE_AGENTS, "{{four_steps}}": FOUR_STEPS, "{{four_steps_plain}}": FOUR_STEPS_PLAIN, "{{at_a_glance}}": glance_items(), "{{price_build_line}}": PRICE_BUILD_LINE, "{{fee_covers}}": FEE_COVERS, "{{fee_covers_line}}": FEE_COVERS_LINE, "{{fee_covers_short}}": FEE_COVERS_SHORT, "{{price_final}}": PRICE_FINAL, "{{arrow}}": ARROW,
                  "{{faq_items}}": faq_items(CFG["faq"], "        "),
@@ -563,11 +616,10 @@ def build_page(p):
                  "{{updated}}": '<p class="pf-meta">Updated ' + datetime.date.fromisoformat(page_lastmod(p)).strftime("%B %Y") + "</p>",
                  "{{reviewed}}": '<p class="pf-meta">Last reviewed: ' + datetime.date.fromisoformat(page_lastmod(p)).strftime("%B %Y") + "</p>"}.items():
         body = body.replace(k, v)
+    body = shared_copy(body)
     body = re.sub(r"\{\{related ([^}]+)\}\}", lambda m: related(m.group(1).split()), body)
     assert "{{" not in body, f'{p["id"]}: unfilled token {re.search(r"{{.*?}}", body).group(0)}'
-    illustration = next((key for key, pages in PRINTS.items() if p["id"] in pages), None)
-    if illustration:
-        body = body.replace('class="wrap hero-grid solo"', f'class="wrap hero-grid" data-print="{illustration}"', 1)
+    body = body.replace('class="wrap hero-grid solo"', f'class="wrap hero-grid" data-print="{hero_print(p)}"', 1)
     body = arrows(dashboards(body))
     body = polish_tables(body)
     if p["id"] in TOP_ALIGN_PAGES:
@@ -643,11 +695,7 @@ def build_home():
     h = stamp(h, "nav", nav("/", home=True))
     h = stamp(h, "footer", footer(home=True))
     h = stamp(h, "steps", "    " + HOME_LADDER)
-    rows = []
-    for label, tools in CFG["home_systems"].items():
-        items = "".join(f"<li>{esc(tool)}</li>" for tool in tools)
-        rows.append(f'      <div><dt>{esc(label)}</dt><dd><ul>{items}</ul></dd></div>')
-    h = stamp(h, "systems", "\n".join(rows))
+    h = stamp(h, "systems", system_rows())
     questions = CFG["home_faq"]
     h = stamp(h, "questions", "\n".join(
         f'      <details><summary>{esc(curly(item["q"]))}</summary><p>{esc(curly(item["a"]))}</p></details>'
@@ -659,6 +707,26 @@ def build_home():
     people = json.loads((SRC / "how-lumic-works.jsonld").read_text(encoding="utf-8"))
     org = next(g for g in ld["@graph"] if g.get("@id") == SITE + "/#org")
     org["slogan"] = TAGLINE
+    org["description"] = CFG["summary"] + " " + PRICE_ONSITE + " " + PRICE_BUILD_LINE
+    # Preserve the existing sameAs references while ordering the named systems from the catalog.
+    topics = org["knowsAbout"]
+    named = {t["name"] if isinstance(t, dict) else t: t for t in topics}
+    other = [t for name, t in named.items() if name not in SYSTEMS]
+    org["knowsAbout"] = [named.get(name, name) for name in SYSTEMS] + other
+
+    # The hourly call and the on-site day are distinct offers. Never attach the
+    # monthly support price to the implementation service itself.
+    offers = org["hasOfferCatalog"]["itemListElement"]
+    for offer in offers:
+        if offer["name"] == "AI consulting":
+            offer["description"] = CFG["shared_copy"]["hourly"]
+        elif offer["name"] == "AI workflow automation":
+            offer["description"] = CFG["summary"]
+        elif offer["name"] == "Managed AI":
+            offer["description"] = PRICE_BUILD_LINE + " " + PRICE_AGENTS
+    service = next(g for g in ld["@graph"] if g.get("@id") == SITE + "/#service")
+    service["description"] = CFG["summary"] + " " + PRICE_BUILD_LINE
+    service["isRelatedTo"] = {"@id": SITE + "/managed-ai/#service"}
     org["founder"] = [person for person in people if person["@type"] == "Person"]
     title = html.unescape(re.search(r"<title>(.*?)</title>", h).group(1))
     desc = html.unescape(re.search(r'<meta name="description" content="(.*?)">', h).group(1))
@@ -686,6 +754,14 @@ def lastmod(*files):
     return max(dates)
 
 
+def build_static_chrome():
+    # Same accessible navigation as the rest of the site, without rewriting legal copy.
+    for path in ("privacy/index.html", "404.html"):
+        f = PUB / path
+        page = stamp(f.read_text(encoding="utf-8"), "nav", nav("/" + path))
+        f.write_text(stamp(page, "footer", footer()), encoding="utf-8", newline="\n")
+
+
 def build_sitemap():
     urls = [("/", lastmod(PUB / "index.html"))]
     urls += [(p["path"], page_lastmod(p)) for p in CFG["pages"]]
@@ -707,6 +783,7 @@ def main():
     for p in CFG["pages"]:
         print("wrote", build_page(p).relative_to(ROOT))
     build_home()
+    build_static_chrome()
     build_sitemap()
     build_worker()
     print("home nav/footer/steps, sitemap.xml, worker md-pages stamped")

@@ -1,17 +1,17 @@
 ---
 title: "How much does AI consulting cost in St. Louis? | lumic"
-description: "AI consulting in St. Louis: Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope."
+description: "What does an AI consultant charge in St. Louis? Compare a few hours on video with a day in your office and see what goes toward the build."
 canonical: https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/
 last_updated: 2026-12-12
 ---
 
-> AI consulting in St. Louis: Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope.
+> What does an AI consultant charge in St. Louis? Compare a few hours on video with a day in your office and see what goes toward the build.
 
 Source: https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/ | Contact: hello@get-lumic.com or (618) 979-6837
 
 # How much does AI consulting cost in St. Louis?
 
-At lumic, the first step is a 20‑minute call. Free consultation. On-site work $1,500/day, credited toward phase one. The build is a separate, one-time cost, priced in the written proposal. Managed AI from $250 to $5,000 a month, depending on scope.
+Free consultation. What does your team still do by hand? Start there on a 20-minute call with an engineer.
 
 Updated December 2026
 
@@ -27,13 +27,13 @@ A 20‑minute call where you walk lumic through the work your people do by hand.
 
 lumic’s FDEs work beside your team, map where AI fits and write a proposal that says what to build, the timeline and the cost.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ### The build.
 
 The agents, automations and dashboards, built inside your systems, with an approval step.
 
-The build is a separate, one-time cost, priced in the written proposal.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 ### Managed AI.
 
@@ -43,7 +43,7 @@ Managed AI from $250 to $5,000 a month, depending on scope.
 
 ## Where the on-site day happens
 
-lumic’s FDEs come to your place of business, by appointment, anywhere in Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri, and Madison County and St. Clair County in Illinois. The on-site day and the written proposal after it are the same on the [Illinois side of the river](https://get-lumic.com/st-louis/metro-east/) as in Missouri. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions.
+lumic’s FDEs come to your place of business, by appointment, anywhere in Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri, and Madison County and St. Clair County in Illinois. The on-site day and the written proposal after it are the same on the [Illinois side of the river](https://get-lumic.com/st-louis/metro-east/) as in Missouri.
 
 ## What the day covers for a St. Louis business
 
@@ -51,13 +51,13 @@ The FDEs sit beside the people who do the back-office jobs by hand. For a [manuf
 
 ## How to compare quotes
 
-Ask each firm what happens after go-live and who pays for it. A price for advice alone is not a price for a working agent. A price for a build alone leaves out the monthly work of keeping it running. The full price list is on the [pricing page](https://get-lumic.com/pricing/).
+Ask each firm what happens after go-live and who pays for it. A price for advice alone is not a price for a working agent. The full price list is on the [pricing page](https://get-lumic.com/pricing/).
 
 ## The on-site day, in plain answers
 
 ### Who comes for the on-site day?
 
-Senior people. They lead every engagement on site, from scoping to support.
+A senior engineer leads the review. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ### Which Metro East towns does the on-site day cover?
 
@@ -84,7 +84,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

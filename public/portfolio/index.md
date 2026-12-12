@@ -46,6 +46,8 @@ Runs in: the ERP and the inbox
 - Drafts from live aging
 - A person sends every one
 
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
+
 ## More in production.
 
 ### Payroll preparation
@@ -182,7 +184,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

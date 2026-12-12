@@ -17,7 +17,7 @@ lumic builds custom AI for Metro East businesses, on site in Madison and St. Cla
 
 ## The Illinois side of Greater St. Louis.
 
-lumic comes to you, by appointment. Senior people lead every engagement, on site, from scoping to support.
+lumic comes to you, by appointment. Senior people lead every engagement from scoping to support.
 
 Illinois
 
@@ -97,7 +97,7 @@ Clients are kept private; everything shown runs in production.
 
 ### On-site day or recorded sessions.
 
-In Greater St. Louis, lumic’s FDEs sit with your team for a day, right where the work gets done, and map the systems, the data and the manual steps that take the most time. Outside Greater St. Louis, your team records the same work on screen.
+Your team can record the job on screen for a remote review. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ### Build the agent.
 
@@ -105,9 +105,9 @@ The team builds an agent for one job, connects it to your systems, and sets up t
 
 ### Managed and kept working.
 
-The managed part is simple. lumic checks the agent every day and keeps the logs, then uses what it sees to improve the agent. It fixes anything that breaks and upgrades it when better models come out, for a monthly fee. You’ll get a report each month on how it went. You run the business.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
-On-site work $1,500/day, credited toward phase one.
+lumic checks the agent daily and sends you a report each month.
 
 ## The Metro East, in plain answers.
 
@@ -117,7 +117,7 @@ Belleville, Edwardsville, Collinsville, O’Fallon and Alton, among others. Thes
 
 ### Is the on-site day the same in Illinois?
 
-Yes. The on-site day, its rate and the written proposal after it are the same on the Illinois side of the river as in Missouri.
+Yes. Madison and St. Clair counties are part of Greater St. Louis. The day rate and written proposal are the same on either side of the river. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ## Related
 
@@ -136,7 +136,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

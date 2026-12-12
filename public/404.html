@@ -8,43 +8,52 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preload" as="font" type="font/woff2" href="/fonts/instrument-sans-latin.2ee17598a9.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/fonts/instrument-serif-italic-latin.5a51946dff.woff2" crossorigin>
-<style>
-/* Font fallbacks matched to Instrument Sans and Instrument Serif (fix for layout shift when the web fonts arrive).
-   size-adjust = the real font's width over the fallback's, measured on page text; ascent/descent from the real fonts
-   (0.97/0.25 em sans, 0.99/0.31 em serif, no line gap), divided by size-adjust. Measured 2026-12-02 in Chrome. */
-@font-face{font-family:"Instrument Sans Fallback";src:local("Arial"),local("ArialMT");font-weight:400;font-style:normal;size-adjust:101.83%;ascent-override:95.27%;descent-override:24.55%;line-gap-override:0%}
-@font-face{font-family:"Instrument Sans Fallback";src:local("Arial"),local("ArialMT");font-weight:500;font-style:normal;size-adjust:103.32%;ascent-override:93.88%;descent-override:24.19%;line-gap-override:0%}
-@font-face{font-family:"Instrument Sans Fallback";src:local("Arial Bold"),local("Arial-BoldMT");font-weight:600 700;font-style:normal;size-adjust:97.45%;ascent-override:99.53%;descent-override:25.65%;line-gap-override:0%}
-@font-face{font-family:"Instrument Serif Fallback";src:local("Times New Roman Italic"),local("TimesNewRomanPS-ItalicMT");font-weight:400;font-style:italic;size-adjust:89.66%;ascent-override:110.41%;descent-override:34.57%;line-gap-override:0%}
-/* Instrument Sans and Instrument Serif (SIL OFL 1.1, /fonts/OFL-*.txt), served from this host */
-@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:400 700;font-stretch:100%;font-display:optional;src:url("/fonts/instrument-sans-latin.2ee17598a9.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:400 700;font-stretch:100%;font-display:optional;src:url("/fonts/instrument-sans-latin-ext.c4fcfea41f.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
-@font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:optional;src:url("/fonts/instrument-serif-italic-latin.5a51946dff.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:optional;src:url("/fonts/instrument-serif-italic-latin-ext.d001482125.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
-
-:root{--primary:#5e5ce6;--primary-d:#4845c2;--text-strong:#0f172a;--muted:#5b6476;--line:#e2e8f0;
-  --sans:"Instrument Sans","Instrument Sans Fallback",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  --serif:"Instrument Serif","Instrument Serif Fallback",ui-serif,Georgia,serif;--gut:clamp(16px,4vw,40px)}
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:#ffffff;color:var(--text-strong);font-family:var(--sans);-webkit-font-smoothing:antialiased;
-  min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:var(--gut)}
-main{max-width:1180px;width:100%;margin:0 auto}
-.brand img{height:30px;width:auto;display:block}
-h1{font-size:clamp(34px,5vw,56px);font-weight:500;letter-spacing:-.04em;line-height:1.04;margin-top:48px}
-h1 em{font-family:var(--serif);font-weight:400;font-style:italic;color:var(--primary)}
-p{color:var(--muted);font-size:18px;line-height:1.6;margin-top:18px;max-width:30.636em}
-a.home{display:inline-block;margin-top:32px;background:var(--primary);color:#ffffff;text-decoration:none;
-  font-weight:500;padding:12px 22px;border-radius:12px}
-a.home:hover{background:var(--primary-d)}
-:focus-visible{outline:2px solid var(--primary);outline-offset:3px;border-radius:6px}
-</style>
+<link rel="stylesheet" href="/site.css">
 </head>
 <body>
-<main>
-  <a class="brand" href="/" aria-label="lumic home"><img src="/wordmark.svg" alt="lumic" width="312" height="121"></a>
-  <h1>This page <em>does not exist.</em></h1>
+<a class="skip" href="#main">Skip to content</a>
+<!-- nav:start -->
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/" aria-label="lumic home">lum<span class="idot">&#305;<span class="idot-dot"></span></span>c</a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="/ai-consulting/">Consulting</a></li>
+        <li><a href="/services/">Services</a></li>
+        <li><a href="/managed-ai/">Managed AI</a></li>
+        <li class="nav-opt"><a href="/how-lumic-works/">How lumic works</a></li>
+        <li><a href="/pricing/">Pricing</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-p" href="https://cal.com/lumic/20-minute-call" target="_blank" rel="noopener">Book a free 20-minute call <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+  </div>
+</header>
+<!-- nav:end -->
+<main id="main" class="policy wrap">
+  <h1>This page <em class="s">does not exist.</em></h1>
   <p>The link may be old, or the address may have a typo.</p>
-  <a class="home" href="/">Go to the home page</a>
+  <a class="btn btn-p" href="/">Go to the home page</a>
 </main>
+<!-- footer:start -->
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div>
+        <a class="brand" href="/" aria-label="lumic home">lum<span class="idot">&#305;<span class="idot-dot"></span></span>c</a>
+        <p>AI automation and custom software, built and maintained by lumic.</p>
+        <p><a href="tel:+16189796837">(618) 979-6837</a></p>
+      </div>
+      <nav aria-label="Footer" class="f-links">
+        <div><p>Services</p><ul><li><a href="/services/">Services</a></li><li><a href="/ai-implementation/">AI implementation</a></li><li><a href="/managed-ai/">Managed AI</a></li><li><a href="/ai-consulting/">AI consulting</a></li><li><a href="/software-license-replacement/">Software license replacement</a></li><li><a href="/ai-agent-skills/">AI agent skills</a></li><li><a href="/remote-ai-automation/">Remote AI automation</a></li><li><a href="/pricing/">Pricing</a></li></ul></div>
+        <div><p>Workflows</p><ul><li><a href="/services/ap-automation/">AP automation</a></li><li><a href="/services/cash-receipts-and-collections/">Cash receipts</a></li><li><a href="/services/payroll/">Payroll</a></li><li><a href="/services/month-end-close/">Month-end close</a></li><li><a href="/services/dashboards-and-reporting/">Dashboards</a></li><li><a href="/systems/">AI for ERP</a></li><li><a href="/industries/manufacturing/">Manufacturing</a></li><li><a href="/industries/distribution/">Distribution</a></li><li><a href="/industries/service-firms/">Service firms</a></li></ul></div>
+        <div><p>Company</p><ul><li><a href="/portfolio/">Portfolio</a></li><li><a href="/how-lumic-works/">How lumic works</a></li><li><a href="/how-lumic-works/#leadership">Leadership</a></li><li><a href="/guardrails/">Guardrails</a></li><li><a href="/forward-deployed-engineers/">Forward Deployed Engineers</a></li><li><a href="/forward-deployed-engineers/small-business/">FDEs for small business</a></li><li><a href="/faq/">FAQ</a></li><li><a href="#contact">Contact</a></li><li><a href="https://www.linkedin.com/company/get-lumic" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+        <div><p>Locations</p><ul><li><a href="/st-louis/">St. Louis</a></li><li><a href="/st-louis/ai-consulting/">AI consulting, St. Louis</a></li><li><a href="/st-louis/ai-automation/">AI automation, St. Louis</a></li><li><a href="/st-louis/metro-east/">Metro East</a></li></ul></div>
+      </nav>
+    </div>
+    <p class="f-bot"><span>© 2026 lumic</span><a href="/st-louis/">Serving Greater St. Louis, Missouri and Illinois</a><a href="/privacy/">Privacy</a></p>
+  </div>
+</footer>
+<!-- footer:end -->
+<script src="/site.js"></script>
 </body>
 </html>

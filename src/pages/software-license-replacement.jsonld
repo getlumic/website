@@ -3,5 +3,5 @@
   "serviceType": "Custom software development", "provider": {"@id": "https://get-lumic.com/#org"}, "areaServed": "@AREA",
   "audience": {"@type": "BusinessAudience", "name": "Small and mid-sized businesses"},
   "url": "https://get-lumic.com/software-license-replacement/",
-  "description": "lumic goes through the software a business pays for. It keeps what earns its price and builds custom software to replace the rest. The work starts with AI consulting by the hour, on a video call or on site."}
+  "description": "lumic goes through the software a business pays for. It keeps what earns its price and builds custom software to replace the rest. The 20-minute call and written review of your software list are free. Paid work starts when you book a working session by the hour or an on-site day. {{onsite}} {{billing}}"}
 ]

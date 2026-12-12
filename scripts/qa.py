@@ -48,12 +48,10 @@ else:
 # Product names (Christian 2026-10-11): allowed ONLY as whole list items inside the one [data-systems-list] element.
 # Anywhere else on the page they fail, even where site-banned-terms.txt does not list them. Checked case-sensitively
 # (so the plain word "ramp" is not a hit). Client and employer names stay banned everywhere, the list included.
-PRODUCTS = ["QuickBooks Online", "QuickBooks Desktop", "NetSuite", "Sage Intacct", "Sage 100",
-            "Microsoft Dynamics 365 Business Central", "Xero", "Acumatica", "Bill.com", "Ramp", "Expensify", "ADP",
-            "Paychex", "Gusto", "Salesforce", "HubSpot", "Microsoft 365 / Outlook", "Excel", "Power BI", "SQL Server",
-            "Google Workspace", "FileMaker", "Shopify"]
-# The homepage highlights a subset of the systems hub. Keep product mentions inside the list.
-LIST_ITEMS = [name for name in PRODUCTS if name != "FileMaker"]
+CFG = json.loads((Path(__file__).resolve().parent / "pages.json").read_text(encoding="utf-8"))
+PRODUCTS = [name for group in CFG["systems"].values() for name in group]
+PAYROLL = CFG["systems"]["Payroll & HR"]
+CATALOGS = {"/": PRODUCTS, "/systems/": PRODUCTS, "/services/payroll/": PAYROLL}
 PRODUCT_PATTERNS = sorted({re.escape(x) for x in PRODUCTS} | {
     r"\bQuickBooks\b", r"\bSage\b", r"\bDynamics 365\b", r"\bBusiness Central\b", r"\bMicrosoft 365\b", r"\bOutlook\b"})
 PRODUCT_PATTERNS = [p if p.startswith(r"\b") else rf"\b{p}\b" for p in PRODUCT_PATTERNS]
@@ -77,7 +75,6 @@ PROOF = [r"64 of 67", r"six weeks", r"\b13 agent roles\b", rf"\b(?:{'|'.join(das
 OUTSIDE_OK = ["Excel and CSV files", "with Power BI and SQL by trade"]
 
 # ---------- every page (scripts/pages.json), plus content rules that apply to home too ----------
-CFG = json.loads((Path(__file__).resolve().parent / "pages.json").read_text(encoding="utf-8"))
 SITE = "https://get-lumic.com"
 # Voice: third person, lowercase "lumic". Case-insensitive whole words; the "US" country code in JSON-LD is dropped first.
 WE = r"\b(?:we|our|us|ours|we['’]re|we['’]ve|we['’]ll)\b"
@@ -103,20 +100,20 @@ ADDRESS = [r"streetAddress", r"postalCode", r"\b6[23]\d{3}(?:-\d{4})?\b",
 # paths exactly as written, and the CTA must read as approved and go to the booking page.
 CAL = "https://cal.com/lumic/20-minute-call"
 PRICING_CTA = "Book a call to talk real pricing"
-PRICING_BLOCK_LINES = ["On-site work $1,500/day, credited toward phase one.", "Managed AI from $250 to $5,000 a month, depending on scope.",
-                       "Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.",
+ONSITE = CFG["shared_copy"]["onsite"]
+BILLING = CFG["shared_copy"]["billing"]
+MONTHLY = "Managed AI from $250 to $5,000 a month, depending on scope."
+PRICING_BLOCK_LINES = [ONSITE, MONTHLY, BILLING,
                        "Final pricing depends on your workflow and systems. These figures are starting points, not quotes."]
-# Audit 2026-11-24 (P2-5): a page that shows the four steps carries their three lines and no separate pricing card
-STEP_PRICE_LINES = ["Free consultation.", "On-site work $1,500/day, credited toward phase one.",
-                    "Managed AI from $250 to $5,000 a month, depending on scope."]
-# home (2026-12-12 cut): the ladder rungs carry the day rate and the Managed AI range ("runs", as approved for home)
-HOME_PRICE_LINES = ["On-site work $1,500/day, credited toward phase one.", "Managed AI runs $250 to $5,000 a month, depending on scope."]
-PRICING_LINES = {"/": HOME_PRICE_LINES,
+STEP_PRICE_LINES = [ONSITE, BILLING, MONTHLY]
+GLANCE_PRICE_LINES = ["Free consultation."] + STEP_PRICE_LINES
+PRICING_LINES = {"/": STEP_PRICE_LINES,
                  "/services/": PRICING_BLOCK_LINES,
                  "/pricing/": ["Free consultation."] + PRICING_BLOCK_LINES,
-                 # revamp 2026-11-24: the four offer steps (home, /how-lumic-works/) and the Managed AI page carry their lines too
-                 "/how-lumic-works/": STEP_PRICE_LINES,  # GEO round: shown in its at-a-glance block (the steps there carry no price) "/ai-implementation/": STEP_PRICE_LINES, "/st-louis/": STEP_PRICE_LINES,
-                 "/managed-ai/": PRICING_BLOCK_LINES[1:]}
+                 "/how-lumic-works/": GLANCE_PRICE_LINES,
+                 "/ai-implementation/": STEP_PRICE_LINES, "/st-louis/": STEP_PRICE_LINES,
+                 "/ai-consulting/": STEP_PRICE_LINES, "/software-license-replacement/": STEP_PRICE_LINES,
+                 "/managed-ai/": PRICING_BLOCK_LINES}
 # Christian 2026-11-25: one monthly range replaced the two monthly lines; neither old line may come back
 OLD_PRICE_LINES = ["Managed agents from $1,000/month", "Full build-and-run from $2,500"]
 # pages that carry the full pricing block (CTA + a link to /pricing/); the others only show their lines
@@ -132,9 +129,9 @@ HOME_TITLE = "lumic | AI consulting and custom software, St. Louis"
 # Christian delta 4 (2026-12-12): the production hero is back (it is on the business cards); main's value
 HOME_H1 = "Custom AI, built into your business and kept working."
 TAGLINE = "AI automation and custom software, built and maintained by lumic."
-NAV_LABELS = ["Consulting", "License replacement", "Services", "Managed AI", "How lumic works", "Pricing", "St. Louis"]
+NAV_LABELS = ["Consulting", "Services", "Managed AI", "How lumic works", "Pricing"]
 # Home ladder (lumic Ops delta 3): four rungs under the hero, each with its first link (the shared four steps elsewhere are unchanged)
-HOME_LADDER_H2 = "How to start with lumic"
+HOME_LADDER_H2 = "How do you get started?"
 LADDER = ["Free 20-minute call", "AI consultation", "On-site review", "Build and support"]
 STEP_LINKS = ["/software-license-replacement/#audit", "/ai-consulting/", "/ai-consulting/", "/ai-implementation/"]
 # Christian's two license lines stay on the dedicated page. The homepage leads with AI.
@@ -152,15 +149,16 @@ EVAL_BUTTON = "Book a free stack evaluation"
 # Home: the short page plus the founders, immediately before the footer.
 HOME_SECTIONS = ["top", "builds", "services", "systems", "start", "founders"]
 HOME_BUTTONS = [["Book a free 20-minute call", CAL], ["How to start", "#services"]]
-HOME_SYSTEMS = "Engineers work on site in Greater St. Louis and remotely anywhere in the United States."
-HOME_CLOSE = "Walk an engineer through one job, or ask about a license you're due to renew."
+HOME_SYSTEMS = ("If you're in Greater St. Louis, an engineer can work with you in person. "
+                "You can also meet by video anywhere in the United States.")
+HOME_CLOSE = "Bring one example of work your staff has to do twice. If a software license is up for renewal, an engineer can go through that with you, too."
 HOME_PILLARS = ["AI workflow automation",
-                "A finance team used to type each vendor bill twice.",
-                "By default, your team approves entries before posting.",
+                "For one finance team, every vendor bill meant typing the same details into two systems.",
+                "By default, someone on your team has to approve each entry before it posts.",
                 "Software license replacement", "Free stack evaluation",
-                "lumic prices both options."]
-HOME_HOOK = ("lumic is a St. Louis AI consulting and forward-deployed engineering firm. Its engineers help small and midsize "
-             "businesses automate order entry, vendor bills and month-end reporting in the systems they already use.")
+                "lumic can price a custom tool against the cost of keeping the license."]
+HOME_HOOK = ("lumic is a St. Louis AI consulting and forward-deployed engineering firm. Its engineers connect the systems "
+             "you already run, automate work across operations and finance, and build custom tools to replace costly software licenses.")
 # No hourly figure anywhere until Christian sets the rate (plan section 0.5)
 HOURLY_FIGURE = r"\$\s?\d[\d,]*(?:\.\d+)?\s*(?:/|an?|per)\s*(?:hr|hour)\b"
 # A schema price is a starting price only (minPrice or "starting" wording); never a fixed "price" field
@@ -174,8 +172,7 @@ ORG_DISAMBIG = ("lumic (get-lumic.com) is a St. Louis AI automation firm that ca
                 "the United States. It is not lumic.ai, LUMIQ (lumiq.ai), Lumicera, Lumico, getlumic.com, LUMIC Sistemas (lumic.com.br) or lumic.fr, and it is not affiliated with Lumic lighting products (trylumic.com).")
 # Based in St. Louis, can work with businesses anywhere in the United States (the owner, 2026-11-25); never stated as
 # current clients ("across the United States", "nationwide" fail on any page or llms file)
-GLANCE_WHERE = ("Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere "
-                "else in the United States remotely, from recorded workflow sessions.")
+GLANCE_WHERE = "Based in St. Louis, Missouri. An engineer can join you by video anywhere in the United States."
 LLMS_LEAD = "lumic is a St. Louis AI consulting firm that can work with businesses anywhere in the United States."
 CLIENT_REACH = [r"across the United States", r"\bnationwide\b"]
 ORG_SAMEAS = ["https://www.linkedin.com/company/get-lumic", "https://clutch.co/profile/lumic"]
@@ -183,9 +180,6 @@ ORG_SAMEAS = ["https://www.linkedin.com/company/get-lumic", "https://clutch.co/p
 ORG_SAMEAS_NOT = ["themanifest.com"]
 LLMS_LINES = ["lumic (get-lumic.com) is a St. Louis AI automation firm with Forward Deployed Engineers. It is not affiliated with Lumic lighting products (trylumic.com).", "Not to be confused with lumic.ai, Lumiq, Lumicera, Lumico, getlumic.com or lumic.fr.",
               "https://clutch.co/profile/lumic", "https://www.linkedin.com/company/get-lumic"]
-GLANCE_PRICE_LINES = ["Free consultation.", "On-site work $1,500/day, credited toward phase one.",
-                      "The build is a separate, one-time cost, priced in the written proposal.",
-                      "Managed AI from $250 to $5,000 a month, depending on scope."]
 # Guides (pages.json ids starting "guide-"): an Article by the lumic Organization, a shown FAQ with its FAQPage. The partner
 # guide is a buyer's checklist: 600 to 900 words of its own copy, lumic named once (the contact block and Related excluded).
 GUIDE_PARTNER = "/resources/how-to-choose-an-ai-implementation-partner/"
@@ -226,6 +220,17 @@ def meta_text(html):
     return "\n".join(m for p in pats for m in re.findall(p, html, re.S))
 
 
+def check_terms(where, text):
+    """Where a day or monthly rate appears, include the corresponding terms in that format."""
+    fails = []
+    if re.search(r"\{\{(?:onsite|billing|price_\w+|system_items|payroll_items)\}\}", text):
+        fails.append(f"{where}: unexpanded pricing or systems placeholder")
+    for rate, terms in (("$1,500/day", ONSITE), ("$250 to $5,000 a month", BILLING)):
+        if rate in text and terms not in norm(text):
+            fails.append(f"{where}: {rate} without the approved terms")
+    return fails
+
+
 def content_checks(where, text, html, home=False, allow=()):
     """Voice, size reveals, banned terms, product names (inner pages: none at all) on visible text, meta and JSON-LD."""
     fails = []
@@ -234,6 +239,8 @@ def content_checks(where, text, html, home=False, allow=()):
     if "foundingDate" in html:
         fails.append(f"{where}: JSON-LD carries foundingDate (no-size rule)")
     lds = "\n".join(s for b in blocks if not isinstance(b, str) for s in ld_strings(b))
+    fails += check_terms(f"{where} text", text)
+    fails += check_terms(f"{where} JSON-LD", lds)
     meta = meta_text(html)
     for label, t in (("text", text), ("meta", meta), ("JSON-LD", lds)):
         for m in re.finditer(WE, t, re.I):
@@ -274,6 +281,56 @@ def ld_items(x):
 
 def norm(s):
     return re.sub(r"[ \t]+", " ", (s or "").replace(" ", " ").replace("‑", "-")).strip()
+
+
+def read_catalog(pg):
+    """Read the product rows separately so the list exception cannot hide a mention elsewhere."""
+    return pg.evaluate("""(() => {
+        // open every <details> for the check (closed ones hide their cards from innerText), then restore
+        const closed = [...document.querySelectorAll('details:not([open])')];
+        closed.forEach(d => { d.open = true; });
+        const els = [...document.querySelectorAll('[data-systems-list]')];
+        const lis = els.flatMap(e => [...e.querySelectorAll('li')]);
+        const items = lis.map(li => [li.innerText.trim(),
+            [...li.querySelectorAll('a')].map(a => a.getAttribute('href'))]);
+        const hide = (xs, on) => xs.forEach(x => { if (on) { x.dataset.qaKeep = x.style.display; x.style.display = 'none'; }
+                                                   else { x.style.display = x.dataset.qaKeep; delete x.dataset.qaKeep; } });
+        hide(lis, true);
+        const other = els.map(e => e.innerText).join('\\n');
+        hide(lis, false);
+        hide(els, true);
+        const rest = document.body.innerText;
+        hide(els, false);
+        closed.forEach(d => { d.open = false; });
+        return [rest, items, other, els.length];
+    })()""")
+
+
+def expected_catalog(path):
+    # Infer the canonical product pages from the public wording rules, independently of the builder.
+    rows = []
+    for name in CATALOGS[path]:
+        links = [f"/systems/{slug}/" for slug, pats in FAMILIES.items() if any(re.fullmatch(p, name) for p in pats)]
+        rows.append([name, links])
+    return rows
+
+
+def check_catalog(path, rows, count):
+    fails = []
+    if count != 1:
+        fails.append(f"{path}: expected one [data-systems-list], found {count}")
+    expected = expected_catalog(path)
+    if not expected or expected[0][0] != "Paylocity" or len(set(CATALOGS[path])) != len(expected):
+        fails.append(f"{path}: the catalog must start with Paylocity and have no duplicates")
+    if rows != expected:
+        fails.append(f"{path}: wrong systems order or product links, got {rows}")
+    # A product list is never permission to name clients or employers.
+    for pat in BANNED:
+        if re.search(pat, "Sage QuickBooks FileMaker", re.I):
+            continue
+        for m in re.finditer(pat, "\n".join(name for name, _ in rows), re.I):
+            fails.append(f"{path}: banned term in the systems list: {m.group(0)!r}")
+    return fails
 
 
 def check_phase5(b):
@@ -366,23 +423,31 @@ def check_geo(b):
     fails = []
     for name in ("llms.txt", "llms-full.txt"):
         t = fetch(BASE + "/" + name)[1]
+        fails += check_terms("/" + name, t)
         h2 = re.findall(r"^## (.+)$", t, re.M)
         if not t.startswith("# lumic\n") or not h2 or h2[0] != "lumic at a glance":
             fails.append(f"/{name}: 'lumic at a glance' is not the first section (first: {h2[:1]})")
         if not re.search(r"^Updated: \d{4}-\d\d-\d\d$", t, re.M):
             fails.append(f"/{name}: no 'Updated: <date>' line")
         fails += [f"/{name}: missing {l!r}" for l in LLMS_LINES + GLANCE_PRICE_LINES + ["- Where: " + GLANCE_WHERE, "> " + LLMS_LEAD] if l not in t]
+        if re.findall(r"^Systems lumic works with: (.*)$", t, re.M) != [", ".join(PRODUCTS) + "."]:
+            fails.append(f"/{name}: systems list differs from the catalog")
         fails += [f"/{name}: reach stated as current clients: {m.group(0)!r}" for pat in CLIENT_REACH for m in re.finditer(pat, t, re.I)]
         if re.search(r"what kept working means", t, re.I):
             fails.append(f"/{name}: leftover 'what kept working means'")
     # The human and machine-readable versions must name the same systems in the same order.
-    md = fetch(BASE + "/index.md")[1]
-    expected = [name for group in CFG["home_systems"].values() for name in group]
-    systems = md.partition("## Systems lumic works with")[2].partition("\n## ")[0]
-    if re.findall(r"^- (.+)$", systems, re.M) != expected:
-        fails.append("/index.md: systems list does not match the homepage")
-    if len(re.findall(r"^# ", md, re.M)) != 1:
-        fails.append("/index.md: expected one top-level heading")
+    for path in CATALOGS:
+        md = fetch(BASE + path + "index.md")[1]
+        fails += check_terms(path + "index.md", md)
+        heading = "Payroll systems lumic works with" if path == "/services/payroll/" else "Systems lumic works with"
+        systems = md.partition(heading + "\n")[2].partition("\n## ")[0]
+        expected = [f"[{name}]({SITE}{links[0]})" if links else name for name, links in expected_catalog(path)]
+        if re.findall(r"^- (.+)$", systems, re.M) != expected:
+            fails.append(f"{path}index.md: systems list or links differ from the catalog")
+        if len(re.findall(r"^# ", md, re.M)) != 1:
+            fails.append(f"{path}index.md: expected one top-level heading")
+        if path == "/":
+            fails += [f"/index.md: missing {line!r}" for line in STEP_PRICE_LINES if line not in md]
     # one Organization: every node with @id #org that says more than its @id equals home's node
     def org_nodes(x):
         if isinstance(x, dict):
@@ -394,6 +459,20 @@ def check_geo(b):
             for v in x:
                 yield from org_nodes(v)
     home_org = next((o for blk in ld_blocks(fetch(BASE + "/")[1]) if isinstance(blk, dict) for o in org_nodes(blk)), None)
+    if home_org:
+        names = [item.get("name") if isinstance(item, dict) else item for item in home_org.get("knowsAbout", [])]
+        if names[:len(PRODUCTS)] != PRODUCTS or any(name in PRODUCTS for name in names[len(PRODUCTS):]):
+            fails.append("home: Organization knowsAbout systems differ from the catalog")
+        offers = {o.get("name"): o for o in home_org.get("hasOfferCatalog", {}).get("itemListElement", [])}
+        if offers.get("AI consulting", {}).get("description") != CFG["shared_copy"]["hourly"]:
+            fails.append("home: hourly consulting offer must describe the video call")
+        if BILLING not in offers.get("Managed AI", {}).get("description", ""):
+            fails.append("home: Managed AI offer must distinguish project rate and monthly fee")
+        for line in (ONSITE, BILLING):
+            if line not in home_org.get("description", ""):
+                fails.append(f"home: Organization description missing {line!r}")
+        if list(org_nodes(json.loads(fetch(BASE + "/schema.jsonld")[1]))) != [home_org]:
+            fails.append("/schema.jsonld: expected one Organization matching home")
     for p in CFG["pages"]:
         for blk in ld_blocks(fetch(BASE + p["path"])[1]):
             if isinstance(blk, dict) and any(o != home_org for o in org_nodes(blk)):
@@ -450,15 +529,14 @@ def check_geo(b):
 # FAQ content rules (review of the GEO round, 2026-11-25): an answer must add a fact its page does not already state, and a
 # question is not boilerplate across the site.
 FAQ_RUN = 8  # (a) an answer may not share 8 or more consecutive words with the rest of its page's visible text
-FAQ_RUN_EXEMPT = PRICING_BLOCK_LINES + ["Free consultation.", "The build is a separate, one-time cost, priced in the written proposal.",
-                                        "Weeks, not quarters."]
+FAQ_RUN_EXEMPT = PRICING_BLOCK_LINES + ["Free consultation.", "Weeks, not quarters."]
 FAQ_MAX_PAGES = 3  # (b) the same question text may not appear on 3 or more pages
 # Home shows a subset of the /faq/ list, from the same pages.json "faq" entries: the two count as one source for (b).
 # Older pages these rules caught, kept as they are until the partners pick the fix (listed in the GEO review report):
 # Each needs a new fact from the partners, not a one-line edit. Rule (b) caught nothing that a one-line rename did not fix.
 FAQ_RUN_EXEMPT_PAGES = {
     "/ai-implementation/": {"What does AI implementation mean for a small business?"},
-    "/managed-ai/": {"What is a managed AI agent?", "Can an agent be paused?"},
+    "/managed-ai/": {"What does lumic do for you once an AI agent goes live?", "Can you stop the agent if something goes wrong?"},
     "/ai-consulting/": {"How is lumic different from an AI consultant?", "What comes out of the on-site day?"},
     "/ai-agent-skills/": {"What is a packaged AI job?", "What does it cost?"},
     "/services/order-desk-and-customer-service/": {"Does the agent send replies to customers on its own?"},
@@ -567,8 +645,9 @@ def check_pages(b):
         fails.append(f"home: ladder {steps}, want {LADDER} linking {STEP_LINKS}")
     if HOME_LADDER_H2 not in home:
         fails.append(f"home: ladder heading {HOME_LADDER_H2!r} missing")
-    offers = pg.evaluate("[...document.querySelectorAll('#builds h3')].map(h => h.textContent.trim())")
-    if offers != ["AI workflow automation", "Software license replacement"]:
+    offers = pg.evaluate("""[...document.querySelectorAll('#builds article')].map(a =>
+        [a.querySelector('h3')?.textContent.trim(), a.querySelector('a')?.getAttribute('href')])""")
+    if offers != [["AI workflow automation", "/services/"], ["Software license replacement", SLR + "#audit"]]:
         fails.append(f"home: expected AI automation first, then software license replacement, got {offers}")
     # Verify both the booking link and the internal link to the engagement options.
     secs = pg.evaluate("[...document.querySelectorAll('main > section')].map(s => s.id)")
@@ -653,17 +732,14 @@ def check_pages(b):
                 fails += [f"{where}: link without target: {h}" for h in sorted(set(bad))]
                 if pg.evaluate("document.querySelectorAll('h1').length") != 1:
                     fails.append(f"{where}: not exactly one <h1>")
-                nlist = pg.evaluate("document.querySelectorAll('[data-systems-list]').length")
-                ptext = pg.evaluate(OPEN_DETAILS_TEXT)
-                if p.get("systems_hub"):
-                    if nlist != 1:
-                        fails.append(f"{where}: systems hub needs exactly one [data-systems-list], found {nlist}")
-                    items = pg.evaluate("[...document.querySelectorAll('[data-systems-list] li')].map(li => li.textContent.trim())")
-                    fails += [f"{where}: systems list item {x!r} is not a listed product" for x in items if x not in PRODUCTS + LIST_ITEMS]
-                    for x in items:  # listed names are fine inside the list; strip them before the page-wide checks
-                        ptext = ptext.replace(x, " ")
-                elif nlist:
-                    fails.append(f"{where}: a [data-systems-list] outside home and the systems hub")
+                if where in CATALOGS:
+                    rest, items, other, count = read_catalog(pg)
+                    fails += check_catalog(where, items, count)
+                    ptext = rest + "\n" + other
+                else:
+                    ptext = pg.evaluate(OPEN_DETAILS_TEXT)
+                    if pg.evaluate("document.querySelectorAll('[data-systems-list]').length"):
+                        fails.append(f"{where}: unexpected [data-systems-list]")
                 if p["path"].startswith(NO_PROOF_PATHS):
                     body = re.sub(r"<script.*?</script>", " ", html, flags=re.S)
                     for pat in PROOF:
@@ -671,10 +747,10 @@ def check_pages(b):
                             fails.append(f"{where}: proof or client detail {m.group(0)!r} on a general-process page")
                     if re.search(r'href="/portfolio/#', html):
                         fails.append(f"{where}: links to a portfolio card (general-process pages link the portfolio page only)")
-                # the hub is the systems page: the listed products (LIST_ITEMS) and the family names may be named on it, never a bare "Sage"; a page with a list of families (e.g. /systems/no-api/) gets each
+                # the hub is the systems page: the listed products (PRODUCTS) and the family names may be named on it, never a bare "Sage"; a page with a list of families (e.g. /systems/no-api/) gets each
                 fams = p.get("system") or []
                 fams = fams if isinstance(fams, list) else [fams]
-                allow = [rf"\b{re.escape(x)}\b" for x in LIST_ITEMS if x[0].isalnum()] + [x for f in FAMILIES.values() for x in f] if p.get("systems_hub") else [x for f in fams for x in FAMILIES.get(f, ())]
+                allow = [rf"\b{re.escape(x)}\b" for x in PRODUCTS if x[0].isalnum()] + [x for f in FAMILIES.values() for x in f] if p.get("systems_hub") else [x for f in fams for x in FAMILIES.get(f, ())]
                 fails += content_checks(where, ptext, html, allow=allow)
                 # internal links answer 200 (fragments dropped), media answers 200
                 links = pg.evaluate("[...document.querySelectorAll('a[href^=\"/\"]')].map(a => a.href.split('#')[0])")
@@ -743,28 +819,8 @@ def main():
                 # One exception (Christian 2026-10-11): list items inside the single [data-systems-list] element may
                 # be product names from PRODUCTS, and nothing else. The rest of that element (label, note) and the
                 # rest of the page get the full banned list plus the product-name check.
-                text, items, other, n_sys = pg.evaluate("""(() => {
-                    // open every <details> for the check (closed ones hide their cards from innerText), then restore
-                    const closed = [...document.querySelectorAll('details:not([open])')];
-                    closed.forEach(d => { d.open = true; });
-                    const els = [...document.querySelectorAll('[data-systems-list]')];
-                    const lis = els.flatMap(e => [...e.querySelectorAll('li')]);
-                    const items = lis.map(li => li.innerText.trim());
-                    const hide = (xs, on) => xs.forEach(x => { if (on) { x.dataset.qaKeep = x.style.display; x.style.display = 'none'; }
-                                                               else { x.style.display = x.dataset.qaKeep; delete x.dataset.qaKeep; } });
-                    hide(lis, true);
-                    const other = els.map(e => e.innerText).join('\\n');
-                    hide(lis, false);
-                    hide(els, true);
-                    const rest = document.body.innerText;
-                    hide(els, false);
-                    closed.forEach(d => { d.open = false; });
-                    return [rest, items, other, els.length];
-                })()""")
-                if n_sys > 1:
-                    fails.append(f"{n_sys} [data-systems-list] elements (the product-name exception is for one section only)")
-                if items != [name for group in CFG["home_systems"].values() for name in group] or not set(items) <= set(LIST_ITEMS):
-                    fails.append(f"home: expected the selected systems in buyer order, got {items}")
+                text, items, other, n_sys = read_catalog(pg)
+                fails += check_catalog("/", items, n_sys)
                 for x in OUTSIDE_OK:
                     text = text.replace(x, " ")
                 for where, t in (("on page", text), ("in the systems list label/note", other)):
@@ -774,12 +830,6 @@ def main():
                     for pat in PRODUCT_PATTERNS:
                         for m in re.finditer(pat, t):
                             fails.append(f"product name {where} (allowed only in the systems list): {m.group(0)!r}")
-                # client and employer names are caught inside the list items too (the systems exception is for products only)
-                for pat in BANNED:
-                    if re.search(pat, "Sage QuickBooks FileMaker", re.I):
-                        continue
-                    for m in re.finditer(pat, "\n".join(items), re.I):
-                        fails.append(f"banned term in the systems list: {m.group(0)!r}")
                 # home images answer 200 (a browser User-Agent: the CDN 403s urllib's default)
                 srcs = pg.evaluate("[...document.querySelectorAll('img[src]')].map(e => e.src)")
                 for s in sorted(set(srcs)):

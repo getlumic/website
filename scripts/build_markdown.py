@@ -139,9 +139,20 @@ def main():
     # each markdown copy carries its page's own date (the sitemap lastmod, from git), not the build date
     lastmods = dict(re.findall(r"<loc>(.*?)</loc>\s*<lastmod>(\d{4}-\d\d-\d\d)</lastmod>",
                                io.open(PUB / "sitemap.xml", encoding="utf-8").read()))
-    cfg = json.loads(io.open(PUB.parent / "scripts" / "pages.json", encoding="utf-8").read())
+    import build_pages
+    cfg = build_pages.CFG
     llms_path = PUB / "llms.txt"
     llms = io.open(llms_path, encoding="utf-8").read()
+    llms, n = re.subn(r"^Systems lumic works with: .*$",
+                      "Systems lumic works with: " + ", ".join(build_pages.SYSTEMS) + ".", llms, flags=re.M)
+    assert n == 1, "llms.txt: missing systems catalog"
+    llms = re.sub(r"^> .*", lambda _: "> " + cfg["summary"], llms, count=1, flags=re.M)
+    options = next(item["a"] for item in cfg["glance"] if item["q"] == "Consulting options")
+    for label, value in [("Consult", options + " " + build_pages.PRICE_ONSITE),
+                         ("Build", build_pages.PRICE_BUILD_LINE)]:
+        llms, n = re.subn(rf"^- {label}: .*?(?= (?:AI consulting|Software license replacement): https://)",
+                          f"- {label}: {value}", llms, flags=re.M)
+        assert n == 1, f"llms.txt: missing {label} line"
     # llms.txt "## Pages": generated from pages.json (the rest of llms.txt is hand-written)
     pages_md = ["## Pages", f"- [Home]({SITE}/): St. Louis AI consulting, workflow automation, software license replacement, engagement options and pricing, supported systems and founders ([markdown]({SITE}/index.md))"]
     pages_md += [f"- [{p['crumb']}]({SITE}{p['path']}): {p['purpose']} ([markdown]({SITE}{p['path']}index.md))" for p in cfg["pages"]]
@@ -167,9 +178,13 @@ def main():
            f"## lumic at a glance\n{glance}\n\n")
     llms, n = re.subn(r"\A(# lumic\n\n> [^\n]+\n\n).*?(?=^## (?!lumic at a glance))", lambda m: m.group(1) + top, llms, flags=re.S | re.M)
     assert n == 1, "llms.txt: the top (title, summary, first section) not found"
+    # Keep the coverage list intact across builds, even when the travel policy changes.
+    llms, n = re.subn(r"^## On-site area\n(.*?\n)(?:[^#]*?)(?=^## Pricing details)",
+                      lambda m: "## On-site area\n" + m[1] + build_pages.PRICE_ONSITE + "\n\n",
+                      llms, flags=re.M)
+    assert n == 1, "llms.txt: missing coverage section"
     # the monthly-fee line comes from the same row list as the ledger on /managed-ai/ and /pricing/ (build_pages.FEE_ROWS)
-    import build_pages
-    llms, n = re.subn(r"^- The monthly fee: .*$", lambda m: "- The monthly fee: " + build_pages.FEE_COVERS_LINE, llms, flags=re.M)
+    llms, n = re.subn(r"^- The monthly fee: .*$", lambda m: "- The monthly fee: " + build_pages.PRICE_BUILD_LINE + " " + build_pages.FEE_COVERS_LINE, llms, flags=re.M)
     assert n == 1, "llms.txt: no '- The monthly fee:' line"
     io.open(llms_path, "w", encoding="utf-8", newline="\n").write(llms)
     llms = llms.strip()

@@ -17,7 +17,7 @@
   "offers": {
    "@type": "Offer",
    "name": "Managed AI",
-   "description": "Managed AI from $250 to $5,000 a month, depending on scope.",
+   "description": "{{billing}} Managed AI from $250 to $5,000 a month, depending on scope.",
    "priceSpecification": {
     "@type": "UnitPriceSpecification",
     "minPrice": 250,

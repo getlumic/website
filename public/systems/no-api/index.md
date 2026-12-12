@@ -94,7 +94,7 @@ Vendor, customer and bank portals.
 
 lumic does. Under Managed AI, lumic checks each agent every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out, and you’ll get a report each month on how it went. See [Managed AI](https://get-lumic.com/managed-ai/).
 
-Managed AI from $250 to $5,000 a month, depending on scope.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Managed AI from $250 to $5,000 a month, depending on scope.
 
 ## ERP with no API, in plain answers.
 
@@ -116,7 +116,7 @@ By default, a lumic agent does not. It prepares the entry and a person on your t
 
 ### Can this be done remotely?
 
-Yes. Your team records a few hours of the job on screen, and lumic builds from those recordings. No on-site visit is needed. Businesses in Greater St. Louis can still choose an on-site day. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+Yes. Your team records a few hours of the job on screen, and lumic builds from those recordings. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ## Related
 
@@ -135,7 +135,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

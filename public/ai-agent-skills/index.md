@@ -64,7 +64,7 @@ Stock inquiries read as they arrive, checked for the details your team requires,
 
 ### A setup fee, then monthly.
 
-A setup fee, then a monthly fee, quoted per job. No per-use charge.
+How much of the bill is for setup? You’ll see that rate for each job in your proposal. Once the job is running, the retainer is what you pay each month.
 
 The setup has a start date and an end date: lumic writes your file, installs the job on your AI assistant, and tests it on real work with your team. The monthly fee keeps the package current as your systems and AI models change.
 
@@ -89,7 +89,7 @@ Packages are built for agents that load skills and plugins. lumic confirms the f
 
 ### What does it cost?
 
-A setup fee, then a monthly fee, quoted per job. There is no per-use charge. Details: [Pricing](https://get-lumic.com/pricing/).
+If you already use an AI assistant, what would it cost to give it one more job? Each job has a setup rate of its own. After that, you pay a monthly retainer. There’s no per-use charge. Details: [Pricing](https://get-lumic.com/pricing/).
 
 ## Related
 
@@ -108,7 +108,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

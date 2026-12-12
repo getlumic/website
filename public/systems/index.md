@@ -1,21 +1,61 @@
 ---
-title: "AI for ERP: agents for the ERP you already run | lumic"
-description: "AI for ERP without replacing it. lumic builds AI agents that work with QuickBooks, NetSuite, Sage 100, Sage Intacct and more. A person approves each entry."
+title: "Systems lumic works with: ERP, accounting, payroll and CRM | lumic"
+description: "What does your team have to enter twice? See how lumic connects the systems you already use for payroll, accounting, operations and sales."
 canonical: https://get-lumic.com/systems/
 last_updated: 2026-12-12
 ---
 
-> AI for ERP without replacing it. lumic builds AI agents that work with QuickBooks, NetSuite, Sage 100, Sage Intacct and more. A person approves each entry.
+> What does your team have to enter twice? See how lumic connects the systems you already use for payroll, accounting, operations and sales.
 
 Source: https://get-lumic.com/systems/ | Contact: hello@get-lumic.com or (618) 979-6837
 
-# AI agents for the ERP and accounting systems your team already runs.
+# AI for the systems you already use.
 
-AI for ERP means software that does ERP work a person does by hand today: reading documents, keying entries, matching records and preparing reports. lumic builds AI agents that work inside the ERP a business already runs, through its API or through its screens. The agent prepares each entry, and a person approves before anything posts.
+Which systems does your staff have to update twice? lumic can connect your payroll, accounting and sales software so your team can enter the information once.
 
 Last reviewed: December 2026
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See the systems
+
+## Systems lumic works with
+
+Payroll & HR
+
+- Paylocity
+- ADP
+- Paychex
+- Gusto
+- UKG
+
+Accounting & ERP
+
+- [QuickBooks Online](https://get-lumic.com/systems/quickbooks/)
+- [QuickBooks Desktop](https://get-lumic.com/systems/quickbooks/)
+- [NetSuite](https://get-lumic.com/systems/netsuite/)
+- [Sage 100](https://get-lumic.com/systems/sage-100/)
+- [Sage Intacct](https://get-lumic.com/systems/sage-intacct/)
+- Sage 300 CRE
+- [Microsoft Dynamics 365 Business Central](https://get-lumic.com/systems/business-central/)
+- [Acumatica](https://get-lumic.com/systems/acumatica/)
+- [Xero](https://get-lumic.com/systems/xero/)
+- Deltek Vantagepoint
+- FileMaker
+- Odoo
+- Fishbowl
+
+Spend, CRM & operations
+
+- Excel
+- Bill.com
+- Ramp
+- Expensify
+- Salesforce
+- HubSpot
+- Shopify
+- Microsoft 365 / Outlook
+- Google Workspace
+- Power BI
+- SQL Server
 
 ## What is an AI agent for an ERP system?
 
@@ -43,33 +83,6 @@ There are three, and many businesses end up using more than one. lumic builds th
 - Xero → Through the API where the job allows, through the screens where it does not → Scoped per job → [Xero](https://get-lumic.com/systems/xero/)
 - A system with no API → Through the same screens your team uses, under its own login → Scoped per job → [ERP with no API](https://get-lumic.com/systems/no-api/)
 
-Systems lumic works with
-
-- QuickBooks Online
-- QuickBooks Desktop
-- NetSuite
-- Sage Intacct
-- Sage 100
-- Microsoft Dynamics 365 Business Central
-- Xero
-- Acumatica
-- Bill.com
-- Ramp
-- Expensify
-- ADP
-- Paychex
-- Gusto
-- Salesforce
-- HubSpot
-- Microsoft 365 / Outlook
-- Excel
-- Power BI
-- SQL Server
-- Google Workspace
-- Shopify
-
-The tools around the ERP count too: payroll, expenses, email, spreadsheets and CRM. Client names stay private.
-
 ## Which ERP jobs can an AI agent do?
 
 - Job → What the agent does → What a person does → Details
@@ -87,7 +100,7 @@ Yes. Most business software has an API, and lumic’s agents use it. Older deskt
 
 ## Who builds custom AI agents for ERP and accounting systems?
 
-Four kinds of provider do this work. lumic is the fourth kind: a Forward Deployed Engineering firm for small and mid-size businesses, based in St. Louis. Its Forward Deployed Engineers (FDEs) have finance backgrounds, build one agent per job inside the client’s ERP, and keep it working on a monthly retainer.
+Four kinds of provider do this work. lumic is the fourth kind: a Forward Deployed Engineering firm for small and mid-size businesses, based in St. Louis. Its Forward Deployed Engineers (FDEs) have finance backgrounds, build one agent per job inside the client’s ERP, and keep it working. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 ### ERP vendors.
 
@@ -128,7 +141,7 @@ No migration. No new system.
 
 ## How does a project start?
 
-With a free 20‑minute call. In Greater St. Louis, an FDE then spends a day on site beside your team. Anywhere else in the United States, your team records a few hours of the work on screen and lumic builds from those recordings. See [remote AI automation](https://get-lumic.com/remote-ai-automation/) and [how lumic works](https://get-lumic.com/how-lumic-works/).
+With a free 20‑minute call. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. See [remote AI automation](https://get-lumic.com/remote-ai-automation/) and [how lumic works](https://get-lumic.com/how-lumic-works/).
 
 ## AI for ERP, in plain answers.
 
@@ -150,7 +163,7 @@ QuickBooks Online and QuickBooks Desktop, NetSuite, Sage 100, Sage Intacct, Micr
 
 ### Does lumic work with businesses outside St. Louis?
 
-Yes. lumic is based in St. Louis and works on site across Greater St. Louis. For businesses anywhere else in the United States it works remotely, from a few hours of recorded workflow sessions. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+Yes. You can work with lumic by video anywhere in the United States. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ## Related
 
@@ -169,7 +182,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

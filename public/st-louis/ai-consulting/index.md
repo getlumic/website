@@ -1,11 +1,11 @@
 ---
 title: "AI consultant in St. Louis: AI consulting firm | lumic"
-description: "AI consultant in St. Louis: lumic's FDEs come on site, build AI automation into the systems a business runs, and keep it working. Free consultation."
+description: "What can you get done in a day with an AI consultant? In St. Louis, a lumic engineer can sit with your team and see the job from start to finish."
 canonical: https://get-lumic.com/st-louis/ai-consulting/
 last_updated: 2026-12-12
 ---
 
-> AI consultant in St. Louis: lumic's FDEs come on site, build AI automation into the systems a business runs, and keep it working. Free consultation.
+> What can you get done in a day with an AI consultant? In St. Louis, a lumic engineer can sit with your team and see the job from start to finish.
 
 Source: https://get-lumic.com/st-louis/ai-consulting/ | Contact: hello@get-lumic.com or (618) 979-6837
 
@@ -21,11 +21,11 @@ A consultant can tell you where AI fits. lumic also builds it, inside your own s
 
 ## Advice that ends in a working agent.
 
-Each agent does one back-office job end to end, inside the systems your team already runs.
+Which back-office job takes up the most time each week? Start there. An agent can handle that job from start to finish, with someone on your team checking the work before it posts.
 
 ### AP automation
 
-The agent reads each vendor bill from email, matches it to the purchase order, and flags a price difference before anyone pays. A person approves it, and nobody retypes it.
+Every time a bill came in, the clerk had to enter it in two systems. The accounts payable agent now does both entries once the clerk approves the bill.
 
 - Vendor bills and PO matching
 - A person approves each entry
@@ -34,7 +34,7 @@ The agent reads each vendor bill from email, matches it to the purchase order, a
 
 ### Cash receipts and collections
 
-Remittances and ACH detail, read and keyed into the ERP. Collections emails and statements drafted from live aging, ready when the day starts.
+Which customers still owe you money this morning? The agent enters remittance and ACH details in your ERP and uses the current aging report to draft statements and collection emails.
 
 - Cash receipts keyed for approval
 - A person sends every collections email
@@ -43,7 +43,7 @@ Remittances and ACH detail, read and keyed into the ERP. Collections emails and 
 
 ### Payroll
 
-The agent builds the payroll journal entry from your payroll reports and checks every line. The controller reviews it and posts it.
+Your controller can check the payroll journal entry against the original reports before posting. The agent has already gone through it line by line.
 
 - Accruals and reversals
 - Posted only on the controller’s click
@@ -52,7 +52,7 @@ The agent builds the payroll journal entry from your payroll reports and checks 
 
 ### Month-end close
 
-An agent prepares the recurring month-end entries and runs the tie-outs. Every entry waits unposted until the controller posts it.
+How much of last month’s close will you have to do again this month? An agent can prepare those entries for the controller to review and post.
 
 Runs in: the ERP
 
@@ -62,7 +62,7 @@ Runs in: the ERP
 
 ### Dashboards and reporting
 
-Sales and margin, receivables, purchasing, job costing and consolidated financials, read live from your ERP. No more morning export.
+Do you start the morning with an ERP export? A read-only dashboard shows sales and margin, receivables, purchasing, job costs and consolidated financials as they stand now.
 
 - Live, on your own data
 - Dashboards only read
@@ -71,7 +71,7 @@ Sales and margin, receivables, purchasing, job costing and consolidated financia
 
 ### Order desk and customer service
 
-The agent reads each purchase order and customer email, drafts the sales order and the reply. A person checks each one and sends it.
+Do you type up a sales order every time a purchase order comes in by email? An agent can read both the email and the purchase order, leaving you a draft sales order and a reply to check and send.
 
 - Orders and replies drafted
 - A person sends every reply
@@ -86,35 +86,37 @@ lumic builds AI for [small and mid-size businesses](https://get-lumic.com/forwar
 
 ### AI agents.
 
-One agent for each back-office job, preparing the work for a person on your team to approve.
+Where does the agent work? On its own computer, doing one job. By default, a person on your team approves each entry before it posts.
 
 ### Two systems, one job.
 
-When the order lives in one system and the money in another, one job reads both, enters the work once and keeps them in step.
+Do your staff enter an order in one system and type it all over again in another? A live connection lets them enter it once.
 
 ### Live dashboards.
 
-Sales, margin, receivables and purchasing, read live from the systems the business runs. Dashboards only read.
+If you need a figure from yesterday’s sales, do you have to export a file first? A live dashboard can read sales, margin, receivables and purchasing without changing the records.
 
 ### Custom AI development.
 
-[Custom AI development](https://get-lumic.com/ai-implementation/) for the one job that needs it, built on site and kept working.
+What would you like [your own software](https://get-lumic.com/ai-implementation/) to do? A lumic engineer can build it in the systems your staff uses and look after it once it’s running.
 
 ## lumic starts where the work happens. Live in weeks, not quarters.
 
 ### On-site day or recorded sessions.
 
-In Greater St. Louis, lumic’s FDEs sit with your team for a day, right where the work gets done, and map the systems, the data and the manual steps that take the most time. Outside Greater St. Louis, your team records the same work on screen.
+Your team can record the job on screen for a remote review. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ### Build the agent.
 
-The team builds an agent for one job, connects it to your systems, and sets up the approval step. Your team tests it on real work before it goes live.
+You know what happened on last week’s orders. Give the agent those orders to try in your systems. Check its work and the approval step before you go live.
 
 ### Managed and kept working.
 
-The managed part is simple. lumic checks the agent every day and keeps the logs, then uses what it sees to improve the agent. It fixes anything that breaks and upgrades it when better models come out, for a monthly fee. You’ll get a report each month on how it went. You run the business.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
-What it costs, as of December 2026. Free consultation. On-site work $1,500/day, credited toward phase one. The build is a separate, one-time cost, priced in the written proposal. Managed AI from $250 to $5,000 a month, depending on scope.
+lumic checks the agent daily and sends you a report each month.
+
+Managed AI from $250 to $5,000 a month, depending on scope.
 
 The method in full: [How lumic works](https://get-lumic.com/how-lumic-works/). The practices on every agent: [Guardrails](https://get-lumic.com/guardrails/). Starting prices: [Pricing](https://get-lumic.com/pricing/). On site across the region: [St. Louis](https://get-lumic.com/st-louis/). What an FDE is: [Forward Deployed Engineers](https://get-lumic.com/forward-deployed-engineers/).
 
@@ -122,39 +124,39 @@ The method in full: [How lumic works](https://get-lumic.com/how-lumic-works/). T
 
 ### Does lumic offer AI consulting in St. Louis?
 
-Yes. lumic is based in St. Louis, and its FDEs come on site across Greater St. Louis, Missouri and Illinois. The work starts with a free consultation, then an on-site day beside the people who do the back-office jobs by hand.
+Yes. lumic is based in St. Louis, Missouri. A free call gives the engineer a chance to ask about the job before you decide whether to book a review. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
-### Is lumic an AI consulting company or an AI development company?
+### Does lumic build the software as well as advise you?
 
-Both. lumic is based in St. Louis. Its FDEs start with an on-site day and a written proposal, then build the AI agents, automations and integrations inside the systems a business runs, and keep them working for a monthly fee.
+Both. lumic is based in St. Louis. Its FDEs start with a review and a written proposal, then build the AI agents, automations and integrations inside the systems a business runs, and keep them working. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 ### How should a St. Louis business choose an AI consultant?
 
-Ask whether the consultant works on site, builds inside the systems the business already runs, keeps a person approving before anything posts, publishes prices, and stays to run what was built. The full checklist: [How to choose an AI implementation partner](https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/).
+Start with the people who do the work. Will the consultant sit down with them, build inside the systems they use and stick around after launch? Ask for prices in writing and find out who approves each entry. [How to choose an AI implementation partner](https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/).
 
 ### What does an AI consultant in St. Louis do?
 
-An AI consultant studies how a business works and says where AI fits. lumic starts the same way, on an on-site day, and ends it with a written proposal: what to build, the timeline and the cost.
+Take an order that arrives by email. A consultant might tell you that AI could save you some typing. A lumic engineer follows that order all the way through and puts the work, the dates and the price in writing.
 
-### Does lumic do AI workflow integration?
+### Can lumic get two systems to work together?
 
 Yes. lumic connects the systems a job spans, through an API where a system has one and through the screen where it does not, so nobody re-keys between them.
 
 ### What does lumic automate?
 
-Back-office jobs, one agent per job: vendor bills and PO matching, cash receipts and collections, the payroll journal entry, month-end close entries, and live dashboards and reporting.
+Vendor bills, remittances and ACH detail, purchase orders and customer emails: read where they arrive and prepared in your systems for a person to approve.
 
 ### How is lumic different from an AI consultant?
 
-lumic sells advice too, by the hour or the day. Unlike a typical consultant, its FDEs can also build the agent inside your own systems and stay to run it after launch, for a monthly fee.
+lumic sells advice too, by the hour or the day. Unlike a typical consultant, its FDEs can also build the agent inside your own systems and stay to run it after launch. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 ### Who approves what the agent does?
 
-A person on your team. The agent makes the entry, and a person checks it and approves it before anything posts. The final post stays in your hands.
+Your team picks who can sign off. By default, the agent leaves the entry in draft until that person has checked it and approved it for posting.
 
 ### Which areas does lumic serve?
 
-Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. Outside Greater St. Louis, lumic works remotely and no on-site visit is needed. The area in full: [St. Louis](https://get-lumic.com/st-louis/).
+Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jefferson County and Franklin County in Missouri; Madison County and St. Clair County in Illinois. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. The area in full: [St. Louis](https://get-lumic.com/st-louis/).
 
 ## Related
 
@@ -173,7 +175,7 @@ How to start
 
 A 20‑minute call. Show an engineer what your team does by hand.
 
-AI consulting by the hour. On a video call anywhere in the United States, or a day in your office in Greater St. Louis.
+AI consulting by the hour. Show an engineer how your team does the job on a video call.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
