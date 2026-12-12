@@ -15,7 +15,7 @@ lumic is a St. Louis AI consulting and forward-deployed engineering firm. Its en
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) How to start
 
-## What lumic builds
+## What can lumic build for you?
 
 ### AI workflow automation
 
@@ -61,9 +61,9 @@ Bring one job your team does by hand. Send your software list and you’ll get a
 
 ### AI consultation
 
-What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
+What would it take to automate that job? You can find out on a video call with an engineer and pay just for the hours you use.
 
-- [Hourly consulting](https://get-lumic.com/ai-consulting/)
+- [What an hour covers](https://get-lumic.com/ai-consulting/)
 
 ### On-site review
 
@@ -123,7 +123,7 @@ Spend, CRM & operations
 
 [All systems](https://get-lumic.com/systems/)
 
-## Common questions
+## Questions before you book
 
 [All questions](https://get-lumic.com/faq/)
 

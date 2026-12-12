@@ -368,7 +368,7 @@
      {
       "@type": "Offer",
       "name": "AI consulting",
-      "description": "What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.",
+      "description": "What would it take to automate that job? You can find out on a video call with an engineer and pay just for the hours you use.",
       "itemOffered": {
        "@type": "Service",
        "@id": "https://get-lumic.com/ai-consulting/#service",

@@ -32,7 +32,7 @@ lumic checks the agent daily and sends you a report each month.
 - Upgrades as tools improve Included
 - Releases At night
 - Support desk Included
-- A report each month on how it went Monthly
+- A monthly report on how your agent performed Monthly
 - Human approval Built in
 
 ## What upkeep covers.
@@ -119,19 +119,19 @@ lumic bills the build at its own rate, set out in your written proposal. Once th
 - [AI agent skills](https://get-lumic.com/ai-agent-skills/)
 - [Guardrails](https://get-lumic.com/guardrails/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 

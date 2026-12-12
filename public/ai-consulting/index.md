@@ -25,13 +25,13 @@ Send lumic the software and licenses your team pays for. You get a written revie
 
 ## Ways to hire lumic
 
-### Evaluation
+### What’s worth automating?
 
 In an evaluation, lumic looks at how one process really runs, or the whole back office. You get a written list of what to automate, what to leave alone, and which software you could stop paying for.
 
 [Replace a software license](https://get-lumic.com/software-license-replacement/)
 
-### Working sessions
+### Work with an engineer
 
 Anywhere in the United States, you can bring an engineer into a video call to work through a job with you.
 
@@ -61,26 +61,26 @@ Where the approval step goes, and who on your team checks each entry before anyt
 
 Before you agree to the build, you’ll see what it costs and how long it will take, in writing.
 
-## Based in St. Louis. On site in person.
+## Working with an engineer in St. Louis
 
 On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 - [AI consultant in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
-- [After the evaluation: AI implementation](https://get-lumic.com/ai-implementation/)
-- [How to implement AI in a small business](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/)
-- [How to choose an AI implementation partner](https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/)
+- [AI implementation](https://get-lumic.com/ai-implementation/)
+- [Where should a small business start with AI?](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/)
+- [What should you ask an AI implementation partner?](https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/)
 
 ## Can lumic help you automate work in your ERP?
 
 Yes, with one difference: lumic builds what it recommends. lumic is a Forward Deployed Engineering firm for small and mid-size businesses. Its engineers map one job in your ERP or accounting system, build an AI agent for that job, and keep it working every month. The systems are listed on [AI for ERP: systems lumic works with](https://get-lumic.com/systems/). A person on your team approves before anything posts.
 
 - Question to ask any firm → lumic’s answer
-- Does the firm build, or only advise? → lumic builds the agent and runs it afterward.
-- Does the ERP have to be replaced or upgraded? → No. The agent works inside the system you already run.
-- What if the ERP has no API? → The agent works through the screens your team uses. See [ERP with no API](https://get-lumic.com/systems/no-api/).
-- Who approves the agent’s work? → A person on your team, before anything posts.
+- Who builds the agent once the consulting is done? → If you decide to go ahead, lumic will build the agent and keep it running for you.
+- Can you keep your current ERP without an upgrade? → Yes. The agent uses the ERP you have today.
+- What if the ERP has no API? → If your [ERP has no API](https://get-lumic.com/systems/no-api/), the agent can still enter an order on the same screens your staff use.
+- Who decides whether an entry can be posted? → By default, a person you choose has to sign off before the agent can post an entry.
 - Who keeps it working? → lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Managed AI from $250 to $5,000 a month, depending on scope.
-- Does the firm have to be local? → No. lumic is based in St. Louis and works remotely with businesses anywhere in the United States, from recorded workflow sessions. See [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+- Does the firm have to be local? → No. You can work with lumic’s St. Louis team from anywhere in the United States. For [remote work](https://get-lumic.com/remote-ai-automation/), the engineer starts with a recording of the job.
 
 Can the AI in your ERP already do the job? Use it if you can. A custom agent may help if your edition doesn’t include that feature, you work across two systems or you have a rule of your own.
 
@@ -106,19 +106,19 @@ Start with the free stack evaluation. If nothing’s worth replacing, lumic will
 
 [Book a free stack evaluation](https://cal.com/lumic/20-minute-call)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 

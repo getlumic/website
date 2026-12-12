@@ -159,7 +159,7 @@ Book a free 20-minute call. If you hire an engineer by the hour, you can show th
 - [Home](https://get-lumic.com/): St. Louis AI consulting, workflow automation, software license replacement, engagement options and pricing, supported systems and founders ([markdown](https://get-lumic.com/index.md))
 - [AI implementation](https://get-lumic.com/ai-implementation/): custom AI implementation for small and mid-size businesses: what lumic implements (agents, workflow automation, system connections, live dashboards, workflow redesign), the four steps, proof, approval, starting prices; any process, any system: math checks, API or screen, two systems in one job, beyond the books, the action log ([markdown](https://get-lumic.com/ai-implementation/index.md))
 - [Managed AI](https://get-lumic.com/managed-ai/): managed AI services on a monthly retainer: what the retainer covers, why AI needs upkeep, pause or revoke any time, starting prices; what upkeep covers: night releases with rollback, a watchdog on every app, feedback and Updates in every dashboard, a ticketed support desk; on site across Greater St. Louis ([markdown](https://get-lumic.com/managed-ai/index.md))
-- [AI consulting](https://get-lumic.com/ai-consulting/): What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there. ([markdown](https://get-lumic.com/ai-consulting/index.md))
+- [AI consulting](https://get-lumic.com/ai-consulting/): What would it take to automate that job? You can find out on a video call with an engineer and pay just for the hours you use. ([markdown](https://get-lumic.com/ai-consulting/index.md))
 - [Software license replacement](https://get-lumic.com/software-license-replacement/): lumic goes through the software a business pays for, keeps what earns its price, and rebuilds the rest as custom software. The proposal puts the build cost beside the yearly license cost. ([markdown](https://get-lumic.com/software-license-replacement/index.md))
 - [AI agent skills](https://get-lumic.com/ai-agent-skills/): AI agent skills: a lumic job packaged for the AI assistant a team already uses (the written procedure, the tools when the job needs them, the approval steps, one file for the business, bundled as a plugin); the jobs lumic packages; a setup fee then a monthly fee; or lumic runs it ([markdown](https://get-lumic.com/ai-agent-skills/index.md))
 - [Services](https://get-lumic.com/services/): lumic's services in order, consult, build, run: consulting, training and evaluations up front (links /ai-consulting/ and /software-license-replacement/); custom builds, including tools that replace expensive software licenses: custom AI agents, automations and integrations, live dashboards, the back-office job cards; Managed AI; beyond the books ([markdown](https://get-lumic.com/services/index.md))
@@ -227,7 +227,7 @@ lumic is a St. Louis AI consulting and forward-deployed engineering firm. Its en
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) How to start
 
-## What lumic builds
+## What can lumic build for you?
 
 ### AI workflow automation
 
@@ -273,9 +273,9 @@ Bring one job your team does by hand. Send your software list and you’ll get a
 
 ### AI consultation
 
-What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
+What would it take to automate that job? You can find out on a video call with an engineer and pay just for the hours you use.
 
-- [Hourly consulting](https://get-lumic.com/ai-consulting/)
+- [What an hour covers](https://get-lumic.com/ai-consulting/)
 
 ### On-site review
 
@@ -335,7 +335,7 @@ Spend, CRM & operations
 
 [All systems](https://get-lumic.com/systems/)
 
-## Common questions
+## Questions before you book
 
 [All questions](https://get-lumic.com/faq/)
 
@@ -547,19 +547,19 @@ Free consultation. On-site work $1,500/day, credited toward phase one. On-site r
 - [AI consulting](https://get-lumic.com/ai-consulting/)
 - [Pricing](https://get-lumic.com/pricing/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -602,7 +602,7 @@ lumic checks the agent daily and sends you a report each month.
 - Upgrades as tools improve Included
 - Releases At night
 - Support desk Included
-- A report each month on how it went Monthly
+- A monthly report on how your agent performed Monthly
 - Human approval Built in
 
 ## What upkeep covers.
@@ -688,19 +688,19 @@ lumic bills the build at its own rate, set out in your written proposal. Once th
 - [AI agent skills](https://get-lumic.com/ai-agent-skills/)
 - [Guardrails](https://get-lumic.com/guardrails/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -736,13 +736,13 @@ Send lumic the software and licenses your team pays for. You get a written revie
 
 ## Ways to hire lumic
 
-### Evaluation
+### What’s worth automating?
 
 In an evaluation, lumic looks at how one process really runs, or the whole back office. You get a written list of what to automate, what to leave alone, and which software you could stop paying for.
 
 [Replace a software license](https://get-lumic.com/software-license-replacement/)
 
-### Working sessions
+### Work with an engineer
 
 Anywhere in the United States, you can bring an engineer into a video call to work through a job with you.
 
@@ -772,26 +772,26 @@ Where the approval step goes, and who on your team checks each entry before anyt
 
 Before you agree to the build, you’ll see what it costs and how long it will take, in writing.
 
-## Based in St. Louis. On site in person.
+## Working with an engineer in St. Louis
 
 On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 - [AI consultant in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
-- [After the evaluation: AI implementation](https://get-lumic.com/ai-implementation/)
-- [How to implement AI in a small business](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/)
-- [How to choose an AI implementation partner](https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/)
+- [AI implementation](https://get-lumic.com/ai-implementation/)
+- [Where should a small business start with AI?](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/)
+- [What should you ask an AI implementation partner?](https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/)
 
 ## Can lumic help you automate work in your ERP?
 
 Yes, with one difference: lumic builds what it recommends. lumic is a Forward Deployed Engineering firm for small and mid-size businesses. Its engineers map one job in your ERP or accounting system, build an AI agent for that job, and keep it working every month. The systems are listed on [AI for ERP: systems lumic works with](https://get-lumic.com/systems/). A person on your team approves before anything posts.
 
 - Question to ask any firm → lumic’s answer
-- Does the firm build, or only advise? → lumic builds the agent and runs it afterward.
-- Does the ERP have to be replaced or upgraded? → No. The agent works inside the system you already run.
-- What if the ERP has no API? → The agent works through the screens your team uses. See [ERP with no API](https://get-lumic.com/systems/no-api/).
-- Who approves the agent’s work? → A person on your team, before anything posts.
+- Who builds the agent once the consulting is done? → If you decide to go ahead, lumic will build the agent and keep it running for you.
+- Can you keep your current ERP without an upgrade? → Yes. The agent uses the ERP you have today.
+- What if the ERP has no API? → If your [ERP has no API](https://get-lumic.com/systems/no-api/), the agent can still enter an order on the same screens your staff use.
+- Who decides whether an entry can be posted? → By default, a person you choose has to sign off before the agent can post an entry.
 - Who keeps it working? → lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Managed AI from $250 to $5,000 a month, depending on scope.
-- Does the firm have to be local? → No. lumic is based in St. Louis and works remotely with businesses anywhere in the United States, from recorded workflow sessions. See [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+- Does the firm have to be local? → No. You can work with lumic’s St. Louis team from anywhere in the United States. For [remote work](https://get-lumic.com/remote-ai-automation/), the engineer starts with a recording of the job.
 
 Can the AI in your ERP already do the job? Use it if you can. A custom agent may help if your edition doesn’t include that feature, you work across two systems or you have a rule of your own.
 
@@ -817,19 +817,19 @@ Start with the free stack evaluation. If nothing’s worth replacing, lumic will
 
 [Book a free stack evaluation](https://cal.com/lumic/20-minute-call)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -874,35 +874,35 @@ If something should be rebuilt, the written proposal puts the build cost beside 
 Good candidates are add-on modules, per-seat subscriptions and single-purpose tools your team only half uses. Your ERP or accounting system stays where it is. The custom software works with whatever you already run: [systems lumic works with](https://get-lumic.com/systems/).
 
 - [AP automation, an example of a per-job tool lumic builds](https://get-lumic.com/services/ap-automation/)
-- [How a build runs](https://get-lumic.com/ai-implementation/)
+- [See how lumic builds a tool for your team](https://get-lumic.com/ai-implementation/)
 
-## When is it cheaper to keep a license?
+## Would it cost less to renew?
 
 lumic is disrupting bloated legacy software. If three people use a twelve-seat license, cutting seats may be enough. If the only feature you need is one report, lumic can build it in your ERP.
 
-## How it works
+## What goes into replacing a license?
 
 If the report you need comes with a dozen features you never use, start by showing the engineer that report and where the numbers come from.
 
 ### Audit
 
-lumic goes through the software you pay for, seat by seat, and asks what your team really uses it for. You keep that list either way.
+Which licenses are you paying for? An engineer checks each seat with your team and notes what each person uses. You keep the list even if you stop there.
 
-### Map the work
+### Walk through the job
 
-Then lumic sits with your team while they do the work and writes every step, rule and report into one spec you can actually read.
+lumic sits with your team while they do the work and writes every step, rule and report into a plan your team can check.
 
-### Design
+### Your new screens
 
-lumic designs the new tool from a blank page, with its own screens and colors. Nothing gets copied from the old vendor.
+lumic designs the new tool from scratch, with its own screens and colors. Nothing gets copied from the old vendor.
 
-### Plan the build
+### Test each part
 
-After that, lumic splits the work into small pieces with a clear check for each one, so progress is easy to see.
+How do you know a report is right? You could compare it with last month’s figures. Each small part of the build gets a check like that.
 
-### Lock the plan
+### Check the plan
 
-Before any code gets written, the build plan is saved where you can read it, so there are no surprises later.
+You can read the full plan before the engineer writes a line of code. It stays on file for you to check as the work goes on.
 
 ### Build
 
@@ -910,7 +910,7 @@ After that comes the build, done in small pieces with a check on each one, so pr
 
 You’ll see who owns what in the written proposal, before anything starts. If you’re paying per seat for a reporting tool, lumic can build dashboards on your own data, with no license to renew.
 
-- [Managed AI keeps it running](https://get-lumic.com/managed-ai/)
+- [What the monthly fee covers](https://get-lumic.com/managed-ai/)
 
 ## After the build
 
@@ -956,19 +956,19 @@ Start with the free stack evaluation. If nothing’s worth replacing, lumic will
 - [Managed AI](https://get-lumic.com/managed-ai/)
 - [Pricing](https://get-lumic.com/pricing/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -1077,19 +1077,19 @@ If you already use an AI assistant, what would it cost to give it one more job? 
 - [Pricing](https://get-lumic.com/pricing/)
 - [Order desk and customer service](https://get-lumic.com/services/order-desk-and-customer-service/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -1282,19 +1282,19 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 - [Guardrails](https://get-lumic.com/guardrails/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -1464,19 +1464,19 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Pricing](https://get-lumic.com/pricing/)
 - [Guardrails](https://get-lumic.com/guardrails/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -1607,19 +1607,19 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Guardrails](https://get-lumic.com/guardrails/)
 - [Pricing](https://get-lumic.com/pricing/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -1753,19 +1753,19 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Services](https://get-lumic.com/services/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -1885,19 +1885,19 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Portfolio](https://get-lumic.com/portfolio/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -2017,19 +2017,19 @@ One email field. No spam, no trackers.
 - [Portfolio](https://get-lumic.com/portfolio/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -2195,19 +2195,19 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Services](https://get-lumic.com/services/)
 - [Portfolio](https://get-lumic.com/portfolio/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -2322,19 +2322,19 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Managed AI](https://get-lumic.com/managed-ai/)
 - [Guardrails](https://get-lumic.com/guardrails/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -2519,19 +2519,19 @@ Reads from: the same live data
 - [Guardrails](https://get-lumic.com/guardrails/)
 - [Common questions](https://get-lumic.com/faq/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -2700,19 +2700,19 @@ Joshua trained in corporate finance. He leads development of lumic’s AI agents
 - [Pricing](https://get-lumic.com/pricing/)
 - [Forward Deployed Engineers](https://get-lumic.com/forward-deployed-engineers/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -2876,19 +2876,19 @@ In St. Louis, Missouri. On-site work $1,500/day, credited toward phase one. On-s
 - [FDEs for small and mid-size businesses](https://get-lumic.com/forward-deployed-engineers/small-business/)
 - [Pricing](https://get-lumic.com/pricing/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -2967,19 +2967,19 @@ Data lumic handles for a client is covered by that client’s written agreement 
 - [Pricing](https://get-lumic.com/pricing/)
 - [Common questions](https://get-lumic.com/faq/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -3013,13 +3013,13 @@ Managed AI from $250 to $5,000 a month, depending on scope.
 
 You’ll get a price in writing before the build starts. See what a day with an engineer costs and what you’ll pay each month after launch.
 
-### Consultation
+### Your call with an engineer
 
 Free consultation. What does your team still do by hand? Start there on a 20-minute call with an engineer.
 
 - You walk the team through the work your people do by hand
 
-### The on-site day
+### A day at your office
 
 On the review day, show the engineer how the work gets done. Which screens do you use? Where do you have to stop and check the figures?
 
@@ -3040,7 +3040,7 @@ Watched every day, with a report each month.
 
 If you already use an AI assistant, what would it cost to give it one more job? Each job has a setup rate of its own. After that, you pay a monthly retainer.
 
-- Packaged for the AI assistant your team already uses
+- You can run the job in the AI assistant you already use.
 - A person approves what matters
 
 [AI agent skills](https://get-lumic.com/ai-agent-skills/)
@@ -3062,7 +3062,7 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - Upgrades as tools improve Included
 - Releases At night
 - Support desk Included
-- A report each month on how it went Monthly
+- A monthly report on how your agent performed Monthly
 - Human approval Built in
 
 ## Related
@@ -3072,19 +3072,19 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Guardrails](https://get-lumic.com/guardrails/)
 - [St. Louis](https://get-lumic.com/st-louis/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -3217,19 +3217,19 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Service firms](https://get-lumic.com/industries/service-firms/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -3362,19 +3362,19 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Service firms](https://get-lumic.com/industries/service-firms/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -3515,19 +3515,19 @@ One email field. No spam, no trackers.
 - [Distribution](https://get-lumic.com/industries/distribution/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -3639,19 +3639,19 @@ See how the AP agent handles a vendor bill on the [AP automation](https://get-lu
 - [Forward Deployed Engineers](https://get-lumic.com/forward-deployed-engineers/)
 - [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -3827,19 +3827,19 @@ Greater St. Louis: St. Louis City, St. Louis County, St. Charles County, Jeffers
 - [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/)
 - [St. Louis](https://get-lumic.com/st-louis/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -3970,19 +3970,19 @@ With a 20-minute call that costs nothing. An engineer reviews the work with your
 - [How to choose an AI consultant in St. Louis](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/)
 - [What to automate first](https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -4119,19 +4119,19 @@ Yes. Madison and St. Clair counties are part of Greater St. Louis. The day rate 
 - [Guardrails](https://get-lumic.com/guardrails/)
 - [Forward Deployed Engineers](https://get-lumic.com/forward-deployed-engineers/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -4236,19 +4236,19 @@ What work would you like to spend less time on? Start with a free 20-minute call
 - [AI consulting in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
 - [Guardrails](https://get-lumic.com/guardrails/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -4424,19 +4424,19 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Guardrails](https://get-lumic.com/guardrails/)
 - [Pricing](https://get-lumic.com/pricing/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -4524,19 +4524,19 @@ No, your ERP stays. What lumic replaces are the add-on licenses, per-seat subscr
 - [AP automation](https://get-lumic.com/services/ap-automation/)
 - [Portfolio](https://get-lumic.com/portfolio/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -4718,19 +4718,19 @@ Yes. You can work with lumic by video anywhere in the United States. On-site wor
 - [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -4852,19 +4852,19 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -4966,19 +4966,19 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -5128,19 +5128,19 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
 - [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -5245,19 +5245,19 @@ No. A few hours of screen recordings let the engineer follow the work without co
 - [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
 - [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -5342,19 +5342,19 @@ By default, no. A person on your team sends every one. Any agent can be paused, 
 - [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
 - [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -5454,19 +5454,19 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -5594,19 +5594,19 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [AP automation](https://get-lumic.com/services/ap-automation/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -5734,19 +5734,19 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [AP automation](https://get-lumic.com/services/ap-automation/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -5874,19 +5874,19 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [AP automation](https://get-lumic.com/services/ap-automation/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -6022,19 +6022,19 @@ Yes. Your team records a few hours of the job on screen, and lumic builds from t
 - [QuickBooks](https://get-lumic.com/systems/quickbooks/)
 - [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -6108,19 +6108,19 @@ Every one of these is a job an agent can take on. lumic builds AI agents that pr
 
 Book a 20-minute call: [cal.com/lumic/20-minute-call](https://cal.com/lumic/20-minute-call) [hello@get-lumic.com](mailto:hello@get-lumic.com) [get-lumic.com](https://get-lumic.com/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -6217,19 +6217,19 @@ Managed AI from $250 to $5,000 a month, depending on scope.
 - [How to choose an AI implementation partner](https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/)
 - [Pricing](https://get-lumic.com/pricing/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -6338,19 +6338,19 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [AI implementation](https://get-lumic.com/ai-implementation/)
 - [AP automation](https://get-lumic.com/services/ap-automation/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -6425,19 +6425,19 @@ lumic bills the build at its own rate, set out in your written proposal. Once th
 - [Forward Deployed Engineers](https://get-lumic.com/forward-deployed-engineers/)
 - [Guardrails](https://get-lumic.com/guardrails/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -6534,19 +6534,19 @@ Free consultation. A 20‑minute call about one job your people do by hand: [boo
 - [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -6657,19 +6657,19 @@ A 20-minute call about one job your people do by hand. It is free.
 - [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/)
 - [AI consulting in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
@@ -6754,19 +6754,19 @@ One job that people do by hand, and someone who can say what a correct result lo
 - [How to choose an AI consultant in St. Louis](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/)
 - [Pricing](https://get-lumic.com/pricing/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 

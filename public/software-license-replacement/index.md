@@ -34,35 +34,35 @@ If something should be rebuilt, the written proposal puts the build cost beside 
 Good candidates are add-on modules, per-seat subscriptions and single-purpose tools your team only half uses. Your ERP or accounting system stays where it is. The custom software works with whatever you already run: [systems lumic works with](https://get-lumic.com/systems/).
 
 - [AP automation, an example of a per-job tool lumic builds](https://get-lumic.com/services/ap-automation/)
-- [How a build runs](https://get-lumic.com/ai-implementation/)
+- [See how lumic builds a tool for your team](https://get-lumic.com/ai-implementation/)
 
-## When is it cheaper to keep a license?
+## Would it cost less to renew?
 
 lumic is disrupting bloated legacy software. If three people use a twelve-seat license, cutting seats may be enough. If the only feature you need is one report, lumic can build it in your ERP.
 
-## How it works
+## What goes into replacing a license?
 
 If the report you need comes with a dozen features you never use, start by showing the engineer that report and where the numbers come from.
 
 ### Audit
 
-lumic goes through the software you pay for, seat by seat, and asks what your team really uses it for. You keep that list either way.
+Which licenses are you paying for? An engineer checks each seat with your team and notes what each person uses. You keep the list even if you stop there.
 
-### Map the work
+### Walk through the job
 
-Then lumic sits with your team while they do the work and writes every step, rule and report into one spec you can actually read.
+lumic sits with your team while they do the work and writes every step, rule and report into a plan your team can check.
 
-### Design
+### Your new screens
 
-lumic designs the new tool from a blank page, with its own screens and colors. Nothing gets copied from the old vendor.
+lumic designs the new tool from scratch, with its own screens and colors. Nothing gets copied from the old vendor.
 
-### Plan the build
+### Test each part
 
-After that, lumic splits the work into small pieces with a clear check for each one, so progress is easy to see.
+How do you know a report is right? You could compare it with last month’s figures. Each small part of the build gets a check like that.
 
-### Lock the plan
+### Check the plan
 
-Before any code gets written, the build plan is saved where you can read it, so there are no surprises later.
+You can read the full plan before the engineer writes a line of code. It stays on file for you to check as the work goes on.
 
 ### Build
 
@@ -70,7 +70,7 @@ After that comes the build, done in small pieces with a check on each one, so pr
 
 You’ll see who owns what in the written proposal, before anything starts. If you’re paying per seat for a reporting tool, lumic can build dashboards on your own data, with no license to renew.
 
-- [Managed AI keeps it running](https://get-lumic.com/managed-ai/)
+- [What the monthly fee covers](https://get-lumic.com/managed-ai/)
 
 ## After the build
 
@@ -116,19 +116,19 @@ Start with the free stack evaluation. If nothing’s worth replacing, lumic will
 - [Managed AI](https://get-lumic.com/managed-ai/)
 - [Pricing](https://get-lumic.com/pricing/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 

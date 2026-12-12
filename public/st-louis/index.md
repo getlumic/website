@@ -101,19 +101,19 @@ See how the AP agent handles a vendor bill on the [AP automation](https://get-lu
 - [Forward Deployed Engineers](https://get-lumic.com/forward-deployed-engineers/)
 - [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 

@@ -23,13 +23,13 @@ Managed AI from $250 to $5,000 a month, depending on scope.
 
 You’ll get a price in writing before the build starts. See what a day with an engineer costs and what you’ll pay each month after launch.
 
-### Consultation
+### Your call with an engineer
 
 Free consultation. What does your team still do by hand? Start there on a 20-minute call with an engineer.
 
 - You walk the team through the work your people do by hand
 
-### The on-site day
+### A day at your office
 
 On the review day, show the engineer how the work gets done. Which screens do you use? Where do you have to stop and check the figures?
 
@@ -50,7 +50,7 @@ Watched every day, with a report each month.
 
 If you already use an AI assistant, what would it cost to give it one more job? Each job has a setup rate of its own. After that, you pay a monthly retainer.
 
-- Packaged for the AI assistant your team already uses
+- You can run the job in the AI assistant you already use.
 - A person approves what matters
 
 [AI agent skills](https://get-lumic.com/ai-agent-skills/)
@@ -72,7 +72,7 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - Upgrades as tools improve Included
 - Releases At night
 - Support desk Included
-- A report each month on how it went Monthly
+- A monthly report on how your agent performed Monthly
 - Human approval Built in
 
 ## Related
@@ -82,19 +82,19 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Guardrails](https://get-lumic.com/guardrails/)
 - [St. Louis](https://get-lumic.com/st-louis/)
 
-## Talk through one task.
+## Where does your team lose time?
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
 A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. Show an engineer what your team does by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-AI consulting by the hour. Show an engineer how your team does the job on a video call.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 

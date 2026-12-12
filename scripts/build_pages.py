@@ -138,7 +138,7 @@ PRICE_FINAL = "Final pricing depends on your workflow and systems. These figures
 FEE_ROWS = [("Watching", "Every day", "watching every day"), ("Testing", "Monthly", "monthly tests"), ("Fixes", "Included", "fixes"),
             ("Upgrades as tools improve", "Included", "upgrades as tools improve"),
             ("Releases", "At night", "releases at night"),  # releases ship at night when there is a change (not "nightly")
-            ("Support desk", "Included", "the support desk"), ("A report each month on how it went", "Monthly", "a report each month on how it went"),
+            ("Support desk", "Included", "the support desk"), ("A monthly report on how your agent performed", "Monthly", "a report each month on how it went"),
             ("Human approval", "Built in", "human approval")]
 # Written sentence, not joined from FEE_ROWS: a comma list of the rows fails the voice gate.
 FEE_COVERS_LINE = ("The monthly fee covers the work after go-live, including the monthly tests. The managed part is simple. "
@@ -185,7 +185,7 @@ HOME_LADDER = f"""<ol class="steps s4">
       <li class="step"><h3>Free 20&#8209;minute call</h3><p>Bring one job your team does by hand. Send your software list and you’ll get a written note on what to keep, cut or replace, free of charge.</p>
         <a class="more-link" href="/software-license-replacement/#audit">Free stack evaluation →</a></li>
       <li class="step"><h3>AI consultation</h3><p>{CFG["shared_copy"]["hourly"]}</p>
-        <a class="more-link" href="/ai-consulting/">Hourly consulting →</a></li>
+        <a class="more-link" href="/ai-consulting/">What an hour covers →</a></li>
       <li class="step"><h3>On-site review</h3><p>{PRICE_ONSITE}</p>
         <a class="more-link" href="/ai-consulting/">On-site consulting →</a></li>
       <li class="step"><h3>Build and support</h3><p>{PRICE_BUILD_LINE}</p><p><strong>{PRICE_AGENTS}</strong></p>
@@ -292,7 +292,7 @@ CONTACT = f"""<!-- ============ CONTACT ============ -->
   <div class="wrap">
     <div class="cc rv">
       <div class="cc-l">
-        <h2 id="contact-h">Talk through <em class="s">one task.</em></h2>
+        <h2 id="contact-h">Where does your team <em class="s">lose time?</em></h2>
         <div class="cc-act">
           <a class="btn btn-p" href="{CAL}" target="_blank" rel="noopener">Book a free 20-minute call {ARROW}</a>
           <span class="or">or write to lumic</span>
@@ -305,11 +305,14 @@ CONTACT = f"""<!-- ============ CONTACT ============ -->
           <p>A <b>senior engineer</b> leads each engagement.</p>
         </div>
         <div>
-          <p class="cc-k">How to start</p>
+          <p class="cc-k">How do you get started?</p>
           <ol class="nx">
-            <li><span class="n">1</span><div><b>A 20&#8209;minute call.</b><span>Show an engineer what your team does by hand.</span></div></li>
-            <li><span class="n">2</span><div><b>AI consulting by the hour.</b><span>Show an engineer how your team does the job on a video call.</span></div></li>
-            <li><span class="n">3</span><div><b>A written proposal.</b><span>What lumic would build, the timeline, and the cost.</span></div></li>
+            <li><span class="n">1</span><div><b>What do you still do by hand?</b>
+              <span>Tell an engineer about it on a free 20-minute call.</span></div></li>
+            <li><span class="n">2</span><div><b>What part of the job is worth automating?</b>
+              <span>Work it through with an engineer on a video call. You pay by the hour and can stop there.</span></div></li>
+            <li><span class="n">3</span><div><b>What would you get for your money?</b>
+              <span>The written proposal spells out the work, the cost and the schedule.</span></div></li>
           </ol>
         </div>
       </div>
