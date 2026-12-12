@@ -98,6 +98,8 @@ class FakePage:
             return False
         if "querySelectorAll('img[src]')" in js:  # check_pages and main: page images
             return list(self.media)
+        if "main > section" in js:  # check_pages: the home section ids
+            return []
         if "a[href^=\\\"/\\\"]" in js or 'a[href^="/"]' in js:  # check_pages: internal links
             return list(self.links)
         if "scrollWidth" in js:

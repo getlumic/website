@@ -6,7 +6,7 @@ page come from src/pages/<id>.jsonld (a JSON list; the string "@AREA" becomes th
 come from its pages.json "faq" list: {{page_faq}} shows them and the same list writes the page's FAQPage.
 
 Also, in place:
-- public/index.html: the header, footer, FAQ (list and FAQPage JSON-LD), the pricing section and the four steps between their markers.
+- public/index.html: the header, footer and the four ladder steps between their markers (home has no FAQ section or FAQPage).
 - Every "<n> live dashboards" (home, the pages, llms.txt): the count from scripts/dashboard_count.py, as a word. The rest of the home
   page stays hand-edited.
 - public/sitemap.xml: home, every page, privacy; lastmod is each source file's last commit date (today if uncommitted).
@@ -82,8 +82,6 @@ EVAL_CLOSE_BAND = f"""<!-- ============ START: the closing CTA ============ -->
     </div>
   </div>
 </section>"""
-# Home front door (Christian delta 5, word for word, voice-gated 0.5317): the first thing under the hook
-FRONT_DOOR = ('<p class="lead"><strong>Not sure where to start?</strong> The 20-minute call is free, and lumic reviews the software you send in writing at no charge.</p>\n        ')
 HOOK_LINE = '\n    <p class="lead rv" style="margin-bottom:32px"><strong>lumic is disrupting bloated legacy software.</strong></p>'
 BOOK_PRICING = f'<a class="btn btn-p" href="{CAL}" target="_blank" rel="noopener">Book a call to talk real pricing\n          {ARROW}</a>'
 PRICE_ONSITE = "On-site work $1,500/day, credited toward phase one."
@@ -621,14 +619,12 @@ def build_home():
     h = io.open(f, encoding="utf-8").read()
     h = stamp(h, "nav", nav("/", home=True))
     h = stamp(h, "footer", footer(home=True))
-    home_faq = [x for x in CFG["faq"] if x.get("home")]
-    h = stamp(h, "faq", faq_items(home_faq))
-    h = stamp(h, "pricing", "")  # the ladder rungs on home carry the price lines; no separate pricing card (audit P2-5)
+    # Home is five short sections (2026-12-12 cut): no FAQ (the questions live on /faq/), no pricing card (the ladder
+    # rungs carry the two price lines), no separate stack-evaluation block (the hero and closing buttons carry it).
     h = stamp(h, "steps", "    " + HOME_LADDER)
-    h = stamp(h, "stackeval", stack_eval("evaluation", lead=FRONT_DOOR))
     m = re.search(r'(<script type="application/ld\+json">)(.*?)(</script>)', h, re.S)
     ld = json.loads(m.group(2))
-    ld["@graph"] = [faq_ld(home_faq, SITE + "/#faq") if g.get("@type") == "FAQPage" else g for g in ld["@graph"]]
+    ld["@graph"] = [g for g in ld["@graph"] if g.get("@type") != "FAQPage"]
     title = html.unescape(re.search(r"<title>(.*?)</title>", h).group(1))
     desc = html.unescape(re.search(r'<meta name="description" content="(.*?)">', h).group(1))
     webpage = {"@type": "WebPage", "@id": SITE + "/#webpage", "url": SITE + "/", "name": title, "description": desc, "inLanguage": "en",
@@ -678,7 +674,7 @@ def main():
     build_home()
     build_sitemap()
     build_worker()
-    print("home nav/footer/faq, sitemap.xml, worker md-pages stamped")
+    print("home nav/footer/steps, sitemap.xml, worker md-pages stamped")
 
 
 if __name__ == "__main__":

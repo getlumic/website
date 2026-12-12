@@ -2,15 +2,15 @@
 
 Checks, at widths 1440 / 1024 / 768 / 390 / 360: no horizontal page scroll, every in-page #link has a target,
 no banned public term in the visible text, no film player and no /video/ reference (films removed, Christian
-2026-12-12). At 1440: "How the data flows" opens and the flow chart lays out with its lines.
+2026-12-12).
 
 Every page in scripts/pages.json, at the same widths: no horizontal scroll, no film player, in-page links have targets, internal links and media answer 200,
 one <h1>, canonical and og:url match, a BreadcrumbList. On every page (home included): JSON-LD parses, no we/our/us,
 no size-reveal or gap phrases; on inner pages also no banned term and no product name at all (visible text, title,
 meta and JSON-LD). /st-louis/ carries no street address. The sitemap lists every page and each answers 200 with a
-matching canonical. Home: the revamp title, the restored H1, tagline in the footer and the schema slogan, the nav labels, the
-hook, the free stack evaluation, and the four-rung ladder with its links. Off localhost: every src/worker.js REDIRECTS path (/about/ and /about -> /how-lumic-works/ among them) answers 301 to its page. Home's FAQPage covers exactly
-the questions it shows.
+matching canonical. Home (five sections, 2026-12-12): the title, the restored H1 with the hook as its lead, the two booking buttons,
+the two build pillars, the four-rung ladder with its links, the systems band and the closing line; the tagline in the
+footer and the schema slogan, the nav labels, and no FAQPage. Off localhost: every src/worker.js REDIRECTS path (/about/ and /about -> /how-lumic-works/ among them) answers 301 to its page.
 
 Phase 5: the approved pricing lines appear word for word on /pricing/, home and /services/ with the "Book a call to talk
 real pricing" button; each page with an "h1" in pages.json shows it; a page's FAQPage covers exactly the questions it
@@ -112,7 +112,9 @@ PRICING_BLOCK_LINES = ["On-site work $1,500/day, credited toward phase one.", "M
 # Audit 2026-11-24 (P2-5): a page that shows the four steps carries their three lines and no separate pricing card
 STEP_PRICE_LINES = ["Free consultation.", "On-site work $1,500/day, credited toward phase one.",
                     "Managed AI from $250 to $5,000 a month, depending on scope."]
-PRICING_LINES = {"/": STEP_PRICE_LINES[1:],  # delta 3: home shows the ladder; the free call is the hero CTA
+# home (2026-12-12 cut): the ladder rungs carry the day rate and the Managed AI range ("runs", as approved for home)
+HOME_PRICE_LINES = ["On-site work $1,500/day, credited toward phase one.", "Managed AI runs $250 to $5,000 a month, depending on scope."]
+PRICING_LINES = {"/": HOME_PRICE_LINES,
                  "/services/": PRICING_BLOCK_LINES,
                  "/pricing/": ["Free consultation."] + PRICING_BLOCK_LINES,
                  # revamp 2026-11-24: the four offer steps (home, /how-lumic-works/) and the Managed AI page carry their lines too
@@ -135,20 +137,25 @@ HOME_H1 = "Custom AI, built into your business and kept working."
 TAGLINE = "Replacing expensive software licenses with custom solutions."
 NAV_LABELS = ["Consulting", "License replacement", "Services", "Managed AI", "How lumic works", "Pricing", "St. Louis"]
 # Home ladder (lumic Ops delta 3): four rungs under the hero, each with its first link (the shared four steps elsewhere are unchanged)
-HOME_LADDER_H2 = "Four ways to work with lumic."
+HOME_LADDER_H2 = "How to start with lumic"
 LADDER = ["Free stack evaluation", "Talk", "Learn", "Build"]
 STEP_LINKS = ["/software-license-replacement/#audit", "/ai-consulting/", "/ai-consulting/", "/ai-implementation/"]
 # Both hooks on home and the license page (Christian 2026-12-12; the hook in its scored sentence form, the other as the tagline)
 HOOKS = ["lumic is disrupting bloated legacy software.", "Replacing expensive software licenses with custom solutions."]
 SLR = "/software-license-replacement/"
-# Free stack evaluation (Christian delta 4): the main low-friction CTA on these three pages, body word for word, the booking link
-# labelled as approved; the home hook word for word
-EVAL_PATHS = ["/", "/ai-consulting/", SLR]
+# Free stack evaluation: the main low-friction CTA on these pages, body word for word, the booking link labelled as approved.
+# Home carries it as its two buttons and its closing line (HOME_*) rather than the long block.
+EVAL_PATHS = ["/ai-consulting/", SLR]
 EVAL_BODY = ("Send lumic the software and licenses your team pays for. You get a written review back of what to keep, "
              "what to cut and what to replace, and some of it will be to keep.")
 EVAL_BUTTON = "Book a free stack evaluation"
-# Delta 5 (Christian): the consulting front door and the two build pillars on home, word for word
-HOME_FRONT_DOOR = "Not sure where to start? The 20-minute call is free, and lumic reviews the software you send in writing at no charge."
+# Home, five sections (2026-12-12 cut): hero (H1 + the hook as its lead + two booking buttons), the two build pillars, the
+# ladder, the systems band, the closing line. Word for word where approved; no FAQ, no FAQPage.
+HOME_SECTIONS = ["top", "builds", "services", "systems", "start"]
+HOME_BUTTONS = ["Book a free stack evaluation", "Book a call"]
+HOME_SYSTEMS = ("lumic works with the systems your team already runs. It's based in St. Louis, on site across Greater St. Louis and "
+                "remote anywhere in the United States.")
+HOME_CLOSE = "Start with the free stack evaluation. If nothing's worth replacing, lumic will tell you that too."
 HOME_PILLARS = ["Replacing expensive software licenses with custom solutions",
                 "If you're paying every year for an add-on or a pile of seats nobody really uses, lumic can build a custom tool that does the same job.",
                 "AI workflow automation",
@@ -443,7 +450,6 @@ FAQ_MAX_PAGES = 3  # (b) the same question text may not appear on 3 or more page
 # Older pages these rules caught, kept as they are until the partners pick the fix (listed in the GEO review report):
 # Each needs a new fact from the partners, not a one-line edit. Rule (b) caught nothing that a one-line rename did not fix.
 FAQ_RUN_EXEMPT_PAGES = {
-    "/": {"What is an FDE?", "Who approves what the agent does?"},
     "/ai-implementation/": {"What does AI implementation mean for a small business?"},
     "/managed-ai/": {"What is a managed AI agent?", "Can an agent be paused?"},
     "/ai-consulting/": {"How is lumic different from an AI consultant?", "What comes out of the on-site day?"},
@@ -503,7 +509,6 @@ def check_pages(b):
     pg.goto(BASE + "/", wait_until="load")
     text = pg.evaluate(OPEN_DETAILS_TEXT)
     fails += content_checks("home", text, home, home=True)
-    shown = pg.evaluate("[...document.querySelectorAll('#faq .wl h3')].map(h => h.textContent.trim())")
     # revamp 2026-11-24: the home hero, the nav and the four offer steps
     if f"<title>{HOME_TITLE}</title>" not in home:
         fails.append(f"home: title is not {HOME_TITLE!r}")
@@ -545,11 +550,21 @@ def check_pages(b):
         fails.append(f"home: ladder {steps}, want {LADDER} linking {STEP_LINKS}")
     if HOME_LADDER_H2 not in home:
         fails.append(f"home: ladder heading {HOME_LADDER_H2!r} missing")
+    # the five sections, in order, and nothing else; the hero's two buttons go to the booking page
+    secs = pg.evaluate("[...document.querySelectorAll('main > section')].map(s => s.id)")
+    if secs != HOME_SECTIONS:
+        fails.append(f"home: sections {secs}, want {HOME_SECTIONS}")
+    hero = pg.evaluate("[...document.querySelectorAll('#top .cta a')].map(a => [a.textContent.trim(), a.href])")
+    if [x[0] for x in hero] != HOME_BUTTONS or any(x[1] != CAL for x in hero):
+        fails.append(f"home: hero buttons {hero}, want {HOME_BUTTONS} to {CAL}")
+    lead = re.sub(r"\s+", " ", norm(pg.evaluate("(e => e ? e.innerText : '')(document.querySelector('#top .lead'))")))
+    if lead != HOME_HOOK:
+        fails.append(f"home: hero lead {lead!r}, want the hook word for word")
+    t = re.sub(r"\s+", " ", norm(pg.evaluate(OPEN_DETAILS_TEXT))).replace("’", "'")
+    fails += [f"home: {x[:40]!r}... missing or reworded" for x in HOME_PILLARS + [HOME_SYSTEMS, HOME_CLOSE] if x not in t]
     pg.close()
-    faqld = [q["name"] for blk in ld_blocks(home) if isinstance(blk, dict) for g in blk.get("@graph", []) if g.get("@type") == "FAQPage"
-             for q in g["mainEntity"]]
-    if faqld != shown:
-        fails.append(f"home: FAQPage JSON-LD {faqld} does not match the questions shown {shown}")
+    if any(g.get("@type") == "FAQPage" for blk in ld_blocks(home) if isinstance(blk, dict) for g in blk.get("@graph", [])):
+        fails.append("home: carries a FAQPage (home has no FAQ; the questions live on /faq/)")
     pg = b.new_page(viewport={"width": 1440, "height": 900})
     pg.goto(BASE + SLR, wait_until="load")
     ctext = norm(pg.evaluate(OPEN_DETAILS_TEXT))
@@ -571,11 +586,6 @@ def check_pages(b):
         hrefs = pg.evaluate(f"[...document.querySelectorAll('a')].filter(a => a.textContent.trim() === {json.dumps(EVAL_BUTTON)}).map(a => a.href)")
         if not hrefs or any(h != CAL for h in hrefs):
             fails.append(f"{path}: {EVAL_BUTTON!r} button missing or not the booking link ({hrefs})")
-        if path == "/" and HOME_HOOK not in t:
-            fails.append("home: the hook block is missing or reworded")
-        if path == "/":
-            t2 = t.replace("’", "'")
-            fails += [f"home: {x[:40]!r}... missing or reworded" for x in [HOME_FRONT_DOOR] + HOME_PILLARS if x not in t2]
         pg.close()
     if "/consulting/" in [p["path"] for p in CFG["pages"]]:
         fails.append("/consulting/ is not a page (the hub is /ai-consulting/)")
@@ -751,17 +761,6 @@ def main():
                         code = str(e)
                     if code != 200:
                         fails.append(f"media {s}: {code}")
-                # "How the data flows": opens, and the flow chart lays out with its lines
-                pg.click("#sources > summary")
-                pg.evaluate("document.getElementById('flow').scrollIntoView({block:'center'})")
-                pg.wait_for_timeout(2500)
-                fl = pg.evaluate("""[document.getElementById('sources').open, document.getElementById('flow').offsetHeight,
-                    document.querySelectorAll('#flowLines path.fln[d]').length, document.getElementById('flow').classList.contains('in')]""")
-                if not fl[0] or fl[1] < 200 or fl[2] < 12 or not fl[3]:
-                    fails.append(f"'How the data flows': open {fl[0]}, height {fl[1]}, lines {fl[2]}, shown {fl[3]}")
-                sw = pg.evaluate("[document.documentElement.scrollWidth, document.documentElement.clientWidth]")
-                if sw[0] > sw[1]:
-                    fails.append(f"{w}px: horizontal scroll with the details open ({sw[0]} > {sw[1]})")
             # Christian 2026-12-12 (delta 4): no films anywhere; the files stay in public/video/ but nothing links them
             if pg.evaluate("!!document.querySelector('video, .fp, dialog.lb') || document.documentElement.outerHTML.includes('/video/')"):
                 fails.append(f"home {w}px: a film player or a /video/ reference")

@@ -159,11 +159,6 @@ header.nav{position:sticky;top:0;z-index:50;background:var(--paper);border-botto
 .pf ul{margin-top:20px;display:grid;gap:8px}
 .pf li{font-size:14px;color:var(--text);display:flex;gap:10px;align-items:baseline}
 .pf li::before{content:"";flex:none;width:5px;height:5px;border-radius:50%;background:var(--primary);transform:translateY(-2px)}
-/* the last three cards sit behind a click, in the same row style as the #demo extras */
-.extras.pmore{margin-top:0;border-top:0}
-.pmore .pgrid{margin-top:0}
-.pmore .more[open]{border-bottom:0}
-.pmore .more>summary{padding:20px 2px}
 
 /* ---------- how ---------- */
 .how{background:var(--bg)}
@@ -294,124 +289,17 @@ footer{padding:56px 0 44px}
 @media (max-width:860px){.cc{grid-template-columns:1fr}.cc-r{border-left:0;border-top:var(--hair)}}
 
 
-/* ---------- demo: what a build does, with the data-flow diagram behind a click ---------- */
-.demo{overflow-x:clip;padding-bottom:clamp(40px,5vw,72px)}
-.extras{margin-top:clamp(28px,4vw,44px);border-top:var(--hair)}
-.more{border-bottom:var(--hair)}
-.more>summary{display:flex;align-items:center;gap:12px;padding:16px 2px;list-style:none;cursor:pointer;font-size:15.5px;font-weight:600;letter-spacing:-.005em;color:var(--text-strong);transition:color .2s}
-.more>summary::-webkit-details-marker{display:none}
-.more>summary:hover{color:var(--primary-d)}
-.more>summary .chev{margin-left:auto;flex:none;width:30px;height:30px;border-radius:50%;border:var(--hair);background:#ffffff;display:grid;place-items:center;color:var(--muted);transition:transform .3s var(--ease),border-color .2s,color .2s}
-.more>summary .chev svg{width:12px;height:12px}
-.more>summary:hover .chev{border-color:rgba(94,92,230,.45);color:var(--primary)}
-.more[open]>summary .chev{transform:rotate(180deg);color:var(--primary);border-color:rgba(94,92,230,.45)}
-.more>summary:focus-visible{outline:none;box-shadow:0 0 0 2px var(--primary);border-radius:8px}
-.more-in{padding:4px 0 28px}
-.pfilms-note{margin-top:14px;font-size:13.5px;color:var(--faint)}
-.more-h{font-size:clamp(24px,2.6vw,32px);font-weight:500;letter-spacing:-.03em;line-height:1.1;max-width:14.762em;text-wrap:balance}
 /* checklist email field: a 3:1 border (WCAG 1.4.11) */
 .ck-form input[type=email]{font:inherit;font-size:16px;padding:12px 16px;border:1px solid var(--line-ctl);border-radius:999px;min-width:0;flex:1 1 240px;max-width:360px;background:#ffffff;color:inherit}
 .ck-form input[type=email][aria-invalid="true"]{border-color:var(--down)}
 @media (max-width:960px){.f-top p a[href^="tel:"]{display:inline-flex;align-items:center;min-height:44px}}
 
-/* ---------- sources: "How the data flows", behind a click in #demo ---------- */
-.sources{overflow-x:clip}
-.sources .lead{margin-top:14px}
-.sources .flow{margin-top:clamp(32px,4vw,56px)}
-.sources .flow-note{margin-top:clamp(32px,4vw,48px)}
-.flow{position:relative;margin-top:clamp(56px,7vw,96px);display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr) minmax(0,330px);align-items:center}
-.flow-lines{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:0}
-.flow-col{position:relative;z-index:2}
-.flow-l{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin-bottom:14px}
-.flow-src ul{display:grid;gap:8px}
-.fs{display:flex;align-items:center;gap:12px;padding:8px 14px 8px 8px;border:1px solid var(--line);border-radius:14px;background:#ffffff;box-shadow:0 1px 2px rgba(15,23,42,.04)}
-.fi{flex:none;width:34px;height:34px;border-radius:10px;background:var(--bg);border:1px solid var(--line2);display:grid;place-items:center;color:var(--primary-d)}
-.fi svg{width:18px;height:18px}
-.fs b,.fo b{display:block;font-size:14.5px;font-weight:600;color:var(--text-strong);line-height:1.3;letter-spacing:-.005em}
-.fs small,.fo small{display:block;font-size:12.5px;color:var(--muted);line-height:1.4;margin-top:1px}
-.flow-out ul{display:grid;gap:12px}
-.fo{display:flex;align-items:center;gap:14px;padding:16px 18px 16px 14px;border:1px solid var(--line);border-radius:16px;background:#ffffff;box-shadow:var(--sh)}
-.fo .fi{width:40px;height:40px;border-radius:12px;background:var(--wash);border-color:rgba(94,92,230,.22);color:var(--primary)}
-.fo .fi svg{width:19px;height:19px}
-.fo b{font-size:15.5px}
-.flow-hub{position:relative;z-index:1;display:flex;justify-content:center;padding:24px 0}
-.hub{position:relative;width:188px;padding:32px 20px 26px;border-radius:26px;background:#ffffff;border:1px solid rgba(94,92,230,.24);box-shadow:0 0 0 7px rgba(238,237,253,.6),var(--sh-lg);display:flex;flex-direction:column;align-items:center;gap:16px}
-.hub::after{content:"";position:absolute;inset:-1px;border-radius:inherit;pointer-events:none}
-.hub .brand{font-size:36px}
-.hub-st{display:inline-flex;align-items:center;gap:7px;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--primary-d);background:var(--wash);padding:4px 11px 4px 10px;border-radius:999px}
-.hub-st::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--primary);box-shadow:0 0 0 3px rgba(94,92,230,.16)}
-.hub-rings{position:absolute;left:50%;top:50%;width:220%;aspect-ratio:1;transform:translate(-50%,-50%);z-index:-1;pointer-events:none}
-.hub-rings svg{width:100%;height:100%;display:block;overflow:visible}
-.hub-rings g{transform-box:view-box;transform-origin:50% 50%}
-.fln{fill:none;stroke:rgba(94,92,230,.24);stroke-width:1}
-.flc{fill:#ffffff;stroke:rgba(94,92,230,.5);stroke-width:1}
-.flp{fill:none;stroke:var(--primary-l);stroke-width:2.4;stroke-linecap:round;stroke-dasharray:5 400;stroke-dashoffset:8;opacity:0;filter:drop-shadow(0 0 3px rgba(94,92,230,.85))}
-.flow-note{margin-top:clamp(48px,6vw,72px);padding-top:24px;border-top:var(--hair);display:flex;align-items:center;gap:14px}
-.flow-note .fi{color:var(--primary)}
-.flow-note p{font-size:15px;color:var(--muted)}
-.flow-note b{color:var(--text-strong);font-weight:600}
-@media (prefers-reduced-motion:no-preference){
-  /* staggered entrance, then light pulses. JS adds .in, then .live; .off pauses everything offscreen */
-  .js .flow .flow-l{opacity:0;transition:opacity .9s var(--ease)}
-  .js .flow .fs,.js .flow .fo{opacity:0;transform:translateX(-12px);transition:opacity .8s var(--ease),transform 1s var(--ease)}
-  .js .flow .fo{transform:translateX(12px)}
-  .js .flow .hub{opacity:0;transform:scale(.94);transition:opacity 1s var(--ease) .45s,transform 1.2s var(--ease) .45s}
-  .js .flow .fln{stroke-dasharray:100;stroke-dashoffset:100;transition:stroke-dashoffset 1.3s var(--ease) var(--dl,0ms)}
-  .js .flow .flc{opacity:0;transition:opacity .6s var(--ease) var(--dl,0ms)}
-  .js .flow.in .flow-l,.js .flow.in .hub,.js .flow.in .flc{opacity:1}
-  .js .flow.in .hub{transform:none}
-  .js .flow.in .fln{stroke-dashoffset:0}
-  .js .flow.in .fs,.js .flow.in .fo{opacity:1;transform:none}
-  .js .flow.in .fs{transition-delay:calc(var(--i,0) * 60ms)}
-  .js .flow.in .fo{transition-delay:calc(1150ms + var(--i,0) * 90ms)}
-  .flow.live .flp{animation:fp-in 9.6s linear infinite}
-  .flow.live .flp-out{animation-name:fp-out;animation-duration:4.8s}
-  .flow.live .hub::after{animation:hub-beat 4.8s var(--ease) 1.9s infinite}
-  .flow .hub-rings .r1{animation:hub-spin 120s linear infinite}
-  .flow .hub-rings .r2{animation:hub-spin 180s linear infinite reverse}
-  .flow.off .flp,.flow.off .hub::after,.flow.off .hub-rings g{animation-play-state:paused}
-  @keyframes fp-in{0%{stroke-dashoffset:8;opacity:0;animation-timing-function:cubic-bezier(.45,0,.55,1)}2%{opacity:1}19%{opacity:1}21%{stroke-dashoffset:-100;opacity:0}100%{stroke-dashoffset:-100;opacity:0}}
-  @keyframes fp-out{0%{stroke-dashoffset:8;opacity:0;animation-timing-function:cubic-bezier(.45,0,.55,1)}4%{opacity:1}34%{opacity:1}38%{stroke-dashoffset:-100;opacity:0}100%{stroke-dashoffset:-100;opacity:0}}
-  @keyframes hub-beat{0%{box-shadow:0 0 0 0 rgba(94,92,230,.32)}45%,100%{box-shadow:0 0 0 18px rgba(94,92,230,0)}}
-  @keyframes hub-spin{to{transform:rotate(360deg)}}
-}
-/* stacked: the flow runs top to bottom */
-@media (max-width:900px){
-  .flow{grid-template-columns:minmax(0,1fr)}
-  .flow-l{display:none}
-  .flow-src ul{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .flow-out ul{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .flow-hub{padding:80px 0}
-  .hub-rings{width:190%}
-  @media (prefers-reduced-motion:no-preference){
-    .js .flow .fs{transform:translateY(-10px)}
-    .js .flow .fo{transform:translateY(10px)}
-  }
-}
-@media (max-width:620px){
-  .fs{padding:8px 10px 8px 8px;gap:10px}
-  .fs small{display:none}
-  .fs b{font-size:13.5px}
-  .flow-out ul{gap:8px}
-  .fo{flex-direction:column;align-items:flex-start;gap:12px;padding:14px}
-  .fo b{font-size:14.5px}
-  .flow-hub{padding:64px 0}
-  .hub{width:168px;padding:26px 16px 22px}
-  .hub .brand{font-size:32px}
-  .flow-note{align-items:flex-start}
-}
-@media (max-width:400px){
-  .fs{padding:7px 8px 7px 6px;gap:8px}
-  .fs .fi{width:28px;height:28px;border-radius:8px}
-  .fs .fi svg{width:16px;height:16px}
-  .fs b{font-size:13px}
-}
 
 /* ---------- inner pages (shared header, footer and sections; added for the multi-page site) ---------- */
 .page-hero{padding-bottom:clamp(36px,4vw,56px)}
 .page-hero h1{max-width:13.42em}
 .hero-grid.solo{grid-template-columns:minmax(0,1fr)}
-/* home hero without the film (delta 4): one column, the H1 and lead a little wider */
+/* home hero: one column, the H1 and lead a little wider */
 .hero:not(.page-hero) .solo h1{max-width:11.5em}
 .hero:not(.page-hero) .solo .lead{max-width:36em}
 .page-hero .solo .lead{max-width:39.96em}
@@ -508,16 +396,13 @@ section:has(+ .related-s){padding-bottom:clamp(56px,6vw,80px) !important}
 @media (max-width:720px){.dt-wrap{overflow:visible}.dt,.dt tbody,.dt tr,.dt th,.dt td{display:block;width:auto;min-width:0}.dt{font-size:14px}.dt thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}.dt tr{padding:14px 0;border-bottom:var(--hair)}.dt tbody th,.dt td{border-bottom:0;padding:4px 0}.dt tbody th{font-size:15px;padding-bottom:6px}.dt td[data-label]::before{content:attr(data-label);display:block;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin:6px 0 2px}}
 .two-head.top{align-items:start}
 section.tight{padding-top:clamp(24px,3vw,48px)}
-.runs .runs-note{margin:10px 0 18px;max-width:41.292em;font-size:15px;line-height:1.55;color:var(--text)}
-.runs .runs-note a{color:var(--primary-d);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 .page-hero .pf-meta{margin-top:14px;font-size:13px;font-weight:500;color:var(--muted)}
 .page-hero .pf-meta a{color:inherit}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
 /* ---------- unslop pass (TASTE rules 20 to 39; frontier onsite-unslop-koppkev-fixes, 2026-12-02) ---------- */
 /* rule 21: labels in the body face, sentence case, no tracking, 13px */
-.ledger .hd,.ledger .hd .st,.alts th,.flow-l,.hub-st,.keep .tag,.dt thead th,.dt td[data-label]::before{font-size:13px;letter-spacing:0;text-transform:none}
-.hub-st::before{content:none}
+.ledger .hd,.ledger .hd .st,.alts th,.keep .tag,.dt thead th,.dt td[data-label]::before{font-size:13px;letter-spacing:0;text-transform:none}
 /* rule 20: a step number is a list marker beside its heading, not a numeral over it */
 .track{display:none}
 .steps{counter-reset:step}
@@ -531,3 +416,28 @@ section.tight{padding-top:clamp(24px,3vw,48px)}
 @media (max-width:860px){.step{padding-left:0}}
 /* rule 6: no glow under buttons */
 .btn-p{box-shadow:none}
+
+/* ---------- home: five short sections (2026-12-12) ---------- */
+/* one row of small links (pillar cards, the systems band); each link keeps its 44px tap target on phones */
+.link-row{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:4px 28px}
+.link-row .more-link{margin-top:0}
+.home-pillars{padding-top:0;padding-bottom:calc(var(--pad) * .75)}
+.home-pillars .pgrid{margin-top:0}
+.home-pillars .pf p{max-width:31em}
+.how > .wrap > h2{margin-bottom:0}
+.home-sys .runs{margin-top:36px}
+.home-sys .runs li{border-radius:10px;box-shadow:none}
+.home-sys .link-row{margin-top:32px}
+.home-close{background:var(--bg);border-top:var(--hair);padding:calc(var(--pad) * .75) 0}
+.close-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 48px}
+.close-in .lead{max-width:30em;margin:0;color:var(--text-strong)}
+.close-in .cta{margin-top:0}
+@media (max-width:620px){
+  .link-row{gap:0 24px}
+  .close-in .cta,.close-in .cta .btn{width:100%}
+}
+.pf ul.link-row{display:flex;gap:4px 28px;margin-top:auto;padding-top:22px}
+.pf .link-row li{display:block}
+.pf .link-row li::before{content:none}
+/* the ladder labels on one line at four columns, so the four bodies start on one baseline */
+@media (min-width:1061px){#services .steps.s4 .step h3{font-size:19px;white-space:nowrap}}
