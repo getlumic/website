@@ -6,6 +6,7 @@ is replaced by a fake CDN that refuses the default urllib agent, and socket conn
 import contextlib
 import importlib
 import io
+import re
 import socket
 import sys
 import types
@@ -32,6 +33,28 @@ def _load_qa():
 
 
 qa = _load_qa()
+
+
+def test_every_footer_links_to_home_contact():
+    public = SCRIPTS.parent / "public"
+    assert 'id="contact"' in (public / "index.html").read_text(encoding="utf-8")
+    for page in public.rglob("*.html"):
+        doc = page.read_text(encoding="utf-8")
+        for footer in re.findall(r"<footer\b.*?</footer>", doc, re.S):
+            hrefs = re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>\s*Contact\s*</a>', footer)
+            assert hrefs == ["/#contact"], page
+
+
+def test_pricing_hero_summarizes_both_rates_before_the_terms():
+    doc = (SCRIPTS.parent / "public/pricing/index.html").read_text(encoding="utf-8")
+    hero, figures = re.findall(r"<section\b.*?</section>", doc.split("<main", 1)[1], re.S)[:2]
+    paragraphs = re.findall(r"<p\b[^>]*>(.*?)</p>", hero, re.S)
+    assert len(paragraphs) == 1
+    assert all(value in paragraphs[0] for value in ("$1,500", "$250", "$5,000", "Managed AI"))
+    assert 'id="on-site-review"' in figures
+    for terms in (qa.ONSITE, qa.BILLING):
+        assert terms not in hero and terms in figures
+
 
 FAKE_HOST = "https://example.test"
 

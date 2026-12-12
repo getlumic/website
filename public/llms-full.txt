@@ -3001,17 +3001,13 @@ Source: https://get-lumic.com/pricing/ | Contact: hello@get-lumic.com or (618) 9
 
 # Pricing, in plain numbers.
 
-On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
-
-lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
-
-Managed AI from $250 to $5,000 a month, depending on scope.
+You pay $1,500 a day for an on-site review. After the build, Managed AI runs $250 to $5,000 a month.
 
 [Book a free 20-minute call](https://cal.com/lumic/20-minute-call) What’s included
 
 ## Starting prices, before the proposal.
 
-You’ll get a price in writing before the build starts. See what a day with an engineer costs and what you’ll pay each month after launch.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 ### Your call with an engineer
 
@@ -3021,15 +3017,13 @@ Free consultation. What does your team still do by hand? Start there on a 20-min
 
 ### A day at your office
 
-On the review day, show the engineer how the work gets done. Which screens do you use? Where do you have to stop and check the figures?
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 [On-site consulting](https://get-lumic.com/ai-consulting/)
 
 ### Managed AI
 
 Managed AI from $250 to $5,000 a month, depending on scope.
-
-Watched every day, with a report each month.
 
 - lumic runs and supports the agents
 - By default, your team approves each entry
@@ -3049,7 +3043,7 @@ Before any build, you can hire lumic for [AI consulting by the hour](https://get
 
 ### What the monthly fee covers.
 
-lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
+Watched every day, with a report each month.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 

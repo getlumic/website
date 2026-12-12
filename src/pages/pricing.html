@@ -4,11 +4,7 @@
     <div>
       {{crumbs}}
       <h1>Pricing, <em class="s">in plain numbers.</em></h1>
-      <div class="rates">
-        <p id="on-site-review">{{onsite}}</p>
-        <p>{{billing}}</p>
-        <p>{{price_agents}}</p>
-      </div>
+      <p class="lead rates">You pay <strong>$1,500 a day</strong> for an on-site review. After the build, Managed AI runs <strong>$250 to $5,000 a month</strong>.</p>
       <div class="cta">
         {{book}}
         <a class="btn btn-g" href="#figures">What’s included <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a>
@@ -22,18 +18,17 @@
   <div class="wrap">
     <div class="two-head rv">
       <h2 id="figures-h">Starting prices, <em class="s">before the proposal.</em></h2>
-      <p class="lead">You’ll get a price in writing before the build starts. See what a day with an engineer costs and what you’ll pay each month after launch.</p>
+      <p class="lead">{{billing}}</p>
     </div>
     <div class="pgrid g2 rv">
       <article class="pf"><h3>Your call with an engineer</h3>
         <p>Free consultation. What does your team still do by hand? Start there on a 20-minute call with an engineer.</p>
         <ul><li>You walk the team through the work your people do by hand</li></ul></article>
-      <article class="pf"><h3>A day at your office</h3>
-        <p>On the review day, show the engineer how the work gets done. Which screens do you use? Where do you have to stop and check the figures?</p>
+      <article class="pf" id="on-site-review"><h3>A day at your office</h3>
+        <p>{{onsite}}</p>
         <a class="founder-link" href="/ai-consulting/">On-site consulting →</a></article>
       <article class="pf"><h3>Managed AI</h3>
         <p>{{price_agents}}</p>
-        <p style="margin-top:8px">{{fee_covers_short}}</p>
         <ul><li>lumic runs and supports the agents</li><li>By default, your team approves each entry</li></ul>
         <a class="founder-link" href="/managed-ai/">Managed AI →</a></article>
       <article class="pf"><h3>A job installed on your own AI</h3>
@@ -45,7 +40,7 @@
     <article class="keep rv">
       <div>
         <h3>What the monthly fee covers.</h3>
-        <p>{{billing}}</p>
+        <p>{{fee_covers_short}}</p>
         <p>{{price_final}}</p>
         <div class="cta">
           {{book_pricing}}
