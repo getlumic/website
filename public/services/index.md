@@ -1,19 +1,19 @@
 ---
 title: "AI consulting, custom builds and Managed AI | lumic"
-description: "Consulting, training and evaluations, then custom AI builds that replace expensive licenses. Managed AI from $250 to $5,000 a month, depending on scope."
+description: "Consulting and evaluations, then two kinds of build: custom software that replaces expensive licenses, and AI workflow automation. Managed AI from $250 to $5,000 a month, depending on scope."
 canonical: https://get-lumic.com/services/
 last_updated: 2026-12-12
 ---
 
 # AI consulting, custom builds and Managed AI | lumic
 
-> Consulting, training and evaluations, then custom AI builds that replace expensive licenses. Managed AI from $250 to $5,000 a month, depending on scope.
+> Consulting and evaluations, then two kinds of build: custom software that replaces expensive licenses, and AI workflow automation. Managed AI from $250 to $5,000 a month, depending on scope.
 
 Source: https://get-lumic.com/services/ | Contact: hello@get-lumic.com or (618) 979-6837
 
 # Consulting, custom builds and Managed AI.
 
-lumic starts with consulting, training and evaluations. Then it builds custom AI agents, automations, dashboards and tools that replace expensive software licenses, inside the systems you already run, and keeps them working.
+lumic starts with consulting, training and evaluations. Then it builds two things: custom software that replaces expensive licenses, and AI workflow automation for the order desk, AP and other back-office work inside the ERP you already run. Managed AI keeps both working.
 
 [Book a call](https://cal.com/lumic/20-minute-call) [Ways to hire lumic](https://get-lumic.com/ai-consulting/)
 
@@ -27,7 +27,7 @@ Hire lumic’s FDEs by the hour, on a video call or in your office, for an evalu
 
 When the evaluation finds a license doing a job a custom tool could do on your own systems, lumic can build that tool: [software license replacement](https://get-lumic.com/software-license-replacement/). The builds below are the agents, automations and dashboards lumic makes for the work your team does by hand.
 
-## Custom AI agents
+## AI workflow automation: custom AI agents
 
 Each agent does one job end to end, the same records a person would key. lumic’s FDEs start beside the person who does it today, then build the agent around how the work is really done.
 

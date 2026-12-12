@@ -18,7 +18,7 @@ Profiles: https://www.linkedin.com/company/get-lumic | https://github.com/getlum
 - Team: lumic builds agents for the repetitive work a team already does by hand, so those same people can take on more, and this isn't a tool for cutting the team.
 - Where: Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere else in the United States remotely, from recorded workflow sessions.
 - Who it is for: Owner-run and mid-size businesses with repetitive work done by hand, for example manufacturers, distributors and service firms.
-- What it builds: AI agents, automations and live dashboards for the order desk, email, vendor bills, cash receipts, payroll entries, month-end and reporting.
+- What it builds: two things: custom software that replaces expensive licenses, and AI workflow automation for the order desk, AP and ERP back-office work, kept running under Managed AI.
 - How it is controlled: A person approves what matters before anything posts, and every action is logged.
 - Systems: lumic works with the ERP, accounting, email and spreadsheet tools a team already uses. https://get-lumic.com/systems/
 - Pricing (current as of December 2026): Free consultation. On-site work $1,500/day, credited toward phase one. The build is a separate, one-time cost, priced in the written proposal. Managed AI from $250 to $5,000 a month, depending on scope.

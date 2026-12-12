@@ -18,7 +18,7 @@ Profiles: https://www.linkedin.com/company/get-lumic | https://github.com/getlum
 - Team: lumic builds agents for the repetitive work a team already does by hand, so those same people can take on more, and this isn't a tool for cutting the team.
 - Where: Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere else in the United States remotely, from recorded workflow sessions.
 - Who it is for: Owner-run and mid-size businesses with repetitive work done by hand, for example manufacturers, distributors and service firms.
-- What it builds: AI agents, automations and live dashboards for the order desk, email, vendor bills, cash receipts, payroll entries, month-end and reporting.
+- What it builds: two things: custom software that replaces expensive licenses, and AI workflow automation for the order desk, AP and ERP back-office work, kept running under Managed AI.
 - How it is controlled: A person approves what matters before anything posts, and every action is logged.
 - Systems: lumic works with the ERP, accounting, email and spreadsheet tools a team already uses. https://get-lumic.com/systems/
 - Pricing (current as of December 2026): Free consultation. On-site work $1,500/day, credited toward phase one. The build is a separate, one-time cost, priced in the written proposal. Managed AI from $250 to $5,000 a month, depending on scope.
@@ -206,14 +206,14 @@ Book a free 20-minute call. After that, lumic consults by the hour on a video ca
 
 ---
 title: "lumic | AI consulting and custom software, St. Louis"
-description: "lumic is a St. Louis AI consulting firm. Hire it by the hour, and if a software license costs too much, it builds a custom replacement. The call is free."
+description: "lumic is a St. Louis AI consulting firm. It builds custom software that replaces expensive licenses, and AI workflow automation for the order desk, AP and the ERP. The evaluation is free."
 canonical: https://get-lumic.com/
 last_updated: 2026-12-12
 ---
 
 # lumic | AI consulting and custom software, St. Louis
 
-> lumic is a St. Louis AI consulting firm. Hire it by the hour, and if a software license costs too much, it builds a custom replacement. The call is free.
+> lumic is a St. Louis AI consulting firm. It builds custom software that replaces expensive licenses, and AI workflow automation for the order desk, AP and the ERP. The evaluation is free.
 
 Source: https://get-lumic.com/ | Contact: hello@get-lumic.com or (618) 979-6837
 
@@ -226,6 +226,14 @@ Based in St. Louis, lumic’s Forward Deployed Engineers build custom AI for any
 ## lumic is disrupting bloated legacy software.
 
 Replacing expensive software licenses with custom solutions sounds big, but it usually starts with one add-on nobody likes paying for.
+
+## Free stack evaluation
+
+Not sure where to start? Book a free stack evaluation, an hour on Zoom, or a day in your office. lumic tells you plainly what’s worth fixing.
+
+Send lumic the software and licenses your team pays for. You get a written review back of what to keep, what to cut and what to replace, and some of it will be to keep.
+
+[Book a free stack evaluation](https://cal.com/lumic/20-minute-call)
 
 ## Four ways to work with lumic.
 
@@ -260,16 +268,22 @@ Managed AI from $250 to $5,000 a month, depending on scope.
 - [Custom builds](https://get-lumic.com/ai-implementation/) [Managed AI](https://get-lumic.com/managed-ai/)
 - [How lumic works, in full](https://get-lumic.com/how-lumic-works/)
 - [What lumic builds](https://get-lumic.com/services/)
-- [AP automation inside one ERP, step by step](https://get-lumic.com/systems/sage-100/ap-automation/)
 - [What an AI agent for accounting does](https://get-lumic.com/resources/ai-agent-for-accounting/)
-- [One agent, step by step: AP automation](https://get-lumic.com/services/ap-automation/)
 - [Pricing](https://get-lumic.com/pricing/)
 
-## Free stack evaluation
+## Two things lumic builds.
 
-Send lumic the software and licenses your team pays for. You get a written review back of what to keep, what to cut and what to replace, and some of it will be to keep.
+### Replacing expensive software licenses with custom solutions
 
-[Book a free stack evaluation](https://cal.com/lumic/20-minute-call)
+If you’re paying every year for an add-on or a pile of seats nobody really uses, lumic can build a tool you own that does the same job.
+
+[Software license replacement](https://get-lumic.com/software-license-replacement/)
+
+### AI workflow automation
+
+lumic also automates the repetitive back-office work, like order entry and vendor bills, inside the ERP you already run. Someone on your team still signs off before anything posts.
+
+[Order desk](https://get-lumic.com/services/order-desk-and-customer-service/) [AP automation](https://get-lumic.com/services/ap-automation/) [Managed AI keeps it running](https://get-lumic.com/managed-ai/)
 
 ## What a custom build looks like.
 
@@ -1211,20 +1225,20 @@ A written proposal. What lumic would build, the timeline, and the cost.
 
 ---
 title: "AI consulting, custom builds and Managed AI | lumic"
-description: "Consulting, training and evaluations, then custom AI builds that replace expensive licenses. Managed AI from $250 to $5,000 a month, depending on scope."
+description: "Consulting and evaluations, then two kinds of build: custom software that replaces expensive licenses, and AI workflow automation. Managed AI from $250 to $5,000 a month, depending on scope."
 canonical: https://get-lumic.com/services/
 last_updated: 2026-12-12
 ---
 
 # AI consulting, custom builds and Managed AI | lumic
 
-> Consulting, training and evaluations, then custom AI builds that replace expensive licenses. Managed AI from $250 to $5,000 a month, depending on scope.
+> Consulting and evaluations, then two kinds of build: custom software that replaces expensive licenses, and AI workflow automation. Managed AI from $250 to $5,000 a month, depending on scope.
 
 Source: https://get-lumic.com/services/ | Contact: hello@get-lumic.com or (618) 979-6837
 
 # Consulting, custom builds and Managed AI.
 
-lumic starts with consulting, training and evaluations. Then it builds custom AI agents, automations, dashboards and tools that replace expensive software licenses, inside the systems you already run, and keeps them working.
+lumic starts with consulting, training and evaluations. Then it builds two things: custom software that replaces expensive licenses, and AI workflow automation for the order desk, AP and other back-office work inside the ERP you already run. Managed AI keeps both working.
 
 [Book a call](https://cal.com/lumic/20-minute-call) [Ways to hire lumic](https://get-lumic.com/ai-consulting/)
 
@@ -1238,7 +1252,7 @@ Hire lumic’s FDEs by the hour, on a video call or in your office, for an evalu
 
 When the evaluation finds a license doing a job a custom tool could do on your own systems, lumic can build that tool: [software license replacement](https://get-lumic.com/software-license-replacement/). The builds below are the agents, automations and dashboards lumic makes for the work your team does by hand.
 
-## Custom AI agents
+## AI workflow automation: custom AI agents
 
 Each agent does one job end to end, the same records a person would key. lumic’s FDEs start beside the person who does it today, then build the agent around how the work is really done.
 

@@ -144,9 +144,16 @@ SLR = "/software-license-replacement/"
 # Free stack evaluation (Christian delta 4): the main low-friction CTA on these three pages, body word for word, the booking link
 # labelled as approved; the home hook word for word
 EVAL_PATHS = ["/", "/ai-consulting/", SLR]
-EVAL_BODY = ("Free stack evaluation Send lumic the software and licenses your team pays for. You get a written review back of what to keep, "
+EVAL_BODY = ("Send lumic the software and licenses your team pays for. You get a written review back of what to keep, "
              "what to cut and what to replace, and some of it will be to keep.")
 EVAL_BUTTON = "Book a free stack evaluation"
+# Delta 5 (Christian): the consulting front door and the two build pillars on home, word for word
+HOME_FRONT_DOOR = ("Not sure where to start? Book a free stack evaluation, an hour on Zoom, or a day in your office. lumic tells you "
+                   "plainly what's worth fixing.")
+HOME_PILLARS = ["Replacing expensive software licenses with custom solutions",
+                "If you're paying every year for an add-on or a pile of seats nobody really uses, lumic can build a tool you own that does the same job.",
+                "AI workflow automation",
+                "lumic also automates the repetitive back-office work, like order entry and vendor bills, inside the ERP you already run. Someone on your team still signs off before anything posts."]
 HOME_HOOK = ("lumic is disrupting bloated legacy software. Replacing expensive software licenses with custom solutions sounds big, but it "
              "usually starts with one add-on nobody likes paying for.")
 # No hourly figure anywhere until Christian sets the rate (plan section 0.5)
@@ -560,13 +567,16 @@ def check_pages(b):
         pg = b.new_page(viewport={"width": 1440, "height": 900})
         pg.goto(BASE + path, wait_until="load")
         t = re.sub(r"\s+", " ", norm(pg.evaluate(OPEN_DETAILS_TEXT)))
-        if EVAL_BODY not in t:
+        if "Free stack evaluation" not in t or EVAL_BODY not in t:
             fails.append(f"{path}: the free stack evaluation block is missing or reworded")
         hrefs = pg.evaluate(f"[...document.querySelectorAll('a')].filter(a => a.textContent.trim() === {json.dumps(EVAL_BUTTON)}).map(a => a.href)")
         if not hrefs or any(h != CAL for h in hrefs):
             fails.append(f"{path}: {EVAL_BUTTON!r} button missing or not the booking link ({hrefs})")
         if path == "/" and HOME_HOOK not in t:
             fails.append("home: the hook block is missing or reworded")
+        if path == "/":
+            t2 = t.replace("’", "'")
+            fails += [f"home: {x[:40]!r}... missing or reworded" for x in [HOME_FRONT_DOOR] + HOME_PILLARS if x not in t2]
         pg.close()
     if "/consulting/" in [p["path"] for p in CFG["pages"]]:
         fails.append("/consulting/ is not a page (the hub is /ai-consulting/)")

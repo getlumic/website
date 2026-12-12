@@ -336,75 +336,57 @@
     "itemListElement": [
      {
       "@type": "Offer",
-      "name": "Free consultation",
-      "description": "Free consultation.",
-      "priceSpecification": {
-       "@type": "PriceSpecification",
-       "minPrice": 0,
-       "priceCurrency": "USD"
-      },
-      "itemOffered": {
-       "@type": "Service",
-       "@id": "https://get-lumic.com/ai-consulting/#service",
-       "name": "AI consulting, on site",
-       "url": "https://get-lumic.com/ai-consulting/"
-      }
-     },
-     {
-      "@type": "Offer",
-      "name": "On-site day",
-      "description": "On-site work $1,500/day, credited toward phase one.",
-      "priceSpecification": {
-       "@type": "UnitPriceSpecification",
-       "minPrice": 1500,
-       "priceCurrency": "USD",
-       "unitCode": "DAY"
-      },
-      "itemOffered": {
-       "@type": "Service",
-       "@id": "https://get-lumic.com/ai-consulting/#service",
-       "name": "AI consulting, on site",
-       "url": "https://get-lumic.com/ai-consulting/"
-      }
-     },
-     {
-      "@type": "Offer",
-      "name": "Managed AI",
-      "description": "Managed AI from $250 to $5,000 a month, depending on scope.",
-      "priceSpecification": {
-       "@type": "UnitPriceSpecification",
-       "minPrice": 250,
-       "maxPrice": 5000,
-       "priceCurrency": "USD",
-       "unitCode": "MON"
-      },
-      "itemOffered": {
-       "@type": "Service",
-       "@id": "https://get-lumic.com/managed-ai/#service",
-       "name": "Managed AI agents",
-       "url": "https://get-lumic.com/managed-ai/"
-      }
-     },
-     {
-      "@type": "Offer",
-      "name": "A job installed on your own AI",
-      "description": "A lumic job packaged for the AI assistant the customer's team already uses: a setup fee, then a monthly fee, quoted per job.",
-      "itemOffered": {
-       "@type": "Service",
-       "@id": "https://get-lumic.com/ai-agent-skills/#service",
-       "name": "AI agent skills",
-       "url": "https://get-lumic.com/ai-agent-skills/"
-      }
-     },
-     {
-      "@type": "Offer",
-      "name": "Software license review",
-      "description": "lumic goes through the software a business pays for. It keeps what earns its price and builds custom software to replace the rest. The work starts with AI consulting by the hour, on a video call or on site.",
+      "name": "Free stack evaluation",
+      "description": "Send lumic the software and licenses your team pays for. You get a written review back of what to keep, what to cut and what to replace.",
       "itemOffered": {
        "@type": "Service",
        "@id": "https://get-lumic.com/software-license-replacement/#service",
        "name": "Software license replacement",
        "url": "https://get-lumic.com/software-license-replacement/"
+      }
+     },
+     {
+      "@type": "Offer",
+      "name": "AI consulting",
+      "description": "AI consulting by the hour, on a video call or in your office: evaluations, working sessions and team training.",
+      "itemOffered": {
+       "@type": "Service",
+       "@id": "https://get-lumic.com/ai-consulting/#service",
+       "name": "AI consulting, by the hour",
+       "url": "https://get-lumic.com/ai-consulting/"
+      }
+     },
+     {
+      "@type": "Offer",
+      "name": "Software license replacement",
+      "description": "Custom software, owned by the business, that replaces an expensive add-on, per-seat subscription or single-purpose tool. The ERP stays.",
+      "itemOffered": {
+       "@type": "Service",
+       "@id": "https://get-lumic.com/software-license-replacement/#service",
+       "name": "Software license replacement",
+       "url": "https://get-lumic.com/software-license-replacement/"
+      }
+     },
+     {
+      "@type": "Offer",
+      "name": "AI workflow automation",
+      "description": "AI agents and automations for the order desk, vendor bills and other back-office work, inside the ERP the business already runs. A person signs off before anything posts.",
+      "itemOffered": {
+       "@type": "Service",
+       "@id": "https://get-lumic.com/ai-implementation/#service",
+       "name": "AI implementation",
+       "url": "https://get-lumic.com/ai-implementation/"
+      }
+     },
+     {
+      "@type": "Offer",
+      "name": "Managed AI",
+      "description": "lumic checks what it built every day, fixes and upgrades it, and sends a report each month.",
+      "itemOffered": {
+       "@type": "Service",
+       "@id": "https://get-lumic.com/managed-ai/#service",
+       "name": "Managed AI services",
+       "url": "https://get-lumic.com/managed-ai/"
       }
      }
     ]
@@ -511,7 +493,7 @@
    "@id": "https://get-lumic.com/#webpage",
    "url": "https://get-lumic.com/",
    "name": "lumic | AI consulting and custom software, St. Louis",
-   "description": "lumic is a St. Louis AI consulting firm. Hire it by the hour, and if a software license costs too much, it builds a custom replacement. The call is free.",
+   "description": "lumic is a St. Louis AI consulting firm. It builds custom software that replaces expensive licenses, and AI workflow automation for the order desk, AP and the ERP. The evaluation is free.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"
@@ -1194,7 +1176,7 @@
    "@id": "https://get-lumic.com/services/#webpage",
    "url": "https://get-lumic.com/services/",
    "name": "AI consulting, custom builds and Managed AI | lumic",
-   "description": "Consulting, training and evaluations, then custom AI builds that replace expensive licenses. Managed AI from $250 to $5,000 a month, depending on scope.",
+   "description": "Consulting and evaluations, then two kinds of build: custom software that replaces expensive licenses, and AI workflow automation. Managed AI from $250 to $5,000 a month, depending on scope.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"

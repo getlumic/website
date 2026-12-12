@@ -56,15 +56,16 @@ EVAL_BODY = ("Send lumic the software and licenses your team pays for. You get a
 EVAL_CLOSE = "Start with the free stack evaluation. If nothing&rsquo;s worth replacing, lumic will tell you that too."
 
 
-def stack_eval(sid, pre=""):
-    """The free stack evaluation block (h2 + body + button); `pre` is an optional paragraph above it."""
+def stack_eval(sid, pre="", lead=""):
+    """The free stack evaluation block (h2 + body + button); `pre` is an optional paragraph above it, `lead` an
+    optional first paragraph in the right column (home: the consulting front door line, delta 5)."""
     return f"""<!-- ============ FREE STACK EVALUATION ============ -->
 <section id="{sid}" aria-labelledby="{sid}-h" style="padding-top:clamp(24px,3vw,48px)">
   <div class="wrap">{pre}
     <div class="two-head rv">
       <h2 id="{sid}-h">Free stack evaluation</h2>
       <div>
-        <p class="lead">{EVAL_BODY}</p>
+        {lead}<p class="lead"{' style="margin-top:16px"' if lead else ''}>{EVAL_BODY}</p>
         <div class="cta" style="margin-top:24px">{BOOK_EVAL}</div>
       </div>
     </div>
@@ -81,6 +82,9 @@ EVAL_CLOSE_BAND = f"""<!-- ============ START: the closing CTA ============ -->
     </div>
   </div>
 </section>"""
+# Home front door (Christian delta 5, word for word, voice-gated 0.5317): the first thing under the hook
+FRONT_DOOR = ('<p class="lead"><strong>Not sure where to start?</strong> Book a free stack evaluation, an hour on Zoom, or a day in your '
+              'office. lumic tells you plainly what&rsquo;s worth fixing.</p>\n        ')
 HOOK_LINE = '\n    <p class="lead rv" style="margin-bottom:32px"><strong>lumic is disrupting bloated legacy software.</strong></p>'
 BOOK_PRICING = f'<a class="btn btn-p" href="{CAL}" target="_blank" rel="noopener">Book a call to talk real pricing\n          {ARROW}</a>'
 PRICE_ONSITE = "On-site work $1,500/day, credited toward phase one."
@@ -622,7 +626,7 @@ def build_home():
     h = stamp(h, "faq", faq_items(home_faq))
     h = stamp(h, "pricing", "")  # the ladder rungs on home carry the price lines; no separate pricing card (audit P2-5)
     h = stamp(h, "steps", "    " + HOME_LADDER)
-    h = stamp(h, "stackeval", stack_eval("evaluation"))
+    h = stamp(h, "stackeval", stack_eval("evaluation", lead=FRONT_DOOR))
     m = re.search(r'(<script type="application/ld\+json">)(.*?)(</script>)', h, re.S)
     ld = json.loads(m.group(2))
     ld["@graph"] = [faq_ld(home_faq, SITE + "/#faq") if g.get("@type") == "FAQPage" else g for g in ld["@graph"]]
