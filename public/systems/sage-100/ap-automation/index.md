@@ -106,7 +106,7 @@ How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+Consulting by the hour or the day. Zoom calls anywhere in the United States, or a day in your office in Greater St. Louis. Training, workflow sessions or an evaluation of your stack.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

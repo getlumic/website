@@ -1,25 +1,89 @@
 ---
-title: "lumic | AI agents for ERP and accounting systems, St. Louis"
-description: "lumic (get-lumic.com) is a St. Louis AI automation firm. Its AI agents work with the ERP and accounting systems you run, on site or remotely."
+title: "lumic | AI consulting, training and custom builds, St. Louis"
+description: "Hire lumic for AI consulting, training and stack evaluations by the hour or the day. Then custom builds that replace expensive software licenses, and Managed AI."
 canonical: https://get-lumic.com/
-last_updated: 2026-12-10
+last_updated: 2026-12-12
 ---
 
-# lumic | AI agents for ERP and accounting systems, St. Louis
+# lumic | AI consulting, training and custom builds, St. Louis
 
-> lumic (get-lumic.com) is a St. Louis AI automation firm. Its AI agents work with the ERP and accounting systems you run, on site or remotely.
+> Hire lumic for AI consulting, training and stack evaluations by the hour or the day. Then custom builds that replace expensive software licenses, and Managed AI.
 
 Source: https://get-lumic.com/ | Contact: hello@get-lumic.com or (618) 979-6837
 
-# Custom AI, built into your business and kept working.
+# AI consulting and training, by the hour or the day.
 
-Based in St. Louis, lumic’s Forward Deployed Engineers build custom AI for any process in any system your team runs: agents, automations and live dashboards. lumic keeps it working on a monthly retainer; a person on your team approves what matters.
+Replacing expensive software licenses with custom solutions. lumic’s Forward Deployed Engineers consult over Zoom or in your office, train your team and evaluate your stack.
 
-[Book a call](https://cal.com/lumic/20-minute-call) See it running
+[Book a call](https://cal.com/lumic/20-minute-call) [Ways to hire lumic](https://get-lumic.com/consulting/)
 
 Why lumic. Turn sound on for the narration.
 
-## One agent, one job. Done every day.
+## Disrupting bloated legacy software.
+
+lumic works in three stages. It starts with consulting, builds custom solutions where they beat a license, and keeps them running.
+
+### Consulting, training and evaluations
+
+Hire lumic’s FDEs by the hour or the day: Zoom calls, a day in your office, training for your team, or an evaluation of what you pay for and what it does.
+
+[Consulting](https://get-lumic.com/consulting/)
+
+### Custom builds that replace expensive licenses
+
+Where a custom tool on the systems you already run can do the job of a costly license, lumic builds it. Where the license is worth keeping, lumic says so.
+
+[AI implementation](https://get-lumic.com/ai-implementation/)
+
+### Managed AI
+
+lumic checks what it built every day, fixes what breaks and sends a report each month. A person on your team approves what matters.
+
+[Managed AI](https://get-lumic.com/managed-ai/)
+
+## Four steps, from a free call to Managed AI.
+
+It starts with consulting. lumic’s Forward Deployed Engineers (FDEs) learn how the work is really done, then build what’s worth building and stay to run it.
+
+### Free consultation.
+
+A 20‑minute call. You walk the team through the work your people do by hand.
+
+- [Book a call](https://cal.com/lumic/20-minute-call)
+
+### Consulting by the hour or the day, then a written proposal.
+
+Zoom calls, a day in your office, training for your team, or an evaluation of your stack and workflows. In Greater St. Louis, lumic’s FDEs can work beside your team for a day.
+
+On-site work $1,500/day, credited toward phase one.
+
+Everywhere else, the work runs over Zoom or from recorded sessions. The proposal says what lumic would build, the timeline and the cost.
+
+- [Consulting](https://get-lumic.com/consulting/)
+
+### The build.
+
+Custom solutions on the systems you already run, including tools that replace expensive software licenses. The team builds the agents, automations and dashboards and sets up the approval step. Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.
+
+Priced in the written proposal.
+
+- [AI implementation](https://get-lumic.com/ai-implementation/)
+
+### Managed AI.
+
+The managed part is simple. lumic checks the agent every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves what matters.
+
+Managed AI from $250 to $5,000 a month, depending on scope.
+
+- [Managed AI](https://get-lumic.com/managed-ai/)
+- [How lumic works, in full](https://get-lumic.com/how-lumic-works/)
+- [What lumic builds](https://get-lumic.com/services/)
+- [AP automation inside one ERP, step by step](https://get-lumic.com/systems/sage-100/ap-automation/)
+- [What an AI agent for accounting does](https://get-lumic.com/resources/ai-agent-for-accounting/)
+- [One agent, step by step: AP automation](https://get-lumic.com/services/ap-automation/)
+- [Pricing](https://get-lumic.com/pricing/)
+
+## What a custom build looks like.
 
 Here an agent reads a vendor bill, matches it to the purchase order, and flags a price difference before anyone pays. A person approves it, and it lands in the ERP ready to post. Then the dashboards show what the agents did, on the same live data.
 
@@ -61,7 +125,7 @@ What you get
 
 If your team does it on a screen, an agent can usually learn it. It reads what it needs, and every entry it makes waits for a person’s approval.
 
-## In production, every day.
+## Custom builds, in production every day.
 
 Eighteen live dashboards and the agents behind them run in production every day, inside the accounting, ERP and order systems of the businesses they serve. By default, a person approves each entry the agents make.
 
@@ -124,48 +188,6 @@ lumic’s AI agents work with the ERP and accounting systems a business already 
 - Shopify
 
 Client names stay private.
-
-## Four steps, from a free call to managed AI.
-
-lumic’s Forward Deployed Engineers (FDEs) come to you, learn how the work is really done, and build AI into it. lumic does not sell software to configure yourself; the team stays to run what it builds.
-
-### Free consultation.
-
-A 20‑minute call. You walk the team through the work your people do by hand.
-
-- [Book a call](https://cal.com/lumic/20-minute-call)
-
-### On-site day or recorded sessions, then a written proposal.
-
-In Greater St. Louis, lumic’s FDEs work beside your team for a day.
-
-On-site work $1,500/day, credited toward phase one.
-
-Everywhere else, your team records the work on screen. The proposal says what lumic would build, the timeline and the cost.
-
-- [AI consulting](https://get-lumic.com/ai-consulting/)
-
-### Build.
-
-The team builds the agents, automations and dashboards inside your systems and sets up the approval step. Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.
-
-Priced in the written proposal.
-
-- [AI implementation](https://get-lumic.com/ai-implementation/)
-
-### Managed AI.
-
-The managed part is simple. lumic checks the agent every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves what matters.
-
-Managed AI from $250 to $5,000 a month, depending on scope.
-
-- [Managed AI](https://get-lumic.com/managed-ai/)
-- [How lumic works, in full](https://get-lumic.com/how-lumic-works/)
-- [What lumic builds](https://get-lumic.com/services/)
-- [AP automation inside one ERP, step by step](https://get-lumic.com/systems/sage-100/ap-automation/)
-- [What an AI agent for accounting does](https://get-lumic.com/resources/ai-agent-for-accounting/)
-- [One agent, step by step: AP automation](https://get-lumic.com/services/ap-automation/)
-- [Pricing](https://get-lumic.com/pricing/)
 
 ## Forward Deployed Engineers who’ve closed the books.
 
@@ -243,7 +265,7 @@ One email field. No spam, no trackers.
 
 ## Based in St. Louis. Start with a conversation.
 
-Looking for an [AI consultant in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)? lumic’s FDEs come on site.
+Hire lumic by the hour over Zoom, or for a day in your office as an [AI consultant in St. Louis](https://get-lumic.com/st-louis/ai-consulting/).
 
 [Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
@@ -253,7 +275,7 @@ What happens next
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+Consulting by the hour or the day. Zoom calls anywhere in the United States, or a day in your office in Greater St. Louis. Training, workflow sessions or an evaluation of your stack.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

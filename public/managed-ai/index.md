@@ -2,7 +2,7 @@
 title: "Managed AI services: monitored and supported | lumic"
 description: "The managed part is simple. lumic checks each agent every day and keeps the logs, then sends a report each month on how it went. Managed AI from $250 to $5,000 a month, depending on scope."
 canonical: https://get-lumic.com/managed-ai/
-last_updated: 2026-12-06
+last_updated: 2026-12-12
 ---
 
 # Managed AI services: monitored and supported | lumic
@@ -13,7 +13,7 @@ Source: https://get-lumic.com/managed-ai/ | Contact: hello@get-lumic.com or (618
 
 # Managed AI services: lumic keeps it working.
 
-Once an agent is live, lumic stays with it, the same way it would for an AP or payroll agent. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves anything before it posts. You run the business.
+Managed AI comes after consulting and the build. Once an agent or custom tool is live, lumic stays with it. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves anything before it posts. You run the business.
 
 [Book a call](https://cal.com/lumic/20-minute-call) What the retainer covers
 
@@ -131,7 +131,7 @@ How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+Consulting by the hour or the day. Zoom calls anywhere in the United States, or a day in your office in Greater St. Louis. Training, workflow sessions or an evaluation of your stack.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

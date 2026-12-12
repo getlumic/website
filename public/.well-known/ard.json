@@ -35,6 +35,15 @@
    ]
   },
   {
+   "identifier": "urn:air:get-lumic.com:docs:consulting-markdown",
+   "displayName": "Consulting as markdown",
+   "type": "text/markdown",
+   "url": "https://get-lumic.com/consulting/index.md",
+   "representativeQueries": [
+    "AI consulting, training and evaluations by the hour"
+   ]
+  },
+  {
    "identifier": "urn:air:get-lumic.com:docs:ai-implementation-markdown",
    "displayName": "AI implementation as markdown",
    "type": "text/markdown",
@@ -76,7 +85,7 @@
    "type": "text/markdown",
    "url": "https://get-lumic.com/services/index.md",
    "representativeQueries": [
-    "Custom AI solutions: agents, automations, dashboards"
+    "AI consulting, custom builds and Managed AI"
    ]
   },
   {

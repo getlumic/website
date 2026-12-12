@@ -117,8 +117,10 @@ PRICING_BLOCK_LINES = ["On-site work $1,500/day, credited toward phase one.", "M
 # Audit 2026-11-24 (P2-5): a page that shows the four steps carries their three lines and no separate pricing card
 STEP_PRICE_LINES = ["Free consultation.", "On-site work $1,500/day, credited toward phase one.",
                     "Managed AI from $250 to $5,000 a month, depending on scope."]
-PRICING_LINES = {"/": STEP_PRICE_LINES, "/services/": PRICING_BLOCK_LINES,
-                 "/pricing/": ["Free consultation."] + PRICING_BLOCK_LINES,
+# Consulting, training and evaluations carry no number (rates on the intro call)
+PRICE_CONSULTING = "Consulting, training and evaluations: hourly, by the day or scoped. Rates on the intro call."
+PRICING_LINES = {"/": STEP_PRICE_LINES, "/services/": PRICING_BLOCK_LINES + [PRICE_CONSULTING],
+                 "/pricing/": ["Free consultation."] + PRICING_BLOCK_LINES + [PRICE_CONSULTING],
                  # revamp 2026-11-24: the four offer steps (home, /how-lumic-works/) and the Managed AI page carry their lines too
                  "/how-lumic-works/": STEP_PRICE_LINES,  # GEO round: shown in its at-a-glance block (the steps there carry no price) "/ai-implementation/": STEP_PRICE_LINES, "/st-louis/": STEP_PRICE_LINES,
                  "/managed-ai/": PRICING_BLOCK_LINES[1:]}
@@ -132,11 +134,14 @@ OLD_PRICE_LINES_BUILD = ["scoped after the free consultation", "Scoped after the
 GUARDRAILS_NEW_CLAIMS = [r"\bSOC ?2\b", r"encrypt", r"certif", r"\bISO\b", r"HIPAA", r"\bGDPR\b", r"penetration",
                          r"zero[- ]trust", r"compliant"]
 # Revamp 2026-11-24 (CEO brief): home title, H1 (with its kicker), the brand tagline under it, the nav, the four offer steps
-HOME_TITLE = "lumic | AI agents for ERP and accounting systems, St. Louis"
-HOME_H1 = "Custom AI, built into your business and kept working."  # audit P2-2: the kicker moved out of the h1 into the eyebrow
-TAGLINE = "AI that works with your systems and keeps working."
-NAV_LABELS = ["Services", "Managed AI", "How lumic works", "Pricing", "St. Louis"]
-STEP_LINKS = [CAL, "/ai-consulting/", "/ai-implementation/", "/managed-ai/"]
+# Consulting-first shift (Christian 2026-12-12; approved for preview): consult, build, run; the hook is the tagline and slogan
+HOME_TITLE = "lumic | AI consulting, training and custom builds, St. Louis"
+HOME_H1 = "AI consulting and training, by the hour or the day."
+TAGLINE = "Replacing expensive software licenses with custom solutions."
+NAV_LABELS = ["Consulting", "Services", "Managed AI", "How lumic works", "Pricing", "St. Louis"]
+STEP_LINKS = [CAL, "/consulting/", "/ai-implementation/", "/managed-ai/"]
+# Both hooks, word for word, on home and /consulting/ (Christian 2026-12-12)
+HOOKS = ["Replacing expensive software licenses with custom solutions.", "Disrupting bloated legacy software"]
 # A schema price is a starting price only (minPrice or "starting" wording); never a fixed "price" field
 FIXED_PRICE_KEYS = ("price",)
 OPEN_DETAILS_TEXT = """(() => { const c = [...document.querySelectorAll('details:not([open])')]; c.forEach(d => { d.open = true; });
@@ -149,8 +154,8 @@ ORG_DISAMBIG = ("lumic (get-lumic.com) is a St. Louis AI automation firm that ca
 # Based in St. Louis, can work with businesses anywhere in the United States (the owner, 2026-11-25); never stated as
 # current clients ("across the United States", "nationwide" fail on any page or llms file)
 GLANCE_WHERE = ("Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere "
-                "else in the United States remotely, from recorded workflow sessions.")
-LLMS_LEAD = "lumic is a St. Louis AI automation firm that can work with businesses anywhere in the United States."
+                "else in the United States over Zoom and from recorded workflow sessions.")
+LLMS_LEAD = "lumic is a St. Louis AI consulting and automation firm that can work with businesses anywhere in the United States."
 CLIENT_REACH = [r"across the United States", r"\bnationwide\b"]
 ORG_SAMEAS = ["https://www.linkedin.com/company/get-lumic", "https://clutch.co/profile/lumic"]
 # The Manifest profile is left out until its text is corrected (it states a size, a founding year and a different category)
@@ -514,6 +519,7 @@ def check_pages(b):
     if not any(g.get("@id") == SITE + "/#webpage" and re.fullmatch(r"\d{4}-\d\d-\d\d", g.get("dateModified", ""))
                for blk in ld_blocks(home) if isinstance(blk, dict) for g in blk.get("@graph", [])):
         fails.append("home: no WebPage node with a build-stamped dateModified")
+    fails += [f"home: hook {x!r} not shown word for word" for x in HOOKS if x not in norm(text)]
     if [n["label"] for n in CFG["nav"]] != NAV_LABELS:
         fails.append(f"pages.json nav {[n['label'] for n in CFG['nav']]}, want {NAV_LABELS}")
     navl = pg.evaluate("[...document.querySelectorAll('header.nav nav li a')].map(a => a.textContent.trim())")
@@ -527,6 +533,13 @@ def check_pages(b):
              for q in g["mainEntity"]]
     if faqld != shown:
         fails.append(f"home: FAQPage JSON-LD {faqld} does not match the questions shown {shown}")
+    pg = b.new_page(viewport={"width": 1440, "height": 900})
+    pg.goto(BASE + "/consulting/", wait_until="load")
+    ctext = norm(pg.evaluate(OPEN_DETAILS_TEXT))
+    pg.close()
+    fails += [f"/consulting/: hook {x!r} not shown word for word" for x in HOOKS if x not in ctext]
+    if "$" in ctext:
+        fails.append("/consulting/: a dollar figure (consulting rates are given on the intro call)")
     for p in CFG["pages"]:
         url, where = BASE + p["path"], p["path"]
         try:

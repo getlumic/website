@@ -2,6 +2,10 @@
   "_note": "One entry per inner page. scripts/build_pages.py stamps the shared head, nav, breadcrumb, contact and footer around src/pages/<id>.html and writes public/<path>/index.html; build_markdown.py and qa.py read this file too. Home (public/index.html) stays hand-edited; its nav and footer are stamped between markers.",
   "nav": [
     {
+      "label": "Consulting",
+      "href": "/consulting/"
+    },
+    {
       "label": "Services",
       "href": "/services/"
     },
@@ -20,7 +24,8 @@
     },
     {
       "label": "St. Louis",
-      "href": "/st-louis/"
+      "href": "/st-louis/",
+      "opt": true
     }
   ],
   "footer": [
@@ -39,6 +44,10 @@
     {
       "label": "Managed AI",
       "href": "/managed-ai/"
+    },
+    {
+      "label": "Consulting",
+      "href": "/consulting/"
     },
     {
       "label": "AI consulting",
@@ -147,6 +156,44 @@
   ],
   "pages": [
     {
+      "id": "consulting",
+      "path": "/consulting/",
+      "crumb": "Consulting",
+      "purpose": "the front door for buying lumic's time: hourly AI consulting over Zoom, a day in your office, team training, stack and workflow evaluations; replacing expensive software licenses with custom solutions (and saying when to keep a license); Managed AI after the build; consult, build, run; where lumic works",
+      "title": "AI consulting, training and evaluations by the hour | lumic",
+      "description": "Hire lumic by the hour or the day: Zoom calls, a day in your office, team training or a stack evaluation. Replacing expensive software licenses with custom solutions.",
+      "type": "WebPage",
+      "films": [],
+      "main_service": true,
+      "h1": "Hire lumic for AI consulting, by the hour or the day.",
+      "faq": [
+        {
+          "q": "Can I hire lumic just for a few hours?",
+          "a": "Yes. Hourly time over Zoom is its own engagement. Use it for one question or one tool, and stop there if that's all you need."
+        },
+        {
+          "q": "Does training need a build after it?",
+          "a": "No. Training stands on its own. A build only follows if your team finds a job worth building for and you ask for a proposal."
+        },
+        {
+          "q": "Will lumic always recommend replacing software?",
+          "a": "No. Plenty of licenses are worth what they cost, and the evaluation names them. A replacement is proposed only where a custom tool would do the same job on systems you already own."
+        },
+        {
+          "q": "What kinds of software can a custom tool replace?",
+          "a": "Tools bought for one narrow job are the usual candidates: seat-priced add-ons, report builders, document capture for bills, and scheduling or CRM extras. Your ERP and core accounting system stay; the custom tool works with them."
+        },
+        {
+          "q": "Do I have to be in St. Louis?",
+          "a": "No. Consulting, training and evaluations run over Zoom for a business anywhere in the United States. Only the day in your office needs you in Greater St. Louis, on the Missouri or Illinois side."
+        },
+        {
+          "q": "How is consulting priced?",
+          "a": "By the hour, by the day, or as a fixed scope for an evaluation. lumic gives the rates on the free 20-minute call, once it knows what you need."
+        }
+      ]
+    },
+    {
       "id": "ai-implementation",
       "path": "/ai-implementation/",
       "crumb": "AI implementation",
@@ -211,7 +258,7 @@
       "faq": [
         {
           "q": "How is lumic different from an AI consultant?",
-          "a": "A consultant advises and leaves. lumic's FDEs build the agent inside your own systems and stay to run it after launch, for a monthly fee."
+          "a": "lumic sells advice too, by the hour or the day. What a typical consultant leaves out is the build: lumic's FDEs put the agent inside your own systems and stay to run it after launch, for a monthly fee."
         },
         {
           "q": "What does the on-site day cost?",
@@ -254,12 +301,12 @@
       "id": "services",
       "path": "/services/",
       "crumb": "Services",
-      "purpose": "custom AI solutions, one process at a time: custom AI agents, automations and integrations, live dashboards, the back-office job cards, how lumic builds and runs each agent, links to AI implementation and Managed AI; beyond the books",
-      "title": "Custom AI solutions: agents, automations, dashboards | lumic",
-      "description": "Custom AI dashboards, agents and automations, built on site and kept working. Managed AI from $250 to $5,000 a month, depending on scope.",
+      "purpose": "lumic's services in order, consult, build, run: consulting, training and evaluations up front (links /consulting/); custom builds, including tools that replace expensive software licenses: custom AI agents, automations and integrations, live dashboards, the back-office job cards; Managed AI; beyond the books",
+      "title": "AI consulting, custom builds and Managed AI | lumic",
+      "description": "Consulting, training and evaluations, then custom AI builds that replace expensive licenses. Managed AI from $250 to $5,000 a month, depending on scope.",
       "type": "CollectionPage",
       "films": [],
-      "h1": "Custom AI solutions, one process at a time."
+      "h1": "Consulting, custom builds and Managed AI."
     },
     {
       "id": "ap-automation",
@@ -1241,7 +1288,7 @@
   "glance": [
     {
       "q": "What it is",
-      "a": "A St. Louis AI automation firm. Its Forward Deployed Engineers (FDEs) build AI into the processes and systems a business already runs, then keep it working on a monthly retainer."
+      "a": "A St. Louis AI consulting and automation firm. Businesses hire its Forward Deployed Engineers (FDEs) by the hour or the day for consulting, training and stack evaluations, then for custom builds that replace expensive software licenses, kept working under Managed AI."
     },
     {
       "q": "Aim",
@@ -1249,7 +1296,7 @@
     },
     {
       "q": "Where",
-      "a": "Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere else in the United States remotely, from recorded workflow sessions.",
+      "a": "Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere else in the United States over Zoom and from recorded workflow sessions.",
       "page": true
     },
     {
@@ -1259,7 +1306,7 @@
     },
     {
       "q": "What it builds",
-      "a": "AI agents, automations and live dashboards for the order desk, email, vendor bills, cash receipts, payroll entries, month-end and reporting."
+      "a": "Custom tools that replace expensive software licenses, and AI agents, automations and live dashboards for the order desk, email, vendor bills, cash receipts, payroll entries, month-end and reporting."
     },
     {
       "q": "How it is controlled",
@@ -1273,14 +1320,14 @@
     },
     {
       "q": "Pricing",
-      "a": "Free consultation. On-site work $1,500/day, credited toward phase one. The build is a separate, one-time cost, priced in the written proposal. Managed AI from $250 to $5,000 a month, depending on scope.",
-      "html": "Free consultation.<br>On-site work $1,500/day, credited toward phase one.<br>The build is a separate, one-time cost, priced in the written proposal.<br>Managed AI from $250 to $5,000 a month, depending on scope.",
+      "a": "Free consultation. Consulting, training and evaluations: hourly, by the day or scoped; rates on the intro call. On-site work $1,500/day, credited toward phase one. The build is a separate, one-time cost, priced in the written proposal. Managed AI from $250 to $5,000 a month, depending on scope.",
+      "html": "Free consultation.<br>Consulting, training and evaluations: hourly, by the day or scoped; rates on the intro call.<br>On-site work $1,500/day, credited toward phase one.<br>The build is a separate, one-time cost, priced in the written proposal.<br>Managed AI from $250 to $5,000 a month, depending on scope.",
       "page": true
     },
     {
       "q": "How to start",
-      "a": "A 20-minute call, an on-site day or recorded workflow sessions, then a written proposal. hello@get-lumic.com or (618) 979-6837",
-      "html": "A 20&#8209;minute call, an on-site day or recorded workflow sessions, then a written proposal. <a href=\"mailto:hello@get-lumic.com?subject=lumic%20intro%20call\">hello@get-lumic.com</a>"
+      "a": "A free 20-minute call, then consulting by the hour or the day: Zoom calls, a day in your office, training or an evaluation. Where a build is worth it, a written proposal. hello@get-lumic.com or (618) 979-6837",
+      "html": "A free 20&#8209;minute call, then consulting by the hour or the day: Zoom calls, a day in your office, training or an evaluation. Where a build is worth it, a written proposal. <a href=\"mailto:hello@get-lumic.com?subject=lumic%20intro%20call\">hello@get-lumic.com</a>"
     }
   ],
   "faq": [

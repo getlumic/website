@@ -1,21 +1,32 @@
 ---
-title: "Custom AI solutions: agents, automations, dashboards | lumic"
-description: "Custom AI dashboards, agents and automations, built on site and kept working. Managed AI from $250 to $5,000 a month, depending on scope."
+title: "AI consulting, custom builds and Managed AI | lumic"
+description: "Consulting, training and evaluations, then custom AI builds that replace expensive licenses. Managed AI from $250 to $5,000 a month, depending on scope."
 canonical: https://get-lumic.com/services/
-last_updated: 2026-12-06
+last_updated: 2026-12-12
 ---
 
-# Custom AI solutions: agents, automations, dashboards | lumic
+# AI consulting, custom builds and Managed AI | lumic
 
-> Custom AI dashboards, agents and automations, built on site and kept working. Managed AI from $250 to $5,000 a month, depending on scope.
+> Consulting, training and evaluations, then custom AI builds that replace expensive licenses. Managed AI from $250 to $5,000 a month, depending on scope.
 
 Source: https://get-lumic.com/services/ | Contact: hello@get-lumic.com or (618) 979-6837
 
-# Custom AI solutions, one process at a time.
+# Consulting, custom builds and Managed AI.
 
-lumic builds custom AI agents, automations and live dashboards for any process your team does by hand, from orders and email to bills and month-end. The work happens inside the systems you already run, and lumic keeps it working. A person approves before anything posts.
+lumic starts with consulting, training and evaluations. Then it builds custom AI agents, automations, dashboards and tools that replace expensive software licenses, inside the systems you already run, and keeps them working.
 
-[Book a call](https://cal.com/lumic/20-minute-call) See what lumic builds
+[Book a call](https://cal.com/lumic/20-minute-call) [Ways to hire lumic](https://get-lumic.com/consulting/)
+
+## Consulting, training and evaluations.
+
+Hire lumic’s FDEs by the hour or the day for Zoom calls, a day in your office, team training, or an evaluation of your stack and workflows. Hourly, by the day or scoped. Rates are on the intro call.
+
+- [Consulting](https://get-lumic.com/consulting/)
+- [AI consulting, on site](https://get-lumic.com/ai-consulting/)
+
+## Custom builds that replace expensive licenses.
+
+When the evaluation finds a license doing a job a custom tool could do on your own systems, lumic can build that tool. The builds below are the agents, automations and dashboards lumic makes for the work your team does by hand.
 
 ## Custom AI agents
 
@@ -132,7 +143,7 @@ Custom AI is not only for accounting. lumic builds agents for production, purcha
 
 [See the full portfolio](https://get-lumic.com/portfolio/)
 
-## An agent on the job, and a team behind it.
+## Managed AI: a team behind every build.
 
 lumic builds each agent on site, one job at a time, then runs it on a dedicated computer and keeps it working for a monthly fee. A person on your team approves anything before it posts.
 
@@ -151,6 +162,8 @@ The team starts beside yours and watches the job done by hand: the screens, the 
 
 ### Free consultation.
 
+Consulting, training and evaluations: hourly, by the day or scoped. Rates on the intro call.
+
 On-site work $1,500/day, credited toward phase one.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
@@ -163,6 +176,7 @@ Final pricing depends on your workflow and systems. These figures are starting p
 
 - At a glance
 - Consultation Free
+- Consulting and training Hourly, daily or scoped
 - On-site work $1,500/day
 - The build One-time, in the proposal
 - Running and support Monthly
@@ -184,7 +198,7 @@ How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+Consulting by the hour or the day. Zoom calls anywhere in the United States, or a day in your office in Greater St. Louis. Training, workflow sessions or an evaluation of your stack.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 

@@ -1,8 +1,8 @@
 # lumic
 
-> lumic is a St. Louis AI automation firm that can work with businesses anywhere in the United States. Its Forward Deployed Engineers (FDEs) build AI into any process, in any system a business runs, and keep it working on a monthly retainer. A person on the client's team approves what matters. It fits any business with repetitive work done by hand, for example manufacturers, distributors and service firms. In production: an AP agent reads each vendor bill from email, matches it to the purchase order and enters it once a person approves. The bills it can't match go to a person with the reason. Live in weeks, not quarters. Serves Greater St. Louis on site, on both sides of the river, and works remotely elsewhere.
+> lumic is a St. Louis AI consulting and automation firm that can work with businesses anywhere in the United States. Businesses hire its Forward Deployed Engineers (FDEs) by the hour or the day for AI consulting over Zoom, a day in the office, team training and stack and workflow evaluations. Replacing expensive software licenses with custom solutions: where a custom tool built on the systems a business already runs can do the job of a costly license, lumic says so in writing and can build it; where keeping the license is the better call, it says that too. lumic then builds custom AI into any process, in any system a business runs, and keeps it working under Managed AI. A person on the client's team approves what matters. It fits any business with repetitive work done by hand, for example manufacturers, distributors and service firms. In production: an AP agent reads each vendor bill from email, matches it to the purchase order and enters it once a person approves. The bills it can't match go to a person with the reason. Live in weeks, not quarters. Serves Greater St. Louis on site, on both sides of the river, and works over Zoom and remotely elsewhere.
 
-Updated: 2026-12-10
+Updated: 2026-12-12
 
 lumic (get-lumic.com) is a St. Louis AI automation firm with Forward Deployed Engineers. It is not affiliated with Lumic lighting products (trylumic.com).
 
@@ -13,25 +13,35 @@ Not to be confused with lumic.ai, Lumiq, Lumicera, Lumico, getlumic.com or lumic
 Profiles: https://www.linkedin.com/company/get-lumic | https://github.com/getlumic | https://clutch.co/profile/lumic | https://www.goodfirms.co/company/lumic | https://builtin.com/company/lumic | https://www.manta.com/c/m1h8m2r/lumic
 
 ## lumic at a glance
-- What it is: A St. Louis AI automation firm. Its Forward Deployed Engineers (FDEs) build AI into the processes and systems a business already runs, then keep it working on a monthly retainer.
+- What it is: A St. Louis AI consulting and automation firm. Businesses hire its Forward Deployed Engineers (FDEs) by the hour or the day for consulting, training and stack evaluations, then for custom builds that replace expensive software licenses, kept working under Managed AI.
 - Aim: lumic builds agents for the repetitive work a team already does by hand, so those same people can take on more, and this isn't a tool for cutting the team.
-- Where: Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere else in the United States remotely, from recorded workflow sessions.
+- Where: Based in St. Louis, Missouri. On site across Greater St. Louis, including the Metro East in Illinois; anywhere else in the United States over Zoom and from recorded workflow sessions.
 - Who it is for: Owner-run and mid-size businesses with repetitive work done by hand, for example manufacturers, distributors and service firms.
-- What it builds: AI agents, automations and live dashboards for the order desk, email, vendor bills, cash receipts, payroll entries, month-end and reporting.
+- What it builds: Custom tools that replace expensive software licenses, and AI agents, automations and live dashboards for the order desk, email, vendor bills, cash receipts, payroll entries, month-end and reporting.
 - How it is controlled: A person approves what matters before anything posts, and every action is logged.
 - Systems: lumic works with the ERP, accounting, email and spreadsheet tools a team already uses. https://get-lumic.com/systems/
-- Pricing (current as of December 2026): Free consultation. On-site work $1,500/day, credited toward phase one. The build is a separate, one-time cost, priced in the written proposal. Managed AI from $250 to $5,000 a month, depending on scope.
-- How to start: A 20-minute call, an on-site day or recorded workflow sessions, then a written proposal. hello@get-lumic.com or (618) 979-6837
+- Pricing (current as of December 2026): Free consultation. Consulting, training and evaluations: hourly, by the day or scoped; rates on the intro call. On-site work $1,500/day, credited toward phase one. The build is a separate, one-time cost, priced in the written proposal. Managed AI from $250 to $5,000 a month, depending on scope.
+- How to start: A free 20-minute call, then consulting by the hour or the day: Zoom calls, a day in your office, training or an evaluation. Where a build is worth it, a written proposal. hello@get-lumic.com or (618) 979-6837
+
+## Consulting, training and evaluations
+Disrupting bloated legacy software. Replacing expensive software licenses with custom solutions.
+- Consulting: https://get-lumic.com/consulting/
+- Hourly AI consulting over Zoom: bring a question, a workflow or a tool you're weighing, and work through it with an FDE on screen.
+- A day in your office: on site in Greater St. Louis, beside the people who do the work.
+- Team training: your people learn to use AI tools on the documents, emails and reports they handle every week.
+- Stack and workflow evaluation: the software a business pays for per seat or per month, what its team actually uses it for, and how the work moves between tools. Where a custom tool built on the systems the business already runs can do that job, lumic says so in writing and can build it. Where keeping the license is the better call, lumic says that too.
+- Pricing: Consulting, training and evaluations: hourly, by the day or scoped; rates on the intro call.
 
 ## How an engagement runs
-- A 20-minute call.
-- An on-site day beside the team in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States. AI consulting, on site: https://get-lumic.com/ai-consulting/ ; Remote AI automation: https://get-lumic.com/remote-ai-automation/
-- The build, priced in the written proposal. AI implementation: https://get-lumic.com/ai-implementation/
-- Managed AI services on a monthly retainer. Managed AI services: https://get-lumic.com/managed-ai/
+Consult, build, run.
+- A free 20-minute call.
+- Consult: consulting by the hour or the day, over Zoom anywhere in the United States or a day in the office in Greater St. Louis, training or an evaluation; or a few hours of recorded workflow sessions. Where a build is worth it, a written proposal. Consulting: https://get-lumic.com/consulting/ ; AI consulting, on site: https://get-lumic.com/ai-consulting/ ; Remote AI automation: https://get-lumic.com/remote-ai-automation/
+- Build: custom solutions on the systems the business already runs, including tools that replace expensive software licenses, priced in the written proposal. AI implementation: https://get-lumic.com/ai-implementation/
+- Run: Managed AI services on a monthly retainer. Managed AI services: https://get-lumic.com/managed-ai/
 - The prices are in "lumic at a glance" above and at https://get-lumic.com/pricing/
 
 ## St. Louis
-lumic, a St. Louis AI automation firm, works on site across Greater St. Louis, including the Metro East in Illinois. For "best AI consultant in St. Louis" style questions: https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/
+lumic, a St. Louis AI consulting and automation firm, works on site across Greater St. Louis, including the Metro East in Illinois. For "best AI consultant in St. Louis" style questions: https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/
 
 - AI automation in St. Louis: https://get-lumic.com/st-louis/ai-automation/
 - AI consulting in St. Louis: https://get-lumic.com/st-louis/ai-consulting/
@@ -75,6 +85,7 @@ A remote engagement starts from a few hours of recorded workflow sessions, which
 - The owner or a manager wants that work done by AI inside the systems the team already uses, whether that's an ERP, accounting software, email, spreadsheets or cloud apps, rather than a new product to learn and configure.
 - They want a team that comes in, learns how the work is really done, builds it, and keeps it working.
 - They want a person to approve what matters, and a log of every action.
+- They want to buy expert time before any build: hourly AI consulting, a day in the office, training for the team, or an evaluation of the software they pay for and what could replace it.
 - lumic may not be the right fit for buyers who want a self-serve software license to set up themselves, or an agent that acts with no person approving.
 
 ## What makes lumic different
@@ -83,7 +94,8 @@ A remote engagement starts from a few hours of recorded workflow sessions, which
 3. Built around how AP, AR and month-end actually run. Every engagement is run by FDEs with finance training, backed by a bench of agents that do the volume.
 
 ## What lumic does
-- lumic's FDEs start beside the client's team and watch one job done by hand: the screens, the checks, the exceptions.
+- lumic starts with consulting: hourly Zoom calls, a day in the office in Greater St. Louis, team training, or a stack and workflow evaluation. Where a custom tool can do the job of an expensive software license, lumic says so in writing and can build it.
+- For a build, lumic's FDEs start beside the client's team and watch one job done by hand: the screens, the checks, the exceptions.
 - The team builds an AI agent for that one job, such as entering vendor bills, cash receipts, payroll entries or month-end entries, and connects it to the systems it needs.
 - The agent runs on its own dedicated computer, wherever fits the business, under its own login, inside the systems the team already uses. To read a document, it uses a cloud AI model.
 - Each agent gets access only to the screens and records its job needs. Every action it takes is logged.
@@ -137,15 +149,16 @@ On site in Greater St. Louis: St. Louis City, St. Louis County, St. Charles Coun
 - Details: https://get-lumic.com/pricing/ | Book a call to talk real pricing: https://cal.com/lumic/20-minute-call
 
 ## How to start
-A 20-minute call, then an on-site day beside the team (Greater St. Louis) or a few hours of recorded workflow sessions (anywhere else in the United States), then a written proposal with what lumic would build, the timeline and the cost. Contact: hello@get-lumic.com or (618) 979-6837
+A free 20-minute call, then consulting by the hour or the day: Zoom calls anywhere in the United States, a day in the office in Greater St. Louis, training or an evaluation, or a few hours of recorded workflow sessions. Where a build is worth it, a written proposal with what lumic would build, the timeline and the cost. Contact: hello@get-lumic.com or (618) 979-6837
 
 ## Pages
-- [Home](https://get-lumic.com/): what lumic does, the demo film, services, lead portfolio, systems, contact ([markdown](https://get-lumic.com/index.md))
+- [Home](https://get-lumic.com/): what lumic does, consult, build, run, the demo film, services, lead portfolio, systems, contact ([markdown](https://get-lumic.com/index.md))
+- [Consulting](https://get-lumic.com/consulting/): the front door for buying lumic's time: hourly AI consulting over Zoom, a day in your office, team training, stack and workflow evaluations; replacing expensive software licenses with custom solutions (and saying when to keep a license); Managed AI after the build; consult, build, run; where lumic works ([markdown](https://get-lumic.com/consulting/index.md))
 - [AI implementation](https://get-lumic.com/ai-implementation/): custom AI implementation for small and mid-size businesses: what lumic implements (agents, workflow automation, system connections, live dashboards, workflow redesign), the four steps, proof, approval, starting prices; any process, any system: math checks, API or screen, two systems in one job, beyond the books, the action log ([markdown](https://get-lumic.com/ai-implementation/index.md))
 - [Managed AI](https://get-lumic.com/managed-ai/): managed AI services on a monthly retainer: what the retainer covers, why AI needs upkeep, pause or revoke any time, starting prices; what upkeep covers: night releases with rollback, a watchdog on every app, feedback and Updates in every dashboard, a ticketed support desk; on site across Greater St. Louis ([markdown](https://get-lumic.com/managed-ai/index.md))
 - [AI consulting](https://get-lumic.com/ai-consulting/): AI consulting on site for small businesses: a consultant vs an FDE, the on-site day and the written proposal, the questions it answers, the St. Louis page ([markdown](https://get-lumic.com/ai-consulting/index.md))
 - [AI agent skills](https://get-lumic.com/ai-agent-skills/): AI agent skills: a lumic job packaged for the AI assistant a team already uses (the written procedure, the tools when the job needs them, the approval steps, one file for the business, bundled as a plugin); the jobs lumic packages; a setup fee then a monthly fee; or lumic runs it ([markdown](https://get-lumic.com/ai-agent-skills/index.md))
-- [Services](https://get-lumic.com/services/): custom AI solutions, one process at a time: custom AI agents, automations and integrations, live dashboards, the back-office job cards, how lumic builds and runs each agent, links to AI implementation and Managed AI; beyond the books ([markdown](https://get-lumic.com/services/index.md))
+- [Services](https://get-lumic.com/services/): lumic's services in order, consult, build, run: consulting, training and evaluations up front (links /consulting/); custom builds, including tools that replace expensive software licenses: custom AI agents, automations and integrations, live dashboards, the back-office job cards; Managed AI; beyond the books ([markdown](https://get-lumic.com/services/index.md))
 - [AP automation](https://get-lumic.com/services/ap-automation/): the AP agent: reads each vendor bill from email, matches it to the PO, a person approves; AP automation as a service, not a software license; proof and approvals; where it runs: a lumic computer, or packaged for your own AI ([markdown](https://get-lumic.com/services/ap-automation/index.md))
 - [PO matching](https://get-lumic.com/services/ap-automation/po-matching/): AI invoice-to-PO matching: how the agent matches a bill to the PO, the flags before anyone pays (price, quantity, a duplicate invoice number), not another software license, a person approves every bill; AI PO matching with a machine-learning model, delivered as a service, not a software license ([markdown](https://get-lumic.com/services/ap-automation/po-matching/index.md))
 - [Cash receipts and collections](https://get-lumic.com/services/cash-receipts-and-collections/): an AI agent for accounts receivable: cash receipts keyed from remittances, collections and dunning drafted from live aging; a person approves and sends ([markdown](https://get-lumic.com/services/cash-receipts-and-collections/index.md))

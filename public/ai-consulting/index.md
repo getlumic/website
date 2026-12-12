@@ -2,7 +2,7 @@
 title: "AI consulting for small businesses, on site | lumic"
 description: "lumic's FDEs spend a day on site, map where AI fits your business and write the proposal. On-site work $1,500/day, credited toward phase one."
 canonical: https://get-lumic.com/ai-consulting/
-last_updated: 2026-12-06
+last_updated: 2026-12-12
 ---
 
 # AI consulting for small businesses, on site | lumic
@@ -15,13 +15,15 @@ Source: https://get-lumic.com/ai-consulting/ | Contact: hello@get-lumic.com or (
 
 lumic’s Forward Deployed Engineers spend a day on site, map where AI fits your business, and write a proposal: what to build, the timeline, and the cost. Then the same team builds it and keeps it working. On-site work $1,500/day, credited toward phase one.
 
+For hourly time over Zoom, team training or a stack evaluation, see [consulting by the hour or the day](https://get-lumic.com/consulting/).
+
 Last reviewed: December 2026
 
 [Book a call](https://cal.com/lumic/20-minute-call) The on-site day
 
-## Advice is the start, not the deliverable.
+## Advice you can act on, and a team that builds it.
 
-A consultant advises and leaves. lumic’s FDEs build the agent inside your own systems and stay to run it after launch, for a monthly fee.
+Many consultants advise and leave. lumic’s FDEs can stop at advice, or build the agent inside your own systems and stay to run it after launch, for a monthly fee.
 
 - Instead of → With lumic
 - A slide deck of ideas → A written proposal for one build
@@ -89,7 +91,7 @@ Use the AI built into your ERP where it covers the job. A custom agent fits when
 
 ### How is lumic different from an AI consultant?
 
-A consultant advises and leaves. lumic’s FDEs build the agent inside your own systems and stay to run it after launch, for a monthly fee.
+lumic sells advice too, by the hour or the day. What a typical consultant leaves out is the build: lumic’s FDEs put the agent inside your own systems and stay to run it after launch, for a monthly fee.
 
 ### What does the on-site day cost?
 
@@ -109,7 +111,7 @@ How to start
 
 A 20‑minute call. You walk the team through the work your people do by hand.
 
-An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+Consulting by the hour or the day. Zoom calls anywhere in the United States, or a day in your office in Greater St. Louis. Training, workflow sessions or an evaluation of your stack.
 
 A written proposal. What lumic would build, the timeline, and the cost.
 
