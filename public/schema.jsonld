@@ -493,7 +493,7 @@
    "@id": "https://get-lumic.com/#webpage",
    "url": "https://get-lumic.com/",
    "name": "lumic | AI consulting and custom software, St. Louis",
-   "description": "lumic is a St. Louis AI consulting firm. It builds custom software that replaces expensive licenses, and AI workflow automation for the order desk, AP and the ERP. The evaluation is free.",
+   "description": "lumic is a St. Louis AI consulting firm. It replaces pricey software licenses with tools you own and automates order desk and AP work in your ERP. You can start with a free stack evaluation.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"
@@ -1176,7 +1176,7 @@
    "@id": "https://get-lumic.com/services/#webpage",
    "url": "https://get-lumic.com/services/",
    "name": "AI consulting, custom builds and Managed AI | lumic",
-   "description": "Consulting and evaluations, then two kinds of build: custom software that replaces expensive licenses, and AI workflow automation. Managed AI from $250 to $5,000 a month, depending on scope.",
+   "description": "Start with consulting or a free evaluation. Then lumic builds one of two things: software you own in place of an expensive license, or AI automation for back-office work. Managed AI from $250 to $5,000 a month, depending on scope.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"

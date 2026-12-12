@@ -1,13 +1,13 @@
 ---
 title: "lumic | AI consulting and custom software, St. Louis"
-description: "lumic is a St. Louis AI consulting firm. It builds custom software that replaces expensive licenses, and AI workflow automation for the order desk, AP and the ERP. The evaluation is free."
+description: "lumic is a St. Louis AI consulting firm. It replaces pricey software licenses with tools you own and automates order desk and AP work in your ERP. You can start with a free stack evaluation."
 canonical: https://get-lumic.com/
 last_updated: 2026-12-12
 ---
 
 # lumic | AI consulting and custom software, St. Louis
 
-> lumic is a St. Louis AI consulting firm. It builds custom software that replaces expensive licenses, and AI workflow automation for the order desk, AP and the ERP. The evaluation is free.
+> lumic is a St. Louis AI consulting firm. It replaces pricey software licenses with tools you own and automates order desk and AP work in your ERP. You can start with a free stack evaluation.
 
 Source: https://get-lumic.com/ | Contact: hello@get-lumic.com or (618) 979-6837
 
@@ -81,7 +81,7 @@ lumic also automates the repetitive back-office work, like order entry and vendo
 
 ## What a custom build looks like.
 
-An agent reads a vendor bill, matches it to the purchase order, and flags a price difference before anyone pays. A person approves it, and it lands in the ERP ready to post. Then the dashboards show what the agents did, on the same live data.
+This is what that looks like day to day. An agent reads a vendor bill, matches it to the purchase order and flags a price difference before anyone pays. A person okays it, and it lands in the ERP ready to post.
 
 ### How the data flows
 

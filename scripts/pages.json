@@ -308,7 +308,7 @@
       "crumb": "Services",
       "purpose": "lumic's services in order, consult, build, run: consulting, training and evaluations up front (links /ai-consulting/ and /software-license-replacement/); custom builds, including tools that replace expensive software licenses: custom AI agents, automations and integrations, live dashboards, the back-office job cards; Managed AI; beyond the books",
       "title": "AI consulting, custom builds and Managed AI | lumic",
-      "description": "Consulting and evaluations, then two kinds of build: custom software that replaces expensive licenses, and AI workflow automation. Managed AI from $250 to $5,000 a month, depending on scope.",
+      "description": "Start with consulting or a free evaluation. Then lumic builds one of two things: software you own in place of an expensive license, or AI automation for back-office work. Managed AI from $250 to $5,000 a month, depending on scope.",
       "type": "CollectionPage",
       "h1": "Consulting, custom builds and Managed AI."
     },
@@ -1272,7 +1272,7 @@
     },
     {
       "q": "What it builds",
-      "a": "two things: custom software that replaces expensive licenses, and AI workflow automation for the order desk, AP and ERP back-office work, kept running under Managed AI."
+      "a": "AI agents, automations and live dashboards for the order desk, email, vendor bills, cash receipts, payroll entries, month-end and reporting."
     },
     {
       "q": "How it is controlled",
