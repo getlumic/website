@@ -1,13 +1,13 @@
 ---
 title: "AI consulting, custom builds and Managed AI | lumic"
-description: "Start with consulting or a free evaluation. Then lumic builds one of two things: software you own in place of an expensive license, or AI automation for back-office work. Managed AI from $250 to $5,000 a month, depending on scope."
+description: "Start with consulting or a free evaluation. Then lumic builds one of two things: custom software in place of an expensive license, or AI automation for back-office work. Managed AI from $250 to $5,000 a month, depending on scope."
 canonical: https://get-lumic.com/services/
 last_updated: 2026-12-12
 ---
 
 # AI consulting, custom builds and Managed AI | lumic
 
-> Start with consulting or a free evaluation. Then lumic builds one of two things: software you own in place of an expensive license, or AI automation for back-office work. Managed AI from $250 to $5,000 a month, depending on scope.
+> Start with consulting or a free evaluation. Then lumic builds one of two things: custom software in place of an expensive license, or AI automation for back-office work. Managed AI from $250 to $5,000 a month, depending on scope.
 
 Source: https://get-lumic.com/services/ | Contact: hello@get-lumic.com or (618) 979-6837
 
