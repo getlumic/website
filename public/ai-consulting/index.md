@@ -19,6 +19,14 @@ Last reviewed: December 2026
 
 [Book a call](https://cal.com/lumic/20-minute-call) Ways to hire lumic
 
+lumic is disrupting bloated legacy software.
+
+## Free stack evaluation
+
+Send lumic the software and licenses your team pays for. You get a written review back of what to keep, what to cut and what to replace, and some of it will be to keep.
+
+[Book a free stack evaluation](https://cal.com/lumic/20-minute-call)
+
 ## Ways to hire lumic
 
 ### Evaluation
@@ -97,6 +105,10 @@ lumic is based in St. Louis and goes on site across Greater St. Louis. Everywher
 ### What does the on-site day cost?
 
 On-site work $1,500/day, credited toward phase one. The consultation before it is free. Details: [Pricing](https://get-lumic.com/pricing/).
+
+Start with the free stack evaluation. If nothing’s worth replacing, lumic will tell you that too.
+
+[Book a free stack evaluation](https://cal.com/lumic/20-minute-call)
 
 ## Based in St. Louis. Start with a conversation.
 

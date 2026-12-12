@@ -2,7 +2,7 @@
 title: "AI automation for an ERP with no API | lumic"
 description: "Who can automate an ERP with no API? lumic builds AI agents that work through the screens your team uses. A person approves each entry before it posts."
 canonical: https://get-lumic.com/systems/no-api/
-last_updated: 2026-12-06
+last_updated: 2026-12-12
 ---
 
 # AI automation for an ERP with no API | lumic

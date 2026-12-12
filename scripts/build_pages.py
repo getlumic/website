@@ -47,6 +47,41 @@ ARROW = ('<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-widt
          'stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>')
 BOOK = f'<a class="btn btn-p" href="{CAL}" target="_blank" rel="noopener">Book a call\n          {ARROW}</a>'
 # Pricing (Christian 2026-10-12, via the Phase 5 brief): the lines are approved word for word; do not reword them.
+# Free stack evaluation (Christian delta 4, 2026-12-12): the main low-friction CTA on home, /ai-consulting/ and
+# /software-license-replacement/. Body and closing line word for word (voice-gated 0.6811 and 0.7638); the button is the
+# booking link with its own label. No form, no mailto, no rates.
+BOOK_EVAL = f'<a class="btn btn-p" href="{CAL}" target="_blank" rel="noopener">Book a free stack evaluation\n          {ARROW}</a>'
+EVAL_BODY = ("Send lumic the software and licenses your team pays for. You get a written review back of what to keep, what to cut and "
+             "what to replace, and some of it will be to keep.")
+EVAL_CLOSE = "Start with the free stack evaluation. If nothing&rsquo;s worth replacing, lumic will tell you that too."
+
+
+def stack_eval(sid, pre=""):
+    """The free stack evaluation block (h2 + body + button); `pre` is an optional paragraph above it."""
+    return f"""<!-- ============ FREE STACK EVALUATION ============ -->
+<section id="{sid}" aria-labelledby="{sid}-h" style="padding-top:clamp(24px,3vw,48px)">
+  <div class="wrap">{pre}
+    <div class="two-head rv">
+      <h2 id="{sid}-h">Free stack evaluation</h2>
+      <div>
+        <p class="lead">{EVAL_BODY}</p>
+        <div class="cta" style="margin-top:24px">{BOOK_EVAL}</div>
+      </div>
+    </div>
+  </div>
+</section>"""
+
+
+EVAL_CLOSE_BAND = f"""<!-- ============ START: the closing CTA ============ -->
+<section id="start" class="band" aria-label="Start with the free stack evaluation">
+  <div class="wrap">
+    <div class="rv page-narrow">
+      <p class="lead">{EVAL_CLOSE}</p>
+      <div class="cta" style="margin-top:24px">{BOOK_EVAL}</div>
+    </div>
+  </div>
+</section>"""
+HOOK_LINE = '\n    <p class="lead rv" style="margin-bottom:32px"><strong>lumic is disrupting bloated legacy software.</strong></p>'
 BOOK_PRICING = f'<a class="btn btn-p" href="{CAL}" target="_blank" rel="noopener">Book a call to talk real pricing\n          {ARROW}</a>'
 PRICE_ONSITE = "On-site work $1,500/day, credited toward phase one."
 PRICE_AGENTS = "Managed AI from $250 to $5,000 a month, depending on scope."  # Christian 2026-11-25: one range, floor $250
@@ -107,7 +142,7 @@ HOME_LADDER = f"""<ol class="steps s4 rv">
       <li class="track" aria-hidden="true"><i></i></li>
       <li class="step"><h3>Talk</h3><p>An hour of consulting on video.</p><a class="founder-link" {_STEP_LINK} href="/ai-consulting/">AI consulting →</a></li>
       <li class="step"><h3>Learn</h3><p>A day in your office with your team.</p><p style="margin-top:10px"><strong>{PRICE_ONSITE}</strong></p><a class="founder-link" {_STEP_LINK} href="/ai-consulting/">AI consulting →</a></li>
-      <li class="step"><h3>Evaluate</h3><p>A written review of the licenses you pay for.</p><a class="founder-link" {_STEP_LINK} href="/software-license-replacement/#audit">Free license review →</a></li>
+      <li class="step"><h3>Free stack evaluation</h3><p>A written review of the licenses you pay for.</p><a class="founder-link" {_STEP_LINK} href="/software-license-replacement/#audit">What you get back →</a></li>
       <li class="step"><h3>Build</h3><p>Custom software that replaces the ones that do not earn their cost, then Managed AI to keep it running.</p><p style="margin-top:10px"><strong>{PRICE_AGENTS}</strong></p><a class="founder-link" {_STEP_LINK} href="/ai-implementation/">Custom builds →</a><a class="founder-link" style="margin-top:6px" href="/managed-ai/">Managed AI →</a></li>
     </ol>"""
 # The same four steps with their price lines taken out, for a page that shows the prices in one other place
@@ -157,43 +192,6 @@ def checklist(path):
 
 
 BRAND = 'lum<span class="idot">&#305;<span class="idot-dot"></span></span>c'
-SND = ('<button class="snd" type="button" aria-label="Sound" aria-pressed="false" title="Turn sound on"><svg class="off" viewBox="0 0 24 24" '
-       'fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6.5 9H3.5v6h3l4.5 4z"/>'
-       '<path d="M16 9.5l5 5M21 9.5l-5 5"/></svg><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" '
-       'stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6.5 9H3.5v6h3l4.5 4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11"/></svg></button>')
-PLAY = ('<span class="fp-pp" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/>'
-        '</svg></span>')
-# The overview film from the home page (#demo), reused (same files), with its sample-data note under the player. Its
-# poster and its two sources (with their ?v= content versions) are read from the home page's player, which
-# scripts/publish_keynote.py keeps current, so a new film render reaches the inner pages on the next build.
-def overview_media():
-    h = io.open(PUB / "index.html", encoding="utf-8").read()
-    m = re.search(r'<div class="fp" id="overview-film"[^>]*>\s*<video [^>]*?data-poster="([^"]+)"[^>]*>\s*'
-                  r'<source src="([^"]+)" type="video/webm"><source src="([^"]+)" type="video/mp4">', h)
-    assert m, "index.html: the overview player (#overview-film) not found"
-    return m.groups()
-
-
-OV_POSTER, OV_WEBM, OV_MP4 = overview_media()
-OVERVIEW_ALT = ("The lumic overview: AI reads a vendor bill, matches it to its purchase orders and flags a price difference for approval. "
-                "It drafts a purchase order, sends a statement, and answers a question with a drafted follow-up. Then live sales, cash and margin, "
-                "all from one set of data.")
-FILM_OVERVIEW = f"""<figure class="hero-fig">
-        <div class="orbit" aria-hidden="true">
-          <svg viewBox="0 0 400 400" fill="none">
-            <g class="ring r1"><circle cx="200" cy="200" r="150" stroke="rgba(94,92,230,.22)" stroke-width=".8"/><circle cx="350" cy="200" r="2.6" fill="#7a78f0"/></g>
-            <g class="ring r2"><circle cx="200" cy="200" r="104" stroke="rgba(94,92,230,.2)" stroke-width=".8" stroke-dasharray="1 4"/><circle cx="200" cy="96" r="2" fill="#5e5ce6"/></g>
-          </svg>
-          <span class="orb"></span>
-        </div>
-      <div class="fp" id="overview-film" data-voice="overview">
-        <video muted playsinline preload="none" poster="{OV_POSTER}" aria-label="{OVERVIEW_ALT}">
-          <source src="{OV_WEBM}" type="video/webm"><source src="{OV_MP4}" type="video/mp4"></video>
-        {PLAY}
-        {SND}
-      </div>
-      <figcaption class="fp-cap"><b>See it running.</b> Every figure is sample data. Turn sound on for the narration.</figcaption>
-    </figure>"""
 AREA = [{"@type": "City", "name": "St. Louis, Missouri"}] + [
     {"@type": "AdministrativeArea", "name": n} for n in (
         "St. Louis County, Missouri", "St. Charles County, Missouri", "Jefferson County, Missouri", "Franklin County, Missouri",
@@ -484,13 +482,6 @@ def page_ld(p):
     return {"@context": "https://schema.org", "@graph": fill(graph)}
 
 
-def films_list():
-    """The tool films list from the home page (between its films markers), reused as is."""
-    h = io.open(PUB / "index.html", encoding="utf-8").read()
-    m = re.search(r"<!-- films:start.*?-->\n(.*?)\n\s*<!-- films:end -->", h, re.S)
-    return m.group(1) if m else ""
-
-
 def arrows(text):
     """One arrow on every link (audit P3-3): a text arrow at the end of a link becomes the SVG arrow."""
     return text.replace('<span aria-hidden="true">→</span>', ARROW).replace(' →</a>', f' {ARROW}</a>')
@@ -543,10 +534,10 @@ def top_align(body):
 def build_page(p):
     url = SITE + p["path"]
     body = io.open(SRC / f'{p["id"]}.html', encoding="utf-8").read().rstrip()
-    for k, v in {"{{crumbs}}": crumbs(p), "{{ck}}": CK, "{{lck}}": CK, "{{ar}}": AR, "{{book}}": BOOK,
+    for k, v in {"{{crumbs}}": crumbs(p), "{{ck}}": CK, "{{lck}}": CK, "{{ar}}": AR, "{{book}}": BOOK, "{{book_eval}}": BOOK_EVAL, "{{stack_eval_audit}}": stack_eval("audit"), "{{stack_eval_hub}}": stack_eval("evaluation", HOOK_LINE), "{{eval_close}}": EVAL_CLOSE_BAND,
                  "{{book_pricing}}": BOOK_PRICING, "{{pricing_block}}": PRICING_BLOCK, "{{pricing_section}}": PRICING_SECTION, "{{checklist}}": checklist(p["path"]), "{{price_onsite}}": PRICE_ONSITE,
                  "{{price_build}}": PRICE_BUILD, "{{price_agents}}": PRICE_AGENTS, "{{four_steps}}": FOUR_STEPS, "{{four_steps_plain}}": FOUR_STEPS_PLAIN, "{{at_a_glance}}": glance_items(), "{{price_build_line}}": PRICE_BUILD_LINE, "{{fee_covers}}": FEE_COVERS, "{{fee_covers_line}}": FEE_COVERS_LINE, "{{fee_covers_short}}": FEE_COVERS_SHORT, "{{price_final}}": PRICE_FINAL, "{{arrow}}": ARROW,
-                 "{{film_overview}}": FILM_OVERVIEW, "{{films_list}}": films_list(), "{{faq_items}}": faq_items(CFG["faq"], "        "),
+                 "{{faq_items}}": faq_items(CFG["faq"], "        "),
                  "{{page_faq}}": faq_items(p.get("faq", []), "        "),
                  "{{updated}}": '<p class="pf-meta">Updated ' + datetime.date.fromisoformat(page_lastmod(p)).strftime("%B %Y") + "</p>",
                  "{{reviewed}}": '<p class="pf-meta">Last reviewed: ' + datetime.date.fromisoformat(page_lastmod(p)).strftime("%B %Y") + "</p>"}.items():
@@ -631,6 +622,7 @@ def build_home():
     h = stamp(h, "faq", faq_items(home_faq))
     h = stamp(h, "pricing", "")  # the ladder rungs on home carry the price lines; no separate pricing card (audit P2-5)
     h = stamp(h, "steps", "    " + HOME_LADDER)
+    h = stamp(h, "stackeval", stack_eval("evaluation"))
     m = re.search(r'(<script type="application/ld\+json">)(.*?)(</script>)', h, re.S)
     ld = json.loads(m.group(2))
     ld["@graph"] = [faq_ld(home_faq, SITE + "/#faq") if g.get("@type") == "FAQPage" else g for g in ld["@graph"]]

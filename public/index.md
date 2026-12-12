@@ -11,13 +11,15 @@ last_updated: 2026-12-12
 
 Source: https://get-lumic.com/ | Contact: hello@get-lumic.com or (618) 979-6837
 
-# lumic is disrupting bloated legacy software.
+# Custom AI, built into your business and kept working.
 
-lumic is an AI consulting firm in St. Louis. Hire it by the hour, on a video call or in your office. It also builds custom software to replace the licenses that cost too much.
+Based in St. Louis, lumic’s Forward Deployed Engineers build custom AI for any process in any system your team runs: agents, automations and live dashboards. lumic keeps it working on a monthly retainer; a person on your team approves what matters.
 
-[Book a call](https://cal.com/lumic/20-minute-call) [Replace a software license](https://get-lumic.com/software-license-replacement/)
+[Book a call](https://cal.com/lumic/20-minute-call) See it running
 
-Why lumic. Turn sound on for the narration.
+## lumic is disrupting bloated legacy software.
+
+Replacing expensive software licenses with custom solutions sounds big, but it usually starts with one add-on nobody likes paying for.
 
 ## Four ways to work with lumic.
 
@@ -37,11 +39,11 @@ On-site work $1,500/day, credited toward phase one.
 
 - [AI consulting](https://get-lumic.com/ai-consulting/)
 
-### Evaluate
+### Free stack evaluation
 
 A written review of the licenses you pay for.
 
-- [Free license review](https://get-lumic.com/software-license-replacement/#audit)
+- [What you get back](https://get-lumic.com/software-license-replacement/#audit)
 
 ### Build
 
@@ -57,21 +59,15 @@ Managed AI from $250 to $5,000 a month, depending on scope.
 - [One agent, step by step: AP automation](https://get-lumic.com/services/ap-automation/)
 - [Pricing](https://get-lumic.com/pricing/)
 
+## Free stack evaluation
+
+Send lumic the software and licenses your team pays for. You get a written review back of what to keep, what to cut and what to replace, and some of it will be to keep.
+
+[Book a free stack evaluation](https://cal.com/lumic/20-minute-call)
+
 ## What a custom build looks like.
 
-Here an agent reads a vendor bill, matches it to the purchase order, and flags a price difference before anyone pays. A person approves it, and it lands in the ERP ready to post. Then the dashboards show what the agents did, on the same live data.
-
-Every figure is sample data. Turn sound on for the narration.
-
-### Watch each tool on its own
-
-- [Receivables](https://get-lumic.com/video/demos/lumic-keynote-receivables.mp4)
-- [Sales](https://get-lumic.com/video/demos/lumic-keynote-sales.mp4)
-- [Purchasing](https://get-lumic.com/video/demos/lumic-keynote-purchasing.mp4)
-- [Financial](https://get-lumic.com/video/demos/lumic-keynote-financial.mp4)
-- [Ask your data (AI)](https://get-lumic.com/video/demos/lumic-keynote-connector.mp4)
-
-Each film opens on its own, with narration.
+An agent reads a vendor bill, matches it to the purchase order, and flags a price difference before anyone pays. A person approves it, and it lands in the ERP ready to post. Then the dashboards show what the agents did, on the same live data.
 
 ### How the data flows
 

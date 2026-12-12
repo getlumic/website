@@ -71,8 +71,8 @@ def _no_socket(*a, **k):
 class FakePage:
     """Answers qa.py's page.evaluate() calls by recognising each script; unknown scripts fail the test loudly."""
 
-    def __init__(self, media, films, links=()):
-        self.media, self.films, self.links = list(media), list(films), list(links)
+    def __init__(self, media, links=()):
+        self.media, self.links = list(media), list(links)
         self.keyboard = types.SimpleNamespace(press=lambda *a, **k: None)
 
     def goto(self, *a, **k):
@@ -94,18 +94,12 @@ class FakePage:
         return "true"
 
     def evaluate(self, js):
-        if "video source, video[poster], img[src]" in js:  # check_pages: per-page media
+        if "querySelector('video, .fp, dialog.lb')" in js:  # delta 4: no film player anywhere
+            return False
+        if "querySelectorAll('img[src]')" in js:  # check_pages and main: page images
             return list(self.media)
         if "a[href^=\\\"/\\\"]" in js or 'a[href^="/"]' in js:  # check_pages: internal links
             return list(self.links)
-        if "video source, video[poster]" in js:  # main: home media
-            return list(self.media)
-        if "video[data-poster]" in js:
-            return []
-        if "#films .pfilms a" in js:
-            return list(self.films)
-        if ".fp')" in js:
-            return []
         if "scrollWidth" in js:
             return [1000, 1000]
         if "a[href^=" in js:
@@ -114,20 +108,8 @@ class FakePage:
             return 0
         if "data-systems-list" in js:
             return ["", [], "", 1]
-        if "-vertical" in js:
-            return False
-        if "filmVideo" in js:
-            return [True, True, False, 4]
         if "getElementById('sources').open" in js:
             return [True, 300, 20, True]
-        if "getElementById('films').open" in js:
-            return True
-        if "getElementById('film').open" in js:
-            return False
-        if "v.readyState, v.paused, v.muted, v.currentTime" in js:
-            return [4, False, True, 1.0]
-        if "!v.paused && !v.muted" in js:
-            return 0
         if "querySelectorAll('h1').length" in js:
             return 1
         if "innerText" in js or "textContent" in js:
@@ -165,12 +147,12 @@ def _offline(mp, calls):
 
 
 @settings(max_examples=50, deadline=None)
-@given(media=media_urls, films=media_urls)
-def test_main_media_head_checks_send_browser_user_agent(media, films):
+@given(media=media_urls)
+def test_main_media_head_checks_send_browser_user_agent(media):
     """f86477a: for all media URLs QA's main() HEAD-checks, the request carries a browser-like User-Agent, so a
     reachable file (on a CDN that 403s urllib's default agent) is never reported as a media failure."""
     calls = []
-    page = FakePage(media, films)
+    page = FakePage(media)
     pkg, sync_api = _fake_playwright(page)
     with pytest.MonkeyPatch.context() as mp:
         _offline(mp, calls)
@@ -182,7 +164,7 @@ def test_main_media_head_checks_send_browser_user_agent(media, films):
             qa.main()
         out = buf.getvalue()
     checked = {u for u, _ in calls}
-    assert set(media) | set(films) <= checked
+    assert set(media) <= checked
     assert all(ua and not ua.startswith("Python-urllib") for _, ua in calls)
     media_fails = [line for line in out.splitlines() if line.startswith("media ")]
     assert media_fails == []
@@ -195,9 +177,9 @@ def test_check_pages_media_head_checks_send_browser_user_agent(media, links):
     carries a browser-like User-Agent, so a reachable file yields 200 and no failure names it."""
     calls = []
     link_urls = [f"{FAKE_HOST}/{s}/" for s in links]
-    page = FakePage(media, [], link_urls)
+    page = FakePage(media, link_urls)
     browser = types.SimpleNamespace(new_page=lambda **k: page)
-    fake_page_cfg = {"id": "acme-test", "path": "/acme-test/", "title": "ACME-TEST page", "films": []}
+    fake_page_cfg = {"id": "acme-test", "path": "/acme-test/", "title": "ACME-TEST page"}
     cfg = dict(qa.CFG, pages=[fake_page_cfg])
     with pytest.MonkeyPatch.context() as mp:
         _offline(mp, calls)

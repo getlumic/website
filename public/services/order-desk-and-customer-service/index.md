@@ -2,7 +2,7 @@
 title: "AI order entry and sales order automation | lumic"
 description: "AI order entry: an agent reads each purchase order and customer email, drafts the sales order and the reply, and a person checks and sends each one."
 canonical: https://get-lumic.com/services/order-desk-and-customer-service/
-last_updated: 2026-12-03
+last_updated: 2026-12-12
 ---
 
 # AI order entry and sales order automation | lumic

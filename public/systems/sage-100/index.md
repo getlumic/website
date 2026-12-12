@@ -2,7 +2,7 @@
 title: "AI for Sage 100: agents for AP, AR and month-end | lumic"
 description: "lumic's AI agents work with Sage 100: vendor bills, PO receipts, cash receipts and month-end entries prepared in unposted batches. A person posts each."
 canonical: https://get-lumic.com/systems/sage-100/
-last_updated: 2026-12-06
+last_updated: 2026-12-12
 ---
 
 # AI for Sage 100: agents for AP, AR and month-end | lumic

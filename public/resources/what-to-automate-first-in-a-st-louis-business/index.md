@@ -2,7 +2,7 @@
 title: "What to automate first in a St. Louis business | lumic"
 description: "What to automate first: pick the job that repeats, follows rules and moves between systems. Four tests, six common jobs, and how lumic's FDEs choose."
 canonical: https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/
-last_updated: 2026-12-10
+last_updated: 2026-12-12
 ---
 
 # What to automate first in a St. Louis business | lumic

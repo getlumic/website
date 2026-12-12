@@ -17,11 +17,11 @@ Plenty of businesses pay for tools they use a fraction of. lumic goes through wh
 
 [Book a call](https://cal.com/lumic/20-minute-call) How a replacement starts
 
-## Free license review
+## Free stack evaluation
 
-Send lumic the list of licenses your team pays for. You get back what each one costs per year, which could be replaced by a custom build, and which should stay. It is free, and some of the answers will be to keep it.
+Send lumic the software and licenses your team pays for. You get a written review back of what to keep, what to cut and what to replace, and some of it will be to keep.
 
-[Book a call](https://cal.com/lumic/20-minute-call)
+[Book a free stack evaluation](https://cal.com/lumic/20-minute-call)
 
 ## How a replacement starts
 
@@ -107,9 +107,9 @@ That gets written into the proposal before anything starts, so you know exactly 
 
 It means software that costs more than the work it does. Think add-on modules, per-seat licenses and old tools kept alive for one feature. Your ERP or accounting system is not what lumic is after. The add-ons around it are.
 
-Bring your monthly software bills to a free 20‑minute call. lumic will tell you which ones are worth rebuilding.
+Start with the free stack evaluation. If nothing’s worth replacing, lumic will tell you that too.
 
-[Book a call](https://cal.com/lumic/20-minute-call)
+[Book a free stack evaluation](https://cal.com/lumic/20-minute-call)
 
 ## Related
 

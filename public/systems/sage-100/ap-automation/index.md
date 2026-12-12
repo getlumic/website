@@ -2,7 +2,7 @@
 title: "Sage 100 AP automation with an AI agent | lumic"
 description: "An agent reads each vendor bill, matches it to the PO and prepares the invoice and receipt in Sage 100. A person reviews and posts."
 canonical: https://get-lumic.com/systems/sage-100/ap-automation/
-last_updated: 2026-12-06
+last_updated: 2026-12-12
 ---
 
 # Sage 100 AP automation with an AI agent | lumic

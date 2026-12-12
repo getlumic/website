@@ -106,39 +106,12 @@ header.nav{position:sticky;top:0;z-index:50;background:var(--paper);border-botto
 /* ---------- hero ---------- */
 .hero{position:relative;isolation:isolate;overflow:hidden;margin-top:-73px;padding:calc(73px + clamp(48px,6.5vw,92px)) 0 clamp(44px,4.5vw,64px)}
 @media (max-width:960px){.hero{margin-top:-105px;padding-top:calc(105px + clamp(48px,6.5vw,92px))}} /* the taller two-row header */
-/* orbit backdrop: a small indigo orb with two hairline rings, turning very slowly behind the hero film */
-.orbit{position:absolute;left:88%;top:22%;width:96%;aspect-ratio:1;transform:translate(-50%,-50%);z-index:0;pointer-events:none}
-.orbit svg{width:100%;height:100%;display:block;overflow:visible}
-.orbit .ring{transform-box:view-box;transform-origin:50% 50%}
-.orbit .orb{position:absolute;left:50%;top:50%;width:7%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);background:var(--primary)}
-@media (prefers-reduced-motion:no-preference){
-  .orbit .r1{animation:spin 160s linear infinite}
-  .orbit .r2{animation:spin 240s linear infinite reverse}
-  @keyframes spin{to{transform:rotate(360deg)}}
-}
 .hero-grid{display:grid;grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr);gap:clamp(40px,5vw,72px);align-items:center}
 .hero h1{font-size:clamp(42px,5vw,72px);line-height:1.02;letter-spacing:-.045em;font-weight:500;max-width:8.723em;text-wrap:balance}
 .hero h1 em.s{letter-spacing:-.02em}
 .hero .lead{color:var(--text);opacity:.82;margin-top:28px;max-width:30.636em;text-wrap:pretty}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:38px}
 
-/* hero film: the "Why lumic" film in a clean 16:9 card; the orbit turns slowly behind it */
-.hero-fig{position:relative;margin:0}
-.hero-fig .orbit{left:90%;top:4%;width:74%}
-.hero-fig .fp{z-index:1}
-.hero-fig .fp-cap{text-align:left}
-
-/* ---------- film player (the hero film and the overview film) ----------
-   Poster first, muted autoplay while 40% of it is on screen, tap to pause, the Sound button starts it again from 0 with sound. */
-.fp{position:relative;aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;background:var(--bg);border:var(--hair);box-shadow:var(--sh-lg);cursor:pointer}
-.fp video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;background:var(--bg)}
-.fp-pp{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:var(--primary);color:#ffffff;display:grid;place-items:center;box-shadow:0 0 0 10px rgba(94,92,230,.14),0 16px 34px -14px rgba(94,92,230,.75);opacity:0;transform:scale(.9);transition:opacity .3s var(--ease),transform .4s var(--ease);pointer-events:none}
-.fp-pp svg{width:22px;height:22px;margin-left:3px}
-.fp.paused .fp-pp{opacity:1;transform:none}
-.fp-cap{margin-top:14px;font-size:14px;color:var(--faint);text-align:center;text-wrap:balance}
-.fp-cap b{color:var(--text-strong);font-weight:600}
-@media (max-width:620px){.fp-pp{width:52px;height:52px;margin:-26px 0 0 -26px}}
-@media (prefers-reduced-motion:reduce){.fp{cursor:auto}}
 
 /* ---------- section head (two columns) and the client quote ---------- */
 .two-head{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end}
@@ -260,7 +233,6 @@ footer{padding:56px 0 44px}
 @media (max-width:1060px){
   .hero-grid{grid-template-columns:minmax(0,1fr)}
   .hero h1{max-width:10.065em}
-  .hero-fig{max-width:760px;width:100%}
   .why-grid{grid-template-columns:minmax(0,1fr)}
   .alts{position:static}
   .founder-grid{grid-template-columns:1fr}
@@ -321,29 +293,9 @@ footer{padding:56px 0 44px}
 .nx span{display:block;color:var(--muted);font-size:15px;margin-top:2px}
 @media (max-width:860px){.cc{grid-template-columns:1fr}.cc-r{border-left:0;border-top:var(--hair)}}
 
-/* ---------- the lightbox for one dashboard film (opened from "Watch each tool on its own") ---------- */
-.film-frame{position:relative;aspect-ratio:16/9;border-radius:24px;overflow:hidden;background:#f6f7fb;border:1px solid var(--line);box-shadow:var(--sh-lg)}
-.film-frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;background:#f6f7fb}
-.lb{border:0;padding:0;margin:auto;background:transparent;overflow:visible;max-width:none;max-height:none;width:min(1120px,calc(100vw - 32px),calc((100vh - 190px) * 16 / 9))}
-.lb::backdrop{background:rgba(14,21,37,.78);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-.lb[open]{animation:lb-in .35s var(--ease)}
-@keyframes lb-in{from{opacity:0;transform:translateY(10px) scale(.985)}to{opacity:1;transform:none}}
-.lb-in{position:relative}
-.lb .film-frame{background:var(--dk);border-color:rgba(232,237,247,.12);box-shadow:0 40px 90px -40px rgba(0,0,0,.6)}
-.lb .film-frame video{object-fit:contain;background:var(--dk)}
-.lb-x{position:absolute;right:0;top:-56px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(232,237,247,.28);background:rgba(232,237,247,.1);color:#ffffff;display:grid;place-items:center;cursor:pointer;transition:background .2s,border-color .2s}
-.lb-x svg{width:16px;height:16px}
-.lb-x:hover{background:rgba(232,237,247,.2);border-color:rgba(232,237,247,.5)}
-.lb-x:focus-visible{outline:2px solid #ffffff;outline-offset:3px}
-.lb-cap{margin-top:16px;font-size:14.5px;line-height:1.55;color:var(--dk-muted);text-align:center;text-wrap:balance}
-.lb-cap b{color:#ffffff;font-weight:600}
-html.lb-open{overflow:hidden}
-@media (prefers-reduced-motion:reduce){.lb[open]{animation:none}}
 
-/* ---------- demo: one overview film, then two quiet extras behind a click ---------- */
+/* ---------- demo: what a build does, with the data-flow diagram behind a click ---------- */
 .demo{overflow-x:clip;padding-bottom:clamp(40px,5vw,72px)}
-.demo .fp-wrap{margin:clamp(36px,5vw,56px) 0 0}
-.demo-note{margin-top:14px;font-size:14px;color:var(--faint);text-align:center}
 .extras{margin-top:clamp(28px,4vw,44px);border-top:var(--hair)}
 .more{border-bottom:var(--hair)}
 .more>summary{display:flex;align-items:center;gap:12px;padding:16px 2px;list-style:none;cursor:pointer;font-size:15.5px;font-weight:600;letter-spacing:-.005em;color:var(--text-strong);transition:color .2s}
@@ -355,34 +307,14 @@ html.lb-open{overflow:hidden}
 .more[open]>summary .chev{transform:rotate(180deg);color:var(--primary);border-color:rgba(94,92,230,.45)}
 .more>summary:focus-visible{outline:none;box-shadow:0 0 0 2px var(--primary);border-radius:8px}
 .more-in{padding:4px 0 28px}
-.pfilms{display:flex;flex-wrap:wrap;gap:8px}
-.pfilms a{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:7px 15px 7px 7px;border:var(--hair);border-radius:999px;background:#ffffff;font-size:14px;font-weight:500;color:var(--text-strong);text-decoration:none;box-shadow:0 1px 2px rgba(15,23,42,.04);transition:border-color .2s,color .2s}
-.pfilms a .ic{flex:none;width:28px;height:28px;border-radius:50%;background:var(--wash);color:var(--primary);display:grid;place-items:center;transition:background .2s,color .2s}
-.pfilms a .ic svg{width:10px;height:10px;margin-left:2px}
-.pfilms a:hover{border-color:rgba(94,92,230,.45);color:var(--primary-d)}
-.pfilms a:hover .ic{background:var(--primary);color:#ffffff}
 .pfilms-note{margin-top:14px;font-size:13.5px;color:var(--faint)}
 .more-h{font-size:clamp(24px,2.6vw,32px);font-weight:500;letter-spacing:-.03em;line-height:1.1;max-width:14.762em;text-wrap:balance}
-/* sound toggle on a film player */
-.snd{position:absolute;right:clamp(10px,1.6vw,20px);bottom:clamp(10px,1.6vw,20px);z-index:2;pointer-events:auto;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:var(--text-strong);display:grid;place-items:center;cursor:pointer;box-shadow:0 1px 2px rgba(15,23,42,.06),0 10px 24px -12px rgba(15,23,42,.35);transition:background .2s,color .2s,border-color .2s,transform .25s var(--ease)}
-.snd[hidden]{display:none}
-.snd:hover{transform:translateY(-1px);border-color:rgba(94,92,230,.45)}
-.snd svg{width:20px;height:20px}
-.snd .on,.snd[aria-pressed="true"] .off{display:none}
-.snd[aria-pressed="true"] .on{display:block}
-.snd[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#ffffff}
-.snd:focus-visible{outline:none;box-shadow:0 0 0 3px #ffffff,0 0 0 6px var(--primary)}
-/* pause / play button on a film player (WCAG 2.2.2): sits left of the sound button; site.js adds it */
-.snd.pp{right:calc(clamp(10px,1.6vw,20px) + 52px)}
-.snd.pp[aria-pressed="true"] .off{display:none}
-.snd.pp[aria-pressed="true"] .on{display:block}
-.snd.pp[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#ffffff}
 /* checklist email field: a 3:1 border (WCAG 1.4.11) */
 .ck-form input[type=email]{font:inherit;font-size:16px;padding:12px 16px;border:1px solid var(--line-ctl);border-radius:999px;min-width:0;flex:1 1 240px;max-width:360px;background:#ffffff;color:inherit}
 .ck-form input[type=email][aria-invalid="true"]{border-color:var(--down)}
 @media (max-width:960px){.f-top p a[href^="tel:"]{display:inline-flex;align-items:center;min-height:44px}}
 
-/* ---------- sources: "How the data flows", behind a click under the overview film ---------- */
+/* ---------- sources: "How the data flows", behind a click in #demo ---------- */
 .sources{overflow-x:clip}
 .sources .lead{margin-top:14px}
 .sources .flow{margin-top:clamp(32px,4vw,56px)}
@@ -478,7 +410,10 @@ html.lb-open{overflow:hidden}
 /* ---------- inner pages (shared header, footer and sections; added for the multi-page site) ---------- */
 .page-hero{padding-bottom:clamp(36px,4vw,56px)}
 .page-hero h1{max-width:13.42em}
-.page-hero .hero-grid.solo{grid-template-columns:minmax(0,1fr)}
+.hero-grid.solo{grid-template-columns:minmax(0,1fr)}
+/* home hero without the film (delta 4): one column, the H1 and lead a little wider */
+.hero:not(.page-hero) .solo h1{max-width:11.5em}
+.hero:not(.page-hero) .solo .lead{max-width:36em}
 .page-hero .solo .lead{max-width:39.96em}
 .crumbs{font-size:13.5px;color:var(--faint);margin-bottom:22px}
 .crumbs ol{display:flex;flex-wrap:wrap;gap:6px}
@@ -539,8 +474,6 @@ section:has(+ .related-s){padding-bottom:clamp(56px,6vw,80px) !important}
 @media (max-width:620px){
   /* phones: first sentence only (the rest is .ph-x); home portfolio cards without bullets */
   .ph-x{display:none}
-  /* the hero orbit ring crossed the secondary button */
-  .hero-fig .orbit{display:none}
   /* phones: a tighter section rhythm (same rhythm on every page) */
   :root{--pad:56px}
   .steps,.steps.s4{margin-top:40px;gap:32px}
@@ -596,8 +529,5 @@ section.tight{padding-top:clamp(24px,3vw,48px)}
 .step h3{grid-column:2;align-self:center;margin:0 0 10px}
 .step>h3+*{margin-top:4px}
 @media (max-width:860px){.step{padding-left:0}}
-/* rule 6: no glow under buttons or the play disc; rule 7: no glass on the Sound button or the lightbox scrim */
+/* rule 6: no glow under buttons */
 .btn-p{box-shadow:none}
-.fp-pp{box-shadow:none}
-.snd{background:#ffffff;-webkit-backdrop-filter:none;backdrop-filter:none}
-.lb::backdrop{-webkit-backdrop-filter:none;backdrop-filter:none}

@@ -2,7 +2,7 @@
 title: "How to choose an AI consultant in St. Louis | lumic"
 description: "How to choose an AI consultant in St. Louis: five questions about who builds it, where it runs, who approves it and who keeps it working."
 canonical: https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/
-last_updated: 2026-12-06
+last_updated: 2026-12-12
 ---
 
 # How to choose an AI consultant in St. Louis | lumic

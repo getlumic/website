@@ -2,7 +2,7 @@
 title: "Payroll journal entry automation | lumic"
 description: "An agent builds the payroll journal entry from your payroll reports, with accruals and reversals, checks each line and posts on the controller's click."
 canonical: https://get-lumic.com/services/payroll/
-last_updated: 2026-12-03
+last_updated: 2026-12-12
 ---
 
 # Payroll journal entry automation | lumic

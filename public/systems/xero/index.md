@@ -2,7 +2,7 @@
 title: "Xero automation with AI agents | lumic"
 description: "lumic works with Xero. An agent does one job in it, and a person approves before anything posts."
 canonical: https://get-lumic.com/systems/xero/
-last_updated: 2026-12-04
+last_updated: 2026-12-12
 ---
 
 # Xero automation with AI agents | lumic

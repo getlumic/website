@@ -2,7 +2,7 @@
 title: "Live ERP dashboards and reporting | lumic"
 description: "Sales and margin, receivables, purchasing, job costing and consolidated financials, read live from your ERP. Dashboards only read; nothing posts from them."
 canonical: https://get-lumic.com/services/dashboards-and-reporting/
-last_updated: 2026-12-02
+last_updated: 2026-12-12
 ---
 
 # Live ERP dashboards and reporting | lumic
@@ -103,18 +103,6 @@ Reads from: the same live data
 - A person approves each entry
 
 Clients are kept private; everything shown runs in production.
-
-## Watch each dashboard on its own.
-
-Short films of the dashboards lumic builds, with narration. Every figure is sample data.
-
-- [Receivables](https://get-lumic.com/video/demos/lumic-keynote-receivables.mp4)
-- [Sales](https://get-lumic.com/video/demos/lumic-keynote-sales.mp4)
-- [Purchasing](https://get-lumic.com/video/demos/lumic-keynote-purchasing.mp4)
-- [Financial](https://get-lumic.com/video/demos/lumic-keynote-financial.mp4)
-- [Ask your data (AI)](https://get-lumic.com/video/demos/lumic-keynote-connector.mp4)
-
-Each film opens on its own. Every figure is sample data.
 
 ## Dashboards only read. Agents do the work.
 

@@ -2,7 +2,7 @@
 title: "Business Central automation with AI agents | lumic"
 description: "lumic works with Microsoft Dynamics 365 Business Central. An agent does one job in it, and a person approves before anything posts."
 canonical: https://get-lumic.com/systems/business-central/
-last_updated: 2026-12-04
+last_updated: 2026-12-12
 ---
 
 # Business Central automation with AI agents | lumic

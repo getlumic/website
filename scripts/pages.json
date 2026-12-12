@@ -169,7 +169,6 @@
       "title": "Custom AI implementation for small and mid-size businesses",
       "description": "lumic's FDEs build custom AI into any process and any system, through an API or the screen, check every document's math and keep it all working.",
       "type": "WebPage",
-      "films": [],
       "h1": "Custom AI implementation that ends in working software.",
       "faq": [
         {
@@ -195,7 +194,6 @@
       "title": "Managed AI services: monitored and supported | lumic",
       "description": "The managed part is simple. lumic checks each agent every day and keeps the logs, then sends a report each month on how it went. Managed AI from $250 to $5,000 a month, depending on scope.",
       "type": "WebPage",
-      "films": [],
       "h1": "Managed AI services: lumic keeps it working.",
       "faq": [
         {
@@ -221,7 +219,6 @@
       "title": "lumic | AI consulting for businesses, St. Louis and remote",
       "description": "Hire lumic by the hour to see where AI fits your business, on a video call or in your office. Start with a free 20-minute call. A build is optional.",
       "type": "WebPage",
-      "films": [],
       "h1": "lumic does AI consulting by the hour, before you build anything.",
       "faq": [
         {
@@ -251,7 +248,6 @@
       "title": "Replace software licenses with custom software | lumic",
       "description": "lumic goes through the software you pay for with you. Some of it stays, and some gets rebuilt as custom software that costs less than the license.",
       "type": "WebPage",
-      "films": [],
       "main_service": true,
       "h1": "Replace the software licenses that cost more than the work they do.",
       "faq": [
@@ -289,7 +285,6 @@
       "title": "AI agent skills for business: jobs your AI installs | lumic",
       "description": "One paid job, packaged for the AI assistant your team uses: the written procedure, the tools it needs and the approval steps. A setup fee, then monthly.",
       "type": "WebPage",
-      "films": [],
       "h1": "One job, packaged for your AI to install.",
       "faq": [
         {
@@ -315,7 +310,6 @@
       "title": "AI consulting, custom builds and Managed AI | lumic",
       "description": "Consulting, training and evaluations, then custom AI builds that replace expensive licenses. Managed AI from $250 to $5,000 a month, depending on scope.",
       "type": "CollectionPage",
-      "films": [],
       "h1": "Consulting, custom builds and Managed AI."
     },
     {
@@ -326,9 +320,6 @@
       "title": "AI agent for accounts payable and PO matching | lumic",
       "description": "An AI agent reads each vendor bill from email, matches it to the PO and enters it once a person approves. AP automation as a service, live in weeks.",
       "type": "WebPage",
-      "films": [
-        "overview-film"
-      ],
       "parent": {
         "label": "Services",
         "href": "/services/"
@@ -365,7 +356,6 @@
       "title": "AI invoice-to-PO matching for accounts payable | lumic",
       "description": "An AI agent matches each vendor bill to its PO, flags price, quantity and duplicate-invoice issues, and a person approves before anything posts.",
       "type": "WebPage",
-      "films": [],
       "ancestors": [
         {
           "label": "Services",
@@ -405,7 +395,6 @@
       "title": "AR automation: cash application and collections | lumic",
       "description": "An AI agent for accounts receivable reads remittances and ACH detail, applies cash in your ERP and drafts collections emails. A person approves each.",
       "type": "WebPage",
-      "films": [],
       "faq": [
         {
           "q": "Can an agent handle dunning?",
@@ -424,8 +413,7 @@
       "purpose": "the payroll agent: builds the payroll journal entry from the provider's reports, checks every line, posted only on the controller's click",
       "title": "Payroll journal entry automation | lumic",
       "description": "An agent builds the payroll journal entry from your payroll reports, with accruals and reversals, checks each line and posts on the controller's click.",
-      "type": "WebPage",
-      "films": []
+      "type": "WebPage"
     },
     {
       "id": "month-end-close",
@@ -438,8 +426,7 @@
       "purpose": "the month-end agent: reads the period, prepares recurring entries, runs tie-outs; every entry unposted until the controller posts",
       "title": "Month-end close automation | lumic",
       "description": "An agent reads the month from your ERP, prepares the recurring entries and runs the tie-outs. Every entry lands unposted until the controller posts it.",
-      "type": "WebPage",
-      "films": []
+      "type": "WebPage"
     },
     {
       "id": "dashboards-and-reporting",
@@ -449,11 +436,10 @@
         "label": "Services",
         "href": "/services/"
       },
-      "purpose": "live dashboards read from the ERP; dashboards only read; the dashboard films",
+      "purpose": "live dashboards read from the ERP; dashboards only read",
       "title": "Live ERP dashboards and reporting | lumic",
       "description": "Sales and margin, receivables, purchasing, job costing and consolidated financials, read live from your ERP. Dashboards only read; nothing posts from them.",
       "type": "WebPage",
-      "films": [],
       "faq": [
         {
           "q": "Can a dashboard change the data?",
@@ -478,7 +464,6 @@
       "title": "AI order entry and sales order automation | lumic",
       "description": "AI order entry: an agent reads each purchase order and customer email, drafts the sales order and the reply, and a person checks and sends each one.",
       "type": "WebPage",
-      "films": [],
       "h1": "An order desk agent, with a person sending every reply.",
       "faq": [
         {
@@ -503,8 +488,7 @@
       "purpose": "every agent and dashboard lumic runs in production; clients kept private",
       "title": "Portfolio: AI agents and dashboards in production | lumic",
       "description": "Agents and live dashboards lumic built, running every day in production. Clients are kept private; everything shown runs in production.",
-      "type": "CollectionPage",
-      "films": []
+      "type": "CollectionPage"
     },
     {
       "id": "how-lumic-works",
@@ -513,8 +497,7 @@
       "purpose": "the method: FDEs, the four steps (free consultation, on-site day and written proposal, build, managed AI), how each agent is built and run, approvals and access, leadership",
       "title": "How lumic works: FDEs, approvals and data security | lumic",
       "description": "lumic's FDEs work on site, build one agent per job and keep it working. Each agent touches only its job, every action is logged, and a person approves.",
-      "type": "AboutPage",
-      "films": []
+      "type": "AboutPage"
     },
     {
       "id": "remote-ai-automation",
@@ -524,7 +507,6 @@
       "title": "Remote AI automation for small businesses | lumic",
       "description": "lumic builds AI agents for businesses anywhere in the United States. Your team records the work on screen, and a person approves each entry.",
       "type": "WebPage",
-      "films": [],
       "h1": "Remote AI automation for small and mid-size businesses.",
       "main_service": true,
       "faq": [
@@ -562,7 +544,6 @@
       "title": "Guardrails: approval, audit log, access and upkeep | lumic",
       "description": "A person approves every entry before it posts, every action is logged, and each agent reaches only what its job needs. The practices on every lumic agent.",
       "type": "WebPage",
-      "films": [],
       "h1": "Guardrails: gated by the people who know the work."
     },
     {
@@ -573,7 +554,6 @@
       "title": "Pricing: custom AI implementation and managed AI | lumic",
       "description": "Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope.",
       "type": "WebPage",
-      "films": [],
       "h1": "Pricing, in plain numbers."
     },
     {
@@ -584,7 +564,6 @@
       "title": "Custom AI for manufacturers: shop floor to books | lumic",
       "description": "Custom AI for manufacturers: production schedules, purchasing and POs, freight and vendor bills, job costing and month-end. A person approves each entry.",
       "type": "WebPage",
-      "films": [],
       "h1": "Custom AI for manufacturers, from the floor to the books."
     },
     {
@@ -595,7 +574,6 @@
       "title": "Custom AI for distributors: orders, purchasing, cash | lumic",
       "description": "Cash receipts keyed, collections drafted, and margin by customer, product and rep, live across companies. Each entry waits for a person's approval.",
       "type": "WebPage",
-      "films": [],
       "h1": "Custom AI for distributors, from the order desk to the books."
     },
     {
@@ -606,7 +584,6 @@
       "title": "Custom AI for service firms: inbox, billing, close | lumic",
       "description": "Custom AI for a service firm: the inbox, vendor bills, cash receipts, collections, payroll and month-end entries. A person approves each entry.",
       "type": "WebPage",
-      "films": [],
       "h1": "Custom AI for service firms, from the inbox to the books."
     },
     {
@@ -617,7 +594,6 @@
       "title": "St. Louis AI automation firm: custom AI, on site | lumic",
       "description": "lumic's St. Louis AI team works on site beside your people and builds custom AI into any process, in any system you run. Outside Greater St. Louis, lumic works remotely.",
       "type": "WebPage",
-      "films": [],
       "h1": "Forward Deployed Engineers in St. Louis. Custom AI, built on site.",
       "faq": [
         {
@@ -652,7 +628,6 @@
       "title": "AI consultant in St. Louis: AI consulting firm | lumic",
       "description": "AI consultant in St. Louis: lumic's FDEs come on site, build AI automation into the systems a business runs, and keep it working. Free consultation.",
       "type": "WebPage",
-      "films": [],
       "h1": "AI consultant in St. Louis: consulting and automation",
       "faq": [
         {
@@ -707,7 +682,6 @@
       "title": "AI automation in St. Louis: built on site | lumic",
       "description": "AI automation in St. Louis: lumic's FDEs come on site, build agents into the systems a business runs, and keep them working. A person approves each step.",
       "type": "WebPage",
-      "films": [],
       "h1": "AI automation in St. Louis, built on site",
       "main_service": true,
       "faq": [
@@ -748,7 +722,6 @@
       "title": "AI automation for Metro East businesses, on site | lumic",
       "description": "lumic's FDEs work on site across the Metro East, in Madison and St. Clair counties, building custom AI one process at a time. A person approves each entry.",
       "type": "WebPage",
-      "films": [],
       "h1": "AI automation for Metro East businesses, on site.",
       "faq": [
         {
@@ -769,7 +742,6 @@
       "title": "Forward Deployed Engineers (FDEs) in St. Louis | lumic",
       "description": "What a Forward Deployed Engineer does for a business, and how lumic's St. Louis FDEs work on site, build inside your systems and stay after launch.",
       "type": "WebPage",
-      "films": [],
       "h1": "Forward Deployed Engineers (FDEs) in St. Louis",
       "faq": [
         {
@@ -808,7 +780,6 @@
       "title": "FDEs for small and mid-size businesses | lumic",
       "description": "lumic's FDEs work on site, build custom AI, one process at a time inside the systems a business already runs, and stay to keep it working.",
       "type": "WebPage",
-      "films": [],
       "h1": "Forward Deployed Engineers for small and mid-size businesses.",
       "faq": [
         {
@@ -833,8 +804,7 @@
       "purpose": "common questions: FDEs, where the agent runs, access, approvals, time to go live, cost, area",
       "title": "FAQ: FDEs, AI agents and approvals | lumic",
       "description": "What an FDE is, where the agent runs, what it can touch, who approves its work, how long it takes to go live, and how lumic prices a job.",
-      "type": "WebPage",
-      "films": []
+      "type": "WebPage"
     },
     {
       "id": "systems",
@@ -845,7 +815,6 @@
       "title": "AI for ERP: agents for the ERP you already run | lumic",
       "description": "AI for ERP without replacing it. lumic builds AI agents that work with QuickBooks, NetSuite, Sage 100, Sage Intacct and more. A person approves each entry.",
       "type": "CollectionPage",
-      "films": [],
       "h1": "AI agents for the ERP and accounting systems your team already runs.",
       "main_service": true,
       "faq": [
@@ -885,7 +854,6 @@
       "title": "QuickBooks AP automation with AI agents | lumic",
       "description": "lumic works with QuickBooks Online and Desktop. An agent reads each vendor bill, matches the PO and enters the bill once a person approves.",
       "type": "WebPage",
-      "films": [],
       "faq": [
         {
           "q": "Does QuickBooks have AI agents?",
@@ -905,8 +873,7 @@
       "purpose": "capability page: lumic works with NetSuite; the jobs an agent does there; approval",
       "title": "NetSuite automation with AI agents | lumic",
       "description": "lumic works with NetSuite. An agent prepares vendor bills, cash receipts and close entries in NetSuite, and a person approves before anything posts.",
-      "type": "WebPage",
-      "films": []
+      "type": "WebPage"
     },
     {
       "id": "sage-100",
@@ -921,7 +888,6 @@
       "title": "AI for Sage 100: agents for AP, AR and month-end | lumic",
       "description": "lumic's AI agents work with Sage 100: vendor bills, PO receipts, cash receipts and month-end entries prepared in unposted batches. A person posts each.",
       "type": "WebPage",
-      "films": [],
       "h1": "AI agents and live dashboards that work with Sage 100.",
       "main_service": true,
       "about_software": "Sage 100",
@@ -967,7 +933,6 @@
       "title": "Sage 100 AP automation with an AI agent | lumic",
       "description": "An agent reads each vendor bill, matches it to the PO and prepares the invoice and receipt in Sage 100. A person reviews and posts.",
       "type": "WebPage",
-      "films": [],
       "h1": "Sage 100 AP automation, with a person posting every batch.",
       "faq": [
         {
@@ -1000,7 +965,6 @@
       "title": "Sage 100 AR automation with an AI agent | lumic",
       "description": "An agent reads remittances and ACH detail, prepares Sage 100 cash receipts for approval and drafts collections emails. A person approves and sends.",
       "type": "WebPage",
-      "films": [],
       "h1": "Sage 100 AR automation, with a person approving every receipt.",
       "faq": [
         {
@@ -1025,8 +989,7 @@
       "purpose": "capability page: lumic works with Sage Intacct; the jobs an agent does there; approval",
       "title": "Sage Intacct automation with AI agents | lumic",
       "description": "lumic works with Sage Intacct. An agent prepares bills, cash receipts and close entries in Intacct, and a person approves before anything posts.",
-      "type": "WebPage",
-      "films": []
+      "type": "WebPage"
     },
     {
       "id": "business-central",
@@ -1041,7 +1004,6 @@
       "title": "Business Central automation with AI agents | lumic",
       "description": "lumic works with Microsoft Dynamics 365 Business Central. An agent does one job in it, and a person approves before anything posts.",
       "type": "WebPage",
-      "films": [],
       "h1": "AI agents that work in Business Central.",
       "about_software": "Microsoft Dynamics 365 Business Central",
       "faq": [
@@ -1076,7 +1038,6 @@
       "title": "Acumatica automation with AI agents | lumic",
       "description": "lumic works with Acumatica. An agent does one job in it, and a person approves before anything posts.",
       "type": "WebPage",
-      "films": [],
       "h1": "AI agents that work in Acumatica.",
       "about_software": "Acumatica",
       "faq": [
@@ -1111,7 +1072,6 @@
       "title": "Xero automation with AI agents | lumic",
       "description": "lumic works with Xero. An agent does one job in it, and a person approves before anything posts.",
       "type": "WebPage",
-      "films": [],
       "h1": "AI agents that work in Xero.",
       "about_software": "Xero",
       "faq": [
@@ -1149,7 +1109,6 @@
       "title": "AI automation for an ERP with no API | lumic",
       "description": "Who can automate an ERP with no API? lumic builds AI agents that work through the screens your team uses. A person approves each entry before it posts.",
       "type": "WebPage",
-      "films": [],
       "h1": "AI automation for an ERP with no API.",
       "main_service": true,
       "faq": [
@@ -1183,8 +1142,7 @@
       "purpose": "the free checklist: ten month-end red flags service firms usually miss; PDF download",
       "title": "Month-End Red Flags Service Firms Usually Miss | lumic",
       "description": "Ten month-end mistakes in AP, billing, payroll and the close, on one page: a free checklist from lumic, with a PDF download.",
-      "type": "WebPage",
-      "films": []
+      "type": "WebPage"
     },
     {
       "id": "guide-implement-ai-small-business",
@@ -1194,7 +1152,6 @@
       "title": "How to implement AI in a small business: 6 steps | lumic",
       "description": "Six steps to implement AI in a small business: pick one job, watch it done by hand, build inside your systems, keep a person approving, keep it working.",
       "type": "WebPage",
-      "films": [],
       "h1": "How to implement AI in a small business, one job at a time."
     },
     {
@@ -1205,7 +1162,6 @@
       "title": "AI agents for accounting: what they do, how to start | lumic",
       "description": "What an AI agent for accounting does: vendor bills, cash receipts, payroll entries and month-end, prepared in your systems for a person to approve.",
       "type": "WebPage",
-      "films": [],
       "h1": "AI agents for accounting: what they do, and how to start."
     },
     {
@@ -1216,7 +1172,6 @@
       "title": "How to choose an AI implementation partner | lumic",
       "description": "A buyer's checklist for an AI implementation partner: on site or remote, who approves, what upkeep covers, published prices, ownership and the proposal.",
       "type": "WebPage",
-      "films": [],
       "h1": "How to choose an AI implementation partner."
     },
     {
@@ -1227,7 +1182,6 @@
       "title": "What to automate first in a St. Louis business | lumic",
       "description": "What to automate first: pick the job that repeats, follows rules and moves between systems. Four tests, six common jobs, and how lumic's FDEs choose.",
       "type": "WebPage",
-      "films": [],
       "h1": "What to automate first in a St. Louis business",
       "faq": [
         {
@@ -1252,7 +1206,6 @@
       "title": "How to choose an AI consultant in St. Louis | lumic",
       "description": "How to choose an AI consultant in St. Louis: five questions about who builds it, where it runs, who approves it and who keeps it working.",
       "type": "WebPage",
-      "films": [],
       "h1": "How to choose an AI consultant in St. Louis",
       "faq": [
         {
@@ -1277,7 +1230,6 @@
       "title": "How much does AI consulting cost in St. Louis? | lumic",
       "description": "AI consulting in St. Louis: Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope.",
       "type": "WebPage",
-      "films": [],
       "h1": "How much does AI consulting cost in St. Louis?",
       "faq": [
         {
