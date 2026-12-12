@@ -272,7 +272,7 @@ Bring one recurring task. If you send your software list, the written review of 
 
 ### AI consultation
 
-Paid work starts when you book a working session by the hour or an on-site day.
+Find out which parts of the job to automate and what to leave alone. Working sessions are billed by the hour.
 
 - [Hourly consulting](https://get-lumic.com/ai-consulting/)
 
@@ -859,7 +859,7 @@ If something should be rebuilt, the written proposal puts the build cost beside 
 
 - [Start with consulting by the hour](https://get-lumic.com/ai-consulting/)
 
-## Which tools get replaced
+## Replacing expensive software licenses with custom solutions.
 
 Good candidates are add-on modules, per-seat subscriptions and single-purpose tools your team only half uses. Your ERP or accounting system stays where it is. The custom software works with whatever you already run: [systems lumic works with](https://get-lumic.com/systems/).
 
@@ -868,7 +868,7 @@ Good candidates are add-on modules, per-seat subscriptions and single-purpose to
 
 ## When is it cheaper to keep a license?
 
-If three people use a twelve-seat license, cutting seats may be enough. If the only feature you need is one report, lumic can build it in your ERP.
+lumic is disrupting bloated legacy software. If three people use a twelve-seat license, cutting seats may be enough. If the only feature you need is one report, lumic can build it in your ERP.
 
 ## How it works
 
@@ -3603,7 +3603,7 @@ One job that people do by hand, and someone who can say what a correct result lo
 
 See the work, then meet the team.
 
-Watch the AP agent read, match and enter a vendor bill on the [AP automation](https://get-lumic.com/services/ap-automation/) page, or see every agent and dashboard in the [portfolio](https://get-lumic.com/portfolio/).
+See how the AP agent handles a vendor bill on the [AP automation](https://get-lumic.com/services/ap-automation/) page, or browse the other agents and dashboards in the [portfolio](https://get-lumic.com/portfolio/).
 
 ## Related
 

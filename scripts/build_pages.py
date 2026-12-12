@@ -139,7 +139,7 @@ FOUR_STEPS = f"""<ol class="steps s4 rv">
 HOME_LADDER = f"""<ol class="steps s4">
       <li class="step"><h3>Free 20&#8209;minute call</h3><p>Bring one recurring task. If you send your software list, the written review of what to keep, cut or replace is free.</p>
         <a class="more-link" href="/software-license-replacement/#audit">What the review covers →</a></li>
-      <li class="step"><h3>AI consultation</h3><p>Paid work starts when you book a working session by the hour or an on-site day.</p>
+      <li class="step"><h3>AI consultation</h3><p>Find out which parts of the job to automate and what to leave alone. Working sessions are billed by the hour.</p>
         <a class="more-link" href="/ai-consulting/">Hourly consulting →</a></li>
       <li class="step"><h3>On-site review</h3><p>An engineer spends a day working alongside your team.</p><p><strong>{PRICE_ONSITE}</strong></p>
         <a class="more-link" href="/ai-consulting/">On-site consulting →</a></li>

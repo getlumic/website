@@ -137,6 +137,8 @@ NAV_LABELS = ["Consulting", "License replacement", "Services", "Managed AI", "Ho
 HOME_LADDER_H2 = "How to start with lumic"
 LADDER = ["Free 20-minute call", "AI consultation", "On-site review", "Build and support"]
 STEP_LINKS = ["/software-license-replacement/#audit", "/ai-consulting/", "/ai-consulting/", "/ai-implementation/"]
+# Christian's two license lines stay on the dedicated page. The homepage leads with AI.
+HOOKS = ["lumic is disrupting bloated legacy software.", "Replacing expensive software licenses with custom solutions."]
 # The free written review and the paid working session must be clearly distinguished.
 REVIEW_TERMS = ["The 20-minute call and written review of your software list are free.",
                 "Paid work starts when you book a working session by the hour or an on-site day."]
@@ -591,6 +593,7 @@ def check_pages(b):
     pg.goto(BASE + SLR, wait_until="load")
     ctext = norm(pg.evaluate(OPEN_DETAILS_TEXT))
     pg.close()
+    fails += [f"{SLR}: hook {x!r} missing" for x in HOOKS if x not in ctext]
     fails += [f"{SLR}: review term {x!r} missing" for x in REVIEW_TERMS if x.lower() not in ctext.lower()]
     shtml = fetch(BASE + SLR)[1]
     if any("offers" in g for blk in ld_blocks(shtml) if isinstance(blk, dict) for g in blk.get("@graph", [])
@@ -625,6 +628,8 @@ def check_pages(b):
             fails.append(f"{where}: og:url does not match the canonical")
         if f"<title>{p['title']}</title>" not in html.replace("&#x27;", "'").replace("&amp;", "&"):
             fails.append(f"{where}: title does not match pages.json")
+        if p["path"] == "/st-louis/" and "Watch the AP agent" in html:
+            fails.append("/st-louis/: stale invitation to watch the removed AP film")
         types = [g.get("@type") for blk in ld_blocks(html) if isinstance(blk, dict) for g in blk.get("@graph", [])]
         if "BreadcrumbList" not in types:
             fails.append(f"{where}: no BreadcrumbList JSON-LD")

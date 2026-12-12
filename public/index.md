@@ -61,7 +61,7 @@ Bring one recurring task. If you send your software list, the written review of 
 
 ### AI consultation
 
-Paid work starts when you book a working session by the hour or an on-site day.
+Find out which parts of the job to automate and what to leave alone. Working sessions are billed by the hour.
 
 - [Hourly consulting](https://get-lumic.com/ai-consulting/)
 

@@ -92,7 +92,7 @@ One job that people do by hand, and someone who can say what a correct result lo
 
 See the work, then meet the team.
 
-Watch the AP agent read, match and enter a vendor bill on the [AP automation](https://get-lumic.com/services/ap-automation/) page, or see every agent and dashboard in the [portfolio](https://get-lumic.com/portfolio/).
+See how the AP agent handles a vendor bill on the [AP automation](https://get-lumic.com/services/ap-automation/) page, or browse the other agents and dashboards in the [portfolio](https://get-lumic.com/portfolio/).
 
 ## Related
 

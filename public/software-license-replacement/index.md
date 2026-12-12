@@ -29,7 +29,7 @@ If something should be rebuilt, the written proposal puts the build cost beside 
 
 - [Start with consulting by the hour](https://get-lumic.com/ai-consulting/)
 
-## Which tools get replaced
+## Replacing expensive software licenses with custom solutions.
 
 Good candidates are add-on modules, per-seat subscriptions and single-purpose tools your team only half uses. Your ERP or accounting system stays where it is. The custom software works with whatever you already run: [systems lumic works with](https://get-lumic.com/systems/).
 
@@ -38,7 +38,7 @@ Good candidates are add-on modules, per-seat subscriptions and single-purpose to
 
 ## When is it cheaper to keep a license?
 
-If three people use a twelve-seat license, cutting seats may be enough. If the only feature you need is one report, lumic can build it in your ERP.
+lumic is disrupting bloated legacy software. If three people use a twelve-seat license, cutting seats may be enough. If the only feature you need is one report, lumic can build it in your ERP.
 
 ## How it works
 
