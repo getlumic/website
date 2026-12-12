@@ -220,6 +220,8 @@ def main():
     io.open(src.parent / "index.md", "w", encoding="utf-8", newline="\n").write(md)
 
     full = f"{llms}\n\n---\n\n# Full site copy\n\n" + "\n\n---\n\n".join(copies)
+    # R1 P2 (2026-12-12): leave the off-message "Build-and-ghost consultants" row out of the full-site copy for AI agents.
+    full = "".join(l for l in full.splitlines(keepends=True) if "Build-and-ghost consultants" not in l)
     io.open(PUB / "llms-full.txt", "w", encoding="utf-8", newline="\n").write(full)
     print("llms-full.txt", len(full), "chars")
 
