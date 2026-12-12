@@ -65,14 +65,27 @@
    "founder": [
     {
      "@type": "Person",
+     "@id": "https://get-lumic.com/how-lumic-works/#christian-gonzenbach",
      "name": "Christian Gonzenbach",
      "jobTitle": "Forward Deployed Engineer",
+     "description": "Finance trained. Designed the AP, payroll and month-end agents lumic builds, and reviews their work before it goes live.",
+     "image": "https://get-lumic.com/img/founders/christian.jpg",
+     "worksFor": {
+      "@id": "https://get-lumic.com/#org"
+     },
      "sameAs": "https://www.linkedin.com/in/christian-gonzenbach/"
     },
     {
      "@type": "Person",
+     "@id": "https://get-lumic.com/how-lumic-works/#joshua-wittenauer",
      "name": "Joshua Wittenauer",
      "jobTitle": "Forward Deployed Engineer",
+     "honorificSuffix": "CFP®",
+     "description": "CFP®, corporate-finance trained. Leads lumic's AI-agent work and how each agent handles client data.",
+     "image": "https://get-lumic.com/img/founders/josh.jpg",
+     "worksFor": {
+      "@id": "https://get-lumic.com/#org"
+     },
      "sameAs": "https://www.linkedin.com/in/joshua-wittenauer-890339191/"
     }
    ],
@@ -455,7 +468,7 @@
    "@id": "https://get-lumic.com/#webpage",
    "url": "https://get-lumic.com/",
    "name": "lumic | AI consulting and custom software, St. Louis",
-   "description": "lumic is a St. Louis AI consulting firm. It replaces pricey software licenses with custom software and automates order desk and AP work in your ERP. You can start with a free stack evaluation.",
+   "description": "lumic is a St. Louis AI consulting and forward-deployed engineering firm. Get a free software review, replace costly add-ons and automate work in your ERP.",
    "inLanguage": "en",
    "about": {
     "@id": "https://get-lumic.com/#org"

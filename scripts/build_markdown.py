@@ -143,7 +143,7 @@ def main():
     llms_path = PUB / "llms.txt"
     llms = io.open(llms_path, encoding="utf-8").read()
     # llms.txt "## Pages": generated from pages.json (the rest of llms.txt is hand-written)
-    pages_md = ["## Pages", f"- [Home]({SITE}/): the two things lumic builds (software license replacement, AI workflow automation), how to start (free stack evaluation, talk, learn, build) with the two price lines, systems lumic works with ([markdown]({SITE}/index.md))"]
+    pages_md = ["## Pages", f"- [Home]({SITE}/): St. Louis AI consulting, workflow automation, software license replacement, engagement options and pricing, supported systems and founders ([markdown]({SITE}/index.md))"]
     pages_md += [f"- [{p['crumb']}]({SITE}{p['path']}): {p['purpose']} ([markdown]({SITE}{p['path']}index.md))" for p in cfg["pages"]]
     pages_md += [f"- [Full site copy for AI agents]({SITE}/llms-full.txt)", f"- [Privacy]({SITE}/privacy/)"]
     llms, n = re.subn(r"## Pages\n.*\Z", lambda m: "\n".join(pages_md) + "\n", llms, flags=re.S)

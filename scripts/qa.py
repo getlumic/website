@@ -138,9 +138,9 @@ TAGLINE = "Replacing expensive software licenses with custom solutions."
 NAV_LABELS = ["Consulting", "License replacement", "Services", "Managed AI", "How lumic works", "Pricing", "St. Louis"]
 # Home ladder (lumic Ops delta 3): four rungs under the hero, each with its first link (the shared four steps elsewhere are unchanged)
 HOME_LADDER_H2 = "How to start with lumic"
-LADDER = ["Free stack evaluation", "Talk", "Learn", "Build"]
+LADDER = ["Free stack evaluation", "AI consultation", "On-site review", "Build and support"]
 STEP_LINKS = ["/software-license-replacement/#audit", "/ai-consulting/", "/ai-consulting/", "/ai-implementation/"]
-# Both hooks on home and the license page (Christian 2026-12-12; the hook in its scored sentence form, the other as the tagline)
+# The license page retains its original hooks. Home opens with a plain definition of the firm.
 HOOKS = ["lumic is disrupting bloated legacy software.", "Replacing expensive software licenses with custom solutions."]
 SLR = "/software-license-replacement/"
 # Free stack evaluation: the main low-friction CTA on these pages, body word for word, the booking link labelled as approved.
@@ -149,19 +149,17 @@ EVAL_PATHS = ["/ai-consulting/", SLR]
 EVAL_BODY = ("Send lumic the software and licenses your team pays for. You get a written review back of what to keep, "
              "what to cut and what to replace, and some of it will be to keep.")
 EVAL_BUTTON = "Book a free stack evaluation"
-# Home, five sections (2026-12-12 cut): hero (H1 + the hook as its lead + two booking buttons), the two build pillars, the
-# ladder, the systems band, the closing line. Word for word where approved; no FAQ, no FAQPage.
-HOME_SECTIONS = ["top", "builds", "services", "systems", "start"]
-HOME_BUTTONS = ["Book a free stack evaluation", "Book a call"]
-HOME_SYSTEMS = ("lumic works with the systems your team already runs. It's based in St. Louis, on site across Greater St. Louis and "
-                "remote anywhere in the United States.")
-HOME_CLOSE = "Start with the free stack evaluation. If nothing's worth replacing, lumic will tell you that too."
-HOME_PILLARS = ["Replacing expensive software licenses with custom solutions",
-                "If you're paying every year for an add-on or a pile of seats nobody really uses, lumic can build a custom tool that does the same job.",
+# Home: the short page plus the founders, immediately before the footer.
+HOME_SECTIONS = ["top", "builds", "services", "systems", "start", "founders"]
+HOME_BUTTONS = [[EVAL_BUTTON, CAL], ["How to start", "#services"]]
+HOME_SYSTEMS = "Engineers work on site in Greater St. Louis and remotely anywhere in the United States."
+HOME_CLOSE = "Bring your software list to a free 20-minute call."
+HOME_PILLARS = ["Software license replacement",
+                "If you renew an entire software package for one report, lumic can build that report directly into your accounting system.",
                 "AI workflow automation",
-                "lumic also automates the repetitive back-office work, like order entry and vendor bills, inside the ERP you already run. Someone on your team still signs off before anything posts."]
-HOME_HOOK = ("lumic is disrupting bloated legacy software. Replacing expensive software licenses with custom solutions sounds big, but it "
-             "usually starts with one add-on nobody likes paying for.")
+                "When a customer emails a purchase order, AI drafts the sales order in your ERP. Your team checks it before it posts."]
+HOME_HOOK = ("lumic is a St. Louis AI consulting and forward-deployed engineering firm. Its engineers work alongside your team "
+             "to find software you can drop and jobs you can automate.")
 # No hourly figure anywhere until Christian sets the rate (plan section 0.5)
 HOURLY_FIGURE = r"\$\s?\d[\d,]*(?:\.\d+)?\s*(?:/|an?|per)\s*(?:hr|hour)\b"
 # A schema price is a starting price only (minPrice or "starting" wording); never a fixed "price" field
@@ -503,7 +501,7 @@ def check_faq_rules(b):
 def check_pages(b):
     fails = check_phase5(b) + check_geo(b) + check_faq_rules(b)
     local = re.match(r"https?://(127\.0\.0\.1|localhost)", BASE) is not None
-    # home: JSON-LD parses, voice and size rules, and its FAQPage covers exactly the questions it shows
+    # Home: JSON-LD, voice and size rules, consulting options and founders.
     st, home = fetch(BASE + "/")
     pg = b.new_page(viewport={"width": 1440, "height": 900})
     pg.goto(BASE + "/", wait_until="load")
@@ -539,7 +537,17 @@ def check_pages(b):
     if not any(g.get("@id") == SITE + "/#webpage" and re.fullmatch(r"\d{4}-\d\d-\d\d", g.get("dateModified", ""))
                for blk in ld_blocks(home) if isinstance(blk, dict) for g in blk.get("@graph", [])):
         fails.append("home: no WebPage node with a build-stamped dateModified")
-    fails += [f"home: hook {x!r} not shown word for word" for x in HOOKS if x.lower() not in norm(text).lower()]
+    # Check visible profiles against the same Person records as the leadership page.
+    profiles = pg.evaluate("""[...document.querySelectorAll('#founders article')].map(card => [
+        card.querySelector('h3')?.textContent, card.querySelector('img')?.getAttribute('src'),
+        card.querySelector('a')?.href])""")
+    people = orgs[0].get("founder", []) if orgs else []
+    if [p.get("name") for p in people] != ["Christian Gonzenbach", "Joshua Wittenauer"]:
+        fails.append("home: founder names missing from Organization schema")
+    expected = [[p.get("name", "") + (", " + p["honorificSuffix"] if p.get("honorificSuffix") else ""),
+                 p.get("image", "").removeprefix(SITE), p.get("sameAs")] for p in people]
+    if profiles != expected:
+        fails.append(f"home: visible founders {profiles} do not match schema {expected}")
     if [n["label"] for n in CFG["nav"]] != NAV_LABELS:
         fails.append(f"pages.json nav {[n['label'] for n in CFG['nav']]}, want {NAV_LABELS}")
     navl = pg.evaluate("[...document.querySelectorAll('header.nav nav li a')].map(a => a.textContent.trim())")
@@ -550,13 +558,16 @@ def check_pages(b):
         fails.append(f"home: ladder {steps}, want {LADDER} linking {STEP_LINKS}")
     if HOME_LADDER_H2 not in home:
         fails.append(f"home: ladder heading {HOME_LADDER_H2!r} missing")
-    # the five sections, in order, and nothing else; the hero's two buttons go to the booking page
+    offers = pg.evaluate("[...document.querySelectorAll('#builds h3')].map(h => h.textContent.trim())")
+    if offers != ["AI workflow automation", "Software license replacement"]:
+        fails.append(f"home: expected AI automation first, then software license replacement, got {offers}")
+    # Verify both the booking link and the internal link to the engagement options.
     secs = pg.evaluate("[...document.querySelectorAll('main > section')].map(s => s.id)")
     if secs != HOME_SECTIONS:
         fails.append(f"home: sections {secs}, want {HOME_SECTIONS}")
-    hero = pg.evaluate("[...document.querySelectorAll('#top .cta a')].map(a => [a.textContent.trim(), a.href])")
-    if [x[0] for x in hero] != HOME_BUTTONS or any(x[1] != CAL for x in hero):
-        fails.append(f"home: hero buttons {hero}, want {HOME_BUTTONS} to {CAL}")
+    hero = pg.evaluate("[...document.querySelectorAll('#top .cta a')].map(a => [a.textContent.trim(), a.getAttribute('href')])")
+    if hero != HOME_BUTTONS:
+        fails.append(f"home: hero links {hero}, want {HOME_BUTTONS}")
     lead = re.sub(r"\s+", " ", norm(pg.evaluate("(e => e ? e.innerText : '')(document.querySelector('#top .lead'))")))
     if lead != HOME_HOOK:
         fails.append(f"home: hero lead {lead!r}, want the hook word for word")

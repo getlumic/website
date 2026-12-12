@@ -299,9 +299,6 @@ footer{padding:56px 0 44px}
 .page-hero{padding-bottom:clamp(36px,4vw,56px)}
 .page-hero h1{max-width:13.42em}
 .hero-grid.solo{grid-template-columns:minmax(0,1fr)}
-/* home hero: one column, the H1 and lead a little wider */
-.hero:not(.page-hero) .solo h1{max-width:11.5em}
-.hero:not(.page-hero) .solo .lead{max-width:36em}
 .page-hero .solo .lead{max-width:39.96em}
 .crumbs{font-size:13.5px;color:var(--faint);margin-bottom:22px}
 .crumbs ol{display:flex;flex-wrap:wrap;gap:6px}
@@ -416,28 +413,3 @@ section.tight{padding-top:clamp(24px,3vw,48px)}
 @media (max-width:860px){.step{padding-left:0}}
 /* rule 6: no glow under buttons */
 .btn-p{box-shadow:none}
-
-/* ---------- home: five short sections (2026-12-12) ---------- */
-/* one row of small links (pillar cards, the systems band); each link keeps its 44px tap target on phones */
-.link-row{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:4px 28px}
-.link-row .more-link{margin-top:0}
-.home-pillars{padding-top:0;padding-bottom:calc(var(--pad) * .75)}
-.home-pillars .pgrid{margin-top:0}
-.home-pillars .pf p{max-width:31em}
-.how > .wrap > h2{margin-bottom:0}
-.home-sys .runs{margin-top:36px}
-.home-sys .runs li{border-radius:10px;box-shadow:none}
-.home-sys .link-row{margin-top:32px}
-.home-close{background:var(--bg);border-top:var(--hair);padding:calc(var(--pad) * .75) 0}
-.close-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 48px}
-.close-in .lead{max-width:30em;margin:0;color:var(--text-strong)}
-.close-in .cta{margin-top:0}
-@media (max-width:620px){
-  .link-row{gap:0 24px}
-  .close-in .cta,.close-in .cta .btn{width:100%}
-}
-.pf ul.link-row{display:flex;gap:4px 28px;margin-top:auto;padding-top:22px}
-.pf .link-row li{display:block}
-.pf .link-row li::before{content:none}
-/* the ladder labels on one line at four columns, so the four bodies start on one baseline */
-@media (min-width:1061px){#services .steps.s4 .step h3{font-size:19px;white-space:nowrap}}

@@ -150,7 +150,7 @@ On site in Greater St. Louis: St. Louis City, St. Louis County, St. Charles Coun
 Book a free 20-minute call. After that, lumic consults by the hour on a video call or on site, and writes a proposal if anything should be built. Contact: hello@get-lumic.com or (618) 979-6837
 
 ## Pages
-- [Home](https://get-lumic.com/): the two things lumic builds (software license replacement, AI workflow automation), how to start (free stack evaluation, talk, learn, build) with the two price lines, systems lumic works with ([markdown](https://get-lumic.com/index.md))
+- [Home](https://get-lumic.com/): St. Louis AI consulting, workflow automation, software license replacement, engagement options and pricing, supported systems and founders ([markdown](https://get-lumic.com/index.md))
 - [AI implementation](https://get-lumic.com/ai-implementation/): custom AI implementation for small and mid-size businesses: what lumic implements (agents, workflow automation, system connections, live dashboards, workflow redesign), the four steps, proof, approval, starting prices; any process, any system: math checks, API or screen, two systems in one job, beyond the books, the action log ([markdown](https://get-lumic.com/ai-implementation/index.md))
 - [Managed AI](https://get-lumic.com/managed-ai/): managed AI services on a monthly retainer: what the retainer covers, why AI needs upkeep, pause or revoke any time, starting prices; what upkeep covers: night releases with rollback, a watchdog on every app, feedback and Updates in every dashboard, a ticketed support desk; on site across Greater St. Louis ([markdown](https://get-lumic.com/managed-ai/index.md))
 - [AI consulting](https://get-lumic.com/ai-consulting/): You can hire lumic by the hour for an evaluation, working sessions or team training, on a video call or on site, and you don't have to buy a build after. lumic goes through the software a business pays for, keeps what earns its price, and rebuilds the rest as custom software. ([markdown](https://get-lumic.com/ai-consulting/index.md))
@@ -206,70 +206,70 @@ Book a free 20-minute call. After that, lumic consults by the hour on a video ca
 
 ---
 title: "lumic | AI consulting and custom software, St. Louis"
-description: "lumic is a St. Louis AI consulting firm. It replaces pricey software licenses with custom software and automates order desk and AP work in your ERP. You can start with a free stack evaluation."
+description: "lumic is a St. Louis AI consulting and forward-deployed engineering firm. Get a free software review, replace costly add-ons and automate work in your ERP."
 canonical: https://get-lumic.com/
 last_updated: 2026-12-12
 ---
 
 # lumic | AI consulting and custom software, St. Louis
 
-> lumic is a St. Louis AI consulting firm. It replaces pricey software licenses with custom software and automates order desk and AP work in your ERP. You can start with a free stack evaluation.
+> lumic is a St. Louis AI consulting and forward-deployed engineering firm. Get a free software review, replace costly add-ons and automate work in your ERP.
 
 Source: https://get-lumic.com/ | Contact: hello@get-lumic.com or (618) 979-6837
 
 # Custom AI, built into your business and kept working.
 
-lumic is disrupting bloated legacy software. Replacing expensive software licenses with custom solutions sounds big, but it usually starts with one add-on nobody likes paying for.
+lumic is a St. Louis AI consulting and forward-deployed engineering firm. Its engineers work alongside your team to find software you can drop and jobs you can automate.
 
-[Book a free stack evaluation](https://cal.com/lumic/20-minute-call) [Book a call](https://cal.com/lumic/20-minute-call)
+[Book a free stack evaluation](https://cal.com/lumic/20-minute-call) How to start
 
 ## What lumic builds
 
-### Replacing expensive software licenses with custom solutions
-
-If you’re paying every year for an add-on or a pile of seats nobody really uses, lumic can build a custom tool that does the same job.
-
-- [Software license replacement](https://get-lumic.com/software-license-replacement/)
-
 ### AI workflow automation
 
-lumic also automates the repetitive back-office work, like order entry and vendor bills, inside the ERP you already run. Someone on your team still signs off before anything posts.
+When a customer emails a purchase order, AI drafts the sales order in your ERP. Your team checks it before it posts.
 
-- [Services](https://get-lumic.com/services/)
-- [Systems](https://get-lumic.com/systems/)
-- [Managed AI](https://get-lumic.com/managed-ai/)
+[Services](https://get-lumic.com/services/) [Systems](https://get-lumic.com/systems/) [Managed AI](https://get-lumic.com/managed-ai/)
+
+### Software license replacement
+
+If you renew an entire software package for one report, lumic can build that report directly into your accounting system.
+
+[What to replace](https://get-lumic.com/software-license-replacement/)
 
 ## How to start with lumic
 
 ### Free stack evaluation
 
-Send over the software you pay for. You get back a short written review of what to keep, cut or replace.
+Send a list of paid tools. Get a written review of what to keep, cut or replace.
 
-- [What you get back](https://get-lumic.com/software-license-replacement/#audit)
+- [What the review covers](https://get-lumic.com/software-license-replacement/#audit)
 
-### Talk
+### AI consultation
 
-Not sure what AI can do for the business? Grab an hour on video and ask.
+Walk through one job on a video call. An engineer helps you decide where AI would save time.
 
-- [AI consulting](https://get-lumic.com/ai-consulting/)
+- [Hourly consulting](https://get-lumic.com/ai-consulting/)
 
-### Learn
+### On-site review
 
-Want it in person? Have an engineer spend a day in your office, working alongside your team.
+An engineer spends a day working alongside your team.
 
 On-site work $1,500/day, credited toward phase one.
 
-- [AI consulting](https://get-lumic.com/ai-consulting/)
+- [On-site consulting](https://get-lumic.com/ai-consulting/)
 
-### Build
+### Build and support
 
-Once you know what to replace, lumic builds it and keeps it running. Managed AI runs $250 to $5,000 a month, depending on scope.
+lumic builds the software and keeps it running.
 
-- [Custom builds](https://get-lumic.com/ai-implementation/) [Managed AI](https://get-lumic.com/managed-ai/)
+Managed AI runs $250 to $5,000 a month, depending on scope.
+
+[Custom builds](https://get-lumic.com/ai-implementation/) [Managed AI](https://get-lumic.com/managed-ai/)
 
 ## Systems lumic works with
 
-lumic works with the systems your team already runs. It’s based in St. Louis, on site across Greater St. Louis and remote anywhere in the United States.
+Engineers work on site in Greater St. Louis and remotely anywhere in the United States.
 
 - QuickBooks Online
 - QuickBooks Desktop
@@ -294,9 +294,27 @@ lumic works with the systems your team already runs. It’s based in St. Louis, 
 - Google Workspace
 - Shopify
 
-Start with the free stack evaluation. If nothing’s worth replacing, lumic will tell you that too.
+[Portfolio](https://get-lumic.com/portfolio/) [Pricing](https://get-lumic.com/pricing/) [St. Louis AI consulting](https://get-lumic.com/st-louis/ai-consulting/) [FAQ](https://get-lumic.com/faq/)
+
+## What’s up for renewal?
+
+Bring your software list to a free 20‑minute call.
 
 [Book a free stack evaluation](https://cal.com/lumic/20-minute-call)
+
+## Meet the founders
+
+### Christian Gonzenbach
+
+Christian designed lumic’s accounts payable, payroll and month-end agents. He reviews their work before they go live.
+
+[LinkedIn](https://www.linkedin.com/in/christian-gonzenbach/)
+
+### Joshua Wittenauer, CFP®
+
+Joshua trained in corporate finance. He leads development of lumic’s AI agents and oversees how they handle client data.
+
+[LinkedIn](https://www.linkedin.com/in/joshua-wittenauer-890339191/)
 
 Questions and answers: https://get-lumic.com/faq/
 

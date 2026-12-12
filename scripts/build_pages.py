@@ -136,15 +136,16 @@ FOUR_STEPS = f"""<ol class="steps s4 rv">
       <li class="step"><h3>The build.</h3><p>lumic builds custom replacements for the software licenses that cost too much, and works with the systems you run.<span class="ph-x"> lumic also builds the agents, automations and dashboards inside your systems and sets up the approval step. Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.</span></p><p style="margin-top:10px"><strong>Priced in the written proposal.</strong></p><a class="founder-link" {_STEP_LINK} href="/software-license-replacement/">Replacing software licenses →</a><a class="founder-link" style="margin-top:6px" href="/ai-implementation/">Custom builds →</a></li>
       <li class="step"><h3>Managed AI.</h3><p>lumic checks the software every day and sends a report each month, under Managed AI.<span class="ph-x"> lumic keeps the logs and uses them to improve the agent. It fixes anything that breaks and upgrades it when better models come out. A person on your team approves what matters.</span></p><p style="margin-top:10px"><strong>{PRICE_AGENTS}</strong></p><a class="founder-link" {_STEP_LINK} href="/managed-ai/">Managed AI →</a></li>
     </ol>"""
-# Home only (lumic Ops delta 3, 2026-12-12): the four-rung ladder directly under the hero, merged into the home funnel it
-# duplicated. Rung text is lumic Ops's voice-gated line, split at each colon (label as the h3, the rest as the body). The two
-# home price lines ride on the rungs they price: the day in the office, and Managed AI.
-HOME_LADDER = f"""<ol class="steps s4 rv">
-      <li class="track" aria-hidden="true"><i></i></li>
-      <li class="step"><h3>Free stack evaluation</h3><p>Send over the software you pay for. You get back a short written review of what to keep, cut or replace.</p><a class="founder-link" {_STEP_LINK} href="/software-license-replacement/#audit">What you get back →</a></li>
-      <li class="step"><h3>Talk</h3><p>Not sure what AI can do for the business? Grab an hour on video and ask.</p><a class="founder-link" {_STEP_LINK} href="/ai-consulting/">AI consulting →</a></li>
-      <li class="step"><h3>Learn</h3><p>Want it in person? Have an engineer spend a day in your office, working alongside your team.</p><p style="margin-top:10px"><strong>{PRICE_ONSITE}</strong></p><a class="founder-link" {_STEP_LINK} href="/ai-consulting/">AI consulting →</a></li>
-      <li class="step"><h3>Build</h3><p>Once you know what to replace, lumic builds it and keeps it running. <strong>{PRICE_AGENTS.replace("Managed AI from", "Managed AI runs", 1)}</strong></p><a class="founder-link" {_STEP_LINK} href="/ai-implementation/">Custom builds →</a><a class="founder-link" style="margin-top:6px" href="/managed-ai/">Managed AI →</a></li>
+# The shorter home version keeps the approved day rate and managed range beside the relevant service.
+HOME_LADDER = f"""<ol class="steps s4">
+      <li class="step"><h3>Free stack evaluation</h3><p>Send a list of paid tools. Get a written review of what to keep, cut or replace.</p>
+        <a class="more-link" href="/software-license-replacement/#audit">What the review covers →</a></li>
+      <li class="step"><h3>AI consultation</h3><p>Walk through one job on a video call. An engineer helps you decide where AI would save time.</p>
+        <a class="more-link" href="/ai-consulting/">Hourly consulting →</a></li>
+      <li class="step"><h3>On-site review</h3><p>An engineer spends a day working alongside your team.</p><p><strong>{PRICE_ONSITE}</strong></p>
+        <a class="more-link" href="/ai-consulting/">On-site consulting →</a></li>
+      <li class="step"><h3>Build and support</h3><p>lumic builds the software and keeps it running.</p><p><strong>{PRICE_AGENTS.replace("Managed AI from", "Managed AI runs", 1)}</strong></p>
+        <div class="link-row"><a class="more-link" href="/ai-implementation/">Custom builds →</a><a class="more-link" href="/managed-ai/">Managed AI →</a></div></li>
     </ol>"""
 # The same four steps with their price lines taken out, for a page that shows the prices in one other place
 # (/how-lumic-works/: its "lumic at a glance" block carries all four price lines). {{four_steps_plain}}
@@ -619,12 +620,14 @@ def build_home():
     h = io.open(f, encoding="utf-8").read()
     h = stamp(h, "nav", nav("/", home=True))
     h = stamp(h, "footer", footer(home=True))
-    # Home is five short sections (2026-12-12 cut): no FAQ (the questions live on /faq/), no pricing card (the ladder
-    # rungs carry the two price lines), no separate stack-evaluation block (the hero and closing buttons carry it).
     h = stamp(h, "steps", "    " + HOME_LADDER)
     m = re.search(r'(<script type="application/ld\+json">)(.*?)(</script>)', h, re.S)
     ld = json.loads(m.group(2))
     ld["@graph"] = [g for g in ld["@graph"] if g.get("@type") != "FAQPage"]
+    # Reuse the leadership page’s canonical Person IDs, photos and profiles on home.
+    people = json.loads((SRC / "how-lumic-works.jsonld").read_text(encoding="utf-8"))
+    org = next(g for g in ld["@graph"] if g.get("@id") == SITE + "/#org")
+    org["founder"] = [person for person in people if person["@type"] == "Person"]
     title = html.unescape(re.search(r"<title>(.*?)</title>", h).group(1))
     desc = html.unescape(re.search(r'<meta name="description" content="(.*?)">', h).group(1))
     webpage = {"@type": "WebPage", "@id": SITE + "/#webpage", "url": SITE + "/", "name": title, "description": desc, "inLanguage": "en",
