@@ -153,7 +153,7 @@ Book a free 20-minute call. After that, lumic consults by the hour on a video ca
 - [Home](https://get-lumic.com/): what lumic does, consult, build, run, the demo film, services, lead portfolio, systems, contact ([markdown](https://get-lumic.com/index.md))
 - [AI implementation](https://get-lumic.com/ai-implementation/): custom AI implementation for small and mid-size businesses: what lumic implements (agents, workflow automation, system connections, live dashboards, workflow redesign), the four steps, proof, approval, starting prices; any process, any system: math checks, API or screen, two systems in one job, beyond the books, the action log ([markdown](https://get-lumic.com/ai-implementation/index.md))
 - [Managed AI](https://get-lumic.com/managed-ai/): managed AI services on a monthly retainer: what the retainer covers, why AI needs upkeep, pause or revoke any time, starting prices; what upkeep covers: night releases with rollback, a watchdog on every app, feedback and Updates in every dashboard, a ticketed support desk; on site across Greater St. Louis ([markdown](https://get-lumic.com/managed-ai/index.md))
-- [AI consulting](https://get-lumic.com/ai-consulting/): hire lumic by the hour for an evaluation, working sessions or team training, on a video call or on site, with no obligation to build. ([markdown](https://get-lumic.com/ai-consulting/index.md))
+- [AI consulting](https://get-lumic.com/ai-consulting/): You can hire lumic by the hour for an evaluation, working sessions or team training, on a video call or on site, and you don't have to buy a build after. lumic goes through the software a business pays for, keeps what earns its price, and rebuilds the rest as custom software. ([markdown](https://get-lumic.com/ai-consulting/index.md))
 - [Software license replacement](https://get-lumic.com/software-license-replacement/): lumic goes through the software a business pays for, keeps what earns its price, and rebuilds the rest as custom software. The proposal puts the build cost beside the yearly license cost. ([markdown](https://get-lumic.com/software-license-replacement/index.md))
 - [AI agent skills](https://get-lumic.com/ai-agent-skills/): AI agent skills: a lumic job packaged for the AI assistant a team already uses (the written procedure, the tools when the job needs them, the approval steps, one file for the business, bundled as a plugin); the jobs lumic packages; a setup fee then a monthly fee; or lumic runs it ([markdown](https://get-lumic.com/ai-agent-skills/index.md))
 - [Services](https://get-lumic.com/services/): lumic's services in order, consult, build, run: consulting, training and evaluations up front (links /ai-consulting/ and /software-license-replacement/); custom builds, including tools that replace expensive software licenses: custom AI agents, automations and integrations, live dashboards, the back-office job cards; Managed AI; beyond the books ([markdown](https://get-lumic.com/services/index.md))
@@ -225,39 +225,37 @@ lumic is an AI consulting firm in St. Louis. Hire it by the hour, on a video cal
 
 Why lumic. Turn sound on for the narration.
 
-## From a free call to Managed AI.
+## Four ways to work with lumic.
 
 lumic is a St. Louis AI consulting firm that goes after bloated legacy software. Hire it by the hour to find out where AI fits, then have it build custom replacements for the licenses that cost too much.
 
-### Free consultation.
+### Talk
 
-lumic starts with a free 20‑minute call about the work you want help with and the software you pay for.
+An hour of consulting on video.
 
-- [Book a call](https://cal.com/lumic/20-minute-call)
+- [AI consulting](https://get-lumic.com/ai-consulting/)
 
-### AI consulting by the hour.
+### Learn
 
-lumic consults by the hour, on video or in your office, and writes down a plain answer on each tool you pay for. In Greater St. Louis, lumic’s FDEs work beside your team for a day; everywhere else, your team records the work on screen.
+A day in your office with your team.
 
 On-site work $1,500/day, credited toward phase one.
 
-- [AI consulting by the hour](https://get-lumic.com/ai-consulting/)
+- [AI consulting](https://get-lumic.com/ai-consulting/)
 
-### The build.
+### Evaluate
 
-lumic builds custom replacements for the software licenses that cost too much, and works with the systems you run. lumic also builds the agents, automations and dashboards inside your systems and sets up the approval step. Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.
+A written review of the licenses you pay for.
 
-Priced in the written proposal.
+- [Free license review](https://get-lumic.com/software-license-replacement/#audit)
 
-- [Replacing software licenses](https://get-lumic.com/software-license-replacement/) [Custom builds](https://get-lumic.com/ai-implementation/)
+### Build
 
-### Managed AI.
-
-lumic checks the software every day and sends a report each month, under Managed AI. lumic keeps the logs and uses them to improve the agent. It fixes anything that breaks and upgrades it when better models come out. A person on your team approves what matters.
+Custom software that replaces the ones that do not earn their cost, then Managed AI to keep it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
 
-- [Managed AI](https://get-lumic.com/managed-ai/)
+- [Custom builds](https://get-lumic.com/ai-implementation/) [Managed AI](https://get-lumic.com/managed-ai/)
 - [How lumic works, in full](https://get-lumic.com/how-lumic-works/)
 - [What lumic builds](https://get-lumic.com/services/)
 - [AP automation inside one ERP, step by step](https://get-lumic.com/systems/sage-100/ap-automation/)
@@ -689,7 +687,7 @@ Source: https://get-lumic.com/managed-ai/ | Contact: hello@get-lumic.com or (618
 
 # Managed AI services: lumic keeps it working.
 
-Managed AI comes after [AI consulting](https://get-lumic.com/ai-consulting/) and the build. It also keeps the custom software from a [software license replacement](https://get-lumic.com/software-license-replacement/) working. Once an agent or custom tool is live, lumic stays with it. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves anything before it posts. You run the business.
+Managed AI is what happens after [the consulting](https://get-lumic.com/ai-consulting/) and the build. If lumic [replaced a software license](https://get-lumic.com/software-license-replacement/) for you, this is what keeps the new tool working. Once an agent or custom tool is live, lumic stays with it. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves anything before it posts. You run the business.
 
 [Book a call](https://cal.com/lumic/20-minute-call) What the retainer covers
 
@@ -859,6 +857,8 @@ Your team learns to use AI on the work they already do, with an engineer beside 
 
 ## The questions an owner actually has.
 
+### What do you update, copy or re-key two or three times a day?
+
 ### Which job is worth automating?
 
 The job that takes the most hours by hand, and where a mistake costs the most.
@@ -956,6 +956,12 @@ Plenty of businesses pay for tools they use a fraction of. lumic goes through wh
 
 [Book a call](https://cal.com/lumic/20-minute-call) How a replacement starts
 
+## Free license review
+
+Send lumic the list of licenses your team pays for. You get back what each one costs per year, which could be replaced by a custom build, and which should stay. It is free, and some of the answers will be to keep it.
+
+[Book a call](https://cal.com/lumic/20-minute-call)
+
 ## How a replacement starts
 
 You list what you pay for, and lumic spends an hour or two on a video call, or a day in your office, looking at how the team uses it. Each tool gets a plain answer in writing: keep it, work around it, or rebuild it.
@@ -973,9 +979,7 @@ Good candidates are add-on modules, per-seat subscriptions and single-purpose to
 
 ## What counts as bloated legacy software
 
-lumic is disrupting bloated legacy software.
-
-Think of the add-on module bought for one feature, or the twelve-seat license when three people log in. That’s the software lumic goes after. The ERP itself stays.
+lumic is disrupting bloated legacy software. That means the add-on module you bought for one feature, or paying for twelve seats when three people log in. Your ERP stays where it is.
 
 ## How it works
 
@@ -2870,7 +2874,7 @@ Last reviewed: December 2026
 
 ## How does remote AI automation work?
 
-Remote delivery follows the same path as lumic’s on-site work. Only the mapping step changes: recorded workflow sessions take the place of the on-site day. [AI consulting by the hour](https://get-lumic.com/ai-consulting/) and [software license replacement](https://get-lumic.com/software-license-replacement/) work remotely the same way, over a video call.
+Remote delivery follows the same path as lumic’s on-site work. Only the mapping step changes: recorded workflow sessions take the place of the on-site day. [Hourly AI consulting](https://get-lumic.com/ai-consulting/) and [software license replacement](https://get-lumic.com/software-license-replacement/) can happen remotely too, over a video call, the same way.
 
 ### A 20‑minute call.
 
@@ -4663,7 +4667,7 @@ It means software that costs more than the work it does. Think add-on modules, p
 
 ### Does lumic replace the ERP?
 
-No. lumic doesn’t replace your ERP. It replaces add-on licenses, per-seat subscriptions and bolt-on tools around it. The custom software works with the ERP you run.
+No, your ERP stays. What lumic replaces are the add-on licenses, per-seat subscriptions and bolt-on tools people bought around it, and the custom software plugs into the ERP you already run.
 
 ## Related
 

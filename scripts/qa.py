@@ -117,7 +117,8 @@ PRICING_BLOCK_LINES = ["On-site work $1,500/day, credited toward phase one.", "M
 # Audit 2026-11-24 (P2-5): a page that shows the four steps carries their three lines and no separate pricing card
 STEP_PRICE_LINES = ["Free consultation.", "On-site work $1,500/day, credited toward phase one.",
                     "Managed AI from $250 to $5,000 a month, depending on scope."]
-PRICING_LINES = {"/": STEP_PRICE_LINES, "/services/": PRICING_BLOCK_LINES,
+PRICING_LINES = {"/": STEP_PRICE_LINES[1:],  # delta 3: home shows the ladder; the free call is the hero CTA
+                 "/services/": PRICING_BLOCK_LINES,
                  "/pricing/": ["Free consultation."] + PRICING_BLOCK_LINES,
                  # revamp 2026-11-24: the four offer steps (home, /how-lumic-works/) and the Managed AI page carry their lines too
                  "/how-lumic-works/": STEP_PRICE_LINES,  # GEO round: shown in its at-a-glance block (the steps there carry no price) "/ai-implementation/": STEP_PRICE_LINES, "/st-louis/": STEP_PRICE_LINES,
@@ -137,7 +138,10 @@ HOME_TITLE = "lumic | AI consulting and custom software, St. Louis"
 HOME_H1 = "lumic is disrupting bloated legacy software."
 TAGLINE = "Replacing expensive software licenses with custom solutions."
 NAV_LABELS = ["Consulting", "License replacement", "Services", "Managed AI", "How lumic works", "Pricing", "St. Louis"]
-STEP_LINKS = [CAL, "/ai-consulting/", "/software-license-replacement/", "/managed-ai/"]
+# Home ladder (lumic Ops delta 3): four rungs under the hero, each with its first link (the shared four steps elsewhere are unchanged)
+HOME_LADDER_H2 = "Four ways to work with lumic."
+LADDER = ["Talk", "Learn", "Evaluate", "Build"]
+STEP_LINKS = ["/ai-consulting/", "/ai-consulting/", "/software-license-replacement/#audit", "/ai-implementation/"]
 # Both hooks on home and the license page (Christian 2026-12-12; the hook in its scored sentence form, the other as the tagline)
 HOOKS = ["lumic is disrupting bloated legacy software.", "Replacing expensive software licenses with custom solutions."]
 SLR = "/software-license-replacement/"
@@ -527,8 +531,10 @@ def check_pages(b):
     if navl != NAV_LABELS:
         fails.append(f"home nav {navl}, want {NAV_LABELS}")
     steps = pg.evaluate("[...document.querySelectorAll('#services .steps .step')].map(s => [s.querySelector('h3').textContent.trim(), (s.querySelector('a') || {}).getAttribute ? s.querySelector('a').getAttribute('href') : null])")
-    if [x[1] for x in steps] != STEP_LINKS:
-        fails.append(f"home: four steps {steps}, want links {STEP_LINKS}")
+    if [x[1] for x in steps] != STEP_LINKS or [x[0] for x in steps] != LADDER:
+        fails.append(f"home: ladder {steps}, want {LADDER} linking {STEP_LINKS}")
+    if HOME_LADDER_H2 not in home:
+        fails.append(f"home: ladder heading {HOME_LADDER_H2!r} missing")
     pg.close()
     faqld = [q["name"] for blk in ld_blocks(home) if isinstance(blk, dict) for g in blk.get("@graph", []) if g.get("@type") == "FAQPage"
              for q in g["mainEntity"]]

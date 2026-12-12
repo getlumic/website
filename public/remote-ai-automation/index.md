@@ -21,7 +21,7 @@ Last reviewed: December 2026
 
 ## How does remote AI automation work?
 
-Remote delivery follows the same path as lumic’s on-site work. Only the mapping step changes: recorded workflow sessions take the place of the on-site day. [AI consulting by the hour](https://get-lumic.com/ai-consulting/) and [software license replacement](https://get-lumic.com/software-license-replacement/) work remotely the same way, over a video call.
+Remote delivery follows the same path as lumic’s on-site work. Only the mapping step changes: recorded workflow sessions take the place of the on-site day. [Hourly AI consulting](https://get-lumic.com/ai-consulting/) and [software license replacement](https://get-lumic.com/software-license-replacement/) can happen remotely too, over a video call, the same way.
 
 ### A 20‑minute call.
 

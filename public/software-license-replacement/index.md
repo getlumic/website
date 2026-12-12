@@ -17,6 +17,12 @@ Plenty of businesses pay for tools they use a fraction of. lumic goes through wh
 
 [Book a call](https://cal.com/lumic/20-minute-call) How a replacement starts
 
+## Free license review
+
+Send lumic the list of licenses your team pays for. You get back what each one costs per year, which could be replaced by a custom build, and which should stay. It is free, and some of the answers will be to keep it.
+
+[Book a call](https://cal.com/lumic/20-minute-call)
+
 ## How a replacement starts
 
 You list what you pay for, and lumic spends an hour or two on a video call, or a day in your office, looking at how the team uses it. Each tool gets a plain answer in writing: keep it, work around it, or rebuild it.
@@ -34,9 +40,7 @@ Good candidates are add-on modules, per-seat subscriptions and single-purpose to
 
 ## What counts as bloated legacy software
 
-lumic is disrupting bloated legacy software.
-
-Think of the add-on module bought for one feature, or the twelve-seat license when three people log in. That’s the software lumic goes after. The ERP itself stays.
+lumic is disrupting bloated legacy software. That means the add-on module you bought for one feature, or paying for twelve seats when three people log in. Your ERP stays where it is.
 
 ## How it works
 

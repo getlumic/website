@@ -39,6 +39,8 @@ Your team learns to use AI on the work they already do, with an engineer beside 
 
 ## The questions an owner actually has.
 
+### What do you update, copy or re-key two or three times a day?
+
 ### Which job is worth automating?
 
 The job that takes the most hours by hand, and where a mistake costs the most.

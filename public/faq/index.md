@@ -71,7 +71,7 @@ It means software that costs more than the work it does. Think add-on modules, p
 
 ### Does lumic replace the ERP?
 
-No. lumic doesn’t replace your ERP. It replaces add-on licenses, per-seat subscriptions and bolt-on tools around it. The custom software works with the ERP you run.
+No, your ERP stays. What lumic replaces are the add-on licenses, per-seat subscriptions and bolt-on tools people bought around it, and the custom software plugs into the ERP you already run.
 
 ## Related
 

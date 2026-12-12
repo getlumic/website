@@ -13,7 +13,7 @@ Source: https://get-lumic.com/managed-ai/ | Contact: hello@get-lumic.com or (618
 
 # Managed AI services: lumic keeps it working.
 
-Managed AI comes after [AI consulting](https://get-lumic.com/ai-consulting/) and the build. It also keeps the custom software from a [software license replacement](https://get-lumic.com/software-license-replacement/) working. Once an agent or custom tool is live, lumic stays with it. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves anything before it posts. You run the business.
+Managed AI is what happens after [the consulting](https://get-lumic.com/ai-consulting/) and the build. If lumic [replaced a software license](https://get-lumic.com/software-license-replacement/) for you, this is what keeps the new tool working. Once an agent or custom tool is live, lumic stays with it. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves anything before it posts. You run the business.
 
 [Book a call](https://cal.com/lumic/20-minute-call) What the retainer covers
 

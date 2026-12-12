@@ -19,39 +19,37 @@ lumic is an AI consulting firm in St. Louis. Hire it by the hour, on a video cal
 
 Why lumic. Turn sound on for the narration.
 
-## From a free call to Managed AI.
+## Four ways to work with lumic.
 
 lumic is a St. Louis AI consulting firm that goes after bloated legacy software. Hire it by the hour to find out where AI fits, then have it build custom replacements for the licenses that cost too much.
 
-### Free consultation.
+### Talk
 
-lumic starts with a free 20‑minute call about the work you want help with and the software you pay for.
+An hour of consulting on video.
 
-- [Book a call](https://cal.com/lumic/20-minute-call)
+- [AI consulting](https://get-lumic.com/ai-consulting/)
 
-### AI consulting by the hour.
+### Learn
 
-lumic consults by the hour, on video or in your office, and writes down a plain answer on each tool you pay for. In Greater St. Louis, lumic’s FDEs work beside your team for a day; everywhere else, your team records the work on screen.
+A day in your office with your team.
 
 On-site work $1,500/day, credited toward phase one.
 
-- [AI consulting by the hour](https://get-lumic.com/ai-consulting/)
+- [AI consulting](https://get-lumic.com/ai-consulting/)
 
-### The build.
+### Evaluate
 
-lumic builds custom replacements for the software licenses that cost too much, and works with the systems you run. lumic also builds the agents, automations and dashboards inside your systems and sets up the approval step. Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.
+A written review of the licenses you pay for.
 
-Priced in the written proposal.
+- [Free license review](https://get-lumic.com/software-license-replacement/#audit)
 
-- [Replacing software licenses](https://get-lumic.com/software-license-replacement/) [Custom builds](https://get-lumic.com/ai-implementation/)
+### Build
 
-### Managed AI.
-
-lumic checks the software every day and sends a report each month, under Managed AI. lumic keeps the logs and uses them to improve the agent. It fixes anything that breaks and upgrades it when better models come out. A person on your team approves what matters.
+Custom software that replaces the ones that do not earn their cost, then Managed AI to keep it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
 
-- [Managed AI](https://get-lumic.com/managed-ai/)
+- [Custom builds](https://get-lumic.com/ai-implementation/) [Managed AI](https://get-lumic.com/managed-ai/)
 - [How lumic works, in full](https://get-lumic.com/how-lumic-works/)
 - [What lumic builds](https://get-lumic.com/services/)
 - [AP automation inside one ERP, step by step](https://get-lumic.com/systems/sage-100/ap-automation/)

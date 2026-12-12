@@ -217,7 +217,7 @@
       "id": "ai-consulting",
       "path": "/ai-consulting/",
       "crumb": "AI consulting",
-      "purpose": "hire lumic by the hour for an evaluation, working sessions or team training, on a video call or on site, with no obligation to build.",
+      "purpose": "You can hire lumic by the hour for an evaluation, working sessions or team training, on a video call or on site, and you don't have to buy a build after. lumic goes through the software a business pays for, keeps what earns its price, and rebuilds the rest as custom software.",
       "title": "lumic | AI consulting for businesses, St. Louis and remote",
       "description": "Hire lumic by the hour to see where AI fits your business, on a video call or in your office. Start with a free 20-minute call. A build is optional.",
       "type": "WebPage",
@@ -1406,7 +1406,7 @@
     },
     {
       "q": "Does lumic replace the ERP?",
-      "a": "No. lumic doesn't replace your ERP. It replaces add-on licenses, per-seat subscriptions and bolt-on tools around it. The custom software works with the ERP you run."
+      "a": "No, your ERP stays. What lumic replaces are the add-on licenses, per-seat subscriptions and bolt-on tools people bought around it, and the custom software plugs into the ERP you already run."
     }
   ]
 }
