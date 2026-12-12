@@ -2,7 +2,7 @@
 title: "AI consultant in St. Louis: AI consulting firm | lumic"
 description: "AI consultant in St. Louis: lumic's FDEs come on site, build AI automation into the systems a business runs, and keep it working. Free consultation."
 canonical: https://get-lumic.com/st-louis/ai-consulting/
-last_updated: 2026-12-10
+last_updated: 2026-12-12
 ---
 
 # AI consultant in St. Louis: AI consulting firm | lumic
@@ -148,7 +148,7 @@ Back-office jobs, one agent per job: vendor bills and PO matching, cash receipts
 
 ### How is lumic different from an AI consultant?
 
-A consultant advises and leaves. lumic’s FDEs build the agent inside your own systems and stay to run it after launch, for a monthly fee.
+lumic sells advice too, by the hour or the day. Unlike a typical consultant, its FDEs can also build the agent inside your own systems and stay to run it after launch, for a monthly fee.
 
 ### Who approves what the agent does?
 
