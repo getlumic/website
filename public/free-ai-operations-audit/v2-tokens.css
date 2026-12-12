@@ -1,0 +1,112 @@
+/* lumic design system v2: tokens.
+   Preview only (2026-12-06). Not wired to any live site or dashboard.
+   Every value in components.css comes from here; no literals elsewhere.
+   Spec: DESIGN-V2.md. Today's values win where v2 does not need to differ. */
+
+/* Fonts: Instrument Sans (body) and Instrument Serif italic (headings only), self-hosted
+   on get-lumic.com, with the size-adjusted fallbacks that keep the layout still while they load. */
+@font-face{font-family:"Instrument Sans Fallback";src:local("Arial"),local("ArialMT");font-weight:400;font-style:normal;size-adjust:101.83%;ascent-override:95.27%;descent-override:24.55%;line-gap-override:0%}
+@font-face{font-family:"Instrument Sans Fallback";src:local("Arial"),local("ArialMT");font-weight:500;font-style:normal;size-adjust:103.32%;ascent-override:93.88%;descent-override:24.19%;line-gap-override:0%}
+@font-face{font-family:"Instrument Sans Fallback";src:local("Arial Bold"),local("Arial-BoldMT");font-weight:600 700;font-style:normal;size-adjust:97.45%;ascent-override:99.53%;descent-override:25.65%;line-gap-override:0%}
+@font-face{font-family:"Instrument Serif Fallback";src:local("Times New Roman Italic"),local("TimesNewRomanPS-ItalicMT");font-weight:400;font-style:italic;size-adjust:89.66%;ascent-override:110.41%;descent-override:34.57%;line-gap-override:0%}
+@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:400 700;font-display:optional;src:url("/fonts/instrument-sans-latin.2ee17598a9.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:400 700;font-display:optional;src:url("/fonts/instrument-sans-latin-ext.c4fcfea41f.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:optional;src:url("/fonts/instrument-serif-italic-latin.5a51946dff.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:optional;src:url("/fonts/instrument-serif-italic-latin-ext.d001482125.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+
+:root{
+  color-scheme:light;
+
+  /* Brand: one indigo accent, unchanged */
+  --primary:#5e5ce6;
+  --primary-d:#4845c2;          /* hover, links, serif accent; site value (dashboards had #4b49c9) */
+  --primary-l:#7a78f0;
+  --primary-wash:#eeedfd;       /* active nav, info chip ground */
+  --primary-tint:rgba(94,92,230,.12);
+
+  /* Neutral ramp: the site's ramp, now shared by dashboards */
+  --bg:#f6f7fb;                 /* app ground */
+  --bg-2:#eef1f8;               /* inset ground: table head, scope bar */
+  --surface:#ffffff;            /* cards, panels, page paper */
+  --row-hover:#f4f6fa;
+  --ink-strong:#0f172a;         /* headings, figures */
+  --ink:#1e293b;                /* body */
+  --ink-muted:#5b6476;          /* labels, captions; 5.9:1 on white */
+  --line:#e2e8f0;               /* hairline: cards, rows */
+  --line-soft:#eef1f6;          /* hairline inside tables */
+  --line-control:#7d889b;       /* input and control borders; 3.6:1 on white, 3.2:1 on bg-2 */
+
+  /* Status: always text or a glyph as well, never color alone */
+  --pos:#13733a; --pos-bg:#e8f6ed;     /* 5.3:1 */
+  --neg:#b42318; --neg-bg:#fdecec;     /* 5.8:1 */
+  --warn:#975a06; --warn-bg:#fdf3e2;   /* 5.1:1 */
+  --info:var(--primary-d); --info-bg:var(--primary-wash);
+
+  /* Chart series: indigo and neutrals only, kept apart from status colors so a series never reads as good or bad */
+  --chart-1:#5e5ce6; --chart-2:#1e293b; --chart-3:#9b99f2; --chart-4:#7d889b; --chart-5:#c9c8f8;
+
+  /* Type */
+  --sans:"Instrument Sans","Instrument Sans Fallback",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --serif:"Instrument Serif","Instrument Serif Fallback",ui-serif,Georgia,serif;
+  --fs-12:12px;                 /* smallest text anywhere */
+  --fs-13:13px;                 /* table cells, chips, captions */
+  --fs-14:14px;                 /* dashboard UI body, nav, buttons */
+  --fs-15:15px;                 /* site small body */
+  --fs-16:16px;                 /* site body; every input on a phone */
+  --fs-18:18px;                 /* h3, data-card figure on phones */
+  --fs-lead:clamp(17px,1.4vw,18.5px);
+  --fs-title:22px;              /* dashboard page title */
+  --fs-figure:26px;             /* data-card figure */
+  --fs-h2:clamp(32px,4vw,50px);
+  --fs-display:clamp(42px,5vw,72px);  /* hero h1, never over 72px */
+  --lh-tight:1.06; --lh-snug:1.3; --lh-data:1.35; --lh-body:1.6;
+  --tr-display:-.03em; --tr-title:-.015em; --tr-h3:-.012em;
+  --w-regular:400; --w-medium:500; --w-semibold:600;
+
+  /* Space: 4px base */
+  --s-1:4px; --s-2:8px; --s-3:12px; --s-4:16px; --s-5:20px; --s-6:24px;
+  --s-8:32px; --s-10:40px; --s-12:48px; --s-16:64px; --s-20:80px;
+  --section-pad:clamp(80px,9vw,128px);
+
+  /* Radius: one scale */
+  --r-1:6px;                    /* chips, small controls */
+  --r-2:10px;                   /* buttons, inputs, nav items */
+  --r-3:14px;                   /* cards, panels, tables */
+  --r-4:20px;                   /* large site media frames */
+  --r-pill:999px;               /* site call-to-action buttons only */
+
+  /* Border and shadow: one of each */
+  --bw:1px;
+  --hair:var(--bw) solid var(--line);
+  --shadow:0 1px 2px rgba(15,23,42,.04),0 8px 24px -16px rgba(15,23,42,.18);
+  --shadow-none:none;
+
+  /* Motion: ease-out only, 150 to 250 ms */
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --dur-1:150ms; --dur-2:200ms; --dur-3:250ms;
+
+  /* Density and shell */
+  --row-h:32px;                 /* table rows, default */
+  --row-h-compact:28px;         /* table rows, compact (long ledgers) */
+  --ctl-h:32px;                 /* dashboard buttons, inputs, tabs */
+  --ctl-h-lg:44px;              /* site buttons and every touch target on a phone */
+  --nav-w:248px;
+  --topbar-h:56px;
+  --content-max:1440px;
+
+  /* Focus: one ring everywhere */
+  --focus-ring:var(--primary);
+
+  /* Layering, states, strokes */
+  --z-sticky:1; --z-sticky-corner:2; --z-bar:5; --z-raised:6; --z-skip:10; --z-toast:20;
+  --opacity-disabled:.5;
+  --press:.97;                  /* button press scale */
+  --stroke-chart:2;
+  --skel-figure-w:60%;
+  --table-max-h:calc(100vh - 160px);   /* a table scrolls inside its panel, so its header and totals stay in view */
+  --focus:0 0 0 2px var(--surface),0 0 0 4px var(--focus-ring);
+}
+
+@media (prefers-reduced-motion:reduce){
+  :root{--dur-1:0ms;--dur-2:0ms;--dur-3:0ms}
+}
