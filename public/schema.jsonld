@@ -5799,6 +5799,107 @@
      }
     }
    ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://get-lumic.com/lumi/#webpage",
+   "url": "https://get-lumic.com/lumi/",
+   "name": "Lumi by lumic: say what you need, your computer does it",
+   "description": "You can circle anything on your screen and ask about it. Lumi by lumic reads it and explains it in plain words. Free on Mac and Windows.",
+   "inLanguage": "en",
+   "about": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "publisher": {
+    "@id": "https://get-lumic.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://get-lumic.com/#website"
+   },
+   "breadcrumb": {
+    "@id": "https://get-lumic.com/lumi/#breadcrumb"
+   },
+   "dateModified": "2026-12-13"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://get-lumic.com/lumi/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://get-lumic.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Lumi by lumic",
+     "item": "https://get-lumic.com/lumi/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://get-lumic.com/lumi/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is it really free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Lumi by lumic is free to download and use. The AI behind it is your own ChatGPT or Claude account, or an API key, so any cost there is between you and that provider."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which AI does it use?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The one you already have. Connect your ChatGPT plan or your Claude plan, or paste in your own API key. You can change it any time in settings."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens to my voice and my screen?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Your voice is turned into text on your computer. Lumi only looks at your screen when you circle something or ask it to. Only the words of your request and what you circled go to the AI you picked."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it work on Mac and Windows?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, both. On a Mac it lives in the menu bar, and on Windows it lives in the system tray."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What can it control?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Your browser, your apps and your files, the way you would with a mouse and keyboard. It tries the quiet routes before it touches your cursor, and only moves it when it has to."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is it safe to let it act on my computer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You stay in charge. It asks you before anything sensitive, like sending a message, paying for something or deleting a file. That works for logins too, which it leaves to you. You can say stop at any point."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who makes it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "lumic, a St. Louis firm of forward deployed engineers who build AI systems for businesses. Lumi by lumic is a free app from lumic."
+     }
+    }
+   ]
   }
  ]
 }

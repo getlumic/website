@@ -449,6 +449,15 @@
    ]
   },
   {
+   "identifier": "urn:air:get-lumic.com:docs:lumi-markdown",
+   "displayName": "Lumi by lumic as markdown",
+   "type": "text/markdown",
+   "url": "https://get-lumic.com/lumi/index.md",
+   "representativeQueries": [
+    "Lumi by lumic: say what you need, your computer does it"
+   ]
+  },
+  {
    "identifier": "urn:air:get-lumic.com:docs:schema",
    "displayName": "Organization, services, pages and FAQ (schema.org)",
    "type": "application/ld+json",
