@@ -67,7 +67,7 @@ The free app is built for one person at one desk. For a whole team, lumic’s fo
 
 ## Get lumic Voice
 
-Download it for free and start talking. You can connect a ChatGPT or Claude account later, if you want to.
+Download it for free and start talking. Already use ChatGPT or Claude? Hook it up later if you like.
 
 [Request the download](mailto:hello@get-lumic.com?subject=lumic%20Voice%20download)
 
