@@ -43,8 +43,8 @@ Your voice stays with you. Speech is turned into text on your own computer. Only
 
 Use your ChatGPT plan, your Claude plan, or your own API key. Switch whenever you like. For the most natural, fastest voice, you can add your own OpenAI key as an optional upgrade.
 
-- ChatGPT plan
-- Claude plan
+- Use your ChatGPT plan
+- Use your Claude plan
 - Your own API key
 
 Optional: your own OpenAI key for realtime voice
@@ -53,9 +53,13 @@ Optional: your own OpenAI key for realtime voice
 
 Lumi by lumic is free to download on Mac and Windows. You can pick the one you use below. That works for any recent computer.
 
-Coming soon.dmg
+### Mac
 
-Coming soon.exe installer
+Available at launch.dmg
+
+### Windows
+
+Available at launch.exe installer
 
 ## Questions
 
