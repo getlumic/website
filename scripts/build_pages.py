@@ -17,7 +17,7 @@ Run it after any change to a page, the nav, the footer or the FAQ, then build_ma
 
     py -3.11 scripts/build_pages.py && py -3.11 scripts/build_markdown.py
 """
-import datetime, html, io, json, re, subprocess
+import datetime, hashlib, html, io, json, re, subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -421,7 +421,6 @@ _SB = {}
 def shared_block_date(key):
     """The date a shared block's text last changed, kept in scripts/shared-blocks.json by its sha256. A changed block gets
     today's date and the file is rewritten; commit it with the build so the next build keeps the date."""
-    import hashlib
     if not _SB:
         _SB.update(json.loads(SHARED_BLOCKS_FILE.read_text(encoding="utf-8")) if SHARED_BLOCKS_FILE.exists() else {"_": {}})
     sha = hashlib.sha256(SHARED_BLOCKS[key].encode("utf-8")).hexdigest()[:16]
@@ -793,7 +792,21 @@ def build_worker():
     io.open(f, "w", encoding="utf-8", newline="\n").write(w)
 
 
+def version_prints():
+    """Refresh immutable print URLs whenever the WebP bytes change."""
+    versions = {f"/img/{p.name}": hashlib.sha256(p.read_bytes()).hexdigest()[:8]
+                for p in (PUB / "img").glob("*.webp")}
+    for path in (PUB / "index.html", PUB / "site.css", ROOT / "docs/homepage-mockups/index.html"):
+        original = path.read_text(encoding="utf-8")
+        updated = original
+        for url, digest in versions.items():
+            updated = re.sub(re.escape(url) + r"(?:\?v=[0-9a-f]+)?", f"{url}?v={digest}", updated)
+        if updated != original:
+            path.write_text(updated, encoding="utf-8", newline="\n")
+
+
 def main():
+    version_prints()
     for p in CFG["pages"]:
         print("wrote", build_page(p).relative_to(ROOT))
     build_home()

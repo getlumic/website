@@ -4,6 +4,7 @@ No real network and no real browser: playwright is replaced by a fake module in 
 is replaced by a fake CDN that refuses the default urllib agent, and socket connects raise.
 """
 import contextlib
+import hashlib
 import importlib
 import io
 import re
@@ -20,12 +21,32 @@ from hypothesis import given, settings, strategies as st
 SCRIPTS = Path(__file__).resolve().parents[2] / "scripts"
 
 
+def test_print_urls_match_webp_content():
+    root = SCRIPTS.parent
+    public = root / "public"
+    prints = {"riverfront-720", "riverfront-1200", "bridge", "map", "busch-stadium"}
+    expected = {name: hashlib.sha256((public / "img" / f"{name}.webp").read_bytes()).hexdigest()[:8]
+                for name in prints}
+    pattern = re.compile(r"/img/([\w-]+)\.webp([^\s\"'<>),]*)")
+    seen = set()
+    for folder in (public, root / "docs"):
+        for path in folder.rglob("*"):
+            if path.suffix not in {".html", ".css", ".md", ".txt", ".xml", ".jsonld", ".js", ".json"}:
+                continue
+            for name, query in pattern.findall(path.read_text(encoding="utf-8")):
+                if name in prints:
+                    assert query == "?v=" + expected[name], (path, name, query)
+                    if public in path.parents:
+                        seen.add(name)
+    assert seen == prints
+
+
 def test_stadium_print_is_exclusive_to_st_louis_consulting():
     public = SCRIPTS.parent / "public"
-    asset = "/img/busch-stadium.webp"
-    assert (public / asset.lstrip("/")).is_file()
+    asset = public / "img" / "busch-stadium.webp"
+    assert asset.is_file()
     css = (public / "site.css").read_text(encoding="utf-8")
-    assert re.search(r'\[data-print="busch"\]::after\s*\{[^}]*' + re.escape(asset), css)
+    assert re.search(r'\[data-print="busch"\]::after\s*\{[^}]*' + re.escape("/img/" + asset.name), css)
     pages = [p.relative_to(public).as_posix() for p in public.rglob("*.html")
              if 'data-print="busch"' in p.read_text(encoding="utf-8")]
     assert pages == ["st-louis/ai-consulting/index.html"]
