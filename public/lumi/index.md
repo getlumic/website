@@ -1,5 +1,5 @@
 ---
-title: "Lumi by lumic: say what you need, your computer does it"
+title: "Your cute little helper for the computer, from lumic"
 description: "You can circle anything on your screen and ask about it. Lumi by lumic reads it and explains it in plain words. Free on Mac and Windows."
 canonical: https://get-lumic.com/lumi/
 last_updated: 2026-12-13
@@ -17,25 +17,25 @@ Lumi by lumic is your little helper on the computer. It waits in the corner of y
 
 Free to download, and you connect the AI you already use when you’re ready.
 
-You’re busy with something else, and you can still ask your little helper a question. Call Lumi up, then circle something and ask about that.
+You’re busy with something else, and you can still ask your little helper a question. Call it up, then circle something and ask about that.
 
 ## Out of the way
 
-You can keep Lumi out of the way. It waits in the corner of your screen until you call it. It doesn’t take over the keyboard while you type, and you can drag it wherever you want it.
+You can keep your little helper out of the way. It waits in the corner of your screen until you call it. It doesn’t take over the keyboard while you type, and you can drag it wherever you want it.
 
 ## Circle it and ask
 
-You can circle anything on your screen and ask about it. Lumi reads what you circled and tells you what it means in plain words, whether it’s a chart, an error message or a paragraph that makes no sense.
+You can circle anything on your screen and ask about it. Lumi by lumic reads what you circled and tells you what it means in plain words, whether it’s a chart, an error message or a paragraph that makes no sense.
 
 ## It does the job
 
-You can ask Lumi to do the job for you. Tell it to open a page, fill in a form or tidy a folder, and it gets on with it happily. That works for most everyday jobs. It checks with you before anything sensitive, and if you say stop, it stops.
+You can ask Lumi by lumic to do the job for you. Tell it to open a page, fill in a form or tidy a folder, and it gets on with it happily. That works for most everyday jobs. It checks with you before anything sensitive, and if you say stop, it stops.
 
 ## Private by default
 
 Your voice stays with you. Speech is turned into text on your own computer. Only the text of your request, and anything you circle, goes to the AI you chose.
 
-## Connect the AI you pay for
+## Use the AI you already have
 
 Use your ChatGPT plan, your Claude plan, or your own API key. Switch whenever you like. For the most natural, fastest voice, you can add your own OpenAI key as an optional upgrade.
 
@@ -71,7 +71,7 @@ The one you already have. Connect your ChatGPT plan or your Claude plan, or past
 
 ### What happens to my voice and my screen?
 
-Your voice is turned into text on your computer. Lumi only looks at your screen when you circle something or ask it to. Only the words of your request and what you circled go to the AI you picked.
+Your voice is turned into text on your computer. Lumi by lumic only looks at your screen when you circle something or ask it to. Only the words of your request and what you circled go to the AI you picked.
 
 ### Does it work on Mac and Windows?
 

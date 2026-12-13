@@ -5804,7 +5804,7 @@
    "@type": "WebPage",
    "@id": "https://get-lumic.com/lumi/#webpage",
    "url": "https://get-lumic.com/lumi/",
-   "name": "Lumi by lumic: say what you need, your computer does it",
+   "name": "Your cute little helper for the computer, from lumic",
    "description": "You can circle anything on your screen and ask about it. Lumi by lumic reads it and explains it in plain words. Free on Mac and Windows.",
    "inLanguage": "en",
    "about": {
@@ -5864,7 +5864,7 @@
      "name": "What happens to my voice and my screen?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Your voice is turned into text on your computer. Lumi only looks at your screen when you circle something or ask it to. Only the words of your request and what you circled go to the AI you picked."
+      "text": "Your voice is turned into text on your computer. Lumi by lumic only looks at your screen when you circle something or ask it to. Only the words of your request and what you circled go to the AI you picked."
      }
     },
     {
