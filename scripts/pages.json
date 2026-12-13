@@ -272,27 +272,35 @@
       "id": "voice",
       "path": "/voice/",
       "crumb": "lumic Voice",
-      "purpose": "lumic Voice is a free desktop app you just talk to. Ask for something out loud and the answer pops up as a card. Want it done? It’ll click and type and open things for you. Cut in and it stops.",
-      "title": "lumic Voice: a free downloadable Jarvis for your computer | lumic",
-      "description": "lumic Voice is a free desktop app you just talk to. Ask for something out loud and the answer pops up as a card. Want it done? It’ll click and type and open things for you. Cut in and it stops.",
+      "purpose": "lumic Voice is a free app for your computer. Say what you need and it works across your browser, apps and files. Take over any time. Free to download.",
+      "title": "lumic Voice: a free app you talk to | lumic",
+      "description": "lumic Voice is a free app for your computer. Say what you need and it works across your browser, apps and files. Take over any time. Free to download.",
       "type": "WebPage",
-      "h1": "A free downloadable Jarvis for your computer.",
+      "h1": "Talk to your computer. It gets the work done.",
       "faq": [
         {
           "q": "Is lumic Voice free?",
-          "a": "Yes, the app is free. The local voice engine costs nothing, and paid models bill through your own plan or key."
+          "a": "Yes. The app is free to download and use, and the built-in voice costs nothing extra. If you connect a paid AI account, that account bills you as usual."
         },
         {
-          "q": "Do I need an API key?",
-          "a": "No. The local voice engine works without one, and so does a local Ollama model."
+          "q": "Do I need an account or a key to start?",
+          "a": "No. It works as soon as you install it, with the built-in voice. If you already use ChatGPT or Claude, you can connect that account too."
         },
         {
-          "q": "Which models can it use?",
-          "a": "It ships on Astra 6.3. Don’t like that? Switch models in settings, same list as above."
+          "q": "Will it use my computer on its own?",
+          "a": "Only when you ask it to. You can say stop or take the mouse at any moment, and it asks you on screen before anything that needs your approval."
         },
         {
-          "q": "Will it control my computer on its own?",
-          "a": "Only when you ask. It tries the terminal before it touches your screen, and you can tell it to stop at any point."
+          "q": "Can I stop it?",
+          "a": "Yes, any time. Say stop, or grab the mouse, and it lets go."
+        },
+        {
+          "q": "Who is lumic Voice for?",
+          "a": "lumic Voice is for anyone who works on a computer, not only developers. It’s useful for operators, founders and teams who want routine work done by talking."
+        },
+        {
+          "q": "Which AI does it use?",
+          "a": "Out of the box it uses the built-in voice. You can connect a ChatGPT or Claude account if you’d rather use that, and switch in settings any time."
         }
       ]
     },

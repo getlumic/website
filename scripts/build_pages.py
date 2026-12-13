@@ -690,6 +690,9 @@ def build_page(p):
 </body>
 </html>
 """
+    if p["id"] == "voice":
+        # Omit the shared generator and contact comments from the published page.
+        doc = re.sub(r"<!--.*?-->\n?", "", doc, flags=re.S)
     out = PUB / p["path"].strip("/") / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     io.open(out, "w", encoding="utf-8", newline="\n").write(doc)

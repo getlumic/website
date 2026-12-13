@@ -1,87 +1,73 @@
 ---
-title: "lumic Voice: a free downloadable Jarvis for your computer | lumic"
-description: "lumic Voice is a free desktop app you just talk to. Ask for something out loud and the answer pops up as a card. Want it done? It’ll click and type and open things for you. Cut in and it stops."
+title: "lumic Voice: a free app you talk to | lumic"
+description: "lumic Voice is a free app for your computer. Say what you need and it works across your browser, apps and files. Take over any time. Free to download."
 canonical: https://get-lumic.com/voice/
 last_updated: 2026-12-13
 ---
 
-> lumic Voice is a free desktop app you just talk to. Ask for something out loud and the answer pops up as a card. Want it done? It’ll click and type and open things for you. Cut in and it stops.
+> lumic Voice is a free app for your computer. Say what you need and it works across your browser, apps and files. Take over any time. Free to download.
 
 Source: https://get-lumic.com/voice/ | Contact: hello@get-lumic.com or (618) 979-6837
 
 lumic Voice · free desktop app
 
-# A free downloadable Jarvis for your computer.
+# Talk to your computer. It gets the work done.
 
-lumic Voice is a free desktop app you just talk to. Ask for something out loud and the answer pops up as a card. Want it done? It’ll click and type and open things for you. Cut in and it stops.
+lumic Voice is a free app for your computer. Tell it what you need out loud and it does the work across your browser, apps and files. Jump in or take over whenever you like.
 
-Free download [Company or ERP rollout? Free stack evaluation](https://get-lumic.com/software-license-replacement/#audit)
+Free download [For teams and companies: free stack evaluation](https://get-lumic.com/software-license-replacement/#audit)
 
-Start with no API key at all. The voice engine runs locally and costs nothing.
+Free to download, with nothing to set up beforehand.
 
 lumic Voice launch demo
 
 ## What it does
 
-### Free local voice engine
+### Talk, don’t type
 
-Out of the box it uses NVIDIA Parakeet TDT to listen, Kokoro-82M to talk and Silero VAD to tell when you’re speaking, all on your machine. That’s $0 in API costs.
+Talk like you normally would. Say it in your own words and it starts on it right away.
 
-### Use the plan you already have
+### Works where you work
 
-Already pay for ChatGPT or Claude? Plug in the Codex CLI (Astra 6.3) or Claude Code CLI and it runs on the plan you have, same as T3 Code. Or bring your own API keys, or a local Ollama model.
+It does the job in your browser, your apps and your files, right where you already work. No copying between windows.
 
-### Project and repo context picker
+### Bring your project
 
-Working on something? Pick any local repo or folder from the project picker and it reads that in. You don’t paste files into a chat.
+Tired of explaining the same project over and over? Pick its folder once and lumic Voice reads it in.
 
-### Optional realtime voice
+### You stay in control
 
-Want native speech-to-speech? Add your own OpenAI key and switch to GPT-Realtime-2. Interrupt it mid-sentence, it does not mind.
-
-### Generative UI cards
-
-You talk and it puts cards up beside the chat, like a table or a checklist or a draft, or whatever step it’s on. No paragraphs to dig through.
-
-### Swap the model
-
-Astra 6.3 (gpt-6.3-astra) is the default brain. You can swap in OpenAI, Claude, Grok or a local Ollama model from settings whenever you want.
-
-## How it uses your computer
-
-Terminal if it can. A headless driver if it can’t. Real clicks on your screen, through lumic Computer Use, only when nothing else works. And stop always means stop.
-
-- Terminal
-- Headless driver
-- On-screen control with lumic Computer Use (lumic-desktop)
+You can say stop at any moment, or just grab the mouse. Either way it lets go straight away.
 
 ## When it needs you
 
-When it hits something only you can do, like an approval, a login or a 2FA code, it puts a prompt on screen and waits for you to answer.
+For anything that needs you, like a login or an approval, it puts a clear prompt on screen and waits until you answer.
 
-needs_you
+Approval needed
 
 Approve sending this draft?
 
 Approve Not now
 
-## How a request runs
+## How it works
 
-You ask, it shows the plan, you say go. Or stop. That’s it.
+Start by saying what you want done. It shows you the plan, then gets going once you say so, and you can cut in at any point.
 
-## Free app, your choice of model
+## Free, and simple to start
 
-Nothing to buy here. The local voice engine is free, and if you hook up a paid model you pay that provider, not lumic.
+Voice works as soon as you install it, at no extra cost. Prefer to use your ChatGPT or Claude account? Connect it and carry on.
 
-## For companies
+Nothing to buy. The app and its built-in voice are free, and any AI account you connect is billed by that provider, as it is today.
 
-The free app lives on one desktop. Want it for the whole team, hooked into your ERP, accounting and line-of-business tools? lumic’s forward deployed engineers set that up, with approval gates on anything that writes. It starts with a free stack evaluation.
+## For teams and companies
+
+The free app is built for one person at one desk. For a whole team, lumic’s forward deployed engineers set up the same kind of assistant around your accounting, ERP and line-of-business tools, with a person approving anything that writes. It starts with a free stack evaluation.
 
 [Book a free stack evaluation](https://get-lumic.com/software-license-replacement/#audit)
 
 ## Get lumic Voice
 
-Free to download. It works with no API key, and you can add your ChatGPT or Claude plan or your own keys later.
+Download it for free and start talking. You can connect a ChatGPT or Claude account later, if you want to.
 
 [Request the download](mailto:hello@get-lumic.com?subject=lumic%20Voice%20download)
 
@@ -89,19 +75,27 @@ Free to download. It works with no API key, and you can add your ChatGPT or Clau
 
 ### Is lumic Voice free?
 
-Yes, the app is free. The local voice engine costs nothing, and paid models bill through your own plan or key.
+Yes. The app is free to download and use, and the built-in voice costs nothing extra. If you connect a paid AI account, that account bills you as usual.
 
-### Do I need an API key?
+### Do I need an account or a key to start?
 
-No. The local voice engine works without one, and so does a local Ollama model.
+No. It works as soon as you install it, with the built-in voice. If you already use ChatGPT or Claude, you can connect that account too.
 
-### Which models can it use?
+### Will it use my computer on its own?
 
-It ships on Astra 6.3. Don’t like that? Switch models in settings, same list as above.
+Only when you ask it to. You can say stop or take the mouse at any moment, and it asks you on screen before anything that needs your approval.
 
-### Will it control my computer on its own?
+### Can I stop it?
 
-Only when you ask. It tries the terminal before it touches your screen, and you can tell it to stop at any point.
+Yes, any time. Say stop, or grab the mouse, and it lets go.
+
+### Who is lumic Voice for?
+
+lumic Voice is for anyone who works on a computer, not only developers. It’s useful for operators, founders and teams who want routine work done by talking.
+
+### Which AI does it use?
+
+Out of the box it uses the built-in voice. You can connect a ChatGPT or Claude account if you’d rather use that, and switch in settings any time.
 
 ## Where does your team lose time?
 
