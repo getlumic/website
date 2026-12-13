@@ -33,6 +33,8 @@ Before you renew, look at what your staff actually uses. If you pay for a whole 
 
 Engagements start in different places. Here are three ways one can begin.
 
+[See what runs in production](https://get-lumic.com/portfolio/)
+
 Discover
 
 An engineer spends a day with your team and watches how the work gets done today. You leave with a plan for what to automate first and what to leave alone.
@@ -43,7 +45,7 @@ Say your team keeps moving the same numbers between an ERP, a spreadsheet and an
 
 Build
 
-If a software license covers a job badly, lumic can build a custom tool or an AI agent that works inside the approvals and logins your team already uses.
+If a software license covers a job badly, lumic can build a custom tool or an AI agent that fits how your team already approves and works.
 
 By default, someone on your team has to approve each action before it posts or sends. The agent has a login of its own, sees only what it needs for that job and leaves a record of every action.
 
