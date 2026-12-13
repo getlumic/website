@@ -2,7 +2,7 @@
 
 > lumic is a St. Louis AI consulting firm that can work with businesses anywhere in the United States. Its forward-deployed engineers connect business systems, automate work across operations, finance and reporting, and build custom tools to replace costly software licenses. By default, your team approves entries before posting.
 
-Updated: 2026-12-12
+Updated: 2026-12-13
 
 lumic (get-lumic.com) is a St. Louis AI automation firm with Forward Deployed Engineers. It is not affiliated with Lumic lighting products (trylumic.com).
 
@@ -139,7 +139,7 @@ Live dashboards in production:
 ## Who leads lumic
 lumic's leadership is finance trained and based in St. Louis. They have done these back-office jobs by hand, so they know which ones are worth automating. Senior people lead every engagement, from scoping to support.
 
-- Christian Gonzenbach, Forward Deployed Engineer. He has done accounts payable and month-end close by hand, so he knows where that work stalls. He designed lumic’s accounts payable, payroll and month-end agents and reviews each agent’s work before it goes live.
+- Christian Gonzenbach, Forward Deployed Engineer. He is a financial controller who knows every job in a small business’s back office and how to automate it. He is finance-trained, works inside small businesses and reviews each agent’s work before it goes live.
 - Joshua Wittenauer, CFP®, Forward Deployed Engineer. Corporate-finance trained, with Power BI and SQL by trade. Leads development of lumic’s AI agents and oversees how they handle client data, so each one touches only its own job.
 - Every engagement is led by a senior FDE.
 
@@ -214,7 +214,7 @@ Book a free 20-minute call. If you hire an engineer by the hour, you can show th
 title: "lumic | AI consulting and custom software, St. Louis"
 description: "lumic is a St. Louis AI consulting firm. Its engineers connect your systems, automate work across departments and build custom software for your team."
 canonical: https://get-lumic.com/
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 ---
 
 > lumic is a St. Louis AI consulting firm. Its engineers connect your systems, automate work across departments and build custom software for your team.
@@ -365,7 +365,7 @@ Bring one example of work your staff has to do twice. If a software license is u
 
 ### Christian Gonzenbach
 
-Christian has done accounts payable and month-end close by hand, so he knows where that work stalls. He designed lumic’s accounts payable, payroll and month-end agents and reviews each agent’s work before it goes live.
+Christian is a financial controller. He knows every job in a small business’s back office, from invoices to payroll to month-end close, and he knows how to automate each one. Finance-trained and working inside small businesses, he reviews each agent’s work before it goes live.
 
 [LinkedIn](https://www.linkedin.com/in/christian-gonzenbach/)
 
@@ -2544,7 +2544,7 @@ What would you get for your money? The written proposal spells out the work, the
 title: "How lumic works: FDEs, approvals and data security | lumic"
 description: "lumic's FDEs work on site, build one agent per job and keep it working. Each agent touches only its job, every action is logged, and a person approves."
 canonical: https://get-lumic.com/how-lumic-works/
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 ---
 
 > lumic's FDEs work on site, build one agent per job and keep it working. Each agent touches only its job, every action is logged, and a person approves.
@@ -2681,7 +2681,7 @@ CG
 
 ### Christian Gonzenbach
 
-Christian has done accounts payable and month-end close by hand, so he knows where that work stalls. He designed lumic’s accounts payable, payroll and month-end agents and reviews each agent’s work before it goes live.
+Christian is a financial controller. He knows every job in a small business’s back office, from invoices to payroll to month-end close, and he knows how to automate each one. Finance-trained and working inside small businesses, he reviews each agent’s work before it goes live.
 
 [LinkedIn](https://www.linkedin.com/in/christian-gonzenbach/)
 

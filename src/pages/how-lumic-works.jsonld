@@ -1,6 +1,6 @@
 [
  {"@type": "Person", "@id": "https://get-lumic.com/how-lumic-works/#christian-gonzenbach", "name": "Christian Gonzenbach", "jobTitle": "Forward Deployed Engineer",
-  "description": "Finance-trained, and has done accounts payable and month-end close by hand. Christian designed lumic’s AP, payroll and month-end agents and reviews each one’s work before it goes live.",
+  "description": "Financial controller who knows every job in a small business’s back office and how to automate it. Finance-trained and working inside small businesses, Christian reviews each lumic agent’s work before it goes live.",
   "image": "https://get-lumic.com/img/founders/christian.jpg", "worksFor": {"@id": "https://get-lumic.com/#org"},
   "sameAs": "https://www.linkedin.com/in/christian-gonzenbach/"},
  {"@type": "Person", "@id": "https://get-lumic.com/how-lumic-works/#joshua-wittenauer", "name": "Joshua Wittenauer", "jobTitle": "Forward Deployed Engineer",

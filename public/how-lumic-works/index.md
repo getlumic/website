@@ -2,7 +2,7 @@
 title: "How lumic works: FDEs, approvals and data security | lumic"
 description: "lumic's FDEs work on site, build one agent per job and keep it working. Each agent touches only its job, every action is logged, and a person approves."
 canonical: https://get-lumic.com/how-lumic-works/
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 ---
 
 > lumic's FDEs work on site, build one agent per job and keep it working. Each agent touches only its job, every action is logged, and a person approves.
@@ -140,7 +140,7 @@ CG
 
 ### Christian Gonzenbach
 
-Christian has done accounts payable and month-end close by hand, so he knows where that work stalls. He designed lumic’s accounts payable, payroll and month-end agents and reviews each agent’s work before it goes live.
+Christian is a financial controller. He knows every job in a small business’s back office, from invoices to payroll to month-end close, and he knows how to automate each one. Finance-trained and working inside small businesses, he reviews each agent’s work before it goes live.
 
 [LinkedIn](https://www.linkedin.com/in/christian-gonzenbach/)
 
