@@ -18,7 +18,7 @@
 .home .cta{align-items:center;gap:8px 24px;margin-top:28px}
 .home .cta .more-link svg{transform:rotate(90deg)}
 .riverfront{position:relative;isolation:isolate;background:var(--paper)}
-.riverfront img{width:100%;height:auto;filter:grayscale(1) contrast(1.06);mix-blend-mode:multiply}
+.riverfront img{width:100%;height:auto}
 .riverfront::before{
   content:"";position:absolute;top:12%;left:52%;width:27%;aspect-ratio:1;
   background:var(--primary-l);border-radius:50%;
