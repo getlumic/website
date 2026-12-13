@@ -411,7 +411,6 @@ section.tight{padding-top:clamp(24px,3vw,48px)}
 }
 .hero-grid[data-print]::after{
   width:100%;aspect-ratio:3 / 2;background:url(/img/bridge.webp) center / contain no-repeat;
-
 }
 .hero-grid[data-print="map"]::after{background-image:url(/img/map.webp)}
 .hero-grid[data-print="map"]::before{margin:0 0 6% 55%;width:21%}
