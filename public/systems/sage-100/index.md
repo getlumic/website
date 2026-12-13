@@ -2,10 +2,8 @@
 title: "AI for Sage 100: agents for AP, AR and month-end | lumic"
 description: "lumic's AI agents work with Sage 100: vendor bills, PO receipts, cash receipts and month-end entries prepared in unposted batches. A person posts each."
 canonical: https://get-lumic.com/systems/sage-100/
-last_updated: 2026-12-06
+last_updated: 2026-12-12
 ---
-
-# AI for Sage 100: agents for AP, AR and month-end | lumic
 
 > lumic's AI agents work with Sage 100: vendor bills, PO receipts, cash receipts and month-end entries prepared in unposted batches. A person posts each.
 
@@ -17,7 +15,7 @@ lumic builds AI agents that work with Sage 100. An agent reads vendor bills, rem
 
 Last reviewed: December 2026
 
-[Book a call](https://cal.com/lumic/20-minute-call) See the jobs
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See the jobs
 
 ## What can AI do in Sage 100?
 
@@ -92,7 +90,7 @@ Sales, margin, receivables and purchasing read live from Sage 100, so nobody exp
 
 ## On site in St. Louis. Remote anywhere in the United States.
 
-lumic is based in St. Louis and works on site across Greater St. Louis, Missouri and Illinois. Sage 100 businesses elsewhere in the United States work with lumic remotely: the team records a few hours of the job on screen, and lumic builds from those recordings. See [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+lumic is based in St. Louis. You can book an [on-site review](https://get-lumic.com/systems/sage-100/#on-site-review) or show the engineer how your team uses Sage 100 by video. See [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ## Sage 100 and AI, in plain answers.
 
@@ -114,15 +112,15 @@ No. lumic does not sell software to configure yourself. Its FDEs build an agent 
 
 ### Can lumic work with a Sage 100 business outside St. Louis?
 
-Yes. Outside Greater St. Louis, lumic works remotely from a few hours of recorded workflow sessions. No on-site visit is needed.
+Yes. You can book a video call from anywhere in the United States. If you prefer to meet in person, check the [day rate and travel costs](https://get-lumic.com/systems/sage-100/#on-site-review).
 
 ### Free consultation.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
-
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -131,8 +129,8 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - At a glance
 - Consultation Free
 - On-site work $1,500/day
-- The build One-time, in the proposal
-- Running and support Monthly
+- The build Own rate, billed separately
+- Managed AI Monthly retainer
 
 ## Related
 
@@ -141,20 +139,20 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
 - [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 
-## Based in St. Louis. Start with a conversation.
+## Where does your team lose time?
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

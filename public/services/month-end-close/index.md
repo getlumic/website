@@ -2,10 +2,8 @@
 title: "Month-end close automation | lumic"
 description: "An agent reads the month from your ERP, prepares the recurring entries and runs the tie-outs. Every entry lands unposted until the controller posts it."
 canonical: https://get-lumic.com/services/month-end-close/
-last_updated: 2026-12-02
+last_updated: 2026-12-12
 ---
-
-# Month-end close automation | lumic
 
 > An agent reads the month from your ERP, prepares the recurring entries and runs the tie-outs. Every entry lands unposted until the controller posts it.
 
@@ -17,7 +15,7 @@ An agent reads the month’s activity from your ERP, prepares the recurring entr
 
 Works with: [the ERP and accounting systems your team runs](https://get-lumic.com/systems/), including [systems with no API](https://get-lumic.com/systems/no-api/).
 
-[Book a call](https://cal.com/lumic/20-minute-call) How it works
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) How it works
 
 ## Read, prepare, tie out. A person posts.
 
@@ -32,6 +30,8 @@ It prepares the recurring entries and runs the tie-outs before anything is appro
 ### The controller posts.
 
 Every entry lands unposted. The controller reviews each one and posts it. Posting stays a human action, every month.
+
+- [Month-End Red Flags Service Firms Usually Miss](https://get-lumic.com/resources/month-end-red-flags/)
 
 ## The entries a controller builds by hand every month.
 
@@ -81,11 +81,11 @@ A live income statement, consolidated where there is more than one company, show
 
 ### Free consultation.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
-
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -94,8 +94,8 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - At a glance
 - Consultation Free
 - On-site work $1,500/day
-- The build One-time, in the proposal
-- Running and support Monthly
+- The build Own rate, billed separately
+- Managed AI Monthly retainer
 
 ## Month-End Red Flags Service Firms Usually Miss
 
@@ -109,20 +109,20 @@ One email field. No spam, no trackers.
 - [Portfolio](https://get-lumic.com/portfolio/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Based in St. Louis. Start with a conversation.
+## Where does your team lose time?
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

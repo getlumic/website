@@ -1,62 +1,59 @@
 ---
 title: "Pricing: custom AI implementation and managed AI | lumic"
-description: "Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope."
+description: "Where would you like to start? The first 20 minutes are free. See what a day with an engineer costs and what goes toward the build."
 canonical: https://get-lumic.com/pricing/
-last_updated: 2026-12-06
+last_updated: 2026-12-12
 ---
 
-# Pricing: custom AI implementation and managed AI | lumic
-
-> Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope.
+> Where would you like to start? The first 20 minutes are free. See what a day with an engineer costs and what goes toward the build.
 
 Source: https://get-lumic.com/pricing/ | Contact: hello@get-lumic.com or (618) 979-6837
 
 # Pricing, in plain numbers.
 
-Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope. These figures are starting points, not quotes.
+You pay $1,500 a day for an on-site review. After the build, Managed AI runs $250 to $5,000 a month.
 
-[Book a call to talk real pricing](https://cal.com/lumic/20-minute-call) The figures
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) What’s included
 
 ## Starting prices, before the proposal.
 
-Each figure is where a conversation starts. The written proposal sets the price of the build.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
-### Consultation
+### Your call with an engineer
 
-Free. A 20‑minute call.
+Free consultation. What does your team still do by hand? Start there on a 20-minute call with an engineer.
 
 - You walk the team through the work your people do by hand
 
-### The on-site day
+### A day at your office
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
-- lumic’s FDEs at your place of business
-- Maps the job, the systems and the data
+[On-site consulting](https://get-lumic.com/ai-consulting/)
 
 ### Managed AI
 
 Managed AI from $250 to $5,000 a month, depending on scope.
 
-Watched every day, with a report each month.
-
 - lumic runs and supports the agents
-- A person approves every entry
+- By default, your team approves each entry
 
 [Managed AI](https://get-lumic.com/managed-ai/)
 
 ### A job installed on your own AI
 
-A setup fee, then a monthly fee, quoted per job.
+If you already use an AI assistant, what would it cost to give it one more job? Each job has a setup rate of its own. After that, you pay a monthly retainer.
 
-- Packaged for the AI assistant your team already uses
+- You can run the job in the AI assistant you already use.
 - A person approves what matters
 
 [AI agent skills](https://get-lumic.com/ai-agent-skills/)
 
+Before any build, you can hire lumic for [AI consulting by the hour](https://get-lumic.com/ai-consulting/), or have it go through the software you pay for and look at [replacing software licenses](https://get-lumic.com/software-license-replacement/) that cost too much.
+
 ### What the monthly fee covers.
 
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
+Watched every day, with a report each month.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -69,7 +66,7 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - Upgrades as tools improve Included
 - Releases At night
 - Support desk Included
-- A report each month on how it went Monthly
+- A monthly report on how your agent performed Monthly
 - Human approval Built in
 
 ## Related
@@ -79,20 +76,20 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Guardrails](https://get-lumic.com/guardrails/)
 - [St. Louis](https://get-lumic.com/st-louis/)
 
-## Based in St. Louis. Start with a conversation.
+## Where does your team lose time?
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

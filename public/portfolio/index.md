@@ -2,10 +2,8 @@
 title: "Portfolio: AI agents and dashboards in production | lumic"
 description: "Agents and live dashboards lumic built, running every day in production. Clients are kept private; everything shown runs in production."
 canonical: https://get-lumic.com/portfolio/
-last_updated: 2026-12-06
+last_updated: 2026-12-12
 ---
-
-# Portfolio: AI agents and dashboards in production | lumic
 
 > Agents and live dashboards lumic built, running every day in production. Clients are kept private; everything shown runs in production.
 
@@ -15,7 +13,7 @@ Source: https://get-lumic.com/portfolio/ | Contact: hello@get-lumic.com or (618)
 
 Eighteen live dashboards and the agents behind them run in production every day, inside the accounting, ERP and order systems of the businesses they serve. By default, a person approves each entry the agents make.
 
-[Book a call](https://cal.com/lumic/20-minute-call) What runs today
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) What runs today
 
 ## Examples in production.
 
@@ -47,6 +45,8 @@ Runs in: the ERP and the inbox
 
 - Drafts from live aging
 - A person sends every one
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 ## More in production.
 
@@ -174,20 +174,20 @@ Reads from: the same live data
 - [Guardrails](https://get-lumic.com/guardrails/)
 - [Common questions](https://get-lumic.com/faq/)
 
-## Based in St. Louis. Start with a conversation.
+## Where does your team lose time?
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

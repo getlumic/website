@@ -13,18 +13,7 @@
    "name": "Small and mid-sized businesses"
   },
   "url": "https://get-lumic.com/ai-implementation/",
-  "description": "lumic's Forward Deployed Engineers find where AI fits a business, build agents, workflow automations, system connections and live dashboards inside the systems it already runs, and keep them working. A person on the client's team approves what matters.",
-  "offers": {
-   "@type": "Offer",
-   "name": "Managed AI",
-   "description": "Managed AI from $250 to $5,000 a month, depending on scope.",
-   "priceSpecification": {
-    "@type": "UnitPriceSpecification",
-    "minPrice": 250,
-    "maxPrice": 5000,
-    "priceCurrency": "USD",
-    "unitCode": "MON"
-   }
-  }
+  "description": "lumic is a St. Louis AI consulting and forward-deployed engineering firm. Its engineers connect the systems you already run, automate work across operations and finance, and build custom tools to replace costly software licenses. {{billing}}",
+  "isRelatedTo": {"@id": "https://get-lumic.com/managed-ai/#service"}
  }
 ]

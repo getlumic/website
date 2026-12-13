@@ -2,10 +2,8 @@
 title: "How to choose an AI implementation partner | lumic"
 description: "A buyer's checklist for an AI implementation partner: on site or remote, who approves, what upkeep covers, published prices, ownership and the proposal."
 canonical: https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/
-last_updated: 2026-12-06
+last_updated: 2026-12-12
 ---
-
-# How to choose an AI implementation partner | lumic
 
 > A buyer's checklist for an AI implementation partner: on site or remote, who approves, what upkeep covers, published prices, ownership and the proposal.
 
@@ -57,7 +55,7 @@ The proposal should name the one job to automate, the systems it will touch, who
 
 A partner close by can spend a day beside the team, come back when a job changes, and meet the people who approve the work. That matters most for owner-run firms, where the know-how sits with a few people rather than in a manual. A partner further away can do the same work remotely, once the job is mapped from recorded sessions.
 
-lumic, based in St. Louis, is one such partner. Its Forward Deployed Engineers can work with businesses anywhere in the United States: on site across Greater St. Louis, and remotely elsewhere. They build inside the systems a business already runs, and keep the work running on a monthly retainer. Compare its [AI implementation](https://get-lumic.com/ai-implementation/) and [managed AI](https://get-lumic.com/managed-ai/) pages, and its [pricing](https://get-lumic.com/pricing/), against the checklist above.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Its St. Louis engineers can work with businesses anywhere in the United States. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. Compare its [AI implementation](https://get-lumic.com/ai-implementation/) and [managed AI](https://get-lumic.com/managed-ai/) pages, and its [pricing](https://get-lumic.com/pricing/), against the checklist above.
 
 ## Related
 
@@ -66,20 +64,20 @@ lumic, based in St. Louis, is one such partner. Its Forward Deployed Engineers c
 - [Forward Deployed Engineers](https://get-lumic.com/forward-deployed-engineers/)
 - [Guardrails](https://get-lumic.com/guardrails/)
 
-## Based in St. Louis. Start with a conversation.
+## Where does your team lose time?
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

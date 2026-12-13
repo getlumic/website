@@ -2,16 +2,12 @@
 title: "Privacy policy | lumic"
 description: "What lumic collects through get-lumic.com and by email, what it does with it, and how to see, correct or delete it. No cookies, ads or tracking pixels."
 canonical: https://get-lumic.com/privacy/
-last_updated: 2026-12-03
+last_updated: 2026-12-12
 ---
-
-# Privacy policy | lumic
 
 > What lumic collects through get-lumic.com and by email, what it does with it, and how to see, correct or delete it. No cookies, ads or tracking pixels.
 
 Source: https://get-lumic.com/privacy/ | Contact: hello@get-lumic.com or (618) 979-6837
-
-[](https://get-lumic.com/)
 
 # Privacy, in plain words.
 

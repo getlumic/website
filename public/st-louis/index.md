@@ -1,25 +1,23 @@
 ---
 title: "St. Louis AI automation firm: custom AI, on site | lumic"
-description: "lumic's St. Louis AI team works on site beside your people and builds custom AI into any process, in any system you run. Outside Greater St. Louis, lumic works remotely."
+description: "Based in St. Louis, lumic builds AI into the systems your staff already uses. Engineers can work with you in Greater St. Louis or by video."
 canonical: https://get-lumic.com/st-louis/
-last_updated: 2026-12-06
+last_updated: 2026-12-12
 ---
 
-# St. Louis AI automation firm: custom AI, on site | lumic
-
-> lumic's St. Louis AI team works on site beside your people and builds custom AI into any process, in any system you run. Outside Greater St. Louis, lumic works remotely.
+> Based in St. Louis, lumic builds AI into the systems your staff already uses. Engineers can work with you in Greater St. Louis or by video.
 
 Source: https://get-lumic.com/st-louis/ | Contact: hello@get-lumic.com or (618) 979-6837
 
 # Forward Deployed Engineers in St. Louis. Custom AI, built on site.
 
-lumic is a St. Louis AI automation firm. Its Forward Deployed Engineers have finance backgrounds. They work beside your team at your place of business, build custom AI into one job at a time, and keep it working. Outside Greater St. Louis, the team works remotely.
+lumic is a St. Louis AI automation firm. Its Forward Deployed Engineers have finance backgrounds. They work beside your team at your place of business, build custom AI into one job at a time, and keep it working. Remote reviews are available anywhere in the United States.
 
-[Book a call](https://cal.com/lumic/20-minute-call) Area served
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) Area served
 
 ## Greater St. Louis, Missouri and Illinois.
 
-lumic comes to you, by appointment. Senior people lead every engagement, on site, from scoping to support.
+lumic comes to you, by appointment. Senior people lead every engagement from scoping to support.
 
 Missouri
 
@@ -46,31 +44,29 @@ lumic is an AI company based in St. Louis. Its Forward Deployed Engineers build 
 
 ### Free consultation.
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+lumic starts with a free 20‑minute call about the work you want help with and the software you pay for.
 
 - [Book a call](https://cal.com/lumic/20-minute-call)
 
-### On-site day or recorded sessions, then a written proposal.
+### AI consulting by the hour.
 
-In Greater St. Louis, lumic’s FDEs work beside your team for a day.
+You can book an engineer by the hour for a video call anywhere in the United States.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
-Everywhere else, your team records the work on screen. The proposal says what lumic would build, the timeline and the cost.
+- [AI consulting by the hour](https://get-lumic.com/ai-consulting/)
 
-- [AI consulting](https://get-lumic.com/ai-consulting/)
+### The build.
 
-### Build.
+lumic builds the agent or custom tool in your own systems. You know how last week’s work turned out, so you can run it again and compare the results.
 
-The team builds the agents, automations and dashboards inside your systems and sets up the approval step. Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
-Priced in the written proposal.
-
-- [AI implementation](https://get-lumic.com/ai-implementation/)
+- [Replacing software licenses](https://get-lumic.com/software-license-replacement/) [Custom builds](https://get-lumic.com/ai-implementation/)
 
 ### Managed AI.
 
-The managed part is simple. lumic checks the agent every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves what matters.
+lumic checks the agent daily and sends you a report each month.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
 
@@ -80,7 +76,7 @@ Managed AI from $250 to $5,000 a month, depending on scope.
 
 ### Does lumic work outside St. Louis?
 
-Yes. lumic is based in St. Louis and can work with businesses anywhere in the United States. On-site days are in person across Greater St. Louis. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+Yes. You can work with lumic by video anywhere in the United States. If you’d like an engineer to come to you, see the [day rate and travel costs](https://get-lumic.com/st-louis/#on-site-review). Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ### What is an FDE?
 
@@ -96,7 +92,7 @@ One job that people do by hand, and someone who can say what a correct result lo
 
 See the work, then meet the team.
 
-Watch the AP agent read, match and enter a vendor bill on the [AP automation](https://get-lumic.com/services/ap-automation/) page, or see every agent and dashboard in the [portfolio](https://get-lumic.com/portfolio/).
+See how the AP agent handles a vendor bill on the [AP automation](https://get-lumic.com/services/ap-automation/) page, or browse the other agents and dashboards in the [portfolio](https://get-lumic.com/portfolio/).
 
 ## Related
 
@@ -105,20 +101,20 @@ Watch the AP agent read, match and enter a vendor bill on the [AP automation](ht
 - [Forward Deployed Engineers](https://get-lumic.com/forward-deployed-engineers/)
 - [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/)
 
-## Based in St. Louis. Start with a conversation.
+## Where does your team lose time?
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

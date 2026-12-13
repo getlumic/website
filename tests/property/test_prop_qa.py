@@ -6,6 +6,7 @@ is replaced by a fake CDN that refuses the default urllib agent, and socket conn
 import contextlib
 import importlib
 import io
+import re
 import socket
 import sys
 import types
@@ -17,6 +18,17 @@ import pytest
 from hypothesis import given, settings, strategies as st
 
 SCRIPTS = Path(__file__).resolve().parents[2] / "scripts"
+
+
+def test_stadium_print_is_exclusive_to_st_louis_consulting():
+    public = SCRIPTS.parent / "public"
+    asset = "/img/busch-stadium.webp"
+    assert (public / asset.lstrip("/")).is_file()
+    css = (public / "site.css").read_text(encoding="utf-8")
+    assert re.search(r'\[data-print="busch"\]::after\s*\{[^}]*' + re.escape(asset), css)
+    pages = [p.relative_to(public).as_posix() for p in public.rglob("*.html")
+             if 'data-print="busch"' in p.read_text(encoding="utf-8")]
+    assert pages == ["st-louis/ai-consulting/index.html"]
 
 
 def _load_qa():
@@ -33,6 +45,28 @@ def _load_qa():
 
 qa = _load_qa()
 
+
+def test_every_footer_links_to_home_contact():
+    public = SCRIPTS.parent / "public"
+    assert 'id="contact"' in (public / "index.html").read_text(encoding="utf-8")
+    for page in public.rglob("*.html"):
+        doc = page.read_text(encoding="utf-8")
+        for footer in re.findall(r"<footer\b.*?</footer>", doc, re.S):
+            hrefs = re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>\s*Contact\s*</a>', footer)
+            assert hrefs == ["/#contact"], page
+
+
+def test_pricing_hero_summarizes_both_rates_before_the_terms():
+    doc = (SCRIPTS.parent / "public/pricing/index.html").read_text(encoding="utf-8")
+    hero, figures = re.findall(r"<section\b.*?</section>", doc.split("<main", 1)[1], re.S)[:2]
+    paragraphs = re.findall(r"<p\b[^>]*>(.*?)</p>", hero, re.S)
+    assert len(paragraphs) == 1
+    assert all(value in paragraphs[0] for value in ("$1,500", "$250", "$5,000", "Managed AI"))
+    assert 'id="on-site-review"' in figures
+    for terms in (qa.ONSITE, qa.BILLING):
+        assert terms not in hero and terms in figures
+
+
 FAKE_HOST = "https://example.test"
 
 _segment = st.text(alphabet="abcdefghijklmnopqrstuvwxyz0123456789-", min_size=1, max_size=12)
@@ -40,6 +74,33 @@ _ext = st.sampled_from(["mp4", "webm", "jpg", "png", "webp", "vtt"])
 media_url = st.builds(lambda parts, ext: FAKE_HOST + "/" + "/".join(parts) + "." + ext,
                       st.lists(_segment, min_size=1, max_size=3), _ext)
 media_urls = st.lists(media_url, min_size=1, max_size=8, unique=True)
+
+
+@given(path=st.sampled_from(tuple(qa.CATALOGS)), data=st.data())
+def test_systems_catalog_rejects_missing_reordered_or_mislinked_items(path, data):
+    rows = qa.expected_catalog(path)
+    assert rows[0] == ["Paylocity", []]
+    assert not qa.check_catalog(path, rows, 1)
+    assert qa.check_catalog(path, rows, 2)
+    i = data.draw(st.integers(0, len(rows) - 1))
+    assert qa.check_catalog(path, rows[:i] + rows[i + 1:], 1)
+    assert qa.check_catalog(path, rows[:i] + [rows[i]] + rows[i:], 1)
+    assert qa.check_catalog(path, rows[1:] + rows[:1], 1)
+    rows[i][1] = ["/pricing/"]
+    assert qa.check_catalog(path, rows, 1)
+
+
+def test_review_and_build_terms():
+    assert qa.ONSITE.startswith("On-site work $1,500/day, credited toward phase one.")
+    assert "Greater St. Louis" in qa.ONSITE
+    assert "also pay for travel" in qa.ONSITE
+    assert "The day fee counts toward the build, but travel doesn’t." in qa.ONSITE
+    assert "bills the build at its own rate" in qa.BILLING
+    assert "Once the software is live, the retainer is the monthly fee" in qa.BILLING
+    assert not qa.check_terms("page", "\n".join(qa.STEP_PRICE_LINES))
+    assert qa.check_terms("page", qa.ONSITE.partition(".")[0] + ".")
+    assert qa.check_terms("page", qa.MONTHLY)
+    assert qa.check_terms("page", "{{billing}}")
 
 
 class _Resp:
@@ -71,8 +132,8 @@ def _no_socket(*a, **k):
 class FakePage:
     """Answers qa.py's page.evaluate() calls by recognising each script; unknown scripts fail the test loudly."""
 
-    def __init__(self, media, films, links=()):
-        self.media, self.films, self.links = list(media), list(films), list(links)
+    def __init__(self, media, links=()):
+        self.media, self.links = list(media), list(links)
         self.keyboard = types.SimpleNamespace(press=lambda *a, **k: None)
 
     def goto(self, *a, **k):
@@ -94,18 +155,14 @@ class FakePage:
         return "true"
 
     def evaluate(self, js):
-        if "video source, video[poster], img[src]" in js:  # check_pages: per-page media
+        if "querySelector('video, .fp, dialog.lb')" in js:  # delta 4: no film player anywhere
+            return False
+        if "querySelectorAll('img[src]')" in js:  # check_pages and main: page images
             return list(self.media)
+        if "main > section" in js:  # check_pages: the home section ids
+            return []
         if "a[href^=\\\"/\\\"]" in js or 'a[href^="/"]' in js:  # check_pages: internal links
             return list(self.links)
-        if "video source, video[poster]" in js:  # main: home media
-            return list(self.media)
-        if "video[data-poster]" in js:
-            return []
-        if "#films .pfilms a" in js:
-            return list(self.films)
-        if ".fp')" in js:
-            return []
         if "scrollWidth" in js:
             return [1000, 1000]
         if "a[href^=" in js:
@@ -114,20 +171,8 @@ class FakePage:
             return 0
         if "data-systems-list" in js:
             return ["", [], "", 1]
-        if "-vertical" in js:
-            return False
-        if "filmVideo" in js:
-            return [True, True, False, 4]
         if "getElementById('sources').open" in js:
             return [True, 300, 20, True]
-        if "getElementById('films').open" in js:
-            return True
-        if "getElementById('film').open" in js:
-            return False
-        if "v.readyState, v.paused, v.muted, v.currentTime" in js:
-            return [4, False, True, 1.0]
-        if "!v.paused && !v.muted" in js:
-            return 0
         if "querySelectorAll('h1').length" in js:
             return 1
         if "innerText" in js or "textContent" in js:
@@ -165,12 +210,12 @@ def _offline(mp, calls):
 
 
 @settings(max_examples=50, deadline=None)
-@given(media=media_urls, films=media_urls)
-def test_main_media_head_checks_send_browser_user_agent(media, films):
+@given(media=media_urls)
+def test_main_media_head_checks_send_browser_user_agent(media):
     """f86477a: for all media URLs QA's main() HEAD-checks, the request carries a browser-like User-Agent, so a
     reachable file (on a CDN that 403s urllib's default agent) is never reported as a media failure."""
     calls = []
-    page = FakePage(media, films)
+    page = FakePage(media)
     pkg, sync_api = _fake_playwright(page)
     with pytest.MonkeyPatch.context() as mp:
         _offline(mp, calls)
@@ -182,7 +227,7 @@ def test_main_media_head_checks_send_browser_user_agent(media, films):
             qa.main()
         out = buf.getvalue()
     checked = {u for u, _ in calls}
-    assert set(media) | set(films) <= checked
+    assert set(media) <= checked
     assert all(ua and not ua.startswith("Python-urllib") for _, ua in calls)
     media_fails = [line for line in out.splitlines() if line.startswith("media ")]
     assert media_fails == []
@@ -195,9 +240,9 @@ def test_check_pages_media_head_checks_send_browser_user_agent(media, links):
     carries a browser-like User-Agent, so a reachable file yields 200 and no failure names it."""
     calls = []
     link_urls = [f"{FAKE_HOST}/{s}/" for s in links]
-    page = FakePage(media, [], link_urls)
+    page = FakePage(media, link_urls)
     browser = types.SimpleNamespace(new_page=lambda **k: page)
-    fake_page_cfg = {"id": "acme-test", "path": "/acme-test/", "title": "ACME-TEST page", "films": []}
+    fake_page_cfg = {"id": "acme-test", "path": "/acme-test/", "title": "ACME-TEST page"}
     cfg = dict(qa.CFG, pages=[fake_page_cfg])
     with pytest.MonkeyPatch.context() as mp:
         _offline(mp, calls)

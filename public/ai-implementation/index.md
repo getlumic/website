@@ -1,11 +1,9 @@
 ---
-title: "Custom AI implementation for small and mid-size businesses"
+title: "Custom AI implementation for small and midsize firms | lumic"
 description: "lumic's FDEs build custom AI into any process and any system, through an API or the screen, check every document's math and keep it all working."
 canonical: https://get-lumic.com/ai-implementation/
-last_updated: 2026-12-06
+last_updated: 2026-12-12
 ---
-
-# Custom AI implementation for small and mid-size businesses
 
 > lumic's FDEs build custom AI into any process and any system, through an API or the screen, check every document's math and keep it all working.
 
@@ -13,9 +11,9 @@ Source: https://get-lumic.com/ai-implementation/ | Contact: hello@get-lumic.com 
 
 # Custom AI implementation that ends in working software.
 
-lumic’s Forward Deployed Engineers find the work your team does by hand, build custom agents, automations and live dashboards for it inside the systems you already run, and keep them working. A person on your team approves what matters.
+lumic’s Forward Deployed Engineers find the work your team does by hand, build custom agents, automations and live dashboards for it inside the systems you already run, and keep them working. When an expensive license only does one job, the build can be a custom tool that replaces it: [replacing a software license](https://get-lumic.com/software-license-replacement/). Most builds start with [AI consulting by the hour](https://get-lumic.com/ai-consulting/).
 
-[Book a call](https://cal.com/lumic/20-minute-call) What lumic implements
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) What lumic implements
 
 ## Working software, with AI where it fits.
 
@@ -75,31 +73,29 @@ Entries are added to the log, never edited, so a reviewer sees what the agent di
 
 ### Free consultation.
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+lumic starts with a free 20‑minute call about the work you want help with and the software you pay for.
 
 - [Book a call](https://cal.com/lumic/20-minute-call)
 
-### On-site day or recorded sessions, then a written proposal.
+### AI consulting by the hour.
 
-In Greater St. Louis, lumic’s FDEs work beside your team for a day.
+You can book an engineer by the hour for a video call anywhere in the United States.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
-Everywhere else, your team records the work on screen. The proposal says what lumic would build, the timeline and the cost.
+- [AI consulting by the hour](https://get-lumic.com/ai-consulting/)
 
-- [AI consulting](https://get-lumic.com/ai-consulting/)
+### The build.
 
-### Build.
+lumic builds the agent or custom tool in your own systems. You know how last week’s work turned out, so you can run it again and compare the results.
 
-The team builds the agents, automations and dashboards inside your systems and sets up the approval step. Your team tests them on real work before they go live. lumic runs the job for you on a dedicated computer, or packages it for the AI assistant your team already uses.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
-Priced in the written proposal.
-
-- [AI implementation](https://get-lumic.com/ai-implementation/)
+- [Replacing software licenses](https://get-lumic.com/software-license-replacement/) [Custom builds](https://get-lumic.com/ai-implementation/)
 
 ### Managed AI.
 
-The managed part is simple. lumic checks the agent every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves what matters.
+lumic checks the agent daily and sends you a report each month.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
 
@@ -152,11 +148,11 @@ Putting AI to work inside the systems the business already runs, not buying a ne
 
 ### How long does an AI implementation take?
 
-Weeks, not quarters. After the on-site day, lumic builds and tests the agent in your systems, then it goes live and lumic keeps it working.
+For a single job, it may be a matter of weeks. Your written proposal gives you the rate for the build and the dates your team can plan around.
 
 ### What does an AI implementation cost?
 
-Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope. Final pricing depends on your workflow and systems. These figures are starting points, not quotes. Details: [Pricing](https://get-lumic.com/pricing/).
+The 20-minute call is free. For a visit to your office, see the [day rate and travel costs](https://get-lumic.com/ai-implementation/#on-site-review). lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Managed AI from $250 to $5,000 a month, depending on scope. Final pricing depends on your workflow and systems. These figures are starting points, not quotes. Details: [Pricing](https://get-lumic.com/pricing/).
 
 ## Related
 
@@ -165,20 +161,20 @@ Free consultation. On-site work $1,500/day, credited toward phase one. Managed A
 - [AI consulting](https://get-lumic.com/ai-consulting/)
 - [Pricing](https://get-lumic.com/pricing/)
 
-## Based in St. Louis. Start with a conversation.
+## Where does your team lose time?
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

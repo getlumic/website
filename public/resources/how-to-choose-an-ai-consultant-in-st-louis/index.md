@@ -2,10 +2,8 @@
 title: "How to choose an AI consultant in St. Louis | lumic"
 description: "How to choose an AI consultant in St. Louis: five questions about who builds it, where it runs, who approves it and who keeps it working."
 canonical: https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/
-last_updated: 2026-12-06
+last_updated: 2026-12-12
 ---
-
-# How to choose an AI consultant in St. Louis | lumic
 
 > How to choose an AI consultant in St. Louis: five questions about who builds it, where it runs, who approves it and who keeps it working.
 
@@ -47,13 +45,15 @@ A person on your team approves what matters before anything posts, and every act
 
 The managed part is simple. lumic checks each agent every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out, and you’ll get a report each month on how it went.
 
-### What does the first step cost?
+### What are you paying for, and when?
 
-Free consultation. On-site work $1,500/day, credited toward phase one.
+Free consultation. What does your team still do by hand? Start there on a 20-minute call with an engineer.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 ## On site or remote?
 
-On-site days are in person across Greater St. Louis, including the Metro East in Illinois. Elsewhere in the United States, lumic works remotely, from a few hours of recorded workflow sessions. Being on site is how an FDE sees the screens, the checks and the exceptions that never reach a written procedure.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. Being on site is how an FDE sees the screens, the checks and the exceptions that never reach a written procedure.
 
 ## Consultant, agency, managed IT provider or FDE?
 
@@ -83,7 +83,7 @@ See the work: [every agent and dashboard in the portfolio](https://get-lumic.com
 
 ### Does an AI consultant in St. Louis need to be local?
 
-Not always, but an on-site day is where the screens, checks and exceptions show up. lumic is based in St. Louis and comes to businesses across Greater St. Louis.
+Not always. A screen recording can show an engineer where your staff has to stop and check an order. You can also book an [on-site review](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/#on-site-review).
 
 ### What is the difference between an AI consultant and an FDE?
 
@@ -100,20 +100,20 @@ A 20-minute call about one job your people do by hand. It is free.
 - [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/)
 - [AI consulting in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
 
-## Based in St. Louis. Start with a conversation.
+## Where does your team lose time?
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

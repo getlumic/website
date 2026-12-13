@@ -182,3 +182,56 @@ def test_price_checker_flags_bare_price(price, nest):
     for _ in range(nest):
         node = {"@graph": [{"@type": "OfferCatalog", "itemListElement": [node]}]}
     assert ("bare price", "Vendor A") in bare_price_problems([node])
+
+
+def test_build_is_not_the_monthly_offer():
+    """An answer engine must not quote the monthly retainer as the build price."""
+    def service(slug):
+        nodes = walk(ld_blocks_of_html(PUBLIC / slug / "index.html"))
+        return next(n for n in nodes if n.get("@type") == "Service" and n.get("@id") == bp.SITE + f"/{slug}/#service")
+
+    build = service("ai-implementation")
+    managed = service("managed-ai")
+    assert build["isRelatedTo"]["@id"] == managed["@id"]
+    assert bp.PRICE_BUILD_LINE in build["description"]
+    assert not any(node.get("unitCode") == "MON" for node in walk(build))
+    assert managed["offers"]["priceSpecification"]["unitCode"] == "MON"
+    assert bp.PRICE_BUILD_LINE in managed["offers"]["description"]
+
+
+def test_day_offers_include_region_and_conditions():
+    for slug in ("pricing", "ai-consulting"):
+        nodes = walk(ld_blocks_of_html(PUBLIC / slug / "index.html"))
+        days = [n for n in nodes if n.get("@type") == "Offer" and n.get("name") in ("On-site day", "On-site work")]
+        assert days
+        for offer in days:
+            assert offer["eligibleRegion"]["name"] == "Greater St. Louis"
+            assert bp.PRICE_ONSITE in offer["description"]
+
+
+def test_review_terms_have_one_visible_target_per_page():
+    """Structured offers can repeat the terms. Readers should see one full paragraph."""
+    for route in ["/", "/privacy/"] + [p["path"] for p in CFG_PAGES]:
+        path = PUBLIC / route.strip("/") / "index.html"
+        doc = path.read_text(encoding="utf-8")
+        body = doc.split("<main", 1)[1].split("</main>", 1)[0]
+        md = path.with_suffix(".md").read_text(encoding="utf-8")
+        count = body.count(bp.PRICE_ONSITE)
+        assert count <= 1, path
+        assert md.count(bp.PRICE_ONSITE) == count, path
+        if 'href="#on-site-review"' in body:
+            assert count == 1 and body.count('id="on-site-review"') == 1, path
+            url = re.search(r'<link rel="canonical" href="([^"]+)"', doc)[1]
+            assert f"]({url}#on-site-review)" in md, path
+    assert (PUBLIC / "llms.txt").read_text(encoding="utf-8").count(bp.PRICE_ONSITE) == 1
+
+
+def test_managed_ai_answer_explains_support_across_formats():
+    path = PUBLIC / "managed-ai" / "index.html"
+    question = "What does lumic do for you once an AI agent goes live?"
+    answer = next(n["acceptedAnswer"]["text"] for n in walk(ld_blocks_of_html(path))
+                  if n.get("@type") == "Question" and n.get("name") == question)
+    opening = answer.split(". ", 1)[0]
+    assert all(word in opening for word in ("lumic checks", "daily", "fixes", "report", "month"))
+    for file in (path, path.with_suffix(".md"), PUBLIC / "llms-full.txt", PUBLIC / "schema.jsonld"):
+        assert answer in file.read_text(encoding="utf-8"), file

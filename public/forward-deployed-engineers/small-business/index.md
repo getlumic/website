@@ -2,10 +2,8 @@
 title: "FDEs for small and mid-size businesses | lumic"
 description: "lumic's FDEs work on site, build custom AI, one process at a time inside the systems a business already runs, and stay to keep it working."
 canonical: https://get-lumic.com/forward-deployed-engineers/small-business/
-last_updated: 2026-12-06
+last_updated: 2026-12-12
 ---
-
-# FDEs for small and mid-size businesses | lumic
 
 > lumic's FDEs work on site, build custom AI, one process at a time inside the systems a business already runs, and stay to keep it working.
 
@@ -15,7 +13,7 @@ Source: https://get-lumic.com/forward-deployed-engineers/small-business/ | Conta
 
 A Forward Deployed Engineer (FDE) works on site with a business, builds inside its own systems, and stays to run what was built. lumic’s FDEs have finance backgrounds. They build one back-office AI agent at a time, inside the systems your team already runs, and keep it working. A person on your team approves every entry before it posts.
 
-[Book a call](https://cal.com/lumic/20-minute-call) What an FDE does
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) What an FDE does
 
 ## An FDE works on site, builds, and stays.
 
@@ -137,19 +135,19 @@ Yes. A Forward Deployed Engineer (FDE) fits a business with people doing repetit
 
 ### How is an FDE different from a hire or a software license?
 
-lumic does not sell software to configure yourself. lumic’s Forward Deployed Engineers build the agent inside the systems you already run, and the team stays to run it for a monthly fee. A person on your team approves every entry before it posts.
+lumic does not sell software to configure yourself. lumic’s Forward Deployed Engineers build the agent inside the systems you already run, and the team stays to run it. A person on your team approves every entry before it posts. lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 ### What does it cost to start?
 
-Free consultation. On-site work $1,500/day, credited toward phase one. Managed AI from $250 to $5,000 a month, depending on scope. Final pricing depends on your workflow and systems. These figures are starting points, not quotes. Details: [Pricing](https://get-lumic.com/pricing/).
+The 20-minute call is free. For a visit to your office, see the [day rate and travel costs](https://get-lumic.com/forward-deployed-engineers/small-business/#on-site-review). lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Managed AI from $250 to $5,000 a month, depending on scope. Final pricing depends on your workflow and systems. These figures are starting points, not quotes. Details: [Pricing](https://get-lumic.com/pricing/).
 
 ### Free consultation.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
-
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -158,8 +156,8 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - At a glance
 - Consultation Free
 - On-site work $1,500/day
-- The build One-time, in the proposal
-- Running and support Monthly
+- The build Own rate, billed separately
+- Managed AI Monthly retainer
 
 ## Related
 
@@ -168,20 +166,20 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [Guardrails](https://get-lumic.com/guardrails/)
 - [Pricing](https://get-lumic.com/pricing/)
 
-## Based in St. Louis. Start with a conversation.
+## Where does your team lose time?
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

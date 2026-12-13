@@ -2,10 +2,8 @@
 title: "What to automate first in a St. Louis business | lumic"
 description: "What to automate first: pick the job that repeats, follows rules and moves between systems. Four tests, six common jobs, and how lumic's FDEs choose."
 canonical: https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/
-last_updated: 2026-12-10
+last_updated: 2026-12-12
 ---
-
-# What to automate first in a St. Louis business | lumic
 
 > What to automate first: pick the job that repeats, follows rules and moves between systems. Four tests, six common jobs, and how lumic's FDEs choose.
 
@@ -57,7 +55,7 @@ Work with no clear right answer, and work where nobody can check the output, is 
 
 lumic’s FDEs start beside the team and watch one job done by hand: the screens, the checks and the exceptions. They then build an agent for that one job inside the systems already in use. Your team tests it on real work before it goes live.
 
-In Greater St. Louis that first look happens on site, at your place of business, on either side of the river: St. Louis City and County, St. Charles, Jefferson and Franklin counties in Missouri, and [Madison and St. Clair counties in Illinois](https://get-lumic.com/st-louis/metro-east/). Anywhere else in the United States it starts from a few hours of recorded workflow sessions.
+In Greater St. Louis that first look happens on site, at your place of business, on either side of the river: St. Louis City and County, St. Charles, Jefferson and Franklin counties in Missouri, and [Madison and St. Clair counties in Illinois](https://get-lumic.com/st-louis/metro-east/). On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 ## After the first job
 
@@ -88,20 +86,20 @@ Free consultation. A 20‑minute call about one job your people do by hand: [boo
 - [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Based in St. Louis. Start with a conversation.
+## Where does your team lose time?
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

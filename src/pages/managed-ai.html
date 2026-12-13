@@ -4,7 +4,7 @@
     <div>
       {{crumbs}}
       <h1>Managed AI services: <em class="s">lumic keeps it working.</em></h1>
-      <p class="lead">Once an agent is live, lumic stays with it, the same way it would for an AP or payroll agent. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves anything before it posts. You run the business.</p>
+      <p class="lead">Managed AI is what happens after <a href="/ai-consulting/">the consulting</a> and the build. If lumic <a href="/software-license-replacement/">replaced a software license</a> for you, this is what keeps the new tool working. Once an agent or custom tool is live, lumic stays with it. lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. You’ll get a report each month on how it went. A person on your team approves anything before it posts. You run the business.</p>
       <div class="cta">
         {{book}}
         <a class="btn btn-g" href="#covers">What the retainer covers <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a>
@@ -18,13 +18,13 @@
   <div class="wrap">
     <div class="two-head rv">
       <h2 id="covers-h">A team that stays on, <em class="s">every month.</em></h2>
-      <p class="lead">Each agent does one role, such as AP clerk, payroll, or month-end entries, on its own dedicated computer. Once it is live, lumic runs it for a monthly fee.</p>
+      <p class="lead">Where does the agent work? On its own computer, doing one job. By default, a person on your team approves each entry before it posts.</p>
     </div>
     <article class="keep rv">
       <div>
         <h3>Watched every day, with a report each month.</h3>
         <p>The managed part is simple. Once an agent is live, lumic checks it every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out. When your team is ready, the same team builds the agent for another job.</p>
-        <p>A report each month on how it went. <strong>A person on your team approves anything before it posts.</strong></p>
+        <p>lumic checks the agent daily and sends you a report each month.</p>
       </div>
       {{fee_covers}}
     </article>
@@ -38,9 +38,9 @@
     <div class="page-narrow">
       <ul class="wl rv" style="margin-top:40px">
         <li>{{ck}}<div><h3>Releases at night, checked by morning.</h3><p>Changes ship after hours, when nobody is working in the system. Before the day starts, every app is restarted and checked. One that fails its check rolls back to the last good version by itself.</p></div></li>
-        <li>{{ck}}<div><h3>A watchdog on every app.</h3><p>It checks each app around the clock and restarts what stops. If the watchdog itself goes quiet, an outside alarm goes off.</p></div></li>
-        <li>{{ck}}<div><h3>Feedback and Updates, inside the dashboard.</h3><p>Every lumic dashboard has Send feedback and an Updates page with plain-word release notes.</p></div></li>
-        <li>{{ck}}<div><h3>A support desk with ticket numbers.</h3><p>Every request gets a number and an owner. A ticket closes when the fix is live in your system.</p></div></li>
+        <li>{{ck}}<div><h3>A watchdog on every app.</h3><p>How do you know if an app stopped overnight? A watchdog checks it day and night and starts it again if it stops. A separate alarm tells lumic if the watchdog stops.</p></div></li>
+        <li>{{ck}}<div><h3>Feedback and Updates, inside the dashboard.</h3><p>If you spot a problem, use Send feedback on the dashboard you’re looking at. Open Updates on that same dashboard to see what’s changed.</p></div></li>
+        <li>{{ck}}<div><h3>A support desk with ticket numbers.</h3><p>If you need to follow up, use the number on your ticket. One person owns it until the fix is running in your system.</p></div></li>
       </ul>
     </div>
   </div>
@@ -51,7 +51,7 @@
   <div class="wrap">
     <div class="two-head rv">
       <h2 id="upkeep-h">AI looks simple from the outside. <em class="s">It takes upkeep underneath.</em></h2>
-      <p class="lead">An agent depends on connections, rules and checks. The work around it changes: a vendor sends a new bill layout, a system updates its screens, a new kind of exception comes up. AI models improve too. Left alone, an agent drifts; kept up, it gets better.</p>
+      <p class="lead">What happens when a vendor changes the layout of a bill? Someone has to check that the agent can still find the right amount. The same goes for a software update that moves a field your staff uses.</p>
     </div>
     <div class="alts rv" style="margin-top:40px">
       <table>
@@ -73,9 +73,9 @@
     <div class="page-narrow">
       <ul class="wl rv" style="margin-top:40px">
         <li>{{ck}}<div><h3>Paused or revoked any time.</h3><p>Any agent can be paused, or its access revoked, at any time.</p></div></li>
-        <li>{{ck}}<div><h3>A person approves every entry.</h3><p>The agent prepares each entry. A person on your team checks it and approves it before anything posts, and the final post stays in your hands.</p></div></li>
-        <li>{{ck}}<div><h3>An approval queue for every entry.</h3><p>Each entry the agent prepares waits in an approval queue, ready for a person to approve.</p></div></li>
-        <li>{{ck}}<div><h3>A log of every action.</h3><p>Every action an agent takes is logged: what it did, and who approved it.</p></div></li>
+        <li>{{ck}}<div><h3>Who approves the work</h3><p>Your team picks who can sign off. By default, the agent leaves the entry in draft until that person has checked it and approved it for posting.</p></div></li>
+        <li>{{ck}}<div><h3>An approval queue for every entry.</h3><p>What does a person see in the approval queue? The entries the agent has prepared, ready for someone on your team to check and approve.</p></div></li>
+        <li>{{ck}}<div><h3>A log of every action.</h3><p>You can look up a bill in the log later to see exactly what the agent did and who approved it.</p></div></li>
       </ul>
     </div>
   </div>
@@ -87,8 +87,8 @@
     <article class="keep rv" id="pricing">
       <div>
         <h3 id="plans-h">The monthly retainer.</h3>
-        <p>Managed AI from $250 to $5,000 a month, depending on scope.</p>
-        <p>{{price_build}}</p>
+        <p>{{price_agents}}</p>
+        <p>{{billing}}</p>
         <p>{{price_final}}</p>
         <div class="cta">
           {{book_pricing}}
@@ -97,8 +97,8 @@
       </div>
       <ul class="ledger" aria-label="Pricing at a glance">
         <li class="hd"><span>At a glance</span></li>
-        <li><span>Managed AI</span><span class="st">Monthly, by scope</span></li>
-        <li><span>The build</span><span class="st">One-time, in the proposal</span></li>
+        <li><span>Managed AI</span><span class="st">Monthly retainer</span></li>
+        <li><span>The build</span><span class="st">Own rate, billed separately</span></li>
       </ul>
     </article>
   </div>
@@ -109,7 +109,7 @@
   <div class="wrap">
     <div class="two-head rv">
       <h2 id="local-h">Managed AI services <em class="s">for St.&nbsp;Louis businesses.</em></h2>
-      <p class="lead">lumic is based in St.&nbsp;Louis. Its FDEs come on site across <a href="/st-louis/">Greater St.&nbsp;Louis</a>, in Missouri and the Metro East, to build each agent, then keep it working every month: watched every day, logged, fixed and upgraded. Outside Greater St.&nbsp;Louis, lumic works remotely, and no on-site visit is needed.</p>
+      <p class="lead">lumic is based in St.&nbsp;Louis. Its FDEs come on site across <a href="/st-louis/">Greater St.&nbsp;Louis</a>, in Missouri and the Metro East, to build each agent, then keep it working every month: watched every day, logged, fixed and upgraded. {{onsite}}</p>
     </div>
   </div>
 </section>

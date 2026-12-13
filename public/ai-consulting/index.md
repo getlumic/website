@@ -1,118 +1,125 @@
 ---
-title: "AI consulting for small businesses, on site | lumic"
-description: "lumic's FDEs spend a day on site, map where AI fits your business and write the proposal. On-site work $1,500/day, credited toward phase one."
+title: "AI consulting for businesses, St. Louis and remote | lumic"
+description: "What could your staff get done with an hour of an engineer’s time? Bring a job you do by hand to a video call. There’s no obligation to buy a build."
 canonical: https://get-lumic.com/ai-consulting/
-last_updated: 2026-12-06
+last_updated: 2026-12-12
 ---
 
-# AI consulting for small businesses, on site | lumic
-
-> lumic's FDEs spend a day on site, map where AI fits your business and write the proposal. On-site work $1,500/day, credited toward phase one.
+> What could your staff get done with an hour of an engineer’s time? Bring a job you do by hand to a video call. There’s no obligation to buy a build.
 
 Source: https://get-lumic.com/ai-consulting/ | Contact: hello@get-lumic.com or (618) 979-6837
 
-# AI consulting that ends in a working agent.
+# AI consulting by the hour.
 
-lumic’s Forward Deployed Engineers spend a day on site, map where AI fits your business, and write a proposal: what to build, the timeline, and the cost. Then the same team builds it and keeps it working. On-site work $1,500/day, credited toward phase one.
+Sometimes all you need is an hour with someone who can tell you whether a job is worth automating. Bring an example from your office. The engineer can also teach your staff how to do the work with the tools they have.
 
 Last reviewed: December 2026
 
-[Book a call](https://cal.com/lumic/20-minute-call) The on-site day
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) Ways to hire lumic
 
-## Advice is the start, not the deliverable.
+## Free stack evaluation
 
-A consultant advises and leaves. lumic’s FDEs build the agent inside your own systems and stay to run it after launch, for a monthly fee.
+Send lumic the software and licenses your team pays for. You get a written review back of what to keep, what to cut and what to replace, and some of it will be to keep.
 
-- Instead of → With lumic
-- A slide deck of ideas → A written proposal for one build
-- A roadmap someone else builds → The same team builds it
-- Build-and-ghost consultants → A team that stays on
+[Book a free stack evaluation](https://cal.com/lumic/20-minute-call)
 
-[Forward Deployed Engineers: an FDE or a consultant](https://get-lumic.com/forward-deployed-engineers/)
+## Ways to hire lumic
 
-## A day beside your team. A written proposal.
+### What’s worth automating?
 
-### On site.
+In an evaluation, lumic looks at how one process really runs, or the whole back office. You get a written list of what to automate, what to leave alone, and which software you could stop paying for.
 
-lumic’s FDEs work beside your team where the work happens. They map your systems, your data, and the manual steps that take the most time.
+[Replace a software license](https://get-lumic.com/software-license-replacement/)
 
-### Where AI fits.
+### Work with an engineer
 
-The team sorts the jobs by hours and risk, and picks where an agent, an automation or a live dashboard would do the most.
+Anywhere in the United States, you can bring an engineer into a video call to work through a job with you.
 
-### A written proposal.
+[Pricing](https://get-lumic.com/pricing/)
 
-What lumic would build, the timeline, and the cost. On-site work $1,500/day, credited toward phase one.
+### Teaching
+
+Your team learns to use AI on the work they already do, with an engineer beside them on a video call or in your office.
 
 ## The questions an owner actually has.
 
+### What do you update, copy or re-key two or three times a day?
+
 ### Which job is worth automating?
 
-The job that takes the most hours by hand, and where a mistake costs the most.
+Look for the work that takes your staff the most time by hand. What would it cost to get one entry wrong?
 
 ### Does it work with the systems the team already runs?
 
-Whether that’s an ERP, accounting software, email, spreadsheets or cloud apps: what the agent would read, and what it would enter.
+An order might arrive by email and end up in your ERP. The engineer traces the steps in between to see what the agent needs to read or write.
 
 ### Who approves what the agent does?
 
 Where the approval step goes, and who on your team checks each entry before anything posts.
 
-### What does it cost, and how long does it take?
+### How much time and money should you set aside for the build?
 
-The build, the timeline, and the monthly fee to keep it working, in writing.
+Before you agree to the build, you’ll see what it costs and how long it will take, in writing.
 
-## Based in St. Louis. On site in person.
+## Working with an engineer in St. Louis
 
-lumic’s FDEs come on site across Greater St. Louis, Missouri and Illinois. Outside Greater St. Louis, lumic works remotely, and no on-site visit is needed.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
 
 - [AI consultant in St. Louis](https://get-lumic.com/st-louis/ai-consulting/)
-- [After the proposal: AI implementation](https://get-lumic.com/ai-implementation/)
-- [How to implement AI in a small business](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/)
-- [How to choose an AI implementation partner](https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/)
+- [AI implementation](https://get-lumic.com/ai-implementation/)
+- [Where should a small business start with AI?](https://get-lumic.com/resources/how-to-implement-ai-in-a-small-business/)
+- [What should you ask an AI implementation partner?](https://get-lumic.com/resources/how-to-choose-an-ai-implementation-partner/)
 
-## Is lumic an AI consulting firm for ERP automation?
+## Can lumic help you automate work in your ERP?
 
 Yes, with one difference: lumic builds what it recommends. lumic is a Forward Deployed Engineering firm for small and mid-size businesses. Its engineers map one job in your ERP or accounting system, build an AI agent for that job, and keep it working every month. The systems are listed on [AI for ERP: systems lumic works with](https://get-lumic.com/systems/). A person on your team approves before anything posts.
 
 - Question to ask any firm → lumic’s answer
-- Does the firm build, or only advise? → lumic builds the agent and runs it afterward.
-- Does the ERP have to be replaced or upgraded? → No. The agent works inside the system you already run.
-- What if the ERP has no API? → The agent works through the screens your team uses. See [ERP with no API](https://get-lumic.com/systems/no-api/).
-- Who approves the agent’s work? → A person on your team, before anything posts.
-- Who keeps it working? → lumic, under Managed AI. Managed AI from $250 to $5,000 a month, depending on scope.
-- Does the firm have to be local? → No. lumic is based in St. Louis and works remotely with businesses anywhere in the United States, from recorded workflow sessions. See [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+- Who builds the agent once the consulting is done? → If you decide to go ahead, lumic will build the agent and keep it running for you.
+- Can you keep your current ERP without an upgrade? → Yes. The agent uses the ERP you have today.
+- What if the ERP has no API? → If your [ERP has no API](https://get-lumic.com/systems/no-api/), the agent can still enter an order on the same screens your staff use.
+- Who decides whether an entry can be posted? → By default, a person you choose has to sign off before the agent can post an entry.
+- Who keeps it working? → lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Managed AI from $250 to $5,000 a month, depending on scope.
+- Does the firm have to be local? → No. You can work with lumic’s St. Louis team from anywhere in the United States. For [remote work](https://get-lumic.com/remote-ai-automation/), the engineer starts with a recording of the job.
 
-Use the AI built into your ERP where it covers the job. A custom agent fits when your edition is not covered, the job crosses two systems, or the rule is specific to your business.
+Can the AI in your ERP already do the job? Use it if you can. A custom agent may help if your edition doesn’t include that feature, you work across two systems or you have a rule of your own.
 
 ## AI consulting, in plain answers.
 
-### How is lumic different from an AI consultant?
+### How does hourly consulting work?
 
-A consultant advises and leaves. lumic’s FDEs build the agent inside your own systems and stay to run it after launch, for a monthly fee.
+You can bring a job your staff does by hand to a video call with an engineer. You pay by the hour and get the notes in writing.
 
-### What does the on-site day cost?
+### Do I have to hire lumic to build afterward?
 
-On-site work $1,500/day, credited toward phase one. The consultation before it is free. Details: [Pricing](https://get-lumic.com/pricing/).
+No. Plenty of teams only want the evaluation. If a build makes sense, lumic writes a proposal with the scope, timeline and cost, and you can say no.
 
-### What comes out of the on-site day?
+### Does lumic only work in St. Louis?
 
-A written proposal: what lumic would build, the timeline, and the cost.
+No. You can work with lumic by video anywhere in the United States. If you’d rather meet in person, see the [day rate and travel costs](https://get-lumic.com/ai-consulting/#on-site-review).
 
-## Based in St. Louis. Start with a conversation.
+### What will you pay for a day with an engineer?
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+The day costs $1,500, which counts toward your build. You’ll find the [travel terms](https://get-lumic.com/ai-consulting/#on-site-review) for visits outside Greater St. Louis with the day rate. Details: [Pricing](https://get-lumic.com/pricing/).
 
-Every engagement is led by a senior FDE.
+Start with the free stack evaluation. If nothing’s worth replacing, lumic will tell you that too.
 
-How to start
+[Book a free stack evaluation](https://cal.com/lumic/20-minute-call)
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+## Where does your team lose time?
 
-An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-A written proposal. What lumic would build, the timeline, and the cost.
+A senior engineer leads each engagement.
+
+How do you get started?
+
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
+
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
+
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

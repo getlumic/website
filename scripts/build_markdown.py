@@ -20,8 +20,9 @@ BLOCK = {"dt", "dd", "h1", "h2", "h3", "p", "li", "summary", "figcaption", "bloc
 
 
 class MD(HTMLParser):
-    def __init__(self):
+    def __init__(self, url=SITE + "/"):
         super().__init__(convert_charrefs=True)
+        self.url = url
         self.out, self.buf, self.skip, self.stack, self.cells, self.href, self.inmain = [], "", 0, [], None, None, False
         self.kick = None  # stack depth of an open h1 kicker (<span class="h1-k">), written as its own line above the heading
 
@@ -53,6 +54,9 @@ class MD(HTMLParser):
             self.cells = []
         if tag == "a":
             href = a.get("href", "")
+            # The terms live on the HTML page, not in the standalone Markdown file.
+            if href == "#on-site-review":
+                href = self.url + href
             self.href = (SITE + href) if href.startswith("/") else (None if href.startswith("#") else href)
             if self.href:
                 self.buf += " ["
@@ -110,9 +114,9 @@ class MD(HTMLParser):
             self.buf += d
 
 
-def page_md(html):
+def page_md(html, url=SITE + "/"):
     """The <main> copy of one page as markdown blocks."""
-    p = MD()
+    p = MD(url)
     p.feed(html)
     lines, prev = [], None
     for l in p.out:
@@ -139,11 +143,22 @@ def main():
     # each markdown copy carries its page's own date (the sitemap lastmod, from git), not the build date
     lastmods = dict(re.findall(r"<loc>(.*?)</loc>\s*<lastmod>(\d{4}-\d\d-\d\d)</lastmod>",
                                io.open(PUB / "sitemap.xml", encoding="utf-8").read()))
-    cfg = json.loads(io.open(PUB.parent / "scripts" / "pages.json", encoding="utf-8").read())
+    import build_pages
+    cfg = build_pages.CFG
     llms_path = PUB / "llms.txt"
     llms = io.open(llms_path, encoding="utf-8").read()
+    llms, n = re.subn(r"^Systems lumic works with: .*$",
+                      "Systems lumic works with: " + ", ".join(build_pages.SYSTEMS) + ".", llms, flags=re.M)
+    assert n == 1, "llms.txt: missing systems catalog"
+    llms = re.sub(r"^> .*", lambda _: "> " + cfg["summary"], llms, count=1, flags=re.M)
+    options = next(item["a"] for item in cfg["glance"] if item["q"] == "Consulting options")
+    for label, value in [("Consult", options + " Day rate and travel costs: " + SITE + "/pricing/#on-site-review"),
+                         ("Build", build_pages.PRICE_BUILD_LINE)]:
+        llms, n = re.subn(rf"^- {label}: .*?(?= (?:AI consulting|Software license replacement): https://)",
+                          f"- {label}: {value}", llms, flags=re.M)
+        assert n == 1, f"llms.txt: missing {label} line"
     # llms.txt "## Pages": generated from pages.json (the rest of llms.txt is hand-written)
-    pages_md = ["## Pages", f"- [Home]({SITE}/): what lumic does, the demo film, services, lead portfolio, systems, contact ([markdown]({SITE}/index.md))"]
+    pages_md = ["## Pages", f"- [Home]({SITE}/): St. Louis AI consulting, workflow automation, software license replacement, engagement options and pricing, supported systems and founders ([markdown]({SITE}/index.md))"]
     pages_md += [f"- [{p['crumb']}]({SITE}{p['path']}): {p['purpose']} ([markdown]({SITE}{p['path']}index.md))" for p in cfg["pages"]]
     pages_md += [f"- [Full site copy for AI agents]({SITE}/llms-full.txt)", f"- [Privacy]({SITE}/privacy/)"]
     llms, n = re.subn(r"## Pages\n.*\Z", lambda m: "\n".join(pages_md) + "\n", llms, flags=re.S)
@@ -167,9 +182,13 @@ def main():
            f"## lumic at a glance\n{glance}\n\n")
     llms, n = re.subn(r"\A(# lumic\n\n> [^\n]+\n\n).*?(?=^## (?!lumic at a glance))", lambda m: m.group(1) + top, llms, flags=re.S | re.M)
     assert n == 1, "llms.txt: the top (title, summary, first section) not found"
+    # Keep the coverage list intact across builds, even when the travel policy changes.
+    llms, n = re.subn(r"^## On-site area\n(.*?\n)(?s:.*?)(?=^## Pricing details)",
+                      lambda m: "## On-site area\n" + m[1] + "Day rate and travel costs: " + SITE + "/pricing/#on-site-review\n\n",
+                      llms, flags=re.M)
+    assert n == 1, "llms.txt: missing coverage section"
     # the monthly-fee line comes from the same row list as the ledger on /managed-ai/ and /pricing/ (build_pages.FEE_ROWS)
-    import build_pages
-    llms, n = re.subn(r"^- The monthly fee: .*$", lambda m: "- The monthly fee: " + build_pages.FEE_COVERS_LINE, llms, flags=re.M)
+    llms, n = re.subn(r"^- The monthly fee: .*$", lambda m: "- The monthly fee: " + build_pages.PRICE_BUILD_LINE + " " + build_pages.FEE_COVERS_LINE, llms, flags=re.M)
     assert n == 1, "llms.txt: no '- The monthly fee:' line"
     io.open(llms_path, "w", encoding="utf-8", newline="\n").write(llms)
     llms = llms.strip()
@@ -178,21 +197,14 @@ def main():
     title = re.search(r"<title>(.*?)</title>", html).group(1)
     desc = re.search(r'<meta name="description" content="(.*?)">', html).group(1)
     body = page_md(html)
-    # The page shows a short systems list; the markdown carries the full one from llms.txt ("Systems lumic works with: a, b, ...").
-    full = re.search(r"^Systems lumic works with: (.+?)\.?$", llms, re.M)
-    if full:
-        names = "\n".join(f"- {n.strip()}" for n in full.group(1).split(", "))
-        body, n = re.subn(r"(Systems lumic works with\n\n(?:.+\n\n){0,2})(?:- .+\n?)+", lambda m: m.group(1) + names + "\n", body)
-        assert n == 1, "systems list not found in the page markdown"
+    # Preserve the rendered homepage groups. The systems hub has the full catalog.
     ld = ld_of(html)
-    faq = next(g for g in ld["@graph"] if g["@type"] == "FAQPage")
-    faq_md = "\n\n".join(f"### {q['name']}\n\n{q['acceptedAnswer']['text']}" for q in faq["mainEntity"])
     foot = re.search(r'<p class="f-bot">(.*?)</p>', html, re.S).group(1)
-    foot = re.sub(r"<[^>]+>", "", foot).replace("·", "|").strip()
+    foot = " | ".join(re.findall(r">([^<>]+)</(?:a|span)>", foot))
     front = (f"---\ntitle: \"{title}\"\ndescription: \"{desc}\"\ncanonical: {SITE}/\n"
              f"last_updated: {lastmods.get(SITE + '/', today)}\n---\n\n")
-    page = (front + f"# {title}\n\n> {desc}\n\nSource: {SITE}/ | Contact: hello@get-lumic.com or (618) 979-6837\n\n{body}\n\n## Questions\n\n{faq_md}\n\n"
-            f"All questions: {SITE}/faq/\n\n---\n\n{foot}\n")
+    page = (front + f"> {desc}\n\nSource: {SITE}/ | Contact: hello@get-lumic.com or (618) 979-6837\n\n{body}\n\n"
+            f"Questions and answers: {SITE}/faq/\n\n---\n\n{foot}\n")
     io.open(PUB / "index.md", "w", encoding="utf-8", newline="\n").write(page)
     copies, graph = [page], list(ld["@graph"])
     print("index.md", len(page), "chars")
@@ -203,7 +215,7 @@ def main():
         h = io.open(src, encoding="utf-8").read()
         url = SITE + p["path"]
         md = (f"---\ntitle: \"{p['title']}\"\ndescription: \"{p['description']}\"\ncanonical: {url}\nlast_updated: {lastmods.get(url, today)}\n---\n\n"
-              f"# {p['title']}\n\n> {p['description']}\n\nSource: {url} | Contact: hello@get-lumic.com or (618) 979-6837\n\n{page_md(h)}\n\n---\n\n{foot}\n")
+              f"> {p['description']}\n\nSource: {url} | Contact: hello@get-lumic.com or (618) 979-6837\n\n{page_md(h, url)}\n\n---\n\n{foot}\n")
         io.open(src.parent / "index.md", "w", encoding="utf-8", newline="\n").write(md)
         copies.append(md)
         seen = {g.get("@id") for g in graph if g.get("@id")}
@@ -216,10 +228,12 @@ def main():
     t = re.search(r"<title>(.*?)</title>", h).group(1)
     d = re.search(r'<meta name="description" content="(.*?)"', h).group(1)
     md = (f"---\ntitle: \"{t}\"\ndescription: \"{d}\"\ncanonical: {SITE}/privacy/\nlast_updated: {lastmods.get(SITE + '/privacy/', today)}\n---\n\n"
-          f"# {t}\n\n> {d}\n\nSource: {SITE}/privacy/ | Contact: hello@get-lumic.com or (618) 979-6837\n\n{page_md(h)}\n")
+          f"> {d}\n\nSource: {SITE}/privacy/ | Contact: hello@get-lumic.com or (618) 979-6837\n\n{page_md(h)}\n")
     io.open(src.parent / "index.md", "w", encoding="utf-8", newline="\n").write(md)
 
     full = f"{llms}\n\n---\n\n# Full site copy\n\n" + "\n\n---\n\n".join(copies)
+    # R1 P2 (2026-12-12): leave the off-message "Build-and-ghost consultants" row out of the full-site copy for AI agents.
+    full = "".join(l for l in full.splitlines(keepends=True) if "Build-and-ghost consultants" not in l)
     io.open(PUB / "llms-full.txt", "w", encoding="utf-8", newline="\n").write(full)
     print("llms-full.txt", len(full), "chars")
 

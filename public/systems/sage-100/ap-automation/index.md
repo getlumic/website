@@ -2,10 +2,8 @@
 title: "Sage 100 AP automation with an AI agent | lumic"
 description: "An agent reads each vendor bill, matches it to the PO and prepares the invoice and receipt in Sage 100. A person reviews and posts."
 canonical: https://get-lumic.com/systems/sage-100/ap-automation/
-last_updated: 2026-12-06
+last_updated: 2026-12-12
 ---
-
-# Sage 100 AP automation with an AI agent | lumic
 
 > An agent reads each vendor bill, matches it to the PO and prepares the invoice and receipt in Sage 100. A person reviews and posts.
 
@@ -13,9 +11,9 @@ Source: https://get-lumic.com/systems/sage-100/ap-automation/ | Contact: hello@g
 
 # Sage 100 AP automation, with a person posting every batch.
 
-lumic builds AI agents for Sage 100 AP automation: vendor bill entry, PO matching and approvals. An agent reads each vendor bill, matches it to the purchase order, and prepares the AP invoice and the PO receipt in an unposted Sage 100 batch; a person on your team approves and posts it. lumic is based in St. Louis, builds on site across Greater St. Louis, works remotely with businesses elsewhere in the United States, and keeps the agent working.
+lumic builds AI agents for Sage 100 AP automation: vendor bill entry, PO matching and approvals. An agent reads each vendor bill, matches it to the purchase order, and prepares the AP invoice and the PO receipt in an unposted Sage 100 batch; a person on your team approves and posts it. lumic is based in St. Louis, works with businesses anywhere in the United States and keeps the agent working.
 
-[Book a call](https://cal.com/lumic/20-minute-call) See the job
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See the job
 
 ## From the inbox to an unposted batch. A person posts it.
 
@@ -87,7 +85,7 @@ Yes. A lumic agent works with Sage 100 on its own dedicated computer, under its 
 
 ### Does Sage 100 AP automation need an on-site visit?
 
-Not outside Greater St. Louis. Outside Greater St. Louis, lumic works remotely, from a few hours of recorded workflow sessions; no on-site visit is needed. In Greater St. Louis, an on-site day is available. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+No. A few hours of screen recordings let the engineer follow the work without coming to your office. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ## Related
 
@@ -96,20 +94,20 @@ Not outside Greater St. Louis. Outside Greater St. Louis, lumic works remotely, 
 - [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
 - [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 
-## Based in St. Louis. Start with a conversation.
+## Where does your team lose time?
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

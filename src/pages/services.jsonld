@@ -13,7 +13,7 @@
    "name": "Small and mid-sized businesses"
   },
   "url": "https://get-lumic.com/services/",
-  "description": "lumic builds AI agents, automations and live dashboards, one job at a time, inside the systems a business already runs, and keeps them working for a monthly fee. A person approves before anything posts."
+  "description": "lumic builds AI agents, automations and live dashboards, one job at a time, inside the systems a business already runs, and keeps them working. {{billing}} A person approves before anything posts."
  },
  {
   "@type": "ItemList",

@@ -2,10 +2,8 @@
 title: "Sage 100 AR automation with an AI agent | lumic"
 description: "An agent reads remittances and ACH detail, prepares Sage 100 cash receipts for approval and drafts collections emails. A person approves and sends."
 canonical: https://get-lumic.com/systems/sage-100/ar-automation/
-last_updated: 2026-12-03
+last_updated: 2026-12-12
 ---
-
-# Sage 100 AR automation with an AI agent | lumic
 
 > An agent reads remittances and ACH detail, prepares Sage 100 cash receipts for approval and drafts collections emails. A person approves and sends.
 
@@ -15,7 +13,7 @@ Source: https://get-lumic.com/systems/sage-100/ar-automation/ | Contact: hello@g
 
 An agent reads remittances and ACH detail and prepares the cash receipt in Sage 100 for a person to approve. From live Sage 100 aging, it drafts the collections email and the statement for each past-due customer, and a person sends every one. lumic builds it on site and keeps it working.
 
-[Book a call](https://cal.com/lumic/20-minute-call) See the job
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See the job
 
 ## From remittance to cash receipt. A person approves it.
 
@@ -76,20 +74,20 @@ By default, no. A person on your team sends every one. Any agent can be paused, 
 - [AI for ERP: systems lumic works with](https://get-lumic.com/systems/)
 - [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 
-## Based in St. Louis. Start with a conversation.
+## Where does your team lose time?
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

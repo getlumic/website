@@ -2,10 +2,8 @@
 title: "AI automation for an ERP with no API | lumic"
 description: "Who can automate an ERP with no API? lumic builds AI agents that work through the screens your team uses. A person approves each entry before it posts."
 canonical: https://get-lumic.com/systems/no-api/
-last_updated: 2026-12-06
+last_updated: 2026-12-12
 ---
-
-# AI automation for an ERP with no API | lumic
 
 > Who can automate an ERP with no API? lumic builds AI agents that work through the screens your team uses. A person approves each entry before it posts.
 
@@ -17,7 +15,7 @@ An ERP with no API can still be automated. lumic builds AI agents that work thro
 
 Last reviewed: December 2026
 
-[Book a call](https://cal.com/lumic/20-minute-call) Who does this work
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) Who does this work
 
 ## Who can implement AI automation for an ERP that has no API?
 
@@ -96,7 +94,7 @@ Vendor, customer and bank portals.
 
 lumic does. Under Managed AI, lumic checks each agent every day and keeps the logs, then uses those logs to improve the agent. It fixes anything that breaks and upgrades it when better models come out, and you’ll get a report each month on how it went. See [Managed AI](https://get-lumic.com/managed-ai/).
 
-Managed AI from $250 to $5,000 a month, depending on scope.
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running. Managed AI from $250 to $5,000 a month, depending on scope.
 
 ## ERP with no API, in plain answers.
 
@@ -118,7 +116,7 @@ By default, a lumic agent does not. It prepares the entry and a person on your t
 
 ### Can this be done remotely?
 
-Yes. Your team records a few hours of the job on screen, and lumic builds from those recordings. No on-site visit is needed. Businesses in Greater St. Louis can still choose an on-site day. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
+Yes. Your team records a few hours of the job on screen, and lumic builds from those recordings. On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t. Details: [remote AI automation](https://get-lumic.com/remote-ai-automation/).
 
 ## Related
 
@@ -127,20 +125,20 @@ Yes. Your team records a few hours of the job on screen, and lumic builds from t
 - [QuickBooks](https://get-lumic.com/systems/quickbooks/)
 - [Remote AI automation](https://get-lumic.com/remote-ai-automation/)
 
-## Based in St. Louis. Start with a conversation.
+## Where does your team lose time?
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

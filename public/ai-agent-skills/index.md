@@ -2,10 +2,8 @@
 title: "AI agent skills for business: jobs your AI installs | lumic"
 description: "One paid job, packaged for the AI assistant your team uses: the written procedure, the tools it needs and the approval steps. A setup fee, then monthly."
 canonical: https://get-lumic.com/ai-agent-skills/
-last_updated: 2026-12-02
+last_updated: 2026-12-12
 ---
-
-# AI agent skills for business: jobs your AI installs | lumic
 
 > One paid job, packaged for the AI assistant your team uses: the written procedure, the tools it needs and the approval steps. A setup fee, then monthly.
 
@@ -15,7 +13,7 @@ Source: https://get-lumic.com/ai-agent-skills/ | Contact: hello@get-lumic.com or
 
 Some teams already use an AI assistant that can run agents, and someone on the team owns it. For them, lumic packages the job so that assistant can install it and run it: the written procedure, the tools the job needs, and the approval steps, fitted to your business.
 
-[Book a call](https://cal.com/lumic/20-minute-call) What’s in a package
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) What’s in a package
 
 ## What’s in a package
 
@@ -66,11 +64,11 @@ Stock inquiries read as they arrive, checked for the details your team requires,
 
 ### A setup fee, then monthly.
 
-A setup fee, then a monthly fee, quoted per job. No per-use charge.
+How much of the bill is for setup? You’ll see that rate for each job in your proposal. Once the job is running, the retainer is what you pay each month.
 
 The setup has a start date and an end date: lumic writes your file, installs the job on your AI assistant, and tests it on real work with your team. The monthly fee keeps the package current as your systems and AI models change.
 
-[Book a call](https://cal.com/lumic/20-minute-call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call)
 
 - At a glance
 - Setup Quoted per job, set dates
@@ -91,7 +89,7 @@ Packages are built for agents that load skills and plugins. lumic confirms the f
 
 ### What does it cost?
 
-A setup fee, then a monthly fee, quoted per job. There is no per-use charge. Details: [Pricing](https://get-lumic.com/pricing/).
+If you already use an AI assistant, what would it cost to give it one more job? Each job has a setup rate of its own. After that, you pay a monthly retainer. There’s no per-use charge. Details: [Pricing](https://get-lumic.com/pricing/).
 
 ## Related
 
@@ -100,20 +98,20 @@ A setup fee, then a monthly fee, quoted per job. There is no per-use charge. Det
 - [Pricing](https://get-lumic.com/pricing/)
 - [Order desk and customer service](https://get-lumic.com/services/order-desk-and-customer-service/)
 
-## Based in St. Louis. Start with a conversation.
+## Where does your team lose time?
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

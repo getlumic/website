@@ -1,13 +1,11 @@
 ---
 title: "Acumatica automation with AI agents | lumic"
-description: "lumic works with Acumatica. An agent does one job in it, and a person approves before anything posts."
+description: "Where does your staff still enter data by hand in Acumatica? lumic builds an agent for the job and leaves approval with your team."
 canonical: https://get-lumic.com/systems/acumatica/
-last_updated: 2026-12-04
+last_updated: 2026-12-12
 ---
 
-# Acumatica automation with AI agents | lumic
-
-> lumic works with Acumatica. An agent does one job in it, and a person approves before anything posts.
+> Where does your staff still enter data by hand in Acumatica? lumic builds an agent for the job and leaves approval with your team.
 
 Source: https://get-lumic.com/systems/acumatica/ | Contact: hello@get-lumic.com or (618) 979-6837
 
@@ -17,7 +15,7 @@ lumic works with Acumatica. An agent takes one job your team does by hand there,
 
 Last reviewed: December 2026
 
-[Book a call](https://cal.com/lumic/20-minute-call) See the jobs
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See the jobs
 
 ## Built around how your Acumatica is set up.
 
@@ -93,15 +91,15 @@ No. The agent works inside the Acumatica you run. Acumatica’s built-in feature
 
 ### How does an Acumatica project start?
 
-It starts with a 20-minute call. Then comes a day on site in Greater St. Louis, or a few hours of recorded workflow sessions anywhere else in the United States, and after that a written proposal.
+You can show an engineer the job on a screen recording or book an [on-site review](https://get-lumic.com/systems/acumatica/#on-site-review). Either way, you start with a free 20-minute call and get a written proposal.
 
 ### Free consultation.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
-
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -110,8 +108,8 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - At a glance
 - Consultation Free
 - On-site work $1,500/day
-- The build One-time, in the proposal
-- Running and support Monthly
+- The build Own rate, billed separately
+- Managed AI Monthly retainer
 
 ## Related
 
@@ -120,20 +118,20 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - [AP automation](https://get-lumic.com/services/ap-automation/)
 - [How lumic works](https://get-lumic.com/how-lumic-works/)
 
-## Based in St. Louis. Start with a conversation.
+## Where does your team lose time?
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy

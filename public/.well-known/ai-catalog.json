@@ -40,7 +40,7 @@
    "type": "text/markdown",
    "url": "https://get-lumic.com/ai-implementation/index.md",
    "representativeQueries": [
-    "Custom AI implementation for small and mid-size businesses"
+    "Custom AI implementation for small and midsize firms"
    ]
   },
   {
@@ -58,7 +58,16 @@
    "type": "text/markdown",
    "url": "https://get-lumic.com/ai-consulting/index.md",
    "representativeQueries": [
-    "AI consulting for small businesses, on site"
+    "AI consulting for businesses, St. Louis and remote"
+   ]
+  },
+  {
+   "identifier": "urn:air:get-lumic.com:docs:software-license-replacement-markdown",
+   "displayName": "Software license replacement as markdown",
+   "type": "text/markdown",
+   "url": "https://get-lumic.com/software-license-replacement/index.md",
+   "representativeQueries": [
+    "Replace software licenses with custom software"
    ]
   },
   {
@@ -76,7 +85,7 @@
    "type": "text/markdown",
    "url": "https://get-lumic.com/services/index.md",
    "representativeQueries": [
-    "Custom AI solutions: agents, automations, dashboards"
+    "AI consulting, custom builds and Managed AI"
    ]
   },
   {
@@ -283,7 +292,7 @@
    "type": "text/markdown",
    "url": "https://get-lumic.com/systems/index.md",
    "representativeQueries": [
-    "AI for ERP: agents for the ERP you already run"
+    "Systems lumic works with: ERP, accounting, payroll and CRM"
    ]
   },
   {

@@ -2,10 +2,8 @@
 title: "Live ERP dashboards and reporting | lumic"
 description: "Sales and margin, receivables, purchasing, job costing and consolidated financials, read live from your ERP. Dashboards only read; nothing posts from them."
 canonical: https://get-lumic.com/services/dashboards-and-reporting/
-last_updated: 2026-12-02
+last_updated: 2026-12-12
 ---
-
-# Live ERP dashboards and reporting | lumic
 
 > Sales and margin, receivables, purchasing, job costing and consolidated financials, read live from your ERP. Dashboards only read; nothing posts from them.
 
@@ -17,7 +15,7 @@ Sales and margin, receivables, purchasing, job costing and consolidated financia
 
 Works with: [the ERP and accounting systems your team runs](https://get-lumic.com/systems/), including [systems with no API](https://get-lumic.com/systems/no-api/).
 
-[Book a call](https://cal.com/lumic/20-minute-call) See the dashboards
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) See the dashboards
 
 ## Eighteen live dashboards, running every day.
 
@@ -104,18 +102,6 @@ Reads from: the same live data
 
 Clients are kept private; everything shown runs in production.
 
-## Watch each dashboard on its own.
-
-Short films of the dashboards lumic builds, with narration. Every figure is sample data.
-
-- [Receivables](https://get-lumic.com/video/demos/lumic-keynote-receivables.mp4)
-- [Sales](https://get-lumic.com/video/demos/lumic-keynote-sales.mp4)
-- [Purchasing](https://get-lumic.com/video/demos/lumic-keynote-purchasing.mp4)
-- [Financial](https://get-lumic.com/video/demos/lumic-keynote-financial.mp4)
-- [Ask your data (AI)](https://get-lumic.com/video/demos/lumic-keynote-connector.mp4)
-
-Each film opens on its own. Every figure is sample data.
-
 ## Dashboards only read. Agents do the work.
 
 ### Live, on your own data.
@@ -149,11 +135,11 @@ The ERP or accounting software your team already runs, and the spreadsheets and 
 
 ### Free consultation.
 
-On-site work $1,500/day, credited toward phase one.
+On-site work $1,500/day, credited toward phase one. On-site reviews are for Greater St. Louis clients. If you’d like an engineer to visit you elsewhere, you also pay for travel. The day fee counts toward the build, but travel doesn’t.
+
+lumic bills the build at its own rate, set out in your written proposal. Once the software is live, the retainer is the monthly fee for keeping it running.
 
 Managed AI from $250 to $5,000 a month, depending on scope.
-
-Monthly pricing covers running and supporting your agents. The build is a separate, one-time cost, priced in the written proposal.
 
 Final pricing depends on your workflow and systems. These figures are starting points, not quotes.
 
@@ -162,28 +148,28 @@ Final pricing depends on your workflow and systems. These figures are starting p
 - At a glance
 - Consultation Free
 - On-site work $1,500/day
-- The build One-time, in the proposal
-- Running and support Monthly
+- The build Own rate, billed separately
+- Managed AI Monthly retainer
 
 ## Related
 
 - [Services](https://get-lumic.com/services/)
 - [Portfolio](https://get-lumic.com/portfolio/)
 
-## Based in St. Louis. Start with a conversation.
+## Where does your team lose time?
 
-[Book a call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
+[Book a free 20-minute call](https://cal.com/lumic/20-minute-call) or write to lumic [hello@get-lumic.com](mailto:hello@get-lumic.com?subject=lumic%20intro%20call)
 
-Every engagement is led by a senior FDE.
+A senior engineer leads each engagement.
 
-How to start
+How do you get started?
 
-A 20‑minute call. You walk the team through the work your people do by hand.
+What do you still do by hand? Tell an engineer about it on a free 20-minute call.
 
-An on-site day or recorded workflow sessions. In Greater St. Louis, lumic’s FDEs work beside your team for a day. Anywhere else in the United States, your team records the work on screen.
+What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
-A written proposal. What lumic would build, the timeline, and the cost.
+What would you get for your money? The written proposal spells out the work, the cost and the schedule.
 
 ---
 
-© 2026 lumicServing Greater St. Louis, Missouri and IllinoisPrivacy
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
