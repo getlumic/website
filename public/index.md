@@ -37,11 +37,11 @@ Engagements start in different places. Here are three ways one can begin.
 
 Discover
 
-An engineer spends a day with your team and watches how the work gets done today. You leave with a plan for what to automate first and what to leave alone.
+An engineer from lumic spends the day with you, sitting with the people who do the work and seeing how it really gets done. You'll walk away with a plan for which jobs to automate and which to leave as they are.
 
 Connect
 
-Say your team keeps moving the same numbers between an ERP, a spreadsheet and an inbox. lumic connects those systems so the report or the entry only happens once.
+If your team copies the same data between an ERP, a spreadsheet and email, lumic wires those systems together so the data only has to be entered once.
 
 Build
 
