@@ -249,7 +249,7 @@ Engagements start in different places. Here are three ways one can begin.
 
 Discover
 
-An engineer from lumic spends the day with you, sitting with the people who do the work and seeing how it really gets done. You'll walk away with a plan for which jobs to automate and which to leave as they are.
+An engineer from lumic spends the day with you, sitting with the people who do the work and seeing how it really gets done. You’ll walk away with a plan for which jobs to automate and which to leave as they are.
 
 Connect
 
