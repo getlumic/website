@@ -276,6 +276,17 @@ footer{padding:36px 0}
 
 
 /* ---------- inner pages (shared header, footer and sections; added for the multi-page site) ---------- */
+/* lumic Voice */
+.voice-label{color:var(--primary-d);font-size:15px;font-weight:600;margin-bottom:16px}
+.voice-hero .more-link{margin:0}
+.voice-demo{width:100%;aspect-ratio:16/9;display:grid;place-content:center;justify-items:center;gap:12px;background:var(--wash);color:var(--primary-d);border:var(--hair);border-radius:var(--r);font-weight:600}
+.voice-copy{margin-top:20px;color:var(--muted);max-width:34em}
+.voice-start .lead+.lead{margin-top:1em}
+.voice-prompt{max-width:24em;padding:24px;background:var(--wash);pointer-events:none}
+.voice-prompt .btn{min-height:0;padding:7px 14px}
+.voice-prompt .btn-g{border-color:var(--line-ctl)}
+@media(max-width:960px){.voice-hero{grid-template-columns:minmax(0,1fr)}}
+
 .page-hero{border-bottom:var(--hair)}
 .crumbs{font-size:13.5px;color:var(--faint);margin-bottom:22px}
 .crumbs ol{display:flex;flex-wrap:wrap;gap:6px}

@@ -49,6 +49,10 @@
       "href": "/ai-agent-skills/"
     },
     {
+      "label": "lumic Voice",
+      "href": "/voice/"
+    },
+    {
       "label": "AP automation",
       "href": "/services/ap-automation/"
     },
@@ -261,6 +265,42 @@
         {
           "q": "What does bloated legacy software mean?",
           "a": "It means software that costs more than the work it does. Think add-on modules, per-seat licenses and old tools kept alive for one feature. Your ERP or accounting system is not what lumic is after. The add-ons around it are."
+        }
+      ]
+    },
+    {
+      "id": "voice",
+      "path": "/voice/",
+      "crumb": "lumic Voice",
+      "purpose": "lumic Voice is a free app for your computer. Say what you need and it works across your browser, apps and files. Take over any time. Free to download.",
+      "title": "lumic Voice: a free app you talk to | lumic",
+      "description": "lumic Voice is a free app for your computer. Say what you need and it works across your browser, apps and files. Take over any time. Free to download.",
+      "type": "WebPage",
+      "h1": "Talk to your computer. It gets the work done.",
+      "faq": [
+        {
+          "q": "Is lumic Voice free?",
+          "a": "Yes. The app is free to download and use, and the built-in voice costs nothing extra. If you connect a paid AI account, that account bills you as usual."
+        },
+        {
+          "q": "Do I need an account or a key to start?",
+          "a": "No. It works as soon as you install it, with the built-in voice. If you already use ChatGPT or Claude, you can connect that account too."
+        },
+        {
+          "q": "Will it use my computer on its own?",
+          "a": "Only when you ask it to. You can say stop or take the mouse at any moment, and it asks you on screen before anything that needs your approval."
+        },
+        {
+          "q": "Can I stop it?",
+          "a": "Yes, any time. Say stop, or grab the mouse, and it lets go."
+        },
+        {
+          "q": "Who is lumic Voice for?",
+          "a": "lumic Voice is for anyone who works on a computer, not only developers. It’s useful for operators, founders and teams who want routine work done by talking."
+        },
+        {
+          "q": "Which AI does it use?",
+          "a": "Out of the box it uses the built-in voice. You can connect a ChatGPT or Claude account if you’d rather use that, and switch in settings any time."
         }
       ]
     },

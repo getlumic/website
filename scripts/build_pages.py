@@ -273,7 +273,7 @@ def footer(home=False):
         elif path.startswith(("/services/", "/systems/", "/industries/")) and path != "/services/":
             group = "Workflows"
         elif path in {"/services/", "/ai-consulting/", "/ai-agent-skills/", "/managed-ai/", "/ai-implementation/",
-                      "/software-license-replacement/", "/pricing/", "/remote-ai-automation/"}:
+                      "/software-license-replacement/", "/pricing/", "/remote-ai-automation/", "/voice/"}:
             group = "Services"
         else:
             group = "Company"
@@ -613,6 +613,8 @@ def hero_print(page):
 def build_page(p):
     url = SITE + p["path"]
     body = io.open(SRC / f'{p["id"]}.html', encoding="utf-8").read().rstrip()
+    # Keep authoring examples (including future media paths) out of published markup.
+    body = re.sub(r"(?m)^[ \t]*<!-- source-only: .*? -->\n", "", body)
     for k, v in {"{{system_items}}": system_rows(), "{{payroll_items}}": system_items(PAYROLL),
                  "{{crumbs}}": crumbs(p), "{{ck}}": CK, "{{lck}}": CK, "{{ar}}": AR, "{{book}}": BOOK, "{{book_eval}}": BOOK_EVAL, "{{stack_eval_audit}}": stack_eval("audit"), "{{stack_eval_hub}}": stack_eval("evaluation"), "{{eval_close}}": EVAL_CLOSE_BAND,
                  "{{book_pricing}}": BOOK_PRICING, "{{pricing_block}}": PRICING_BLOCK, "{{pricing_section}}": PRICING_SECTION, "{{checklist}}": checklist(p["path"]), "{{price_onsite}}": PRICE_ONSITE,
@@ -688,6 +690,9 @@ def build_page(p):
 </body>
 </html>
 """
+    if p["id"] == "voice":
+        # Omit the shared generator and contact comments from the published page.
+        doc = re.sub(r"<!--.*?-->\n?", "", doc, flags=re.S)
     out = PUB / p["path"].strip("/") / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     io.open(out, "w", encoding="utf-8", newline="\n").write(doc)

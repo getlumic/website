@@ -2,7 +2,7 @@
 title: "lumic | AI consulting and custom software, St. Louis"
 description: "lumic is a St. Louis AI consulting firm. Its engineers connect your systems, automate work across departments and build custom software for your team."
 canonical: https://get-lumic.com/
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 ---
 
 > lumic is a St. Louis AI consulting firm. Its engineers connect your systems, automate work across departments and build custom software for your team.
