@@ -6789,8 +6789,6 @@ Lumi by lumic is a free voice assistant for your computer. It waits in the corne
 
 Free to download, and you connect the AI you already use when you’re ready.
 
-Illustration
-
 You’re busy with something else, and you can still ask your computer a question. Call Lumi up, then circle something and ask about that.
 
 ## Out of the way
