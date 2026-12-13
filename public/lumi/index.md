@@ -59,7 +59,7 @@ Available at launch.dmg
 
 ### Windows
 
-Available at launch.exe installer
+Available at launch.exe
 
 ## Before you download
 
