@@ -6787,8 +6787,6 @@ Lumi by lumic
 
 Lumi by lumic is a free voice assistant for your computer. It waits in the corner of your screen until you call it. Ask a question, circle something, or give it a job, and you can carry on with your own work.
 
-Download
-
 Free to download, and you connect the AI you already use when you’re ready.
 
 Illustration
@@ -6825,11 +6823,15 @@ Lumi by lumic is free to download on Mac and Windows. You can pick the one you u
 
 ### Mac
 
-Available at launch.dmg
+Available at launch
+
+.dmg
 
 ### Windows
 
-Available at launch.exe
+Available at launch
+
+.exe
 
 ## Before you download
 
@@ -6868,8 +6870,6 @@ lumic, a St. Louis firm of forward deployed engineers who build AI systems for b
 ## Start with one small job
 
 Free to download, and you connect the AI you already use when you’re ready.
-
-Download
 
 [For teams and companies, there’s a free stack evaluation](https://get-lumic.com/software-license-replacement/#audit)
 
