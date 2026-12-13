@@ -288,7 +288,7 @@
         },
         {
           "q": "Which models can it use?",
-          "a": "It ships on Astra 6.3. Don’t like that? Pick OpenAI, Claude, Grok or a local Ollama model in settings."
+          "a": "It ships on Astra 6.3. Don’t like that? Switch models in settings, same list as above."
         },
         {
           "q": "Will it control my computer on its own?",

@@ -41,7 +41,7 @@ Want native speech-to-speech? Add your own OpenAI key and switch to GPT-Realtime
 
 ### Generative UI cards
 
-You talk and it puts cards up next to the chat, like a table or a checklist or a draft, or whatever step it’s on. No paragraphs to dig through.
+You talk and it puts cards up beside the chat, like a table or a checklist or a draft, or whatever step it’s on. No paragraphs to dig through.
 
 ### Swap the model
 
@@ -97,7 +97,7 @@ No. The local voice engine works without one, and so does a local Ollama model.
 
 ### Which models can it use?
 
-It ships on Astra 6.3. Don’t like that? Pick OpenAI, Claude, Grok or a local Ollama model in settings.
+It ships on Astra 6.3. Don’t like that? Switch models in settings, same list as above.
 
 ### Will it control my computer on its own?
 
