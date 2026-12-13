@@ -5893,6 +5893,14 @@
     },
     {
      "@type": "Question",
+     "name": "What if my computer warns me when I open it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "That’s normal for a preview build, which is unsigned. On a Mac, right-click the app and choose Open. You can also allow it in System Settings, under Privacy & Security. On Windows, when SmartScreen appears, click More info, then Run anyway."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Who makes it?",
      "acceptedAnswer": {
       "@type": "Answer",

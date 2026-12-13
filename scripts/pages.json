@@ -1280,6 +1280,10 @@
           "a": "You stay in charge. It asks you before anything sensitive, like sending a message, paying for something or deleting a file. That works for logins too, which it leaves to you. You can say stop at any point."
         },
         {
+          "q": "What if my computer warns me when I open it?",
+          "a": "That’s normal for a preview build, which is unsigned. On a Mac, right-click the app and choose Open. You can also allow it in System Settings, under Privacy & Security. On Windows, when SmartScreen appears, click More info, then Run anyway."
+        },
+        {
           "q": "Who makes it?",
           "a": "lumic, a St. Louis firm of forward deployed engineers who build AI systems for businesses. Lumi by lumic is a free app from lumic."
         }

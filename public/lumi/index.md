@@ -17,7 +17,7 @@ Lumi by lumic is a free voice assistant for your computer. It waits in the corne
 
 Download
 
-Free to download, and there’s nothing to set up beforehand.
+Free to download, and you connect the AI you already use when you’re ready.
 
 Illustration
 
@@ -25,11 +25,11 @@ You’re busy with something else, and you can still ask your computer a questio
 
 ## Out of the way
 
-You can keep Lumi out of the way. It waits in the corner of your screen until you call it. It doesn’t take over the keyboard while you type, and you can drag it wherever you want it. That works on any screen.
+You can keep Lumi out of the way. It waits in the corner of your screen until you call it. It doesn’t take over the keyboard while you type, and you can drag it wherever you want it.
 
 ## Circle it and ask
 
-You can circle anything on your screen and ask about it. Lumi reads what you circled and tells you what it means in plain words. That works for a chart, an error message or a paragraph that makes no sense.
+You can circle anything on your screen and ask about it. Lumi reads what you circled and tells you what it means in plain words, whether it’s a chart, an error message or a paragraph that makes no sense.
 
 ## It does the job
 
@@ -39,7 +39,7 @@ You can ask Lumi to do the job for you. Tell it to open a page, fill in a form o
 
 Your voice stays with you. Speech is turned into text on your own computer. Only the text of your request, and anything you circle, goes to the AI you chose.
 
-## Bring the AI you already pay for
+## Connect the AI you pay for
 
 Use your ChatGPT plan, your Claude plan, or your own API key. Switch whenever you like. For the most natural, fastest voice, you can add your own OpenAI key as an optional upgrade.
 
@@ -49,9 +49,9 @@ Use your ChatGPT plan, your Claude plan, or your own API key. Switch whenever yo
 
 Optional: your own OpenAI key for realtime voice
 
-## Download Lumi by lumic
+## Pick your computer
 
-Lumi by lumic is free to download on Mac and Windows. You can pick the one you use below. That works for any recent computer.
+Lumi by lumic is free to download on Mac and Windows. You can pick the one you use below, and you’ll be ready to talk.
 
 ### Mac
 
@@ -61,7 +61,7 @@ Available at launch.dmg
 
 Available at launch.exe installer
 
-## Questions
+## Before you download
 
 ### Is it really free?
 
@@ -87,13 +87,17 @@ Your browser, your apps and your files, the way you would with a mouse and keybo
 
 You stay in charge. It asks you before anything sensitive, like sending a message, paying for something or deleting a file. That works for logins too, which it leaves to you. You can say stop at any point.
 
+### What if my computer warns me when I open it?
+
+That’s normal for a preview build, which is unsigned. On a Mac, right-click the app and choose Open. You can also allow it in System Settings, under Privacy & Security. On Windows, when SmartScreen appears, click More info, then Run anyway.
+
 ### Who makes it?
 
 lumic, a St. Louis firm of forward deployed engineers who build AI systems for businesses. Lumi by lumic is a free app from lumic.
 
-## Give it something real to do.
+## Start with one small job
 
-Free to download, and there’s nothing to set up beforehand.
+Free to download, and you connect the AI you already use when you’re ready.
 
 Download
 

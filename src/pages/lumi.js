@@ -12,8 +12,15 @@
   }
   /* The demo loop runs in CSS. Here: the Pause and Play button, and a pause while the stage is off screen. */
   var demo = d.getElementById("demo"), stage = demo && demo.querySelector(".lm-stage"), btn = demo && demo.querySelector(".lm-pp");
-  if (!stage || !btn || !window.matchMedia || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  demo.classList.add("is-live");
+  if (!stage || !btn || !window.matchMedia) return;
+  /* Reduced motion can change after load: the button shows only while the loop can run, and a pause never outlives it. */
+  var mq = matchMedia("(prefers-reduced-motion: reduce)");
+  function sync() {
+    demo.classList.toggle("is-live", !mq.matches);
+    if (mq.matches) { stage.classList.remove("is-paused"); btn.textContent = "Pause"; }
+  }
+  sync();
+  if (mq.addEventListener) mq.addEventListener("change", sync); else if (mq.addListener) mq.addListener(sync);
   btn.addEventListener("click", function () {
     var paused = stage.classList.toggle("is-paused");
     btn.textContent = paused ? "Play" : "Pause";
