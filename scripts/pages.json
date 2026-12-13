@@ -1277,7 +1277,7 @@
         },
         {
           "q": "Is it safe to let it act on my computer?",
-          "a": "You stay in charge. It asks you before anything sensitive, like sending a message, paying for something or deleting a file. That works for logins too, which it leaves to you. You can say stop at any point."
+          "a": "You stay in charge. It asks you before anything sensitive, like sending a message, paying for something or deleting a file. The same goes for logins, which it leaves to you. You can say stop at any point."
         },
         {
           "q": "What if my computer warns me when I open it?",

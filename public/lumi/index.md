@@ -47,8 +47,6 @@ Use your ChatGPT plan, your Claude plan, or your own API key. Switch whenever yo
 - Use your Claude plan
 - Your own API key
 
-Optional: your own OpenAI key for realtime voice
-
 ## Pick your computer
 
 Lumi by lumic is free to download on Mac and Windows. You can pick the one you use below, and you’ll be ready to talk.
@@ -85,7 +83,7 @@ Your browser, your apps and your files, the way you would with a mouse and keybo
 
 ### Is it safe to let it act on my computer?
 
-You stay in charge. It asks you before anything sensitive, like sending a message, paying for something or deleting a file. That works for logins too, which it leaves to you. You can say stop at any point.
+You stay in charge. It asks you before anything sensitive, like sending a message, paying for something or deleting a file. The same goes for logins, which it leaves to you. You can say stop at any point.
 
 ### What if my computer warns me when I open it?
 

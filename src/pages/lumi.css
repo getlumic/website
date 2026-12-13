@@ -36,9 +36,9 @@
 .lm-err{position:relative;flex:none;width:272px;height:40px;margin:10px 0;display:flex;align-items:center;padding:0 12px;border:1px solid color-mix(in srgb,var(--down) 34%,var(--card));background:color-mix(in srgb,var(--down) 6%,var(--card));border-radius:var(--lm-r2);font-size:13px;font-weight:500;color:var(--text-strong);white-space:nowrap}
 .lm-lasso{position:absolute;left:-14px;top:-12px;width:300px;height:64px;overflow:visible;fill:none;stroke:var(--primary);stroke-width:2;stroke-linecap:round}
 .lm-lasso path{stroke-dasharray:1;stroke-dashoffset:0}
-.lm-pop{position:absolute;top:44px;right:20px;width:340px;display:grid;gap:8px}
-.lm-pop-h{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--text-strong);line-height:20px}
-.lm-pop-h .lm-ring{width:14px;height:14px}
+.lm-float{position:absolute;top:44px;right:20px;width:340px;display:grid;gap:8px}
+.lm-float-h{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--text-strong);line-height:20px}
+.lm-float-h .lm-ring{width:14px;height:14px}
 .lm-state{margin-left:auto;display:inline-flex;align-items:center;gap:8px;font-weight:500;color:var(--muted)}
 .lm-wave{display:inline-flex;align-items:center;gap:2px;height:14px}
 .lm-wave i{width:2px;height:14px;border-radius:1px;background:var(--primary);transform:scaleY(.3)}
@@ -57,7 +57,7 @@
 .lm-ch .lm-a{margin-top:10px}
 .lm-demo-f{display:flex;align-items:center;justify-content:space-between;min-height:44px;margin-top:8px;font-size:13px;color:var(--muted)}
 .lm-pp{visibility:hidden;min-width:72px;min-height:44px;padding:0 14px;font:600 13px/1 var(--sans);color:var(--text-strong);background:var(--card);border:1px solid var(--line-ctl);border-radius:var(--lm-r2);cursor:pointer;touch-action:manipulation;transition:background-color .2s ease-out,transform .15s ease-out}
-.lm-demo.is-live .lm-pp{visibility:visible}
+.lm-demo.lm-live .lm-pp{visibility:visible}
 .lm-pp:hover{background:var(--bg)}
 .lm-demo figcaption{font-size:15px;line-height:1.6;color:var(--muted);max-width:40em;margin:4px auto 0;text-align:center}
 @media (max-width:799px){
@@ -65,7 +65,7 @@
   .lm-win{inset:40px 12px 12px;padding:16px;justify-content:flex-end}
   .lm-win .x{display:none}
   .lm-err{margin:0}
-  .lm-pop{top:40px;right:12px;width:min(296px,calc(100% - 24px))}
+  .lm-float{top:40px;right:12px;width:min(296px,calc(100% - 24px))}
   .lm-card{padding:14px 16px 16px}
   .lm-q,.lm-a{font-size:14px;line-height:20px}
   .lm-ln.g{margin-top:0}
@@ -74,24 +74,24 @@
 
 /* the one authored motion moment: a 14s loop that starts and ends on the frame the markup already shows */
 @media (prefers-reduced-motion:no-preference){
-  .lm-vo{animation:lm-pop 14s ease-out infinite}
+  .lm-vo{animation:lm-rise 14s ease-out infinite}
   .lm-vq{animation:lm-vq 14s ease-out infinite}
   .lm-va span:nth-child(1)::after{animation:lm-v1 14s ease-out infinite}
   .lm-va span:nth-child(2)::after{animation:lm-v2 14s ease-out infinite}
   .lm-va span:nth-child(3)::after{animation:lm-v3 14s ease-out infinite}
-  .lm-pop .lm-wave i{animation:lm-wave 14s ease-in-out infinite}
+  .lm-float .lm-wave i{animation:lm-wave 14s ease-in-out infinite}
   .lm-win .lm-lasso path{animation:lm-lasso 14s ease-out infinite}
   .lm-ch{animation:lm-ch 14s ease-out infinite}
   .lm-cq{animation:lm-cq 14s ease-out infinite}
   .lm-ca span:nth-child(1)::after{animation:lm-c1 14s ease-out infinite}
   .lm-ca span:nth-child(2)::after{animation:lm-c2 14s ease-out infinite}
   .lm-ca span:nth-child(3)::after{animation:lm-c3 14s ease-out infinite}
-  .lm-stage:is(.is-paused,.is-off),.lm-stage:is(.is-paused,.is-off) *,.lm-stage:is(.is-paused,.is-off) *::before,.lm-stage:is(.is-paused,.is-off) *::after{animation-play-state:paused!important}
+  .lm-stage:is(.lm-paused,.lm-off),.lm-stage:is(.lm-paused,.lm-off) *,.lm-stage:is(.lm-paused,.lm-off) *::before,.lm-stage:is(.lm-paused,.lm-off) *::after{animation-play-state:paused!important}
   .lm-pp:active{transform:scale(.96)}
   .lm summary svg{transition:transform .2s ease-out}
   .lm summary h3{transition:color .2s ease-out}
 }
-@keyframes lm-pop{0%,5%{opacity:1;transform:none}7%,10%{opacity:0;transform:translateY(-8px) scale(.97)}12%,100%{opacity:1;transform:none}}
+@keyframes lm-rise{0%,5%{opacity:1;transform:none}7%,10%{opacity:0;transform:translateY(-8px) scale(.97)}12%,100%{opacity:1;transform:none}}
 @keyframes lm-vq{0%,5%{opacity:1;transform:none}7%,18%{opacity:0;transform:translateY(4px)}20%,100%{opacity:1;transform:none}}
 @keyframes lm-v1{0%,7%{transform:translateX(101%);animation-timing-function:step-end}7.5%{transform:translateX(0)}22%{transform:translateX(0);animation-timing-function:steps(14,end)}26%,100%{transform:translateX(101%)}}
 @keyframes lm-v2{0%,7%{transform:translateX(101%);animation-timing-function:step-end}7.5%{transform:translateX(0)}26%{transform:translateX(0);animation-timing-function:steps(14,end)}30%,100%{transform:translateX(101%)}}
@@ -152,7 +152,6 @@
 .lm-opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:680px;margin:40px auto 0;background:var(--card);border:var(--hair);border-radius:var(--r)}
 .lm-opts li{padding:22px 12px;font-size:16px;font-weight:600;color:var(--text-strong)}
 .lm-opts li+li{border-left:var(--hair)}
-.lm-opt-x{font-size:14px;color:var(--muted);margin-top:16px}
 @media (max-width:560px){
   .lm-opts{grid-template-columns:minmax(0,1fr)}
   .lm-opts li{padding:16px 12px}
