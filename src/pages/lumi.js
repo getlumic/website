@@ -14,20 +14,20 @@
     own.querySelector(".lb-yours").removeAttribute("aria-hidden");
   }
 
-  /* The demo loop runs in CSS. Here: the Pause and Play button, and a rest while the stage is off screen. */
+  /* The demo loop runs in CSS. Here: the Pause and Play button, which stops everything that moves on the page, and a rest while the stage is off screen. */
   var figure = document.getElementById("demo");
-  var stage = figure && figure.querySelector(".lb-stage"), toggle = figure && figure.querySelector(".lb-pp");
-  if (!stage || !toggle || !window.matchMedia) return;
+  var page = document.getElementById("main"), stage = figure && figure.querySelector(".lb-stage"), toggle = figure && figure.querySelector(".lb-pp");
+  if (!page || !stage || !toggle || !window.matchMedia) return;
   /* Reduced motion can change after load: the button shows only while the loop can run, and a pause never outlives it. */
   var calm = matchMedia("(prefers-reduced-motion: reduce)");
   function follow() {
     figure.classList.toggle("lb-live", !calm.matches);
-    if (calm.matches) { stage.classList.remove("lb-paused"); toggle.textContent = "Pause"; }
+    if (calm.matches) { page.classList.remove("lb-paused"); toggle.textContent = "Pause"; }
   }
   follow();
   if (calm.addEventListener) calm.addEventListener("change", follow); else if (calm.addListener) calm.addListener(follow);
   toggle.addEventListener("click", function () {
-    toggle.textContent = stage.classList.toggle("lb-paused") ? "Play" : "Pause";
+    toggle.textContent = page.classList.toggle("lb-paused") ? "Play" : "Pause";
   });
   if ("IntersectionObserver" in window) {
     new IntersectionObserver(function (seen) { stage.classList.toggle("lb-off", !seen[0].isIntersecting); }).observe(stage);

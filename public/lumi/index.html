@@ -29,31 +29,33 @@
 <link rel="preload" as="font" type="font/woff2" href="/fonts/instrument-sans-latin.2ee17598a9.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/fonts/instrument-serif-italic-latin.5a51946dff.woff2" crossorigin>
 <link rel="stylesheet" href="/site.css">
-<style>.lb{--lb-y:clamp(64px,8.4vw,120px);--lb-shadow:0 8px 24px rgba(15,23,42,.08);--lb-r2:8px;padding:var(--lb-y) 0}
+<style>.lb{--lb-y:clamp(64px,8.4vw,120px);--lb-shadow:0 8px 24px rgba(15,23,42,.06);padding:var(--lb-y) 0}
 .lb-c{text-align:center}
 .lb h2{font-size:clamp(30px,3vw,42px);letter-spacing:-.035em;line-height:1.08}
 .lb-c h2{margin-inline:auto;max-width:16em}
 .lb-p{font-size:clamp(17px,1.4vw,18px);line-height:1.6;color:var(--muted);max-width:34em;margin:18px auto 0}
-.lb-ring{width:16px;height:16px;flex:none;fill:none;stroke:var(--primary);stroke-width:2.4}
+.lb-face{width:30px;height:30px;flex:none;overflow:visible;fill:var(--primary)}
+.lb-eye{fill:#fff;transform-box:fill-box;transform-origin:center}
+.lb-look path{fill:none;stroke:#fff;stroke-width:1.4;stroke-linecap:round}
 .lb-card{background:var(--card);border:var(--hair);border-radius:var(--r);box-shadow:var(--lb-shadow);padding:16px}
 
 .lb-hero{padding-top:clamp(48px,6.5vw,96px);text-align:center}
 .lb-mark{display:inline-flex;align-items:center;gap:10px;font-size:17px;font-weight:600;letter-spacing:-.01em;color:var(--text-strong)}
-.lb-mark .lb-ring{width:18px;height:18px}
+.lb-mark .lb-face{width:32px;height:32px}
 .lb-mark span span{font-weight:400;color:var(--muted)}
-.lb-hero h1{font-size:clamp(2.125rem,7.4vw + .5rem,4.5rem);line-height:1.03;letter-spacing:-.045em;max-width:13em;margin:20px auto 0;text-wrap:balance}
-.lb-hero h1 em.s{display:block;letter-spacing:-.02em;color:var(--primary)}
+.lb-hero h1{font-size:clamp(2.125rem,7.4vw + .5rem,4.5rem);line-height:1.03;letter-spacing:-.045em;max-width:15.5em;margin:20px auto 0;text-wrap:balance}
+.lb-hero h1 em.s{white-space:nowrap;letter-spacing:-.02em;color:var(--primary)}
 .lb-lede{font-size:clamp(17px,1.4vw,18.5px);line-height:1.55;color:var(--text);max-width:35em;margin:24px auto 0}
 .lb-cta{display:flex;justify-content:center;margin-top:32px}
 .lb-cta .lb-dlb{width:208px;margin-top:0}
 .lb-note{font-size:14px;color:var(--muted);margin-top:14px}
 
 .lb-demo{max-width:1080px;margin:clamp(48px,6vw,80px) auto 0}
-.lb-stage{--lb-fw:340px;position:relative;height:540px;background:var(--bg);border:var(--hair);border-radius:var(--r);overflow:hidden;text-align:left}
+.lb-stage{--lb-fw:340px;position:relative;height:552px;background:var(--bg);border:var(--hair);border-radius:var(--r);overflow:hidden;text-align:left}
 .lb-scene{position:absolute;inset:0}
 .lb-bar{position:absolute;inset:0 0 auto;height:28px;display:flex;align-items:center;justify-content:flex-end;padding:0 14px;background:var(--card);border-bottom:var(--hair)}
-.lb-bar .lb-ring{width:14px;height:14px}
-.lb-win{position:absolute;inset:64px calc(var(--lb-fw) + 48px) 36px 36px;overflow:hidden;background:var(--card);border:var(--hair);border-radius:var(--lb-r2);font-size:14px;line-height:20px;color:var(--text)}
+.lb-bar .lb-face{width:16px;height:16px}
+.lb-win{position:absolute;inset:64px calc(var(--lb-fw) + 48px) 48px 36px;overflow:hidden;background:var(--card);border:var(--hair);border-radius:var(--r);font-size:14px;line-height:20px;color:var(--text)}
 .lb-win-t{padding:12px 20px;border-bottom:var(--hair);font-size:15px;font-weight:600;color:var(--text-strong)}
 .lb-tr{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.8fr) minmax(0,1fr);height:44px;border-bottom:var(--hair);font-variant-numeric:tabular-nums;white-space:nowrap}
 .lb-tr span{padding:12px 20px}
@@ -61,26 +63,28 @@
 .lb-tr span:last-child{text-align:right}
 .lb-th{height:36px;background:var(--bg);font-size:13px;font-weight:600;color:var(--muted)}
 .lb-th span{padding-block:8px}
-.lb-err{position:relative;flex:none;width:272px;height:40px;margin:26px 28px;display:flex;align-items:center;padding:0 12px;border:1px solid color-mix(in srgb,var(--down) 34%,var(--card));background:color-mix(in srgb,var(--down) 6%,var(--card));border-radius:var(--lb-r2);font-size:13px;font-weight:500;color:var(--text-strong);white-space:nowrap}
+.lb-err{position:relative;flex:none;width:272px;height:40px;margin:26px 28px;display:flex;align-items:center;padding:0 12px;border:1px solid color-mix(in srgb,var(--down) 34%,var(--card));background:color-mix(in srgb,var(--down) 6%,var(--card));border-radius:var(--r);font-size:13px;font-weight:500;color:var(--text-strong);white-space:nowrap}
 .lb-lasso{position:absolute;left:-20px;top:-18px;width:312px;height:76px;overflow:visible;fill:none;stroke:var(--primary);stroke-width:2;stroke-linecap:round}
 .lb-lasso path{stroke-dasharray:1;stroke-dashoffset:0}
 .lb-float{position:absolute;top:40px;right:12px;width:var(--lb-fw);display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
-.lb-wh{display:flex;align-items:center;gap:12px}
+.lb-wh{display:flex;align-items:center;gap:10px}
 .lb-wt{flex:1;min-width:0;font-size:13px;line-height:18px;color:var(--muted);white-space:nowrap}
 .lb-wt b{display:block;font-size:15px;line-height:20px;font-weight:600;color:var(--text-strong)}
 .lb-wt>span{display:block}
 .lb-gl{width:18px;height:18px;flex:none;fill:none;stroke:var(--muted);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
 .lb-gl+.lb-gl{margin-left:-2px}
-.lb-wt .lb-say{display:inline-grid}
+.lb-say{display:inline-grid}
+.lb-wt .lb-wave{height:14px;margin-left:8px;vertical-align:-2px}
+.lb-wt .lb-wave i{height:14px}
 .lb-say span{grid-area:1/1}
 .lb-say span+span{opacity:0}
-.lb-model{flex:none;padding:2px 8px;border:var(--hair);border-radius:var(--lb-r2);font-size:12px;line-height:18px;font-weight:500;color:var(--text)}
+.lb-model{flex:none;padding:2px 8px;border:var(--hair);border-radius:999px;font-size:12px;line-height:18px;font-weight:500;color:var(--text)}
 .lb-wf{display:flex;margin-top:12px}
 .lb-att{display:flex;align-items:center;gap:8px;padding:11px 16px;font-size:13px;line-height:20px;white-space:nowrap}
 .lb-att b{font-weight:600;color:var(--text-strong)}
 .lb-att b+span{margin-left:auto;font-weight:500;color:var(--primary-d)}
 .lb-sel{width:16px;height:12px;flex:none;border:1.5px solid var(--primary);border-radius:50%}
-.lb-in{display:flex;align-items:center;justify-content:space-between;margin-top:12px;padding:7px 8px 7px 12px;border:var(--hair);border-radius:var(--lb-r2);font-size:14px;line-height:20px;color:var(--muted)}
+.lb-in{display:flex;align-items:center;justify-content:space-between;margin-top:12px;padding:7px 8px 7px 12px;border:var(--hair);border-radius:var(--r);font-size:14px;line-height:20px;color:var(--muted)}
 .lb-wave{display:inline-flex;align-items:center;gap:3px;height:22px;flex:none}
 .lb-wave i{width:3px;height:22px;border-radius:2px;background:var(--primary);transform:scaleY(var(--z))}
 .lb-wave i:nth-child(1){--z:.45;--a:.7;--b:.85}
@@ -89,43 +93,51 @@
 .lb-wave i:nth-child(4){--z:.35;--a:.8;--b:.6}
 .lb-q,.lb-a{font-size:15px;line-height:22px}
 .lb-q{font-weight:600;color:var(--text-strong)}
-.lb-a{color:var(--text);margin-top:10px}
+.lb-a{position:relative;width:fit-content;margin-top:14px;padding:8px 14px;background:var(--bg);border:var(--hair);border-radius:var(--r);color:var(--text)}
+.lb-a::before{content:"";position:absolute;left:9px;top:-6px;width:10px;height:10px;background:inherit;border:solid var(--line);border-width:1px 0 0 1px;border-top-left-radius:3px;transform:rotate(45deg)}
+.lb-ch .lb-a{margin-top:10px}
+.lb-ch .lb-a::before{left:-6px;top:12px;transform:rotate(-45deg)}
 .lb-a span{display:block;position:relative;overflow:hidden;white-space:nowrap}
-.lb-a span::after{content:"";position:absolute;inset:0;background:var(--card);transform:translateX(101%)}
+.lb-a span::after{content:"";position:absolute;inset:0;background:var(--bg);transform:translateX(101%)}
 .lb-ch{transform-origin:100% 0}
 .lb-ch .lb-q{display:flex;justify-content:flex-end}
-.lb-ch .lb-q span{background:var(--wash);border-radius:var(--lb-r2);padding:4px 10px}
+.lb-ch .lb-q span{background:var(--wash);border-radius:var(--r);padding:4px 10px}
 .lb-demo-f{display:flex;align-items:center;justify-content:space-between;min-height:44px;margin-top:8px;font-size:13px;color:var(--muted)}
-.lb-pp{visibility:hidden;min-width:72px;min-height:44px;padding:0 14px;font:600 13px/1 var(--sans);color:var(--muted);background:none;border:1px solid transparent;border-radius:var(--lb-r2);cursor:pointer;touch-action:manipulation;transition:background-color .2s ease-out,color .2s ease-out,transform .15s ease-out}
+.lb-pp{visibility:hidden;min-width:72px;min-height:44px;padding:0 14px;font:600 13px/1 var(--sans);color:var(--muted);background:none;border:1px solid transparent;border-radius:var(--r);cursor:pointer;touch-action:manipulation;transition:background-color .2s ease-out,color .2s ease-out,transform .15s ease-out}
 .lb-demo.lb-live .lb-pp{visibility:visible}
 .lb-pp:hover{background:var(--bg);color:var(--text-strong)}
 .lb-demo figcaption{font-size:15px;line-height:1.6;color:var(--muted);max-width:40em;margin:4px auto 0;text-align:center}
 @media (max-width:899px){
-  .lb-stage{--lb-fw:316px;height:500px}
+  .lb-stage{--lb-fw:326px;height:528px}
   .lb-float .lb-wh{gap:10px}
-  .lb-win{inset:56px calc(var(--lb-fw) + 28px) 20px 16px}
+  .lb-win{inset:56px calc(var(--lb-fw) + 28px) 33px 16px}
   .lb-tr span{padding-inline:12px}
   .lb-float .lb-card:not(.lb-att){padding:14px}
   .lb-att{padding-inline:14px}
   .lb-q,.lb-a{font-size:14px;line-height:20px}
 }
 @media (max-width:739px){
-  .lb-stage{--lb-fw:auto;height:592px}
-  .lb-scene>.lb-win{inset:226px -1px -1px;border-radius:0}
+  .lb-stage{--lb-fw:auto;height:630px}
+  .lb-scene>.lb-win{inset:248px -1px -1px;border-radius:0}
   .lb-scene .lb-tr span:first-child{padding-left:18px}
   .lb-scene .lb-tr span:last-child{padding-right:18px}
   .lb-win-t{padding:9px 14px}
   .lb-err{margin:22px 20px}
   .lb-float{left:12px}
-  .lb-float .lb-att{margin-top:130px;padding-block:8px}
+  .lb-float .lb-att{margin-top:128px;padding-block:8px}
 }
 @media (max-width:389px){
   .lb-wt,.lb-att{font-size:12px}
+  .lb-float .lb-wh{gap:8px}
+  .lb-wh .lb-face{width:26px;height:26px}
   .lb-err{width:236px}
   .lb-win .lb-lasso{width:276px}
 }
 
 @media (prefers-reduced-motion:no-preference){
+  .lb-face{animation:lb-idle 3.5s ease-in-out infinite}
+  .lb-eye{animation:lb-eyes 14s ease-in-out infinite}
+  .lb-vo .lb-look{animation:lb-glance 14s ease-in-out infinite}
   .lb-vo{animation:lb-rise 14s ease-out infinite}
   .lb-vq{animation:lb-vq 14s ease-out infinite}
   .lb-va span:nth-child(1)::after{animation:lb-v1 14s ease-out infinite}
@@ -141,11 +153,14 @@
   .lb-ca span:nth-child(1)::after{animation:lb-c1 14s ease-out infinite}
   .lb-ca span:nth-child(2)::after{animation:lb-c2 14s ease-out infinite}
   .lb-ca span:nth-child(3)::after{animation:lb-c3 14s ease-out infinite}
-  .lb-stage:is(.lb-paused,.lb-off),.lb-stage:is(.lb-paused,.lb-off) *,.lb-stage:is(.lb-paused,.lb-off) *::before,.lb-stage:is(.lb-paused,.lb-off) *::after{animation-play-state:paused!important}
+  :is(.lb-paused,.lb-off) *,:is(.lb-paused,.lb-off) *::before,:is(.lb-paused,.lb-off) *::after{animation-play-state:paused!important}
   .lb-pp:active{transform:scale(.96)}
   .lb summary svg{transition:transform .2s ease-out}
   .lb summary h3{transition:color .2s ease-out}
 }
+@keyframes lb-idle{0%,100%{transform:none}50%{transform:translateY(-1.5px) scale(1.025)}}
+@keyframes lb-eyes{0%,38%,40%,100%{transform:none}39%{transform:scaleY(.1)}}
+@keyframes lb-glance{0%,40.5%{transform:none}42.5%,58%{transform:translate(-2.2px,1.4px)}60.5%,100%{transform:none}}
 @keyframes lb-rise{0%,5%{opacity:1;transform:none}7%,10%{opacity:0;transform:translateY(-8px) scale(.97)}12%,100%{opacity:1;transform:none}}
 @keyframes lb-vq{0%,5%{opacity:1;transform:none}7%,18%{opacity:0;transform:translateY(4px)}20%,100%{opacity:1;transform:none}}
 @keyframes lb-v1{0%,7%{transform:translateX(101%);animation-timing-function:step-end}7.5%{transform:translateX(0)}22%{transform:translateX(0);animation-timing-function:steps(14,end)}26%,100%{transform:translateX(101%)}}
@@ -178,7 +193,7 @@
 .lb-faint .lb-tr span{padding:6px 12px}
 .lb-mini,.lb-ghost{position:absolute;right:12px;width:min(336px,calc(100% - 24px));height:66px}
 .lb-mini{top:40px;padding:13px 14px}
-.lb-mini .lb-wh{gap:10px}
+.lb-mini .lb-wh{gap:8px}
 .lb-ghost{top:58px;right:34px;border:1px dashed var(--line-ctl);border-radius:var(--r)}
 .lb-grip{width:8px;height:14px;flex:none;fill:var(--line-ctl)}
 .lb-pick{width:88%;display:flex;align-items:center;justify-content:center;gap:16px}
@@ -193,11 +208,11 @@
 .lb-ask .lb-card{width:100%;display:grid;gap:20px;padding:20px}
 .lb-ask .lb-wt b{font-size:17px;line-height:24px}
 .lb-ask-b{display:flex;gap:8px}
-.lb-b{display:inline-flex;align-items:center;min-height:38px;padding:0 18px;border:1px solid var(--line-ctl);border-radius:var(--lb-r2);font-size:14px;font-weight:600}
+.lb-b{display:inline-flex;align-items:center;min-height:38px;padding:0 18px;border:1px solid var(--line-ctl);border-radius:var(--r);font-size:14px;font-weight:600}
 .lb-b-p{background:var(--primary);border-color:var(--primary);color:#fff}
-.lb-chip{display:inline-flex;align-items:center;gap:9px;min-height:38px;padding:0 14px;background:var(--card);border:var(--hair);border-radius:var(--lb-r2);font-size:14px;font-weight:600}
+.lb-chip{display:inline-flex;align-items:center;gap:9px;min-height:38px;padding:0 14px;background:var(--card);border:var(--hair);border-radius:999px;font-size:14px;font-weight:600}
 .lb-flow{width:88%;display:grid;grid-template-columns:minmax(0,1fr) 28px minmax(0,1fr);align-items:stretch;gap:14px}
-.lb-box{padding:20px;background:var(--card);border:var(--hair);border-radius:var(--lb-r2);font-size:14px;color:var(--muted)}
+.lb-box{padding:20px;background:var(--card);border:var(--hair);border-radius:var(--r);font-size:14px;color:var(--muted)}
 .lb-box b{display:block;margin-bottom:4px;font-size:15px;font-weight:600;color:var(--text-strong)}
 .lb-arrow{align-self:center;width:28px;height:16px;fill:none;stroke:var(--primary);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 @media (max-width:860px){
@@ -256,10 +271,7 @@
 .lb .lb-qs p{font-size:16px;line-height:1.65;color:var(--muted);max-width:40em;padding:0 32px 22px 0}
 @media (hover:hover){.lb summary:hover h3{color:var(--primary-d)}}
 
-.lb-close{border-top:var(--hair);border-bottom:var(--hair)}
-.lb-team{margin-top:22px;font-size:15px;font-weight:600}
-.lb-team a{display:inline-flex;align-items:center;min-height:44px;color:var(--primary-d);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
-@media (hover:hover){.lb-team a:hover{color:var(--text-strong)}}</style>
+.lb-close{border-top:var(--hair);border-bottom:var(--hair)}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -283,16 +295,16 @@
 <main id="main">
 <section class="lb lb-hero" id="top">
   <div class="wrap">
-    <p class="lb-mark"><svg class="lb-ring" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/></svg><span>Lumi <span>by lumic</span></span></p>
-    <h1>Say what you need. <em class="s">Your computer does it.</em></h1>
-    <p class="lb-lede">Lumi by lumic is a free voice assistant for your computer. It waits in the corner of your screen until you call it. Ask a question, circle something, or give it a job, and you can carry on with your own work.</p>
+    <p class="lb-mark"><svg class="lb-face" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><g class="lb-look"><ellipse class="lb-eye" cx="8.4" cy="10.8" rx="1.5" ry="2.1"/><ellipse class="lb-eye" cx="15.6" cy="10.8" rx="1.5" ry="2.1"/><path d="M9.8 15.4c1.2 1.1 3.2 1.1 4.4 0"/></g></svg><span>Lumi <span>by lumic</span></span></p>
+    <h1>Your cute little helper <em class="s">for the computer.</em></h1>
+    <p class="lb-lede">Lumi by lumic is your little helper on the computer. It waits in the corner of your screen until you call it. Ask a question, circle something, or give it a job, and you can carry on with your own work.</p>
     <div class="lb-cta"><button class="lb-dlb" type="button" disabled aria-disabled="true">Available at launch</button></div>
     <p class="lb-note">Free to download, and you connect the AI you already use when you’re ready.</p>
 
     <figure class="lb-demo" id="demo">
       <div class="lb-stage">
         <div class="lb-scene" aria-hidden="true">
-          <div class="lb-bar"><svg class="lb-ring" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/></svg></div>
+          <div class="lb-bar"><svg class="lb-face" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11"/><g class="lb-look"><ellipse class="lb-eye" cx="8.4" cy="10.8" rx="1.5" ry="2.1"/><ellipse class="lb-eye" cx="15.6" cy="10.8" rx="1.5" ry="2.1"/><path d="M9.8 15.4c1.2 1.1 3.2 1.1 4.4 0"/></g></svg></div>
           <div class="lb-win">
             <p class="lb-win-t">Bills to pay</p>
             <div class="lb-err">This file is locked by another app<svg class="lb-lasso" viewBox="0 0 276 64" preserveAspectRatio="none"><path pathLength="1" d="M40 11C92 2 198 1 248 13c32 9 30 34-4 43-52 11-164 11-214-1C-4 46-2 20 46 9c16-3 32-4 50-3"/></svg></div>
@@ -307,7 +319,7 @@
           </div>
           <div class="lb-float">
             <div class="lb-card lb-vo">
-              <div class="lb-wh"><span class="lb-wave"><i></i><i></i><i></i><i></i></span><p class="lb-wt"><b class="lb-say"><span>Listening</span><span>Speaking</span></b><span class="lb-vq">What do I have on this afternoon?</span></p><svg class="lb-gl" viewBox="0 0 16 16" role="img" aria-label="Mic on"><rect x="5.75" y="1.75" width="4.5" height="7.5" rx="2.25"/><path d="M3.25 7.5a4.75 4.75 0 0 0 9.5 0M8 12.25v2"/></svg><svg class="lb-gl" viewBox="0 0 16 16"><path d="M3.5 2.75h9a1.5 1.5 0 0 1 1.5 1.5v5.5a1.5 1.5 0 0 1-1.5 1.5H7.5L4.5 13.75v-2.5h-1A1.5 1.5 0 0 1 2 9.75v-5.5a1.5 1.5 0 0 1 1.5-1.5z"/></svg></div>
+              <div class="lb-wh"><svg class="lb-face" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11"/><g class="lb-look"><ellipse class="lb-eye" cx="8.4" cy="10.8" rx="1.5" ry="2.1"/><ellipse class="lb-eye" cx="15.6" cy="10.8" rx="1.5" ry="2.1"/><path d="M9.8 15.4c1.2 1.1 3.2 1.1 4.4 0"/></g></svg><p class="lb-wt"><b><span class="lb-say"><span>Listening</span><span>Speaking</span></span><span class="lb-wave"><i></i><i></i><i></i><i></i></span></b><span class="lb-vq">What do I have on this afternoon?</span></p><svg class="lb-gl" viewBox="0 0 16 16" role="img" aria-label="Mic on"><rect x="5.75" y="1.75" width="4.5" height="7.5" rx="2.25"/><path d="M3.25 7.5a4.75 4.75 0 0 0 9.5 0M8 12.25v2"/></svg><svg class="lb-gl" viewBox="0 0 16 16"><path d="M3.5 2.75h9a1.5 1.5 0 0 1 1.5 1.5v5.5a1.5 1.5 0 0 1-1.5 1.5H7.5L4.5 13.75v-2.5h-1A1.5 1.5 0 0 1 2 9.75v-5.5a1.5 1.5 0 0 1 1.5-1.5z"/></svg></div>
               <p class="lb-a lb-va"><span>There’s a call at two</span> <span>and a review at four.</span> <span>Want me to move the review?</span></p>
               <p class="lb-wf"><span class="lb-model">ChatGPT</span></p>
             </div>
@@ -321,7 +333,7 @@
         </div>
       </div>
       <div class="lb-demo-f"><span data-md-skip>Illustration</span><button class="lb-pp" type="button">Pause</button></div>
-      <figcaption>You’re busy with something else, and you can still ask your computer a question. Call Lumi up, then circle something and ask about that.</figcaption>
+      <figcaption>You’re busy with something else, and you can still ask your little helper a question. Call Lumi up, then circle something and ask about that.</figcaption>
     </figure>
   </div>
 </section>
@@ -335,7 +347,7 @@
       </div>
       <div class="lb-vis" aria-hidden="true">
         <div class="lb-screen">
-          <div class="lb-bar"><svg class="lb-ring" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/></svg></div>
+          <div class="lb-bar"><svg class="lb-face" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11"/><g class="lb-look"><ellipse class="lb-eye" cx="8.4" cy="10.8" rx="1.5" ry="2.1"/><ellipse class="lb-eye" cx="15.6" cy="10.8" rx="1.5" ry="2.1"/><path d="M9.8 15.4c1.2 1.1 3.2 1.1 4.4 0"/></g></svg></div>
           <div class="lb-win lb-faint">
             <p class="lb-win-t">Bills to pay</p>
             <p class="lb-tr lb-th"><span>Vendor</span><span>Due</span><span>Amount</span></p>
@@ -344,7 +356,7 @@
             <p class="lb-tr"><span>Cedar &amp; Pike</span><span>Dec 22</span><span>$2,975.00</span></p>
           </div>
           <span class="lb-ghost"></span>
-          <div class="lb-card lb-mini"><div class="lb-wh"><svg class="lb-grip" viewBox="0 0 8 14"><circle cx="2" cy="2" r="1.2"/><circle cx="6" cy="2" r="1.2"/><circle cx="2" cy="7" r="1.2"/><circle cx="6" cy="7" r="1.2"/><circle cx="2" cy="12" r="1.2"/><circle cx="6" cy="12" r="1.2"/></svg><span class="lb-wave"><i></i><i></i><i></i><i></i></span><p class="lb-wt"><b>Listening</b><span>What do I have on this afternoon?</span></p><svg class="lb-gl" viewBox="0 0 16 16" role="img" aria-label="Mic on"><rect x="5.75" y="1.75" width="4.5" height="7.5" rx="2.25"/><path d="M3.25 7.5a4.75 4.75 0 0 0 9.5 0M8 12.25v2"/></svg><svg class="lb-gl" viewBox="0 0 16 16"><path d="M3.5 2.75h9a1.5 1.5 0 0 1 1.5 1.5v5.5a1.5 1.5 0 0 1-1.5 1.5H7.5L4.5 13.75v-2.5h-1A1.5 1.5 0 0 1 2 9.75v-5.5a1.5 1.5 0 0 1 1.5-1.5z"/></svg></div></div>
+          <div class="lb-card lb-mini"><div class="lb-wh"><svg class="lb-grip" viewBox="0 0 8 14"><circle cx="2" cy="2" r="1.2"/><circle cx="6" cy="2" r="1.2"/><circle cx="2" cy="7" r="1.2"/><circle cx="6" cy="7" r="1.2"/><circle cx="2" cy="12" r="1.2"/><circle cx="6" cy="12" r="1.2"/></svg><svg class="lb-face" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11"/><g class="lb-look"><ellipse class="lb-eye" cx="8.4" cy="10.8" rx="1.5" ry="2.1"/><ellipse class="lb-eye" cx="15.6" cy="10.8" rx="1.5" ry="2.1"/><path d="M9.8 15.4c1.2 1.1 3.2 1.1 4.4 0"/></g></svg><p class="lb-wt"><b>Listening<span class="lb-wave"><i></i><i></i><i></i><i></i></span></b><span>What do I have on this afternoon?</span></p><svg class="lb-gl" viewBox="0 0 16 16" role="img" aria-label="Mic on"><rect x="5.75" y="1.75" width="4.5" height="7.5" rx="2.25"/><path d="M3.25 7.5a4.75 4.75 0 0 0 9.5 0M8 12.25v2"/></svg><svg class="lb-gl" viewBox="0 0 16 16"><path d="M3.5 2.75h9a1.5 1.5 0 0 1 1.5 1.5v5.5a1.5 1.5 0 0 1-1.5 1.5H7.5L4.5 13.75v-2.5h-1A1.5 1.5 0 0 1 2 9.75v-5.5a1.5 1.5 0 0 1 1.5-1.5z"/></svg></div></div>
         </div>
       </div>
     </div>
@@ -368,12 +380,12 @@
     <div class="lb-row">
       <div class="lb-copy">
         <h2>It does the job</h2>
-        <p>You can ask Lumi to do the job for you. Tell it to open a page, fill in a form or tidy a folder, and it gets on with it. That works for most everyday jobs. It checks with you before anything sensitive, and if you say stop, it stops.</p>
+        <p>You can ask Lumi to do the job for you. Tell it to open a page, fill in a form or tidy a folder, and it gets on with it happily. That works for most everyday jobs. It checks with you before anything sensitive, and if you say stop, it stops.</p>
       </div>
       <div class="lb-vis lb-tint" aria-hidden="true">
         <div class="lb-ask">
           <div class="lb-card">
-            <div class="lb-wh"><span class="lb-wave"><i></i><i></i><i></i><i></i></span><p class="lb-wt"><b>Send this message?</b></p><svg class="lb-gl" viewBox="0 0 16 16" role="img" aria-label="Mic on"><rect x="5.75" y="1.75" width="4.5" height="7.5" rx="2.25"/><path d="M3.25 7.5a4.75 4.75 0 0 0 9.5 0M8 12.25v2"/></svg><svg class="lb-gl" viewBox="0 0 16 16"><path d="M3.5 2.75h9a1.5 1.5 0 0 1 1.5 1.5v5.5a1.5 1.5 0 0 1-1.5 1.5H7.5L4.5 13.75v-2.5h-1A1.5 1.5 0 0 1 2 9.75v-5.5a1.5 1.5 0 0 1 1.5-1.5z"/></svg></div>
+            <div class="lb-wh"><svg class="lb-face" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11"/><g class="lb-look"><ellipse class="lb-eye" cx="8.4" cy="10.8" rx="1.5" ry="2.1"/><ellipse class="lb-eye" cx="15.6" cy="10.8" rx="1.5" ry="2.1"/><path d="M9.8 15.4c1.2 1.1 3.2 1.1 4.4 0"/></g></svg><p class="lb-wt"><b>Send this message?</b></p><svg class="lb-gl" viewBox="0 0 16 16" role="img" aria-label="Mic on"><rect x="5.75" y="1.75" width="4.5" height="7.5" rx="2.25"/><path d="M3.25 7.5a4.75 4.75 0 0 0 9.5 0M8 12.25v2"/></svg><svg class="lb-gl" viewBox="0 0 16 16"><path d="M3.5 2.75h9a1.5 1.5 0 0 1 1.5 1.5v5.5a1.5 1.5 0 0 1-1.5 1.5H7.5L4.5 13.75v-2.5h-1A1.5 1.5 0 0 1 2 9.75v-5.5a1.5 1.5 0 0 1 1.5-1.5z"/></svg></div>
             <p class="lb-ask-b"><span class="lb-b lb-b-p">Allow</span><span class="lb-b">Maybe later</span></p>
           </div>
           <span class="lb-chip"><span class="lb-wave"><i></i><i></i><i></i><i></i></span>Stop</span>
@@ -453,7 +465,6 @@
     <h2 id="close-h">Start with one small job</h2>
     <p class="lb-p">Free to download, and you connect the AI you already use when you’re ready.</p>
     <div class="lb-cta"><button class="lb-dlb" type="button" disabled aria-disabled="true">Available at launch</button></div>
-    <p class="lb-team"><a href="/software-license-replacement/#audit">For teams and companies, there’s a free stack evaluation</a></p>
   </div>
 </section>
 </main>
@@ -493,17 +504,17 @@
   }
 
   var figure = document.getElementById("demo");
-  var stage = figure && figure.querySelector(".lb-stage"), toggle = figure && figure.querySelector(".lb-pp");
-  if (!stage || !toggle || !window.matchMedia) return;
+  var page = document.getElementById("main"), stage = figure && figure.querySelector(".lb-stage"), toggle = figure && figure.querySelector(".lb-pp");
+  if (!page || !stage || !toggle || !window.matchMedia) return;
   var calm = matchMedia("(prefers-reduced-motion: reduce)");
   function follow() {
     figure.classList.toggle("lb-live", !calm.matches);
-    if (calm.matches) { stage.classList.remove("lb-paused"); toggle.textContent = "Pause"; }
+    if (calm.matches) { page.classList.remove("lb-paused"); toggle.textContent = "Pause"; }
   }
   follow();
   if (calm.addEventListener) calm.addEventListener("change", follow); else if (calm.addListener) calm.addListener(follow);
   toggle.addEventListener("click", function () {
-    toggle.textContent = stage.classList.toggle("lb-paused") ? "Play" : "Pause";
+    toggle.textContent = page.classList.toggle("lb-paused") ? "Play" : "Pause";
   });
   if ("IntersectionObserver" in window) {
     new IntersectionObserver(function (seen) { stage.classList.toggle("lb-off", !seen[0].isIntersecting); }).observe(stage);

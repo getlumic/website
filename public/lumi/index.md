@@ -11,13 +11,13 @@ Source: https://get-lumic.com/lumi/ | Contact: hello@get-lumic.com or (618) 979-
 
 Lumi by lumic
 
-# Say what you need. Your computer does it.
+# Your cute little helper for the computer.
 
-Lumi by lumic is a free voice assistant for your computer. It waits in the corner of your screen until you call it. Ask a question, circle something, or give it a job, and you can carry on with your own work.
+Lumi by lumic is your little helper on the computer. It waits in the corner of your screen until you call it. Ask a question, circle something, or give it a job, and you can carry on with your own work.
 
 Free to download, and you connect the AI you already use when you’re ready.
 
-You’re busy with something else, and you can still ask your computer a question. Call Lumi up, then circle something and ask about that.
+You’re busy with something else, and you can still ask your little helper a question. Call Lumi up, then circle something and ask about that.
 
 ## Out of the way
 
@@ -29,7 +29,7 @@ You can circle anything on your screen and ask about it. Lumi reads what you cir
 
 ## It does the job
 
-You can ask Lumi to do the job for you. Tell it to open a page, fill in a form or tidy a folder, and it gets on with it. That works for most everyday jobs. It checks with you before anything sensitive, and if you say stop, it stops.
+You can ask Lumi to do the job for you. Tell it to open a page, fill in a form or tidy a folder, and it gets on with it happily. That works for most everyday jobs. It checks with you before anything sensitive, and if you say stop, it stops.
 
 ## Private by default
 
@@ -96,8 +96,6 @@ lumic, a St. Louis firm of forward deployed engineers who build AI systems for b
 ## Start with one small job
 
 Free to download, and you connect the AI you already use when you’re ready.
-
-[For teams and companies, there’s a free stack evaluation](https://get-lumic.com/software-license-replacement/#audit)
 
 ---
 
