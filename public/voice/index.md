@@ -31,6 +31,10 @@ Out of the box it uses NVIDIA Parakeet TDT to listen, Kokoro-82M to talk and Sil
 
 Already pay for ChatGPT or Claude? Plug in the Codex CLI (Astra 6.3) or Claude Code CLI and it runs on the plan you have, same as T3 Code. Or bring your own API keys, or a local Ollama model.
 
+### Project and repo context picker
+
+Working on something? Pick any local repo or folder from the project picker and it reads that in. You don’t paste files into a chat.
+
 ### Optional realtime voice
 
 Want native speech-to-speech? Add your own OpenAI key and switch to GPT-Realtime-2. Interrupt it mid-sentence, it does not mind.
