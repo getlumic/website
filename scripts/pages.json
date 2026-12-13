@@ -49,6 +49,10 @@
       "href": "/ai-agent-skills/"
     },
     {
+      "label": "lumic Voice",
+      "href": "/voice/"
+    },
+    {
       "label": "AP automation",
       "href": "/services/ap-automation/"
     },
@@ -261,6 +265,34 @@
         {
           "q": "What does bloated legacy software mean?",
           "a": "It means software that costs more than the work it does. Think add-on modules, per-seat licenses and old tools kept alive for one feature. Your ERP or accounting system is not what lumic is after. The add-ons around it are."
+        }
+      ]
+    },
+    {
+      "id": "voice",
+      "path": "/voice/",
+      "crumb": "lumic Voice",
+      "purpose": "lumic Voice is a free desktop app you just talk to. Ask for something out loud and the answer pops up as a card. Want it done? It’ll click and type and open things for you. Cut in and it stops.",
+      "title": "lumic Voice: a free downloadable Jarvis for your computer | lumic",
+      "description": "lumic Voice is a free desktop app you just talk to. Ask for something out loud and the answer pops up as a card. Want it done? It’ll click and type and open things for you. Cut in and it stops.",
+      "type": "WebPage",
+      "h1": "A free downloadable Jarvis for your computer.",
+      "faq": [
+        {
+          "q": "Is lumic Voice free?",
+          "a": "Yes, the app is free. The local voice engine costs nothing, and paid models bill through your own plan or key."
+        },
+        {
+          "q": "Do I need an API key?",
+          "a": "No. The local voice engine works without one, and so does a local Ollama model."
+        },
+        {
+          "q": "Which models can it use?",
+          "a": "It ships on Astra 6.3. Don’t like that? Pick OpenAI, Claude, Grok or a local Ollama model in settings."
+        },
+        {
+          "q": "Will it control my computer on its own?",
+          "a": "Only when you ask. It tries the terminal before it touches your screen, and you can tell it to stop at any point."
         }
       ]
     },

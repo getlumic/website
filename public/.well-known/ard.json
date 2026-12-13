@@ -71,6 +71,15 @@
    ]
   },
   {
+   "identifier": "urn:air:get-lumic.com:docs:voice-markdown",
+   "displayName": "lumic Voice as markdown",
+   "type": "text/markdown",
+   "url": "https://get-lumic.com/voice/index.md",
+   "representativeQueries": [
+    "lumic Voice: a free downloadable Jarvis for your computer"
+   ]
+  },
+  {
    "identifier": "urn:air:get-lumic.com:docs:ai-agent-skills-markdown",
    "displayName": "AI agent skills as markdown",
    "type": "text/markdown",
