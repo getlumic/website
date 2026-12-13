@@ -241,25 +241,23 @@ Before you renew, look at what your staff actually uses. If you pay for a whole 
 
 [Free stack evaluation](https://get-lumic.com/software-license-replacement/#audit)
 
-## One bill, two systems
+## What does a lumic engagement look like?
 
-For one finance team, every vendor bill meant typing the same details into two systems. The clerk now checks the bill once and lets the agent do the typing.
+Engagements start in different places. Here are three ways one can begin.
 
-[See what runs in production](https://get-lumic.com/portfolio/)
+Discover
 
-Match
+An engineer spends a day with your team and watches how the work gets done today. You leave with a plan for what to automate first and what to leave alone.
 
-The agent reads the bill from email and checks it against the purchase order.
+Connect
 
-Review
+Say your team keeps moving the same numbers between an ERP, a spreadsheet and an inbox. lumic connects those systems so the report or the entry only happens once.
 
-Say the price went up since the order was placed. The agent sends that bill to the clerk and explains what changed.
+Build
 
-Enter
+If a software license covers a job badly, lumic can build a custom tool or an AI agent that works inside the approvals and logins your team already uses.
 
-Once the clerk approves, the agent enters the bill in both systems.
-
-By default, someone on your team has to approve each entry before it posts. The agent has a login of its own, sees only what it needs for that job and leaves a record of every action.
+By default, someone on your team has to approve each action before it posts or sends. The agent has a login of its own, sees only what it needs for that job and leaves a record of every action.
 
 [How approvals work](https://get-lumic.com/guardrails/)
 

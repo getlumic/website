@@ -153,8 +153,8 @@ HOME_SYSTEMS = ("If you're in Greater St. Louis, an engineer can work with you i
                 "You can also meet by video anywhere in the United States.")
 HOME_CLOSE = "Bring one example of work your staff has to do twice. If a software license is up for renewal, an engineer can go through that with you, too."
 HOME_PILLARS = ["AI workflow automation",
-                "For one finance team, every vendor bill meant typing the same details into two systems.",
-                "By default, someone on your team has to approve each entry before it posts.",
+                "What does a lumic engagement look like?",
+                "By default, someone on your team has to approve each action before it posts or sends.",
                 "Software license replacement", "Free stack evaluation",
                 "lumic can price a custom tool against the cost of keeping the license."]
 HOME_HOOK = ("lumic is a St. Louis AI consulting and forward-deployed engineering firm. Its engineers connect the systems "
