@@ -50,8 +50,6 @@ body.lumi {
   .lumi .release p {font-size:13px}
   .lumi footer {padding:24px 0}
 }
-.lumi #about {border-top:1px solid var(--rule);padding:clamp(44px,5vw,82px) 0}
-.lumi #about h2 {color:inherit;font-size:clamp(44px,5.1vw,76px);letter-spacing:-.045em;line-height:1.06;max-width:none}
 .lumi .exchange {display:grid;grid-template-columns:35% 1fr;gap:7%;align-items:center;padding:clamp(28px,3vw,48px) 0}
 .lumi .exchange+.exchange {border-top:1px solid var(--rule)}
 .lumi .exchange:last-child {padding-bottom:0}
@@ -60,24 +58,53 @@ body.lumi {
 .lumi .exchange p {color:#514739;margin-top:15px}
 .lumi .exchange .spoken {margin:0;color:var(--ink);font-size:clamp(25px,2.4vw,38px);font-weight:500;letter-spacing:-.03em;line-height:1.22;text-wrap:balance}
 .lumi .exchange .prompt {color:var(--ink);padding:11px 18px;background:#f4ebda;border-left:3px solid #bc410c;width:fit-content;font-weight:550}
-.lumi .studio {
-  color:#fcf7eb;background:#2c1b14;display:grid;
-  grid-template-columns:42% 1fr;align-items:center;gap:7%;
-  padding:clamp(40px,5vw,76px) 6%;border-radius:32px;
-}
-.lumi .studio svg {width:100%;max-width:460px;height:auto;justify-self:center}
+.lumi #about {border-top:1px solid var(--rule);padding:clamp(44px,5vw,82px) 0 0}
+.lumi #about h2,.lumi .more h2 {color:inherit;font-size:clamp(44px,5.1vw,76px);letter-spacing:-.045em;line-height:1.06;max-width:none;text-align:left}
+.lumi .desktop {position:relative;isolation:isolate;margin-top:clamp(24px,3vw,44px);padding:clamp(36px,5vw,76px) 7%;border-radius:30px;overflow:hidden;background:linear-gradient(#f69c59,#ffdc92 52%,#fe9344)}
+.lumi .desktop::before {content:"";position:absolute;z-index:-2;top:10%;left:5%;width:11%;aspect-ratio:1;background:#ffefbb;border-radius:50%}
+.lumi .wallpaper {position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.lumi .assistant {width:min(100%,730px);margin:auto;border-radius:20px;background:#fffcf4;box-shadow:0 28px 62px #48180547,0 4px 12px #52160026;border:1px solid #fff5dc;font-size:clamp(17px,1.35vw,20px);line-height:1.45}
+.lumi .titlebar {display:flex;gap:12px;align-items:center;padding:18px 24px;font-size:15px;font-weight:600;border-bottom:1px solid #e3d7c3;background:#f9f1e1;border-radius:20px 20px 0 0}
+.lumi .titlebar svg:last-child {margin-left:auto}
+.lumi .transcript {padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;gap:24px}
+.lumi .said {max-width:84%;align-self:flex-end;border-radius:18px 18px 3px 18px;background:#f7e4c9;padding:14px 20px}
+.lumi .progress {display:grid;gap:9px;font-size:.87em;color:#594c3d}
+.lumi .progress p {display:flex;align-items:center;gap:12px}
+.lumi .progress p::before {content:"";width:11px;height:6px;border-left:2px solid #ac3707;border-bottom:2px solid #ac3707;transform:translateY(-2px) rotate(-45deg);margin:0 6px;flex:none}
+.lumi .approval,.lumi .reply {display:flex;align-items:flex-start;gap:12px;font-weight:500;max-width:28em}
+.lumi .approval svg,.lumi .reply svg {flex:none}
+.lumi .reply svg {margin-left:-4px}
+.lumi .more {padding:clamp(44px,6vw,90px) 0}
+.lumi .studio {color:#fcf7eb;background:#2c1b14;padding:clamp(32px,4vw,60px) 5%;border-radius:28px;display:grid;grid-template-columns:1fr 1fr;column-gap:8%}
 .lumi .studio section {padding:0}
-.lumi .studio section+section {border-top:1px solid #695346;margin-top:32px;padding-top:32px}
-.lumi .studio h2 {color:inherit;font:italic clamp(42px,4.5vw,70px)/1 var(--serif);letter-spacing:-.025em}
+.lumi .studio h2 {color:inherit;font:italic clamp(40px,3.7vw,56px)/1 var(--serif);letter-spacing:-.025em}
 .lumi .studio p {max-width:24em;margin-top:14px;color:#f4e4ce}
+.lumi .studio .preview {grid-column:1/-1;border-top:1px solid #735440;margin-top:32px;padding-top:26px;display:flex;align-items:baseline;gap:24px}
+.lumi .preview h2 {font:600 20px/1.3 var(--sans);letter-spacing:-.02em;color:#ffb970;flex:none}
+.lumi .preview p {max-width:none;margin:0;font-size:17px}
+@media(max-width:960px){
+  .lumi .desktop {padding-inline:5%}
+  .lumi .assistant {max-width:580px}
+  .lumi .desktop::before {width:9%;left:2%}
+}
 @media(max-width:740px){
-  .lumi #about h2 {font-size:clamp(38px,10vw,52px);text-align:center}
+  .lumi #about h2,.lumi .more h2 {font-size:clamp(38px,10vw,52px)}
+  .lumi .desktop {margin-inline:-3vw;border-radius:20px;padding:28px 12px}
+  .lumi .assistant {font-size:16px;border-radius:14px}
+  .lumi .titlebar {font-size:14px;padding:13px 12px;gap:8px;border-radius:14px 14px 0 0}
+  .lumi .titlebar svg:last-child {display:none}
+  .lumi .transcript {padding:20px 14px;gap:19px}
+  .lumi .said {max-width:92%;padding:12px 14px}
+  .lumi .progress {font-size:14px}
+  .lumi .progress p {gap:6px}
+  .lumi .approval,.lumi .reply {gap:8px}
+  .lumi .reply svg {width:27px;height:27px;margin-left:-2px}
   .lumi .exchange {display:flex;flex-direction:column;gap:16px;padding:32px 0}
   .lumi .exchange>div {width:100%}
   .lumi .illustration {width:65%;max-width:240px}
   .lumi .exchange .spoken {text-wrap:pretty}
-  .lumi .studio {display:block;padding:24px 7% 36px;border-radius:22px}
-  .lumi .studio svg {display:block;width:76%;max-width:250px;margin:0 auto 24px}
-  .lumi .studio h2 {font-size:clamp(36px,10vw,52px)}
-  .lumi .studio section+section {margin-top:24px;padding-top:24px}
+  .lumi .studio {display:block;padding:30px 7%;border-radius:22px}
+  .lumi .studio section+section {border-top:1px solid #735440;margin-top:24px;padding-top:24px}
+  .lumi .studio .preview {display:block}
+  .lumi .preview p {margin-top:10px}
 }

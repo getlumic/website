@@ -6779,7 +6779,7 @@ last_updated: 2026-12-13
 
 > What do you need done on your computer? Ask Lumi by lumic, a free desktop voice assistant.
 
-Source: https://get-lumic.com/lumi/ | Contact: hello@get-lumic.com or (618) 979-6837
+Source: https://get-lumic.com/lumi/
 
 Lumi by lumic for your desktop
 
@@ -6791,15 +6791,27 @@ Available at launch
 
 For Windows. The Mac version will follow.
 
+## One request, step by step
+
+Lumi by lumic on your desktop
+
+You said: Find the PDFs I downloaded this week, rename them by date, and put them in a folder called Receipts.
+
+Checked your Downloads folder
+
+Found this week’s PDFs
+
+Should I rename the originals and move them to Receipts?
+
+You said: Yes, go ahead.
+
+There you go. The PDFs are in Receipts, with the download date in each file name.
+
 ## What can you ask it to do?
 
 “Put my train ticket and hotel receipt in a new folder called Travel, then open it for me.”
 
-You can check both files before you leave for the station.
-
-“Move my notes to the left of the screen and my browser to the right.”
-
-You can read your notes without switching windows.
+Your ticket and receipt are together in the Travel folder.
 
 “Delete the draft in my Downloads folder.”
 
@@ -6816,6 +6828,10 @@ By default, your speech is processed on your computer.
 ## Your subscription
 
 Use the ChatGPT or Claude subscription you already have.
+
+## Free to use
+
+If you try the Windows preview, keep in mind that the builds are unsigned.
 
 ---
 

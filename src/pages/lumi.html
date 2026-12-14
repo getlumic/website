@@ -105,6 +105,57 @@
     </div>
   </div>
   <section id="about">
+    <h2>One request, step by step</h2>
+    <div class="desktop">
+      <svg class="wallpaper" aria-hidden="true" viewBox="0 0 1280 800" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="hills" x2=".25" y2="1">
+            <stop stop-color="#fb882a"/><stop offset="1" stop-color="#ae3009"/>
+          </linearGradient>
+          <linearGradient id="ridge" x2=".1" y2="1">
+            <stop stop-color="#d64d10"/><stop offset="1" stop-color="#7c2111"/>
+          </linearGradient>
+          <pattern id="etch" width="5" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(25)">
+            <path d="M0 0v6" stroke="#ffe8b3" stroke-opacity=".32" stroke-width="1.5"/>
+          </pattern>
+        </defs>
+        <path fill="#ffb454" d="M0 267q98 65 180 6t280 62l398-67 422-114v646H0Z"/>
+        <path fill="url(#hills)" d="M0 332q82-78 197-17t421 53q340 9 504-108t158-41v581H0Z"/>
+        <path id="slope" fill="url(#ridge)" d="M0 397q170-5 276 112t423-16q264-192 581-82v389H0Z"/>
+        <use href="#slope" fill="url(#etch)"/>
+        <path fill="#9a2f10" d="M0 605q242-233 541-54t739-112v361H0Z"/>
+        <path fill="#6a2515" d="M0 627q89 0 282 89t562-23q172-128 436-96v203H0Z"/>
+        <path fill="#451e13" d="M0 780q192-111 407-22t443-77q215-110 430 28v91H0Z"/>
+      </svg>
+      <div class="assistant">
+        <div class="titlebar">
+          <svg aria-hidden="true" width="27" height="26" viewBox="0 0 27 26" stroke="#b33708" stroke-width="3" stroke-linecap="round"><path d="M3 11v4m5-8v12m5-16v20m5-13v6m5-9v12"/></svg>
+          <p>Lumi by lumic on your desktop</p>
+          <svg aria-hidden="true" width="92" height="16" viewBox="0 0 92 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 8h12m25-6h12v12H38Zm40 0 12 12m0-12L78 14"/></svg>
+        </div>
+        <div class="transcript">
+          <p class="said">You said: Find the PDFs I downloaded this week, rename them by date, and put them in a folder called Receipts.</p>
+          <div class="progress">
+            <p>Checked your Downloads folder</p>
+            <p>Found this week’s PDFs</p>
+          </div>
+          <p class="approval">
+            <svg aria-hidden="true" width="23" height="24" viewBox="0 0 23 24" fill="none" stroke="#ae3808" stroke-linecap="round" stroke-width="1.8"><path d="M11.5 2 3 5v6q0 7 8.5 11Q20 18 20 11V5Z"/><path d="M11.5 7v5m0 3v.2"/></svg>
+            Should I rename the originals and move them to Receipts?
+          </p>
+          <p class="said">You said: Yes, go ahead.</p>
+          <p class="reply">
+            <svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32">
+              <circle cx="16" cy="16" r="15" fill="url(#copper)"/>
+              <path d="M7 15v2m4-6v10m5-14v18m5-12v6m4-8v10" stroke="#fff9e9" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            There you go. The PDFs are in Receipts, with the download date in each file name.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="more">
     <h2>What can you ask it to do?</h2>
     <div class="exchange">
       <svg class="illustration" aria-hidden="true" width="360" height="250" viewBox="0 0 360 250">
@@ -119,17 +170,17 @@
             <path d="M1 0v6" stroke="#fff3cd" stroke-opacity=".5" stroke-width="1.4"/>
             <path d="M3 0v6" stroke="#a22206" stroke-opacity=".16"/>
           </pattern>
-          <path id="cover" d="M55 124q-4-13 11-13h228q15 0 11 13l-17 84q-2 12-17 12H89q-15 0-17-12Z"/>
+          <path id="cover" d="M57 128q0-12 12-12h222q12 0 12 12v80q0 12-12 12H69q-12 0-12-12Z"/>
           <g id="ground"><ellipse cx="180" cy="222" rx="157" ry="23" fill="url(#shade)"/></g>
         </defs>
         <use href="#ground"/>
-        <path fill="#cf4007" d="M72 206V78q0-13 14-13h54q7 0 14 7l12 12h111q11 0 11 12v110Z"/>
+        <path fill="#cf4007" d="M57 206V48q0-13 13-13h61q7 0 14 7l16 16h129q13 0 13 13v135Z"/>
         <g transform="rotate(10 233 95)">
           <path d="M181 23l6 5 6-5 6 5 6-5 6 5 6-5 6 5 6-5 6 5 6-5 6 5 6-5 6 5 6-5 6 5 6-5v128h-96Z" fill="url(#paper)" stroke="#d3b899"/>
           <path d="M199 45h34m-34 13h60m-60 10h48m6 0h6m-60 10h60" stroke="#947657" stroke-width="3"/>
           <path d="M197 90h63" stroke="#917660" stroke-dasharray="3 3"/>
         </g>
-        <g transform="rotate(-11 147 86)">
+        <g transform="translate(18 19) rotate(-8 147 86)">
           <path d="M78 37h146q7 0 7 7v25a8 8 0 0 0 0 16v45H71V85a8 8 0 0 0 0-16V44q0-7 7-7Z" fill="#fffdf5" stroke="#d9b794"/>
           <path d="M78 37h146q7 0 7 7v6H71v-6q0-7 7-7Z" fill="#ff8d22"/>
           <path d="M190 50v72" stroke="#bf9b74" stroke-dasharray="4 4"/>
@@ -147,34 +198,7 @@
       </svg>
       <div>
         <p class="spoken">“Put my train ticket and hotel receipt in a new folder called Travel, then open it for me.”</p>
-        <p>You can check both files before you leave for the station.</p>
-      </div>
-    </div>
-    <div class="exchange">
-      <svg class="illustration" aria-hidden="true" width="360" height="250" viewBox="0 0 360 250">
-        <use href="#ground"/>
-        <g transform="translate(135 0) rotate(5 124 125)">
-          <rect x="29" y="44" width="172" height="165" rx="13" fill="#b23c12"/>
-          <rect x="29" y="39" width="172" height="165" rx="13" fill="url(#tangerine)"/>
-          <rect x="36" y="66" width="158" height="131" rx="7" fill="#ffe2a6"/>
-          <circle cx="127" cy="116" r="25" fill="#fff8da"/>
-          <path d="M36 137q46-50 99 1t59-4v56q0 7-7 7H43q-7 0-7-7Z" fill="#ffa243"/>
-          <path d="M36 160q32 4 74-16t84-16v62q0 7-7 7H43q-7 0-7-7Z" fill="#da4c0b"/>
-          <path d="M36 175q39-20 89 3t69-11v23q0 7-7 7H43q-7 0-7-7Z" fill="#982906"/>
-          <g fill="#fff4d9"><circle cx="45" cy="53" r="3"/><circle cx="55" cy="53" r="3"/><rect x="74" y="49" width="108" height="8" rx="4"/></g>
-        </g>
-        <g transform="translate(-143 0) rotate(-6 246 133)">
-          <rect x="181" y="53" width="138" height="158" rx="10" fill="#cbac88"/>
-          <rect x="181" y="49" width="138" height="158" rx="10" fill="url(#paper)" stroke="#d2b290"/>
-          <path d="M181 76V59q0-10 10-10h118q10 0 10 10v17Z" fill="#663422"/>
-          <path d="M193 62h43" stroke="#fce4bd" stroke-width="5" stroke-linecap="round"/>
-          <path d="M201 96h57m-57 19h95m-95 14h74m-74 14h91m-91 14h40" stroke="#ac8966" stroke-width="4" stroke-linecap="round"/>
-          <path d="M248 151v12" stroke="#d2380a" stroke-width="2"/>
-        </g>
-      </svg>
-      <div>
-        <p class="spoken">“Move my notes to the left of the screen and my browser to the right.”</p>
-        <p>You can read your notes without switching windows.</p>
+        <p>Your ticket and receipt are together in the Travel folder.</p>
       </div>
     </div>
     <div class="exchange">
@@ -202,65 +226,21 @@
     </div>
   </section>
   <div class="studio">
-    <svg aria-hidden="true" width="480" height="440" viewBox="0 0 480 440">
-      <defs>
-        <linearGradient id="enamel">
-          <stop stop-color="#8e2206"/><stop offset=".08" stop-color="#f64a08"/>
-          <stop offset=".29" stop-color="#ffad38"/><stop offset=".39" stop-color="#ffd37e"/>
-          <stop offset=".6" stop-color="#ff7918"/><stop offset=".88" stop-color="#cc3204"/>
-          <stop offset="1" stop-color="#751409"/>
-        </linearGradient>
-        <linearGradient id="grille" x2="0" y2="1">
-          <stop stop-color="#ff992e"/><stop offset=".4" stop-color="#9a2405"/><stop offset="1" stop-color="#461306"/>
-        </linearGradient>
-        <pattern id="mesh" width="6" height="6" patternUnits="userSpaceOnUse">
-          <circle cx="3" cy="3" r="1.7" fill="#31180d"/>
-        </pattern>
-        <rect id="slat" x="156" y="0" width="168" height="11" rx="5.5" fill="url(#enamel)" stroke="#ff9b35" stroke-width=".8"/>
-        <radialGradient id="pool"><stop stop-color="#f9620c" stop-opacity=".44"/><stop offset="1" stop-color="#f74b0d" stop-opacity="0"/></radialGradient>
-      </defs>
-      <ellipse cx="240" cy="389" rx="204" ry="35" fill="url(#pool)"/>
-      <path d="M130 379q0-28 110-28t110 28v8q0 18-110 18t-110-18Z" fill="url(#enamel)"/>
-      <ellipse cx="240" cy="377" rx="110" ry="20" fill="url(#tangerine)" stroke="#ffb15b"/>
-      <rect x="214" y="340" width="52" height="39" rx="8" fill="url(#enamel)"/>
-      <rect x="225" y="297" width="30" height="64" rx="5" fill="url(#enamel)"/>
-      <path d="M128 192v26a112 112 0 0 0 224 0v-26" stroke="#8f2303" fill="none" stroke-width="21" stroke-linecap="round"/>
-      <path d="M128 188v26a112 112 0 0 0 224 0v-26" stroke="url(#tangerine)" fill="none" stroke-width="15" stroke-linecap="round"/>
-      <path d="M130 187h220" stroke="#ff9824" stroke-width="19"/>
-      <rect x="161" y="35" width="158" height="260" rx="76" fill="url(#enamel)" stroke="#ffab54" stroke-width="2"/>
-      <rect x="163" y="59" width="154" height="211" rx="50" fill="url(#grille)"/>
-      <rect x="163" y="59" width="154" height="211" rx="50" fill="url(#mesh)"/>
-      <g fill="url(#enamel)">
-        <rect x="181" y="55" width="118" height="11" rx="6"/>
-        <rect x="167" y="72" width="146" height="11" rx="6"/>
-        <rect x="160" y="89" width="160" height="11" rx="6"/>
-        <use href="#slat" y="106"/><use href="#slat" y="123"/>
-        <use href="#slat" y="140"/><use href="#slat" y="157"/>
-        <use href="#slat" y="174"/><use href="#slat" y="191"/>
-        <use href="#slat" y="208"/><use href="#slat" y="225"/>
-        <rect x="167" y="242" width="146" height="11" rx="6"/>
-        <rect x="181" y="259" width="118" height="11" rx="6"/>
-        <rect x="230" y="46" width="20" height="230" rx="9" stroke="#ed650d"/>
-        <circle cx="128" cy="188" r="14"/><circle cx="352" cy="188" r="14"/>
-      </g>
-      <circle cx="240" cy="188" r="24" fill="#742409" stroke="#ffae48" stroke-width="5"/>
-      <circle cx="240" cy="188" r="11" fill="#ffdf8f"/>
-    </svg>
-    <div>
-      <section>
-        <h2>Your speech</h2>
-        <p>By default, your speech is processed on your computer.</p>
-      </section>
-      <section>
-        <h2>Your subscription</h2>
-        <p>Use the ChatGPT or Claude subscription you already have.</p>
-      </section>
-    </div>
+    <section>
+      <h2>Your speech</h2>
+      <p>By default, your speech is processed on your computer.</p>
+    </section>
+    <section>
+      <h2>Your subscription</h2>
+      <p>Use the ChatGPT or Claude subscription you already have.</p>
+    </section>
+    <section class="preview">
+      <h2>Free to use</h2>
+      <p>If you try the Windows preview, keep in mind that the builds are unsigned.</p>
+    </section>
   </div>
 </main>
 <footer>
   <p>Made by lumic, a forward-deployed engineering firm in St. Louis.</p>
-  <a href="tel:+16189796837">(618) 979-6837</a>
-  <a href="/#contact">Contact</a>
   <a href="/privacy/">Privacy</a>
 </footer>

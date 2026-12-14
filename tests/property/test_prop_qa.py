@@ -67,14 +67,17 @@ def _load_qa():
 qa = _load_qa()
 
 
-def test_every_footer_links_to_home_contact():
+def test_footer_contact_policy():
     public = SCRIPTS.parent / "public"
     assert 'id="contact"' in (public / "index.html").read_text(encoding="utf-8")
     for page in public.rglob("*.html"):
         doc = page.read_text(encoding="utf-8")
         for footer in re.findall(r"<footer\b.*?</footer>", doc, re.S):
             hrefs = re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>\s*Contact\s*</a>', footer)
-            assert hrefs == ["/#contact"], page
+            if page == public / "lumi" / "index.html":
+                assert not hrefs and not re.search(r'<form\b|href="(?:tel:|mailto:|[^"]*#contact)', doc, re.I)
+            else:
+                assert hrefs == ["/#contact"], page
 
 
 def test_pricing_hero_summarizes_both_rates_before_the_terms():
