@@ -43,9 +43,9 @@ There you go. The PDFs are in Receipts, with the download date in each file name
 
 You can see both files as soon as the folder opens.
 
-“Switch the sound from my speakers to my headphones.”
+“How much free space is left on my computer?”
 
-You can listen without disturbing anyone else in the room.
+Once Lumi by lumic checks your drives, you hear how much space is free.
 
 ## Free to use
 

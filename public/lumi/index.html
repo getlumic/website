@@ -359,37 +359,50 @@
     <div class="exchange">
       <svg class="illustration" aria-hidden="true" width="360" height="250" viewBox="0 0 360 250">
         <defs>
-          <linearGradient id="leather">
-            <stop stop-color="#402016"/><stop offset=".45" stop-color="#83442b"/>
-            <stop offset=".85" stop-color="#4b291d"/><stop offset="1" stop-color="#27150e"/>
+          <linearGradient id="drive-edge">
+            <stop stop-color="#9c2d09"/><stop offset=".08" stop-color="#ec570e"/>
+            <stop offset=".76" stop-color="#d13b08"/><stop offset="1" stop-color="#882404"/>
           </linearGradient>
-          <linearGradient id="band" x2="0" y2="1">
-            <stop stop-color="#ffc45f"/><stop offset=".4" stop-color="#ff751a"/><stop offset="1" stop-color="#b62b05"/>
+          <linearGradient id="platter" x1=".15" y1=".05" x2=".85" y2=".95">
+            <stop stop-color="#ffe0a1"/><stop offset=".27" stop-color="#fffdf0"/>
+            <stop offset=".48" stop-color="#edb56e"/><stop offset=".72" stop-color="#fff8dc"/>
+            <stop offset="1" stop-color="#e69d49"/>
           </linearGradient>
-          <g id="earpiece">
-            <path d="M81 100v49" stroke="#6f341c" stroke-width="15"/>
-            <path d="M81 101v47" stroke="#f2ab62" stroke-width="9"/>
-            <g transform="rotate(-13 99 174)">
-              <rect x="66" y="129" width="53" height="90" rx="24" fill="#a72c08"/>
-              <rect x="69" y="124" width="50" height="91" rx="23" fill="url(#tangerine)" stroke="#ffb354" stroke-width="2"/>
-              <rect x="99" y="118" width="38" height="106" rx="18" fill="url(#leather)" stroke="#512717" stroke-width="2"/>
-              <path d="M109 124q-5 5-5 12v69q0 8 5 13" fill="none" stroke="#c87745" stroke-width="1.6"/>
-              <path d="M62 127v42q0 13 13 13t13-13v-42" fill="url(#band)" stroke="#d2550e" stroke-width="2"/>
-              <circle cx="75" cy="168" r="9" fill="#903006"/>
-              <circle cx="75" cy="167" r="6" fill="#ffcf78"/>
-            </g>
+          <g id="fastener">
+            <circle r="5" fill="#913008"/><circle cy="-1" r="4" fill="#ffd48d"/>
+            <path d="m-2 1 4-4" stroke="#b96220" stroke-width="1.5"/>
           </g>
         </defs>
         <use href="#ground"/>
-        <path d="M82 125V117a98 98 0 0 1 196 0v8" stroke="#542615" stroke-width="23" fill="none"/>
-        <path d="M82 121v-6a98 98 0 0 1 196 0v6" stroke="url(#band)" stroke-width="18" fill="none"/>
-        <path d="M77 115a103 103 0 0 1 206 0" stroke="#ffdb8f" stroke-width="2" fill="none"/>
-        <use href="#earpiece"/>
-        <use href="#earpiece" transform="translate(360 0) scale(-1 1)"/>
+        <g transform="rotate(-9 180 125)">
+          <rect x="72" y="45" width="216" height="176" rx="25" fill="#822708"/>
+          <rect x="72" y="38" width="216" height="178" rx="25" fill="url(#drive-edge)"/>
+          <rect x="72" y="26" width="216" height="172" rx="25" fill="url(#tangerine)" stroke="#ffb958" stroke-width="2"/>
+          <rect x="82" y="36" width="196" height="152" rx="18" fill="url(#ribs)"/>
+          <circle cx="161" cy="113" r="74" fill="#92320b" stroke="#ffc35f" stroke-width="3"/>
+          <circle cx="161" cy="113" r="68" fill="url(#platter)"/>
+          <path d="M161 113 134 51a68 68 0 0 1 45-4Zm0 0 27 62a68 68 0 0 1-45 4Z" fill="#fffdf1" opacity=".7"/>
+          <g fill="none" stroke="#be7029" stroke-width=".9" opacity=".55">
+            <circle cx="161" cy="113" r="62"/><circle cx="161" cy="113" r="57"/>
+            <circle cx="161" cy="113" r="52"/><circle cx="161" cy="113" r="47"/>
+          </g>
+          <circle cx="161" cy="113" r="24" fill="url(#tangerine)" stroke="#a84d14" stroke-width="2"/>
+          <circle cx="161" cy="113" r="14" fill="#732305" stroke="#ffd693" stroke-width="3"/>
+          <circle cx="161" cy="113" r="6" fill="#ffb956"/>
+          <path d="m230 167-39-68 6-5 58 50Z" fill="#713017" opacity=".5"/>
+          <path d="m228 158-37-65 6-5 57 49Z" fill="url(#paper)" stroke="#954112" stroke-width="2"/>
+          <path d="m232 142-25-35 34 30Z" fill="#c68749"/>
+          <circle cx="245" cy="154" r="21" fill="#71311b" stroke="#ffca79" stroke-width="3"/>
+          <circle cx="245" cy="154" r="12" fill="url(#tangerine)"/>
+          <use href="#fastener" x="91" y="45"/><use href="#fastener" x="269" y="45"/>
+          <use href="#fastener" x="91" y="178"/><use href="#fastener" x="245" y="154"/>
+          <path d="M106 207h47" stroke="#792608" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="258" cy="206" r="3" fill="#ffefa6"/>
+        </g>
       </svg>
       <div>
-        <p class="spoken">“Switch the sound from my speakers to my headphones.”</p>
-        <p>You can listen without disturbing anyone else in the room.</p>
+        <p class="spoken">“How much free space is left on my computer?”</p>
+        <p>Once <span class="product">Lumi by lumic</span> checks your drives, you hear how much space is free.</p>
       </div>
     </div>
   </section>
