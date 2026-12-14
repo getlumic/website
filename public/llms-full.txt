@@ -6793,6 +6793,8 @@ For Windows. The Mac version will follow.
 
 ## One request, step by step
 
+Before anything risky, Lumi by lumic asks for your permission.
+
 Lumi by lumic on your desktop
 
 You say: Find the PDFs I downloaded this week, rename them by date, and put them in a folder called Receipts.
