@@ -639,6 +639,7 @@ def build_page(p):
         body = top_align(body)
     t, d = esc(p["title"]), esc(p["description"])
     ld = json.dumps(page_ld(p), ensure_ascii=False, separators=(",", ":"))
+    share_image = SITE + p.get("share_image", "/og-image.png")
     styles = ""
     if p.get("standalone"):
         css = (SRC / f'{p["id"]}.css').read_text(encoding="utf-8").strip()
@@ -673,21 +674,21 @@ def build_page(p):
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="alternate" type="text/markdown" href="{p["path"]}index.md" title="{t if p.get("standalone") else esc(p["crumb"])}, as markdown">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="{p.get("theme_color", "#ffffff")}">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="lumic">
 <meta property="og:url" content="{url}">
 <meta property="og:title" content="{t}">
 <meta property="og:description" content="{d}">
-<meta property="og:image" content="{SITE}/og-image.png">
+<meta property="og:image" content="{share_image}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{t}">
 <meta name="twitter:description" content="{d}">
-<meta name="twitter:image" content="{SITE}/og-image.png">
+<meta name="twitter:image" content="{share_image}">
 <script type="application/ld+json">{ld}</script>
 {FONTS_LINKS}
 <link rel="stylesheet" href="/site.css">{styles}

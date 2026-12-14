@@ -1252,6 +1252,8 @@
       "description": "What do you need done on your computer? Ask Lumi by lumic, a free desktop voice assistant.",
       "type": "WebPage",
       "standalone": true,
+      "theme_color": "#fcf7eb",
+      "share_image": "/lumi/share.png",
       "h1": "Talk to your computer."
     }
   ],

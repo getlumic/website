@@ -105,60 +105,157 @@
     </div>
   </div>
   <section id="about">
-    <div class="scene">
-      <h2>An example on your desktop</h2>
-      <svg class="folder" aria-hidden="true" width="220" height="168" viewBox="0 0 220 168">
+    <h2>What can you ask it to do?</h2>
+    <div class="exchange">
+      <svg class="illustration" aria-hidden="true" width="360" height="250" viewBox="0 0 360 250">
         <defs>
-          <linearGradient id="folder-face" x1="0" y1="0" x2=".2" y2="1">
-            <stop stop-color="#ffad42"/><stop offset=".45" stop-color="#ff7620"/><stop offset="1" stop-color="#dd390a"/>
+          <linearGradient id="tangerine" x1="0" y1="0" x2=".12" y2="1">
+            <stop stop-color="#ffb444"/><stop offset=".43" stop-color="#ff741d"/><stop offset="1" stop-color="#d03907"/>
           </linearGradient>
-          <pattern id="ribs" width="5" height="4" patternUnits="userSpaceOnUse">
-            <path d="M1 0v4" stroke="#ffe2a5" stroke-opacity=".45"/>
+          <linearGradient id="paper" x2=".3" y2="1">
+            <stop stop-color="#fffef8"/><stop offset="1" stop-color="#f2dfc5"/>
+          </linearGradient>
+          <pattern id="ribs" width="6" height="6" patternUnits="userSpaceOnUse">
+            <path d="M1 0v6" stroke="#fff3cd" stroke-opacity=".5" stroke-width="1.4"/>
+            <path d="M3 0v6" stroke="#a22206" stroke-opacity=".16"/>
           </pattern>
-          <path id="cover" d="M15 79q-2-11 10-11h170q12 0 10 12l-11 61q-2 10-13 10H39q-11 0-13-10Z"/>
+          <path id="cover" d="M55 124q-4-13 11-13h228q15 0 11 13l-17 84q-2 12-17 12H89q-15 0-17-12Z"/>
+          <g id="ground"><ellipse cx="180" cy="222" rx="157" ry="23" fill="url(#shade)"/></g>
         </defs>
-        <ellipse cx="113" cy="151" rx="98" ry="15" fill="url(#shade)"/>
-        <path fill="#d8490a" d="M26 137V35q0-10 11-10h47q7 0 12 6l9 11h76q12 0 12 11v84Z"/>
-        <g transform="rotate(-9 110 90)">
-          <rect x="55" y="21" width="126" height="108" rx="7" fill="#ffecd0" stroke="#ed944b"/>
-          <rect x="47" y="14" width="126" height="108" rx="7" fill="#fffdf6" stroke="#e6cfae"/>
-          <path d="M62 30h45M62 42h92M62 54h73" stroke="#bba58b" stroke-width="3" stroke-linecap="round"/>
+        <use href="#ground"/>
+        <path fill="#cf4007" d="M72 206V78q0-13 14-13h54q7 0 14 7l12 12h111q11 0 11 12v110Z"/>
+        <g transform="rotate(10 233 95)">
+          <path d="M181 23l6 5 6-5 6 5 6-5 6 5 6-5 6 5 6-5 6 5 6-5 6 5 6-5 6 5 6-5 6 5 6-5v128h-96Z" fill="url(#paper)" stroke="#d3b899"/>
+          <path d="M199 45h34m-34 13h60m-60 10h48m6 0h6m-60 10h60" stroke="#947657" stroke-width="3"/>
+          <path d="M197 90h63" stroke="#917660" stroke-dasharray="3 3"/>
         </g>
-        <use href="#cover" fill="url(#folder-face)" stroke="#ffbf6e"/>
+        <g transform="rotate(-11 147 86)">
+          <path d="M78 37h146q7 0 7 7v25a8 8 0 0 0 0 16v45H71V85a8 8 0 0 0 0-16V44q0-7 7-7Z" fill="#fffdf5" stroke="#d9b794"/>
+          <path d="M78 37h146q7 0 7 7v6H71v-6q0-7 7-7Z" fill="#ff8d22"/>
+          <path d="M190 50v72" stroke="#bf9b74" stroke-dasharray="4 4"/>
+          <path d="M202 62v36m5-36v36m9-36v36m4-36v36" stroke="#66432c" stroke-width="2"/>
+          <path d="M211 62v36" stroke="#66432c" stroke-width="4"/>
+          <g fill="#ac380c"><rect x="90" y="60" width="28" height="32" rx="7"/><path d="m97 90-6 8h4l6-8m10 0 6 8h-4l-6-8"/></g>
+          <g fill="#fffdf5"><rect x="94" y="65" width="20" height="12" rx="2"/><circle cx="97" cy="84" r="2"/><circle cx="111" cy="84" r="2"/></g>
+          <path d="M128 68h49m-49 11h28m-28 11h41" stroke="#c5a67e" stroke-width="4"/>
+        </g>
+        <use href="#cover" fill="url(#tangerine)" stroke="#ffc879" stroke-width="2"/>
         <use href="#cover" fill="url(#ribs)"/>
-        <path d="M110 91v34m-14-14 14 14 14-14" fill="none" stroke="#fff5d8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="142" y="145" width="76" height="34" rx="6" fill="#a43307" opacity=".52"/>
+        <rect x="144" y="147" width="72" height="28" rx="4" fill="#ffefd4"/>
+        <path d="M159 161h42" stroke="#c76524" stroke-width="3" stroke-linecap="round"/>
       </svg>
-    </div>
-    <div>
-      <div class="exchange">
-        <svg aria-hidden="true" width="32" height="36" viewBox="0 0 32 36"><path d="M1 16v4m5-10v16m5-21v26m5-18v10m5-15v20m5-16v12m5-8v4"/></svg>
-        <p class="spoken">“Open Downloads for me, please.”</p>
-        <p>You see the files in your Downloads folder.</p>
+      <div>
+        <p class="spoken">“Put my train ticket and hotel receipt in a new folder called Travel, then open it for me.”</p>
+        <p>You can check both files before you leave for the station.</p>
       </div>
-      <div class="exchange">
-        <svg aria-hidden="true" width="32" height="36" viewBox="0 0 32 36"><path d="M1 15v6m5-10v14m5-12v10m5-17v24m5-20v16m5-18v20m5-14v8"/></svg>
+    </div>
+    <div class="exchange">
+      <svg class="illustration" aria-hidden="true" width="360" height="250" viewBox="0 0 360 250">
+        <use href="#ground"/>
+        <g transform="translate(135 0) rotate(5 124 125)">
+          <rect x="29" y="44" width="172" height="165" rx="13" fill="#b23c12"/>
+          <rect x="29" y="39" width="172" height="165" rx="13" fill="url(#tangerine)"/>
+          <rect x="36" y="66" width="158" height="131" rx="7" fill="#ffe2a6"/>
+          <circle cx="127" cy="116" r="25" fill="#fff8da"/>
+          <path d="M36 137q46-50 99 1t59-4v56q0 7-7 7H43q-7 0-7-7Z" fill="#ffa243"/>
+          <path d="M36 160q32 4 74-16t84-16v62q0 7-7 7H43q-7 0-7-7Z" fill="#da4c0b"/>
+          <path d="M36 175q39-20 89 3t69-11v23q0 7-7 7H43q-7 0-7-7Z" fill="#982906"/>
+          <g fill="#fff4d9"><circle cx="45" cy="53" r="3"/><circle cx="55" cy="53" r="3"/><rect x="74" y="49" width="108" height="8" rx="4"/></g>
+        </g>
+        <g transform="translate(-143 0) rotate(-6 246 133)">
+          <rect x="181" y="53" width="138" height="158" rx="10" fill="#cbac88"/>
+          <rect x="181" y="49" width="138" height="158" rx="10" fill="url(#paper)" stroke="#d2b290"/>
+          <path d="M181 76V59q0-10 10-10h118q10 0 10 10v17Z" fill="#663422"/>
+          <path d="M193 62h43" stroke="#fce4bd" stroke-width="5" stroke-linecap="round"/>
+          <path d="M201 96h57m-57 19h95m-95 14h74m-74 14h91m-91 14h40" stroke="#ac8966" stroke-width="4" stroke-linecap="round"/>
+          <path d="M248 151v12" stroke="#d2380a" stroke-width="2"/>
+        </g>
+      </svg>
+      <div>
+        <p class="spoken">“Move my notes to the left of the screen and my browser to the right.”</p>
+        <p>You can read your notes without switching windows.</p>
+      </div>
+    </div>
+    <div class="exchange">
+      <svg class="illustration" aria-hidden="true" width="360" height="250" viewBox="0 0 360 250">
+        <use href="#ground"/>
+        <g transform="rotate(-10 158 125)">
+          <path d="M106 31h89l38 38v135q0 10-10 10H106q-10 0-10-10V41q0-10 10-10Z" fill="#d4b591"/>
+          <path d="M106 27h89l38 38v135q0 10-10 10H106q-10 0-10-10V37q0-10 10-10Z" fill="url(#paper)" stroke="#d7b48f"/>
+          <path d="M195 27v29q0 9 9 9h29" fill="#eac99b"/>
+          <path d="M117 64h46" stroke="#81452b" stroke-width="7"/>
+          <path d="M117 88h93m-93 15h70m-70 15h82m-82 15h53m-53 32h61" stroke="#c3a17d" stroke-width="4"/>
+        </g>
+        <g transform="rotate(9 228 160)">
+          <path id="shield" d="m228 92 57 20v38q0 44-57 70-57-26-57-70v-38Z" fill="url(#tangerine)" stroke="#ffcf7c" stroke-width="3"/>
+          <use href="#shield" fill="url(#ribs)" stroke="none"/>
+          <path d="M217 135v35m22-35v35" stroke="#fff8e9" stroke-width="11" stroke-linecap="round"/>
+        </g>
+      </svg>
+      <div>
         <p class="spoken">“Delete the draft in my Downloads folder.”</p>
-        <p class="prompt"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 22 22"><path d="M11 2 3 5v6q0 5 8 9 8-4 8-9V5Z"/><path d="M11 7v4m0 3v.2"/></svg>“Delete the file called Draft?”</p>
+        <p>Before anything risky, <span class="product">Lumi by lumic</span> asks for your permission.</p>
+        <p class="prompt">“Delete the file called Draft?”</p>
         <p>Until you say yes, the file stays where it is.</p>
       </div>
     </div>
   </section>
-  <div class="details">
-    <section>
-      <svg aria-hidden="true" width="36" height="36" viewBox="0 0 36 36"><path d="M3 16v4m5-10v16m5-21v26m5-18v10m5-15v20m5-16v12m5-8v4"/></svg>
-      <h2>Your speech</h2>
-      <p>By default, your speech is processed on your computer.</p>
-    </section>
-    <section>
-      <svg aria-hidden="true" width="36" height="36" viewBox="0 0 36 36"><circle cx="13" cy="18" r="10.5"/><circle cx="23" cy="18" r="10.5"/></svg>
-      <h2>Your subscription</h2>
-      <p>Use the ChatGPT or Claude subscription you already have.</p>
-    </section>
-    <section>
-      <svg aria-hidden="true" width="36" height="36" viewBox="0 0 36 36"><circle cx="18" cy="18" r="14"/><path d="m11 18 5 5 9-10"/></svg>
-      <h2>Your approval</h2>
-      <p>Before anything risky, <span class="product">Lumi by lumic</span> asks for your permission.</p>
-    </section>
+  <div class="studio">
+    <svg aria-hidden="true" width="480" height="440" viewBox="0 0 480 440">
+      <defs>
+        <linearGradient id="enamel">
+          <stop stop-color="#8e2206"/><stop offset=".08" stop-color="#f64a08"/>
+          <stop offset=".29" stop-color="#ffad38"/><stop offset=".39" stop-color="#ffd37e"/>
+          <stop offset=".6" stop-color="#ff7918"/><stop offset=".88" stop-color="#cc3204"/>
+          <stop offset="1" stop-color="#751409"/>
+        </linearGradient>
+        <linearGradient id="grille" x2="0" y2="1">
+          <stop stop-color="#ff992e"/><stop offset=".4" stop-color="#9a2405"/><stop offset="1" stop-color="#461306"/>
+        </linearGradient>
+        <pattern id="mesh" width="6" height="6" patternUnits="userSpaceOnUse">
+          <circle cx="3" cy="3" r="1.7" fill="#31180d"/>
+        </pattern>
+        <rect id="slat" x="156" y="0" width="168" height="11" rx="5.5" fill="url(#enamel)" stroke="#ff9b35" stroke-width=".8"/>
+        <radialGradient id="pool"><stop stop-color="#f9620c" stop-opacity=".44"/><stop offset="1" stop-color="#f74b0d" stop-opacity="0"/></radialGradient>
+      </defs>
+      <ellipse cx="240" cy="389" rx="204" ry="35" fill="url(#pool)"/>
+      <path d="M130 379q0-28 110-28t110 28v8q0 18-110 18t-110-18Z" fill="url(#enamel)"/>
+      <ellipse cx="240" cy="377" rx="110" ry="20" fill="url(#tangerine)" stroke="#ffb15b"/>
+      <rect x="214" y="340" width="52" height="39" rx="8" fill="url(#enamel)"/>
+      <rect x="225" y="297" width="30" height="64" rx="5" fill="url(#enamel)"/>
+      <path d="M128 192v26a112 112 0 0 0 224 0v-26" stroke="#8f2303" fill="none" stroke-width="21" stroke-linecap="round"/>
+      <path d="M128 188v26a112 112 0 0 0 224 0v-26" stroke="url(#tangerine)" fill="none" stroke-width="15" stroke-linecap="round"/>
+      <path d="M130 187h220" stroke="#ff9824" stroke-width="19"/>
+      <rect x="161" y="35" width="158" height="260" rx="76" fill="url(#enamel)" stroke="#ffab54" stroke-width="2"/>
+      <rect x="163" y="59" width="154" height="211" rx="50" fill="url(#grille)"/>
+      <rect x="163" y="59" width="154" height="211" rx="50" fill="url(#mesh)"/>
+      <g fill="url(#enamel)">
+        <rect x="181" y="55" width="118" height="11" rx="6"/>
+        <rect x="167" y="72" width="146" height="11" rx="6"/>
+        <rect x="160" y="89" width="160" height="11" rx="6"/>
+        <use href="#slat" y="106"/><use href="#slat" y="123"/>
+        <use href="#slat" y="140"/><use href="#slat" y="157"/>
+        <use href="#slat" y="174"/><use href="#slat" y="191"/>
+        <use href="#slat" y="208"/><use href="#slat" y="225"/>
+        <rect x="167" y="242" width="146" height="11" rx="6"/>
+        <rect x="181" y="259" width="118" height="11" rx="6"/>
+        <rect x="230" y="46" width="20" height="230" rx="9" stroke="#ed650d"/>
+        <circle cx="128" cy="188" r="14"/><circle cx="352" cy="188" r="14"/>
+      </g>
+      <circle cx="240" cy="188" r="24" fill="#742409" stroke="#ffae48" stroke-width="5"/>
+      <circle cx="240" cy="188" r="11" fill="#ffdf8f"/>
+    </svg>
+    <div>
+      <section>
+        <h2>Your speech</h2>
+        <p>By default, your speech is processed on your computer.</p>
+      </section>
+      <section>
+        <h2>Your subscription</h2>
+        <p>Use the ChatGPT or Claude subscription you already have.</p>
+      </section>
+    </div>
   </div>
 </main>
 <footer>

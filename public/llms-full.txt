@@ -6791,13 +6791,19 @@ Available at launch
 
 For Windows. The Mac version will follow.
 
-## An example on your desktop
+## What can you ask it to do?
 
-“Open Downloads for me, please.”
+“Put my train ticket and hotel receipt in a new folder called Travel, then open it for me.”
 
-You see the files in your Downloads folder.
+You can check both files before you leave for the station.
+
+“Move my notes to the left of the screen and my browser to the right.”
+
+You can read your notes without switching windows.
 
 “Delete the draft in my Downloads folder.”
+
+Before anything risky, Lumi by lumic asks for your permission.
 
 “Delete the file called Draft?”
 
@@ -6810,10 +6816,6 @@ By default, your speech is processed on your computer.
 ## Your subscription
 
 Use the ChatGPT or Claude subscription you already have.
-
-## Your approval
-
-Before anything risky, Lumi by lumic asks for your permission.
 
 ---
 
