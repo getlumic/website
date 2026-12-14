@@ -6795,7 +6795,7 @@ For Windows. The Mac version will follow.
 
 Lumi by lumic on your desktop
 
-You said: Find the PDFs I downloaded this week, rename them by date, and put them in a folder called Receipts.
+You say: Find the PDFs I downloaded this week, rename them by date, and put them in a folder called Receipts.
 
 Checked your Downloads folder
 
