@@ -143,7 +143,7 @@
             <svg aria-hidden="true" width="23" height="24" viewBox="0 0 23 24" fill="none" stroke="#ae3808" stroke-linecap="round" stroke-width="1.8"><path d="M11.5 2 3 5v6q0 7 8.5 11Q20 18 20 11V5Z"/><path d="M11.5 7v5m0 3v.2"/></svg>
             Should I rename the originals and move them to Receipts?
           </p>
-          <p class="said">You said: Yes, go ahead.</p>
+          <p class="said">You say: Yes, go ahead.</p>
           <p class="reply">
             <svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32">
               <circle cx="16" cy="16" r="15" fill="url(#copper)"/>
@@ -198,46 +198,84 @@
       </svg>
       <div>
         <p class="spoken">“Put my train ticket and hotel receipt in a new folder called Travel, then open it for me.”</p>
-        <p>Your ticket and receipt are together in the Travel folder.</p>
+        <p>You can see both files as soon as the folder opens.</p>
       </div>
     </div>
     <div class="exchange">
       <svg class="illustration" aria-hidden="true" width="360" height="250" viewBox="0 0 360 250">
+        <defs>
+          <linearGradient id="leather">
+            <stop stop-color="#402016"/><stop offset=".45" stop-color="#83442b"/>
+            <stop offset=".85" stop-color="#4b291d"/><stop offset="1" stop-color="#27150e"/>
+          </linearGradient>
+          <linearGradient id="band" x2="0" y2="1">
+            <stop stop-color="#ffc45f"/><stop offset=".4" stop-color="#ff751a"/><stop offset="1" stop-color="#b62b05"/>
+          </linearGradient>
+          <g id="earpiece">
+            <path d="M81 100v49" stroke="#6f341c" stroke-width="15"/>
+            <path d="M81 101v47" stroke="#f2ab62" stroke-width="9"/>
+            <g transform="rotate(-13 99 174)">
+              <rect x="66" y="129" width="53" height="90" rx="24" fill="#a72c08"/>
+              <rect x="69" y="124" width="50" height="91" rx="23" fill="url(#tangerine)" stroke="#ffb354" stroke-width="2"/>
+              <rect x="99" y="118" width="38" height="106" rx="18" fill="url(#leather)" stroke="#512717" stroke-width="2"/>
+              <path d="M109 124q-5 5-5 12v69q0 8 5 13" fill="none" stroke="#c87745" stroke-width="1.6"/>
+              <path d="M62 127v42q0 13 13 13t13-13v-42" fill="url(#band)" stroke="#d2550e" stroke-width="2"/>
+              <circle cx="75" cy="168" r="9" fill="#903006"/>
+              <circle cx="75" cy="167" r="6" fill="#ffcf78"/>
+            </g>
+          </g>
+        </defs>
         <use href="#ground"/>
-        <g transform="rotate(-10 158 125)">
-          <path d="M106 31h89l38 38v135q0 10-10 10H106q-10 0-10-10V41q0-10 10-10Z" fill="#d4b591"/>
-          <path d="M106 27h89l38 38v135q0 10-10 10H106q-10 0-10-10V37q0-10 10-10Z" fill="url(#paper)" stroke="#d7b48f"/>
-          <path d="M195 27v29q0 9 9 9h29" fill="#eac99b"/>
-          <path d="M117 64h46" stroke="#81452b" stroke-width="7"/>
-          <path d="M117 88h93m-93 15h70m-70 15h82m-82 15h53m-53 32h61" stroke="#c3a17d" stroke-width="4"/>
-        </g>
-        <g transform="rotate(9 228 160)">
-          <path id="shield" d="m228 92 57 20v38q0 44-57 70-57-26-57-70v-38Z" fill="url(#tangerine)" stroke="#ffcf7c" stroke-width="3"/>
-          <use href="#shield" fill="url(#ribs)" stroke="none"/>
-          <path d="M217 135v35m22-35v35" stroke="#fff8e9" stroke-width="11" stroke-linecap="round"/>
-        </g>
+        <path d="M82 125V117a98 98 0 0 1 196 0v8" stroke="#542615" stroke-width="23" fill="none"/>
+        <path d="M82 121v-6a98 98 0 0 1 196 0v6" stroke="url(#band)" stroke-width="18" fill="none"/>
+        <path d="M77 115a103 103 0 0 1 206 0" stroke="#ffdb8f" stroke-width="2" fill="none"/>
+        <use href="#earpiece"/>
+        <use href="#earpiece" transform="translate(360 0) scale(-1 1)"/>
       </svg>
       <div>
-        <p class="spoken">“Delete the draft in my Downloads folder.”</p>
-        <p>Before anything risky, <span class="product">Lumi by lumic</span> asks for your permission.</p>
-        <p class="prompt">“Delete the file called Draft?”</p>
-        <p>Until you say yes, the file stays where it is.</p>
+        <p class="spoken">“Switch the sound from my speakers to my headphones.”</p>
+        <p>You can listen without disturbing anyone else in the room.</p>
       </div>
     </div>
   </section>
-  <div class="studio">
-    <section>
-      <h2>Your speech</h2>
-      <p>By default, your speech is processed on your computer.</p>
-    </section>
-    <section>
-      <h2>Your subscription</h2>
-      <p>Use the ChatGPT or Claude subscription you already have.</p>
-    </section>
-    <section class="preview">
-      <h2>Free to use</h2>
-      <p>If you try the Windows preview, keep in mind that the builds are unsigned.</p>
-    </section>
+  <section class="studio">
+    <h2>Free to use</h2>
+    <svg class="dusk" aria-hidden="true" width="600" height="210" viewBox="0 0 600 210">
+      <defs>
+        <linearGradient id="ember" x2="0" y2="1">
+          <stop stop-color="#ffdc8a"/><stop offset="1" stop-color="#ff6520"/>
+        </linearGradient>
+        <linearGradient id="horizon">
+          <stop stop-color="#f56c27"/><stop offset=".55" stop-color="#ffa557"/>
+          <stop offset="1" stop-color="#ff7726" stop-opacity="0"/>
+        </linearGradient>
+        <path id="contour" d="M-10 75Q87 32 192 96T395 100T610 71"/>
+        <g id="contours">
+          <use href="#contour"/><use href="#contour" y="7"/>
+          <use href="#contour" y="14"/><use href="#contour" y="21"/>
+        </g>
+      </defs>
+      <circle cx="205" cy="78" r="54" fill="url(#ember)"/>
+      <path d="M0 70Q90 32 192 96T395 100T610 71V212H0Z" fill="#2c1b14"/>
+      <g fill="none" stroke="url(#horizon)" stroke-width="1.5">
+        <use href="#contours"/><use href="#contours" y="28"/><use href="#contours" y="56"/>
+        <use href="#contours" y="84"/><use href="#contours" y="112"/><use href="#contours" y="140"/>
+      </g>
+    </svg>
+    <div>
+      <section>
+        <h3>What you say</h3>
+        <p>By default, your speech is processed on your computer.</p>
+      </section>
+      <section>
+        <h3>What you ask for</h3>
+        <p>Your request goes through the ChatGPT or Claude subscription you already have.</p>
+      </section>
+    </div>
+  </section>
+  <div class="build-note">
+    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="currentColor"><path d="M0 0h8v8H0zm10 0h8v8h-8zM0 10h8v8H0zm10 0h8v8h-8z"/></svg>
+    <p>The Windows builds of <span class="product">Lumi by lumic</span> will be unsigned during the preview.</p>
   </div>
 </main>
 <footer>

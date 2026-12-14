@@ -2,7 +2,7 @@
 title: "Talk to your computer with Lumi by lumic"
 description: "What do you need done on your computer? Ask Lumi by lumic, a free desktop voice assistant."
 canonical: https://get-lumic.com/lumi/
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 > What do you need done on your computer? Ask Lumi by lumic, a free desktop voice assistant.
@@ -31,7 +31,7 @@ Found this week’s PDFs
 
 Should I rename the originals and move them to Receipts?
 
-You said: Yes, go ahead.
+You say: Yes, go ahead.
 
 There you go. The PDFs are in Receipts, with the download date in each file name.
 
@@ -39,27 +39,23 @@ There you go. The PDFs are in Receipts, with the download date in each file name
 
 “Put my train ticket and hotel receipt in a new folder called Travel, then open it for me.”
 
-Your ticket and receipt are together in the Travel folder.
+You can see both files as soon as the folder opens.
 
-“Delete the draft in my Downloads folder.”
+“Switch the sound from my speakers to my headphones.”
 
-Before anything risky, Lumi by lumic asks for your permission.
-
-“Delete the file called Draft?”
-
-Until you say yes, the file stays where it is.
-
-## Your speech
-
-By default, your speech is processed on your computer.
-
-## Your subscription
-
-Use the ChatGPT or Claude subscription you already have.
+You can listen without disturbing anyone else in the room.
 
 ## Free to use
 
-If you try the Windows preview, keep in mind that the builds are unsigned.
+### What you say
+
+By default, your speech is processed on your computer.
+
+### What you ask for
+
+Your request goes through the ChatGPT or Claude subscription you already have.
+
+The Windows builds of Lumi by lumic will be unsigned during the preview.
 
 ---
 
