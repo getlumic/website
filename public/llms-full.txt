@@ -6793,7 +6793,7 @@ For Windows. The Mac version will follow.
 
 ## One request, step by step
 
-Before anything risky, Lumi by lumic asks for your permission.
+Before risky actions, Lumi by lumic asks for your permission.
 
 Lumi by lumic on your desktop
 
