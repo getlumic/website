@@ -41,7 +41,7 @@ class MD(HTMLParser):
             self.buf += " "  # a line break between two sentences keeps them apart
         if not self.inmain or tag in VOID:
             return
-        hidden = a.get("aria-hidden") == "true" or tag in SKIP or a.get("class", "").split()[:1] in (["n"], ["flow-hub"], ["crumbs"])
+        hidden = a.get("aria-hidden") == "true" or (tag in SKIP and "data-md-keep" not in a) or a.get("class", "").split()[:1] in (["n"], ["flow-hub"], ["crumbs"])
         self.stack.append((tag, hidden))
         if hidden:
             self.skip += 1
@@ -214,8 +214,9 @@ def main():
         src = PUB / p["path"].strip("/") / "index.html"
         h = io.open(src, encoding="utf-8").read()
         url = SITE + p["path"]
+        contact = "" if p["path"] == "/lumi/" else " | Contact: hello@get-lumic.com or (618) 979-6837"
         md = (f"---\ntitle: \"{p['title']}\"\ndescription: \"{p['description']}\"\ncanonical: {url}\nlast_updated: {lastmods.get(url, today)}\n---\n\n"
-              f"> {p['description']}\n\nSource: {url} | Contact: hello@get-lumic.com or (618) 979-6837\n\n{page_md(h, url)}\n\n---\n\n{foot}\n")
+              f"> {p['description']}\n\nSource: {url}{contact}\n\n{page_md(h, url)}\n\n---\n\n{foot}\n")
         io.open(src.parent / "index.md", "w", encoding="utf-8", newline="\n").write(md)
         copies.append(md)
         seen = {g.get("@id") for g in graph if g.get("@id")}

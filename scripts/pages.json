@@ -1242,6 +1242,19 @@
           "a": "One job that people do by hand, and someone who can say what a correct result looks like. lumic's FDEs learn the rest by watching the job done."
         }
       ]
+    },
+    {
+      "id": "lumi",
+      "path": "/lumi/",
+      "crumb": "Lumi by lumic",
+      "purpose": "What do you need done on your computer? Ask Lumi by lumic, a free desktop voice assistant.",
+      "title": "Talk to your computer with Lumi by lumic",
+      "description": "What do you need done on your computer? Ask Lumi by lumic, a free desktop voice assistant.",
+      "type": "WebPage",
+      "standalone": true,
+      "theme_color": "#fcf7eb",
+      "share_image": "/lumi/share.png",
+      "h1": "Talk to your computer."
     }
   ],
   "summary": "lumic is a St. Louis AI consulting firm that can work with businesses anywhere in the United States. Its forward-deployed engineers connect business systems, automate work across operations, finance and reporting, and build custom tools to replace costly software licenses. By default, your team approves entries before posting.",

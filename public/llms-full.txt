@@ -2,7 +2,7 @@
 
 > lumic is a St. Louis AI consulting firm that can work with businesses anywhere in the United States. Its forward-deployed engineers connect business systems, automate work across operations, finance and reporting, and build custom tools to replace costly software licenses. By default, your team approves entries before posting.
 
-Updated: 2026-12-13
+Updated: 2026-12-14
 
 lumic (get-lumic.com) is a St. Louis AI automation firm with Forward Deployed Engineers. It is not affiliated with Lumic lighting products (trylumic.com).
 
@@ -203,6 +203,7 @@ Book a free 20-minute call. If you hire an engineer by the hour, you can show th
 - [What to automate first](https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/): a guide: what to automate first in a St. Louis business: four tests for a first job (repeats, follows rules, moves between systems, a person can check it), the jobs that pass, jobs to leave for later, how lumic picks the first job ([markdown](https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/index.md))
 - [How to choose an AI consultant in St. Louis](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/): a guide: how to choose an AI consultant in St. Louis: five questions (who builds it, where it runs, who approves it, who keeps it working, what the first step costs), on site or remote, consultant vs agency vs managed IT provider vs FDE ([markdown](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/index.md))
 - [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/): a guide: how much AI consulting costs in St. Louis: the starting prices word for word (free consultation, on-site day rate, the build priced in the proposal, managed AI as one monthly range), what each step buys, how to compare quotes ([markdown](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/index.md))
+- [Lumi by lumic](https://get-lumic.com/lumi/): What do you need done on your computer? Ask Lumi by lumic, a free desktop voice assistant. ([markdown](https://get-lumic.com/lumi/index.md))
 - [Full site copy for AI agents](https://get-lumic.com/llms-full.txt)
 - [Privacy](https://get-lumic.com/privacy/)
 
@@ -6761,6 +6762,74 @@ What do you still do by hand? Tell an engineer about it on a free 20-minute call
 What part of the job is worth automating? Work it through with an engineer on a video call. You pay by the hour and can stop there.
 
 What would you get for your money? The written proposal spells out the work, the cost and the schedule.
+
+---
+
+© 2026 lumic | Serving Greater St. Louis, Missouri and Illinois | Privacy
+
+
+---
+
+---
+title: "Talk to your computer with Lumi by lumic"
+description: "What do you need done on your computer? Ask Lumi by lumic, a free desktop voice assistant."
+canonical: https://get-lumic.com/lumi/
+last_updated: 2026-12-14
+---
+
+> What do you need done on your computer? Ask Lumi by lumic, a free desktop voice assistant.
+
+Source: https://get-lumic.com/lumi/
+
+Lumi by lumic for your desktop
+
+# Talk to your computer.
+
+Say what you need done. Lumi by lumic is a free voice assistant that does the work on your computer.
+
+Available at launch
+
+For Windows. The Mac version will follow.
+
+## One request, step by step
+
+Before risky actions, Lumi by lumic asks for your permission.
+
+Lumi by lumic on your desktop
+
+You say: Find the PDFs I downloaded this week, rename them by date, and put them in a folder called Receipts.
+
+Checked your Downloads folder
+
+Found this week’s PDFs
+
+Should I rename the originals and move them to Receipts?
+
+You say: Yes, go ahead.
+
+There you go. The PDFs are in Receipts, with the download date in each file name.
+
+## What can you ask it to do?
+
+“Put my train ticket and hotel receipt in a new folder called Travel, then open it for me.”
+
+You can see both files as soon as the folder opens.
+
+“How much free space is left on my computer?”
+
+Once Lumi by lumic has checked your drives, it tells you how much space is free.
+
+## Free to use
+
+### What you say
+
+By default, your speech is processed on your computer.
+
+### What you ask for
+
+Your request goes through the ChatGPT or Claude subscription you already have.
+
+The Windows builds of Lumi by lumic will be unsigned during the preview.
 
 ---
 
