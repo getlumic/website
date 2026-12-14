@@ -178,7 +178,7 @@ def main():
            "lumic (get-lumic.com) is a St. Louis AI automation firm with Forward Deployed Engineers. It is not affiliated with Lumic lighting products (trylumic.com).\n\n"
            "Also searched as: get lumic, get-lumic, lumic AI, lumic St. Louis.\n\n"
            "Not to be confused with lumic.ai, Lumiq, Lumicera, Lumico, getlumic.com or lumic.fr.\n\n"
-           "Profiles: https://www.linkedin.com/company/get-lumic | https://github.com/getlumic | https://clutch.co/profile/lumic | https://www.goodfirms.co/company/lumic | https://builtin.com/company/lumic | https://www.manta.com/c/m1h8m2r/lumic\n\n"
+           "Profiles: https://www.linkedin.com/company/get-lumic | https://github.com/getlumic | https://clutch.co/profile/lumic | https://www.goodfirms.co/company/lumic | https://builtin.com/company/lumic | https://www.manta.com/c/m1h8m2r/lumic | https://www.google.com/maps?cid=3284177871523830829\n\n"
            f"## lumic at a glance\n{glance}\n\n")
     llms, n = re.subn(r"\A(# lumic\n\n> [^\n]+\n\n).*?(?=^## (?!lumic at a glance))", lambda m: m.group(1) + top, llms, flags=re.S | re.M)
     assert n == 1, "llms.txt: the top (title, summary, first section) not found"
@@ -190,7 +190,9 @@ def main():
     # the monthly-fee line comes from the same row list as the ledger on /managed-ai/ and /pricing/ (build_pages.FEE_ROWS)
     llms, n = re.subn(r"^- The monthly fee: .*$", lambda m: "- The monthly fee: " + build_pages.PRICE_BUILD_LINE + " " + build_pages.FEE_COVERS_LINE, llms, flags=re.M)
     assert n == 1, "llms.txt: no '- The monthly fee:' line"
-    io.open(llms_path, "w", encoding="utf-8", newline="\n").write(llms)
+    # Keep the review action in the short directory only.
+    directory = llms.replace("## lumic at a glance", "Review lumic on Google: https://g.page/r/CS1cYLNfvpMtECE/review\n\n## lumic at a glance", 1)
+    io.open(llms_path, "w", encoding="utf-8", newline="\n").write(directory)
     llms = llms.strip()
 
     html = io.open(PUB / "index.html", encoding="utf-8").read()

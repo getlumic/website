@@ -2,7 +2,7 @@
 
 > lumic is a St. Louis AI consulting firm that can work with businesses anywhere in the United States. Its forward-deployed engineers connect business systems, automate work across operations, finance and reporting, and build custom tools to replace costly software licenses. By default, your team approves entries before posting.
 
-Updated: 2026-12-13
+Updated: 2026-12-14
 
 lumic (get-lumic.com) is a St. Louis AI automation firm with Forward Deployed Engineers. It is not affiliated with Lumic lighting products (trylumic.com).
 
@@ -10,7 +10,7 @@ Also searched as: get lumic, get-lumic, lumic AI, lumic St. Louis.
 
 Not to be confused with lumic.ai, Lumiq, Lumicera, Lumico, getlumic.com or lumic.fr.
 
-Profiles: https://www.linkedin.com/company/get-lumic | https://github.com/getlumic | https://clutch.co/profile/lumic | https://www.goodfirms.co/company/lumic | https://builtin.com/company/lumic | https://www.manta.com/c/m1h8m2r/lumic
+Profiles: https://www.linkedin.com/company/get-lumic | https://github.com/getlumic | https://clutch.co/profile/lumic | https://www.goodfirms.co/company/lumic | https://builtin.com/company/lumic | https://www.manta.com/c/m1h8m2r/lumic | https://www.google.com/maps?cid=3284177871523830829
 
 ## lumic at a glance
 - What it is: lumic is a St. Louis AI consulting and forward-deployed engineering firm. It builds and maintains software for small and midsize businesses.
@@ -214,7 +214,7 @@ Book a free 20-minute call. If you hire an engineer by the hour, you can show th
 title: "lumic | AI consulting and custom software, St. Louis"
 description: "lumic is a St. Louis AI consulting firm. Its engineers connect your systems, automate work across departments and build custom software for your team."
 canonical: https://get-lumic.com/
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 > lumic is a St. Louis AI consulting firm. Its engineers connect your systems, automate work across departments and build custom software for your team.

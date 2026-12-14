@@ -338,8 +338,10 @@
     "https://clutch.co/profile/lumic",
     "https://www.goodfirms.co/company/lumic",
     "https://builtin.com/company/lumic",
-    "https://www.manta.com/c/m1h8m2r/lumic"
+    "https://www.manta.com/c/m1h8m2r/lumic",
+    "https://www.google.com/maps?cid=3284177871523830829"
    ],
+   "hasMap": "https://www.google.com/maps?cid=3284177871523830829",
    "contactPoint": [
     {
      "@type": "ContactPoint",
@@ -489,7 +491,7 @@
    "isPartOf": {
     "@id": "https://get-lumic.com/#website"
    },
-   "dateModified": "2026-12-13"
+   "dateModified": "2026-12-14"
   },
   {
    "@type": "FAQPage",
