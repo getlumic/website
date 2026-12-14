@@ -203,7 +203,7 @@ Book a free 20-minute call. If you hire an engineer by the hour, you can show th
 - [What to automate first](https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/): a guide: what to automate first in a St. Louis business: four tests for a first job (repeats, follows rules, moves between systems, a person can check it), the jobs that pass, jobs to leave for later, how lumic picks the first job ([markdown](https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/index.md))
 - [How to choose an AI consultant in St. Louis](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/): a guide: how to choose an AI consultant in St. Louis: five questions (who builds it, where it runs, who approves it, who keeps it working, what the first step costs), on site or remote, consultant vs agency vs managed IT provider vs FDE ([markdown](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/index.md))
 - [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/): a guide: how much AI consulting costs in St. Louis: the starting prices word for word (free consultation, on-site day rate, the build priced in the proposal, managed AI as one monthly range), what each step buys, how to compare quotes ([markdown](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/index.md))
-- [Lumi by lumic](https://get-lumic.com/lumi/): You can circle anything on your screen and ask about it. Lumi by lumic reads it and explains it in plain words. Free on Mac and Windows. ([markdown](https://get-lumic.com/lumi/index.md))
+- [Talk to your computer with Lumi by lumic](https://get-lumic.com/lumi/): What do you need done on your computer? Ask Lumi by lumic, a free desktop voice assistant. ([markdown](https://get-lumic.com/lumi/index.md))
 - [Full site copy for AI agents](https://get-lumic.com/llms-full.txt)
 - [Privacy](https://get-lumic.com/privacy/)
 
@@ -6771,103 +6771,37 @@ What would you get for your money? The written proposal spells out the work, the
 ---
 
 ---
-title: "Your cute little helper for the computer, from lumic"
-description: "You can circle anything on your screen and ask about it. Lumi by lumic reads it and explains it in plain words. Free on Mac and Windows."
+title: "Talk to your computer with Lumi by lumic"
+description: "What do you need done on your computer? Ask Lumi by lumic, a free desktop voice assistant."
 canonical: https://get-lumic.com/lumi/
 last_updated: 2026-12-13
 ---
 
-> You can circle anything on your screen and ask about it. Lumi by lumic reads it and explains it in plain words. Free on Mac and Windows.
+> What do you need done on your computer? Ask Lumi by lumic, a free desktop voice assistant.
 
 Source: https://get-lumic.com/lumi/ | Contact: hello@get-lumic.com or (618) 979-6837
 
-Lumi by lumic
+Lumi by lumic for your desktop
 
-# Your cute little helper for the computer.
+# Talk to your computer.
 
-Lumi by lumic is your little helper on the computer. It waits in the corner of your screen until you call it. Ask a question, circle something, or give it a job, and you can carry on with your own work.
-
-Free to download, and you connect the AI you already use when you’re ready.
-
-You’re busy with something else, and you can still ask your little helper a question. Call it up, then circle something and ask about that.
-
-## Out of the way
-
-You can keep your little helper out of the way. It waits in the corner of your screen until you call it. It doesn’t take over the keyboard while you type, and you can drag it wherever you want it.
-
-## Circle it and ask
-
-You can circle anything on your screen and ask about it. Lumi by lumic reads what you circled and tells you what it means in plain words, whether it’s a chart, an error message or a paragraph that makes no sense.
-
-## It does the job
-
-You can ask Lumi by lumic to do the job for you. Tell it to open a page, fill in a form or tidy a folder, and it gets on with it happily. That works for most everyday jobs. It checks with you before anything sensitive, and if you say stop, it stops.
-
-## Private by default
-
-Your voice stays with you. Speech is turned into text on your own computer. Only the text of your request, and anything you circle, goes to the AI you chose.
-
-## Use the AI you already have
-
-Use your ChatGPT plan, your Claude plan, or your own API key. Switch whenever you like. For the most natural, fastest voice, you can add your own OpenAI key as an optional upgrade.
-
-- Use your ChatGPT plan
-- Use your Claude plan
-- Your own API key
-
-## Pick your computer
-
-Lumi by lumic is free to download on Mac and Windows. You can pick the one you use below, and you’ll be ready to talk.
-
-### Mac
+Say what you need done. Lumi by lumic is a free voice assistant that does the work on your computer.
 
 Available at launch
 
-.dmg
+The Mac version will follow the Windows release.
 
-### Windows
+## Your speech
 
-Available at launch
+By default, your computer processes what you say.
 
-.exe
+## Your subscription
 
-## Before you download
+Use the ChatGPT or Claude subscription you already have.
 
-### Is it really free?
+## Your approval
 
-Yes. Lumi by lumic is free to download and use. The AI behind it is your own ChatGPT or Claude account, or an API key, so any cost there is between you and that provider.
-
-### Which AI does it use?
-
-The one you already have. Connect your ChatGPT plan or your Claude plan, or paste in your own API key. You can change it any time in settings.
-
-### What happens to my voice and my screen?
-
-Your voice is turned into text on your computer. Lumi by lumic only looks at your screen when you circle something or ask it to. Only the words of your request and what you circled go to the AI you picked.
-
-### Does it work on Mac and Windows?
-
-Yes, both. On a Mac it lives in the menu bar, and on Windows it lives in the system tray.
-
-### What can it control?
-
-Your browser, your apps and your files, the way you would with a mouse and keyboard. It tries the quiet routes before it touches your cursor, and only moves it when it has to.
-
-### Is it safe to let it act on my computer?
-
-You stay in charge. It asks you before anything sensitive, like sending a message, paying for something or deleting a file. The same goes for logins, which it leaves to you. You can say stop at any point.
-
-### What if my computer warns me when I open it?
-
-That’s normal for a preview build, which is unsigned. On a Mac, right-click the app and choose Open. You can also allow it in System Settings, under Privacy & Security. On Windows, when SmartScreen appears, click More info, then Run anyway.
-
-### Who makes it?
-
-lumic, a St. Louis firm of forward deployed engineers who build AI systems for businesses. Lumi by lumic is a free app from lumic.
-
-## Start with one small job
-
-Free to download, and you connect the AI you already use when you’re ready.
+If an action is risky, Lumi by lumic asks for your permission first.
 
 ---
 

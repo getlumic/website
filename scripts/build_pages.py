@@ -639,14 +639,27 @@ def build_page(p):
         body = top_align(body)
     t, d = esc(p["title"]), esc(p["description"])
     ld = json.dumps(page_ld(p), ensure_ascii=False, separators=(",", ":"))
-    # A page may carry its own styles and script (src/pages/<id>.css, <id>.js), inlined so site.css and site.js stay shared.
-    def own(ext):
-        f = SRC / f'{p["id"]}.{ext}'
-        return re.sub(r"/\*.*?\*/\s*", "", f.read_text(encoding="utf-8"), flags=re.S).strip() if f.exists() else ""
-    css, js = own("css"), own("js")
-    css = f"\n<style>{css}</style>" if css else ""
-    js = f"\n<script>{js}</script>" if js else ""
-    contact = f"\n\n{CONTACT}" if p.get("contact", True) else ""  # pages.json "contact": false ends the page on its own closing section
+    styles = ""
+    if p.get("standalone"):
+        css = (SRC / f'{p["id"]}.css').read_text(encoding="utf-8").strip()
+        styles = f"\n<style>{css}</style>"
+        content = f'<body class="{p["id"]}">\n{body}\n'
+    else:
+        content = f"""<body>
+<a class="skip" href="#main">Skip to content</a>
+
+{nav(p["path"])}
+
+<main id="main">
+{body}
+
+{CONTACT}
+</main>
+
+{footer()}
+
+<script src="/site.js"></script>
+"""
     doc = f"""<!DOCTYPE html>
 <!-- get-lumic.com: written by scripts/build_pages.py from src/pages/{p["id"]}.html and scripts/pages.json. Edit those, not this file. -->
 <html lang="en">
@@ -677,25 +690,11 @@ def build_page(p):
 <meta name="twitter:image" content="{SITE}/og-image.png">
 <script type="application/ld+json">{ld}</script>
 {FONTS_LINKS}
-<link rel="stylesheet" href="/site.css">{css}
+<link rel="stylesheet" href="/site.css">{styles}
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-
-{nav(p["path"])}
-
-<main id="main">
-{body}{contact}
-</main>
-
-{footer()}
-
-<script src="/site.js"></script>{js}
-</body>
+{content}</body>
 </html>
 """
-    if p.get("comments") is False:  # pages.json "comments": false publishes the page with no HTML comments
-        doc = re.sub(r"[ \t]*<!--.*?-->\n?", "", doc, flags=re.S)
     out = PUB / p["path"].strip("/") / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     io.open(out, "w", encoding="utf-8", newline="\n").write(doc)

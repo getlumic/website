@@ -41,7 +41,7 @@ class MD(HTMLParser):
             self.buf += " "  # a line break between two sentences keeps them apart
         if not self.inmain or tag in VOID:
             return
-        hidden = a.get("aria-hidden") == "true" or "data-md-skip" in a or (tag in SKIP and "data-md-keep" not in a) or a.get("class", "").split()[:1] in (["n"], ["flow-hub"], ["crumbs"])
+        hidden = a.get("aria-hidden") == "true" or (tag in SKIP and "data-md-keep" not in a) or a.get("class", "").split()[:1] in (["n"], ["flow-hub"], ["crumbs"])
         self.stack.append((tag, hidden))
         if hidden:
             self.skip += 1
