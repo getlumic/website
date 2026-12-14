@@ -268,7 +268,7 @@ def footer(home=False):
     groups = {"Services": [], "Workflows": [], "Company": [], "Locations": []}
     for n in CFG["footer"]:
         path = n["href"]
-        if path.startswith("/st-louis/"):
+        if n.get("group") == "Locations" or path.startswith("/st-louis/"):
             group = "Locations"
         elif path.startswith(("/services/", "/systems/", "/industries/")) and path != "/services/":
             group = "Workflows"
