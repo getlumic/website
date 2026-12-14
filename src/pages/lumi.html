@@ -6,9 +6,14 @@
 <main id="main">
   <div class="poster">
     <div class="intro">
-      <div>Lumi by lumic for your desktop</div>
+      <div>
+        <svg aria-hidden="true" width="29" height="24" viewBox="0 0 29 24" fill="none" stroke="#b33708" stroke-width="2" stroke-linecap="round">
+          <rect x="4" y="2" width="8" height="13" rx="4"/><path d="M1 11a7 7 0 0 0 14 0M8 18v4m-3 0h6m8-13v4m4-8v12m4-9v6"/>
+        </svg>
+        <span>Lumi by lumic for your desktop</span>
+      </div>
       <h1>Talk to your <em>computer.</em></h1>
-      <p>Say what you need done. Lumi by lumic is a free voice assistant that does the work on your computer.</p>
+      <p>Say what you need done. <span class="product">Lumi by lumic</span> is a free voice assistant that does the work on your computer.</p>
     </div>
     <svg class="sound" aria-hidden="true" viewBox="0 0 640 560" width="640" height="560">
       <defs>
@@ -95,15 +100,54 @@
       </g>
     </svg>
     <div class="release">
-      <div><button type="button" disabled data-md-keep><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="currentColor"><path d="M0 0h8v8H0zm10 0h8v8h-8zM0 10h8v8H0zm10 0h8v8h-8z"/></svg>Available at launch</button></div>
-      <p>The Mac version will follow the Windows release.</p>
+      <div><button type="button" disabled aria-describedby="platforms" data-md-keep><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="currentColor"><path d="M0 0h8v8H0zm10 0h8v8h-8zM0 10h8v8H0zm10 0h8v8h-8z"/></svg>Available at launch</button></div>
+      <p id="platforms">For Windows. The Mac version will follow.</p>
     </div>
   </div>
-  <div id="about">
+  <section id="about">
+    <div class="scene">
+      <h2>An example on your desktop</h2>
+      <svg class="folder" aria-hidden="true" width="220" height="168" viewBox="0 0 220 168">
+        <defs>
+          <linearGradient id="folder-face" x1="0" y1="0" x2=".2" y2="1">
+            <stop stop-color="#ffad42"/><stop offset=".45" stop-color="#ff7620"/><stop offset="1" stop-color="#dd390a"/>
+          </linearGradient>
+          <pattern id="ribs" width="5" height="4" patternUnits="userSpaceOnUse">
+            <path d="M1 0v4" stroke="#ffe2a5" stroke-opacity=".45"/>
+          </pattern>
+          <path id="cover" d="M15 79q-2-11 10-11h170q12 0 10 12l-11 61q-2 10-13 10H39q-11 0-13-10Z"/>
+        </defs>
+        <ellipse cx="113" cy="151" rx="98" ry="15" fill="url(#shade)"/>
+        <path fill="#d8490a" d="M26 137V35q0-10 11-10h47q7 0 12 6l9 11h76q12 0 12 11v84Z"/>
+        <g transform="rotate(-9 110 90)">
+          <rect x="55" y="21" width="126" height="108" rx="7" fill="#ffecd0" stroke="#ed944b"/>
+          <rect x="47" y="14" width="126" height="108" rx="7" fill="#fffdf6" stroke="#e6cfae"/>
+          <path d="M62 30h45M62 42h92M62 54h73" stroke="#bba58b" stroke-width="3" stroke-linecap="round"/>
+        </g>
+        <use href="#cover" fill="url(#folder-face)" stroke="#ffbf6e"/>
+        <use href="#cover" fill="url(#ribs)"/>
+        <path d="M110 91v34m-14-14 14 14 14-14" fill="none" stroke="#fff5d8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <div>
+      <div class="exchange">
+        <svg aria-hidden="true" width="32" height="36" viewBox="0 0 32 36"><path d="M1 16v4m5-10v16m5-21v26m5-18v10m5-15v20m5-16v12m5-8v4"/></svg>
+        <p class="spoken">“Open Downloads for me, please.”</p>
+        <p>You see the files in your Downloads folder.</p>
+      </div>
+      <div class="exchange">
+        <svg aria-hidden="true" width="32" height="36" viewBox="0 0 32 36"><path d="M1 15v6m5-10v14m5-12v10m5-17v24m5-20v16m5-18v20m5-14v8"/></svg>
+        <p class="spoken">“Delete the draft in my Downloads folder.”</p>
+        <p class="prompt"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 22 22"><path d="M11 2 3 5v6q0 5 8 9 8-4 8-9V5Z"/><path d="M11 7v4m0 3v.2"/></svg>“Delete the file called Draft?”</p>
+        <p>Until you say yes, the file stays where it is.</p>
+      </div>
+    </div>
+  </section>
+  <div class="details">
     <section>
       <svg aria-hidden="true" width="36" height="36" viewBox="0 0 36 36"><path d="M3 16v4m5-10v16m5-21v26m5-18v10m5-15v20m5-16v12m5-8v4"/></svg>
       <h2>Your speech</h2>
-      <p>By default, your computer processes what you say.</p>
+      <p>By default, your speech is processed on your computer.</p>
     </section>
     <section>
       <svg aria-hidden="true" width="36" height="36" viewBox="0 0 36 36"><circle cx="13" cy="18" r="10.5"/><circle cx="23" cy="18" r="10.5"/></svg>
@@ -113,7 +157,7 @@
     <section>
       <svg aria-hidden="true" width="36" height="36" viewBox="0 0 36 36"><circle cx="18" cy="18" r="14"/><path d="m11 18 5 5 9-10"/></svg>
       <h2>Your approval</h2>
-      <p>If an action is risky, Lumi by lumic asks for your permission first.</p>
+      <p>Before anything risky, <span class="product">Lumi by lumic</span> asks for your permission.</p>
     </section>
   </div>
 </main>

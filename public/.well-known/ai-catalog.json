@@ -450,7 +450,7 @@
   },
   {
    "identifier": "urn:air:get-lumic.com:docs:lumi-markdown",
-   "displayName": "Talk to your computer with Lumi by lumic as markdown",
+   "displayName": "Lumi by lumic as markdown",
    "type": "text/markdown",
    "url": "https://get-lumic.com/lumi/index.md",
    "representativeQueries": [

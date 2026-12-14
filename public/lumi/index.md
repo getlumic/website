@@ -17,11 +17,23 @@ Say what you need done. Lumi by lumic is a free voice assistant that does the wo
 
 Available at launch
 
-The Mac version will follow the Windows release.
+For Windows. The Mac version will follow.
+
+## An example on your desktop
+
+“Open Downloads for me, please.”
+
+You see the files in your Downloads folder.
+
+“Delete the draft in my Downloads folder.”
+
+“Delete the file called Draft?”
+
+Until you say yes, the file stays where it is.
 
 ## Your speech
 
-By default, your computer processes what you say.
+By default, your speech is processed on your computer.
 
 ## Your subscription
 
@@ -29,7 +41,7 @@ Use the ChatGPT or Claude subscription you already have.
 
 ## Your approval
 
-If an action is risky, Lumi by lumic asks for your permission first.
+Before anything risky, Lumi by lumic asks for your permission.
 
 ---
 

@@ -203,7 +203,7 @@ Book a free 20-minute call. If you hire an engineer by the hour, you can show th
 - [What to automate first](https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/): a guide: what to automate first in a St. Louis business: four tests for a first job (repeats, follows rules, moves between systems, a person can check it), the jobs that pass, jobs to leave for later, how lumic picks the first job ([markdown](https://get-lumic.com/resources/what-to-automate-first-in-a-st-louis-business/index.md))
 - [How to choose an AI consultant in St. Louis](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/): a guide: how to choose an AI consultant in St. Louis: five questions (who builds it, where it runs, who approves it, who keeps it working, what the first step costs), on site or remote, consultant vs agency vs managed IT provider vs FDE ([markdown](https://get-lumic.com/resources/how-to-choose-an-ai-consultant-in-st-louis/index.md))
 - [What AI consulting costs in St. Louis](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/): a guide: how much AI consulting costs in St. Louis: the starting prices word for word (free consultation, on-site day rate, the build priced in the proposal, managed AI as one monthly range), what each step buys, how to compare quotes ([markdown](https://get-lumic.com/resources/how-much-does-ai-consulting-cost-in-st-louis/index.md))
-- [Talk to your computer with Lumi by lumic](https://get-lumic.com/lumi/): What do you need done on your computer? Ask Lumi by lumic, a free desktop voice assistant. ([markdown](https://get-lumic.com/lumi/index.md))
+- [Lumi by lumic](https://get-lumic.com/lumi/): What do you need done on your computer? Ask Lumi by lumic, a free desktop voice assistant. ([markdown](https://get-lumic.com/lumi/index.md))
 - [Full site copy for AI agents](https://get-lumic.com/llms-full.txt)
 - [Privacy](https://get-lumic.com/privacy/)
 
@@ -6789,11 +6789,23 @@ Say what you need done. Lumi by lumic is a free voice assistant that does the wo
 
 Available at launch
 
-The Mac version will follow the Windows release.
+For Windows. The Mac version will follow.
+
+## An example on your desktop
+
+“Open Downloads for me, please.”
+
+You see the files in your Downloads folder.
+
+“Delete the draft in my Downloads folder.”
+
+“Delete the file called Draft?”
+
+Until you say yes, the file stays where it is.
 
 ## Your speech
 
-By default, your computer processes what you say.
+By default, your speech is processed on your computer.
 
 ## Your subscription
 
@@ -6801,7 +6813,7 @@ Use the ChatGPT or Claude subscription you already have.
 
 ## Your approval
 
-If an action is risky, Lumi by lumic asks for your permission first.
+Before anything risky, Lumi by lumic asks for your permission.
 
 ---
 

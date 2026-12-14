@@ -671,7 +671,7 @@ def build_page(p):
 <link rel="canonical" href="{url}">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<link rel="alternate" type="text/markdown" href="{p["path"]}index.md" title="{esc(p["crumb"])}, as markdown">
+<link rel="alternate" type="text/markdown" href="{p["path"]}index.md" title="{t if p.get("standalone") else esc(p["crumb"])}, as markdown">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#ffffff">
 
