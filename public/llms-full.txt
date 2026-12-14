@@ -6817,7 +6817,7 @@ You can see both files as soon as the folder opens.
 
 “How much free space is left on my computer?”
 
-Once Lumi by lumic checks your drives, you hear how much space is free.
+Once Lumi by lumic has checked your drives, it tells you how much space is free.
 
 ## Free to use
 
