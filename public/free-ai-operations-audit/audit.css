@@ -1,0 +1,48 @@
+/* Free AI operations audit page (R3-2 preview). Page-only layout on top of v2-tokens.css and v2-components.css (copies of
+   getlumic/playbook ui/v2 at 7620ecd) and /site.css. Values come from the v2 tokens; there are no color, size, radius or
+   motion literals here. Every message slot has a reserved height, so no state change moves the page. */
+.af-prep{margin:var(--s-8) 0 0;max-width:46em;font-size:var(--fs-lead);color:var(--ink)}
+.af-prep b{color:var(--ink-strong);font-weight:var(--w-semibold)}
+
+#intake{padding:clamp(var(--s-10),5vw,var(--s-16)) 0 var(--s-16)}
+.af-card.ds{background:var(--surface);border:var(--hair);border-radius:var(--r-3);box-shadow:var(--shadow);padding:clamp(var(--s-6),4vw,var(--s-12));font-size:var(--fs-16)}
+.af-head{max-width:40em;margin-bottom:var(--s-8)}
+.af-head .lead{margin-top:var(--s-3)}
+.af fieldset{border:0;margin:0 0 var(--s-8);padding:0;min-width:0}
+.af legend{font-size:var(--fs-14);font-weight:var(--w-semibold);color:var(--primary-d);padding:0;margin:0 0 var(--s-3)}
+.af-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 var(--s-8)}
+.af-f{display:flex;flex-direction:column;min-width:0}
+.af-wide{margin-top:var(--s-4)}
+.af label{font-size:var(--fs-14);font-weight:var(--w-semibold);color:var(--ink-strong);margin-bottom:var(--s-1)}
+.af-opt{font-weight:var(--w-regular);color:var(--ink-muted)}
+.af .ds-input{min-height:var(--ctl-h-lg);font-size:var(--fs-16);padding-top:0;padding-bottom:0}
+.af textarea.ds-input{min-height:calc(var(--s-20) + var(--s-12));padding:var(--s-3);line-height:var(--lh-body);resize:vertical}
+.af select.ds-input{appearance:none;-webkit-appearance:none;padding-right:var(--s-10);background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%231e293b' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><path d='M4 6l4 4 4-4'/></svg>");background-repeat:no-repeat;background-position:right var(--s-3) center;background-size:var(--s-4)}
+.af .ds-input[aria-invalid="true"]{border-width:calc(var(--bw) * 2)}
+.af ::selection{background:var(--primary-wash);color:var(--ink-strong)}
+.af{accent-color:var(--primary);caret-color:var(--primary)}
+/* the message slot under every field keeps its height whether empty or holding an error, so an error never moves the next field */
+.af-msg{min-height:calc(var(--s-5) + var(--s-1));margin:var(--s-1) 0 var(--s-2);font-size:var(--fs-13);line-height:var(--lh-data);color:var(--ink-muted)}
+.af-msg.err{color:var(--neg);font-weight:var(--w-semibold)}
+.af-count{text-align:right;font-variant-numeric:tabular-nums}
+.af-count [data-count]{display:inline-block;min-width:3ch;text-align:right}
+.af-sub{font-size:var(--fs-14);font-weight:var(--w-semibold);color:var(--ink-strong);margin:0 0 var(--s-2)}
+.af-checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 var(--s-8)}
+.af .af-c{display:flex;align-items:center;gap:var(--s-3);min-height:var(--ctl-h-lg);font-weight:var(--w-regular);font-size:var(--fs-16);margin:0;cursor:pointer;color:var(--ink)}
+.af-c input{width:var(--s-5);height:var(--s-5);flex:none;margin:0;cursor:pointer}
+.af-c input:focus-visible{outline:none;box-shadow:var(--focus)}
+.af-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.af-small{display:flex;align-items:center;flex-wrap:wrap;gap:var(--s-2) var(--s-3);font-size:var(--fs-14);color:var(--ink);background:var(--bg);border:var(--hair);border-radius:var(--r-2);padding:var(--s-3) var(--s-4);margin:0 0 var(--s-5);max-width:44em}
+.af-act{display:flex;gap:var(--s-3)}
+.af .ds-btn[disabled]{cursor:not-allowed}
+/* status area: reserved at its final size (one text line, then the button) from first paint */
+.af-status{margin-top:var(--s-4);min-height:calc(var(--s-20) + var(--s-12));display:flex;flex-direction:column;align-items:flex-start;gap:var(--s-3)}
+.af-status p{margin:0;font-size:var(--fs-16);color:var(--ink);min-height:var(--s-6)}
+.af-status .ds-btn[hidden]{display:none}
+@media (max-width:720px){
+  .af-grid,.af-checks{grid-template-columns:minmax(0,1fr)}
+  .af-act .ds-btn{width:100%}
+  .af-status{min-height:calc(var(--s-20) + var(--s-16))}
+}
+.af-sec{padding:var(--s-10) 0}
+.af-sec .runs{margin-top:0}
