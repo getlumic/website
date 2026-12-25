@@ -252,15 +252,16 @@ def img_case(draw):
 @settings(max_examples=60, deadline=None)
 @given(st.lists(img_case(), min_size=1, max_size=20))
 def test_img_errors_never_get_media_cache(run_worker, batch):
-    """fe6c4f9: for every /img/ response, a non-2xx status never carries the Worker's media Cache-Control (a day,
-    or a year immutable) - it keeps the asset's own header - while every 2xx does get it (a year immutable for a
+    """fe6c4f9: for every /img/ response, a status that is neither 2xx nor 304 never carries the Worker's media Cache-Control (a day,
+    or a year immutable) - it keeps the asset's own header - while every 2xx and 304 does get it (a 304 replaces
+    the headers the browser stored, so max-age=0 there would undo the long cache; 2026-12-25) (a year immutable for a
     content-hash file name or a ?v= query, else a day)."""
     results = run_worker([c for c, _, _, _ in batch])
     for (case, status, upstream, versioned), r in zip(batch, results):
         cc = r["headers"].get("cache-control")
         ctx = (case["url"], status, upstream, r["status"], cc)
         assert r["status"] == status, ctx
-        if 200 <= status < 300:
+        if 200 <= status < 300 or status == 304:
             assert cc == (IMMUTABLE if versioned else MEDIA_CACHE), ctx
         else:
             assert cc == upstream, ctx
