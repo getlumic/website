@@ -2,10 +2,16 @@ name: property-tests
 
 on:
   push:
+    branches: [main]   # a branch is tested by its pull_request run; push on every branch ran each PR commit twice
   pull_request:
 
 permissions:
   contents: read
+
+# A new push to a PR stops the run for its old head. Every other run has its own group, so nothing on main is cancelled.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: true
 
 jobs:
   property-tests:
