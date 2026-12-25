@@ -669,7 +669,7 @@ def build_page(p):
 <meta name="twitter:image" content="{SITE}/og-image.png">
 <script type="application/ld+json">{ld}</script>
 {FONTS_LINKS}
-<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="{versioned("/site.css")}">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -684,7 +684,7 @@ def build_page(p):
 
 {footer()}
 
-<script src="/site.js"></script>
+<script src="{versioned("/site.js")}"></script>
 </body>
 </html>
 """
@@ -784,12 +784,33 @@ def build_sitemap():
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{body}</urlset>\n')
 
 
+VERSIONED = ("/site.css", "/home.css", "/site.js")  # a year of cache, by exact hash (src/worker.js ASSET_V)
+
+
 def build_worker():
     f = ROOT / "src" / "worker.js"
     w = io.open(f, encoding="utf-8").read()
     paths = ["/"] + [p["path"] for p in CFG["pages"]]
     w = stamp(w, "md-pages", "const MD_PAGES = new Set(" + json.dumps(paths) + ");", ("// ", ""))
+    w = stamp(w, "asset-v", "const ASSET_V = " + json.dumps(dict(versioned(u).split("?v=") for u in VERSIONED)) + ";", ("// ", ""))
     io.open(f, "w", encoding="utf-8", newline="\n").write(w)
+
+
+def versioned(url):
+    """/site.css -> /site.css?v=<hash>. Line endings are normalised so every machine gets the same hash."""
+    data = (PUB / url.lstrip("/")).read_bytes().replace(b"\r\n", b"\n")
+    return f"{url}?v={hashlib.sha256(data).hexdigest()[:8]}"
+
+
+def version_home_css():
+    """Stamp the home page's own stylesheet links. Runs before build_home() reads the page's date."""
+    f = PUB / "index.html"
+    original = updated = f.read_text(encoding="utf-8")
+    for url in ("/site.css", "/home.css"):
+        updated, n = re.subn(r'href="' + re.escape(url) + r'(?:\?v=[0-9a-f]+)?"', f'href="{versioned(url)}"', updated)
+        assert n == 1, f"home: {url} linked {n} times"
+    if updated != original:
+        f.write_text(updated, encoding="utf-8", newline="\n")
 
 
 def version_prints():
@@ -807,6 +828,7 @@ def version_prints():
 
 def main():
     version_prints()
+    version_home_css()  # after version_prints(), which can change site.css
     for p in CFG["pages"]:
         print("wrote", build_page(p).relative_to(ROOT))
     build_home()

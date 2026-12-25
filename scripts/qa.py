@@ -797,6 +797,15 @@ def check_pages(b):
                 code, loc = e.code, e.headers.get("Location")
             if code != 301 or not (loc or "").endswith(want):
                 fails.append(f"{path}: {code} -> {loc} (want 301 -> {want})")
+        # CSS and JS: a year of cache for this version's own hash only, never for another ?v= or none (src/worker.js ASSET_V)
+        for path, v in json.loads(re.search(r"const ASSET_V = (\{.*?\});", wjs).group(1)).items():
+            for q, long in ((f"?v={v}", True), ("?v=00000000", False), ("", False)):
+                try:
+                    cc = op.open(urllib.request.Request(BASE + path + q, headers={"User-Agent": UA}), timeout=20).headers.get("Cache-Control") or ""
+                except urllib.error.HTTPError as e:
+                    cc = f"HTTP {e.code}"
+                if ("immutable" in cc) != long:
+                    fails.append(f"{path}{q}: Cache-Control {cc!r} (want {'a year, immutable' if long else 'no long cache'})")
     return fails
 
 

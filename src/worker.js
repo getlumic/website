@@ -56,6 +56,11 @@ const link = (md) => '</llms.txt>; rel="describedby"; type="text/plain"' + (md ?
 const MEDIA_CACHE = "public, max-age=86400";
 const IMMUTABLE = "public, max-age=31536000, immutable";
 const HASHED = /\.[0-9a-f]{8,}\.[a-z0-9]+$/i;
+// CSS and JS: a year only when ?v= is this version's own hash. Any other ?v= (an old page during a promote, or a made-up one)
+// keeps max-age=0, so a browser can never hold the wrong file for a year. scripts/build_pages.py writes the hashes.
+// asset-v:start
+const ASSET_V = {"/site.css": "71342bc4", "/home.css": "edbe6991", "/site.js": "c400d254"};
+// asset-v:end
 // Media cache: a year for a versioned URL (content-hash file name, or a ?v= query), else a day.
 function mediaCache(url) {
   return HASHED.test(url.pathname) || url.searchParams.has("v") ? IMMUTABLE : MEDIA_CACHE;
@@ -235,6 +240,7 @@ export default {
     if (/^text\/html/i.test(res.headers.get("Content-Type") || "")) extra.Link = link(mdPath);
     const good = res.ok || res.status === 304;   // a 304 replaces the headers the browser stored, so it carries the long cache too
     if ((url.pathname.startsWith("/img/") || url.pathname.startsWith("/fonts/")) && good) extra["Cache-Control"] = mediaCache(url);   // never a long cache on an error
+    if (good && ASSET_V[url.pathname] && ASSET_V[url.pathname] === url.searchParams.get("v")) extra["Cache-Control"] = IMMUTABLE;
     return finish(res, extra);
   },
 };
