@@ -397,9 +397,16 @@ def crumbs(p):
             f'<li aria-current="page">{esc(p["crumb"])}</li></ol></nav>')
 
 
+_PAGE_DATES = {}
+
+
 def page_lastmod(p):
     """The date a page last changed: the sitemap's lastmod and the JSON-LD dateModified, from the same git dates. A page's date
     moves with its own src files and its own pages.json entry only (SEO Scout 2026-12-01: real per-page dates, not one build date)."""
+    # Asked four times per page and each answer starts several git processes, so it is worked out once. The build never writes a
+    # page's own sources. Do not cache lastmod() itself: the build rewrites index.html and privacy between its calls.
+    if p["id"] in _PAGE_DATES:
+        return _PAGE_DATES[p["id"]]
     files = [SRC / f'{p["id"]}.html'] + ([SRC / f'{p["id"]}.jsonld'] if (SRC / f'{p["id"]}.jsonld').exists() else [])
     dates = [lastmod(*files), entry_lastmod(p["id"])]
     # Shared pages.json lists a page renders (SEO & AEO 2026-12-06: /faq/ kept its old date after its FAQ changed)
@@ -411,7 +418,8 @@ def page_lastmod(p):
     # Managed AI step and fee lines changed). A page that renders a block takes the date that block's text last changed.
     src = files[0].read_text(encoding="utf-8")
     dates += [shared_block_date(k) for k in SHARED_BLOCKS if "{{" + k + "}}" in src]
-    return max(dates)
+    _PAGE_DATES[p["id"]] = max(dates)
+    return _PAGE_DATES[p["id"]]
 
 
 SHARED_BLOCKS_FILE = ROOT / "scripts" / "shared-blocks.json"
