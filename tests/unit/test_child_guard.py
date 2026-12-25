@@ -71,6 +71,17 @@ def test_the_deadline_ends_the_run_and_its_children():
     assert gone(pids)
 
 
+def test_the_deadline_fires_when_nobody_reads_the_output():
+    code = ("import os, sys, threading, time; sys.path.insert(0, sys.argv[1]); import child_guard; child_guard.deadline(2)\n"
+            "threading.Thread(target=lambda: os.write(1, b'x' * 10_000_000), daemon=True).start(); time.sleep(60)")
+    p = subprocess.Popen([sys.executable, "-c", code, str(SCRIPTS)], stdout=subprocess.PIPE)
+    try:
+        assert p.wait(timeout=30) == 1  # the pipe is full and never read
+    finally:
+        p.kill()
+        p.stdout.close()
+
+
 def test_off_windows_it_does_nothing(monkeypatch):
     sys.path.insert(0, str(SCRIPTS))
     import child_guard

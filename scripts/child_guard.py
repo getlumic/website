@@ -51,8 +51,13 @@ def tie_children():
 
 def deadline(seconds):
     """Fail and end the process (and with tie_children, all it started) after `seconds`."""
-    def end():
+    def say():
         print(f"stopped: still running after {seconds} s", flush=True)
+
+    def end():
+        t = threading.Thread(target=say, daemon=True)  # a print to a full or closed pipe must not stop the exit
+        t.start()
+        t.join(2)
         os._exit(1)
     t = threading.Timer(seconds, end)
     t.daemon = True
