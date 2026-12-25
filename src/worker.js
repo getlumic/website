@@ -233,7 +233,8 @@ export default {
     const extra = {};
     if (mdPath || res.status === 404) extra.Vary = "Accept";
     if (/^text\/html/i.test(res.headers.get("Content-Type") || "")) extra.Link = link(mdPath);
-    if ((url.pathname.startsWith("/img/") || url.pathname.startsWith("/fonts/")) && res.ok) extra["Cache-Control"] = mediaCache(url);   // never a long cache on an error
+    const good = res.ok || res.status === 304;   // a 304 replaces the headers the browser stored, so it carries the long cache too
+    if ((url.pathname.startsWith("/img/") || url.pathname.startsWith("/fonts/")) && good) extra["Cache-Control"] = mediaCache(url);   // never a long cache on an error
     return finish(res, extra);
   },
 };
