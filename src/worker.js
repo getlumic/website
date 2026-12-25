@@ -231,6 +231,7 @@ export default {
       return new Response(NOT_FOUND_MD, { status: 404, headers: { "Content-Type": "text/markdown; charset=utf-8", "Vary": "Accept", "Strict-Transport-Security": HSTS } });
     }
     const extra = {};
+    if (url.pathname.startsWith("/roi-calculator/")) extra["X-Robots-Tag"] = "noindex, nofollow";   // R3-5 ROI calculator preview: never indexed until go-live
     if (mdPath || res.status === 404) extra.Vary = "Accept";
     if (/^text\/html/i.test(res.headers.get("Content-Type") || "")) extra.Link = link(mdPath);
     if ((url.pathname.startsWith("/img/") || url.pathname.startsWith("/fonts/")) && res.ok) extra["Cache-Control"] = mediaCache(url);   // never a long cache on an error

@@ -1,0 +1,108 @@
+/* ROI calculator (R3-5), noindex preview. Design system v2 tokens, scoped to .roi so the site chrome keeps today's values.
+   Tokens are the v2 values from getlumic/playbook ui/v2/tokens.css at 7620ecd. Fonts and fallbacks come from /site.css. */
+html{scrollbar-gutter:stable}
+.roi{
+  --primary:#5e5ce6; --primary-d:#4845c2; --primary-wash:#eeedfd; --primary-tint:rgba(94,92,230,.12);
+  --bg:#f6f7fb; --bg-2:#eef1f8; --surface:#ffffff; --row-hover:#f4f6fa;
+  --ink-strong:#0f172a; --ink:#1e293b; --ink-muted:#5b6476;
+  --line:#e2e8f0; --line-soft:#eef1f6; --line-control:#7d889b;
+  --neg:#b42318; --neg-bg:#fdecec;
+  --fs-12:12px; --fs-13:13px; --fs-14:14px; --fs-16:16px; --fs-18:18px;
+  --s-1:4px; --s-2:8px; --s-3:12px; --s-4:16px; --s-5:20px; --s-6:24px; --s-8:32px; --s-10:40px;
+  --r-1:6px; --r-2:10px; --r-3:14px; --r-pill:999px;
+  --bw:1px; --hair:var(--bw) solid var(--line);
+  --shadow:0 1px 2px rgba(15,23,42,.04),0 8px 24px -16px rgba(15,23,42,.18);
+  --ease:cubic-bezier(.2,.7,.2,1); --dur-1:150ms; --dur-2:200ms;
+  --row-h:32px; --ctl-h-lg:44px;
+  --focus-ring:var(--primary);
+  --focus:0 0 0 2px var(--surface),0 0 0 4px var(--focus-ring);
+  accent-color:var(--primary); caret-color:var(--primary);
+}
+@media (prefers-reduced-motion:reduce){.roi{--dur-1:0ms;--dur-2:0ms}}
+.roi ::selection{background:var(--primary-tint);color:var(--ink-strong)}
+.roi *,.roi *::before,.roi *::after{box-sizing:border-box}
+.roi-sec{padding:var(--s-6) 0 var(--s-8)}
+.roi-sec+.roi-sec{padding-top:var(--s-4)}
+.roi h2{max-width:none;font-size:clamp(26px,3vw,36px);line-height:1.1;letter-spacing:-.025em}
+.roi h3{font-size:var(--fs-18);line-height:1.3;letter-spacing:-.012em;font-weight:600;color:var(--ink-strong)}
+.roi p,.roi li{text-underline-offset:.18em}
+.roi-vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* card */
+.roi-card{background:var(--surface);border:var(--hair);border-radius:var(--r-3);box-shadow:var(--shadow);padding:var(--s-5)}
+@media (min-width:640px){.roi-card{padding:var(--s-6) var(--s-8)}}
+.roi-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:var(--s-2) var(--s-4)}
+.roi-sub{margin:var(--s-2) 0 0;color:var(--ink-muted);font-size:var(--fs-14)}
+
+/* form */
+.roi-form{margin-top:var(--s-5)}
+.roi-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--s-5) var(--s-6)}
+@media (min-width:640px){.roi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1200px){.roi-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.roi-field{display:flex;flex-direction:column;gap:var(--s-1);min-width:0}
+.roi-field label{font-size:var(--fs-14);font-weight:600;color:var(--ink-strong);line-height:1.3}
+@media (min-width:640px){.roi-field label{min-height:2.6em}}
+.roi-ctl{display:flex;align-items:center;height:var(--ctl-h-lg);background:var(--surface);border:var(--bw) solid var(--line-control);border-radius:var(--r-2);transition:border-color var(--dur-1) var(--ease),box-shadow var(--dur-1) var(--ease)}
+.roi-ctl:hover{border-color:var(--ink-muted)}
+.roi-ctl:focus-within{border-color:var(--primary);box-shadow:var(--focus);outline:2px solid transparent}
+.roi-ctl[data-invalid]{border-color:var(--neg);box-shadow:inset 0 0 0 1px var(--neg)}
+.roi-ctl[data-invalid]:focus-within{box-shadow:inset 0 0 0 1px var(--neg),var(--focus)}
+.roi-ctl input{flex:1 1 auto;min-width:0;height:100%;border:0;background:transparent;color:var(--ink-strong);font:inherit;font-size:var(--fs-16);font-variant-numeric:tabular-nums;padding:0 var(--s-3);outline:none;border-radius:var(--r-2)}
+.roi-ctl input::placeholder{color:var(--ink-muted);opacity:1}
+.roi-aff{color:var(--ink-muted);font-size:var(--fs-16);font-variant-numeric:tabular-nums;user-select:none}
+.roi-pre{padding-left:var(--s-3)}
+.roi-pre+input{padding-left:var(--s-1)}
+.roi-suf{padding-right:var(--s-3)}
+.roi-hint{margin:0;font-size:var(--fs-13);line-height:1.4;color:var(--ink-muted)}
+.roi-err{margin:0;display:flex;align-items:flex-start;gap:6px;font-size:var(--fs-13);line-height:1.4;min-height:1.4em;color:var(--neg);font-weight:500}
+.roi-err svg{flex:none;width:14px;height:14px;margin-top:2px}
+.roi-act{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s-3) var(--s-4);margin-top:var(--s-5)}
+.roi-btn{display:inline-flex;align-items:center;justify-content:center;min-height:var(--ctl-h-lg);padding:0 var(--s-5);border:var(--bw) solid var(--line-control);border-radius:var(--r-pill);background:var(--surface);color:var(--ink-strong);font:inherit;font-size:var(--fs-14);font-weight:600;cursor:pointer;transition:background-color var(--dur-1) var(--ease),border-color var(--dur-1) var(--ease)}
+.roi-btn:hover{background:var(--row-hover);border-color:var(--ink-muted)}
+.roi-btn:active{background:var(--bg-2)}
+.roi-btn:focus-visible{outline:2px solid transparent;box-shadow:var(--focus)}
+.roi-note{margin:0;flex:1 1 100%;line-height:1.4;max-width:60em;font-size:var(--fs-13);color:var(--ink-muted)}
+.roi-jump{font-size:var(--fs-14);font-weight:600;color:var(--primary-d)}
+@media (min-width:1200px){.roi-jump{display:none}}
+.roi a:focus-visible{outline:2px solid transparent;box-shadow:var(--focus);border-radius:var(--r-1)}
+
+/* results */
+.roi-chip{display:inline-flex;align-items:center;gap:6px;min-height:24px;padding:0 var(--s-2);border-radius:var(--r-1);background:var(--primary-wash);color:var(--primary-d);font-size:var(--fs-13);font-weight:600;white-space:nowrap}
+.roi-sum{margin:var(--s-4) 0 0;font-size:var(--fs-18);line-height:1.5;color:var(--ink-strong);min-height:calc(1.5em*7);max-width:46em}
+@media (min-width:640px){.roi-sum{min-height:calc(1.5em*4)}}
+@media (min-width:1024px){.roi-sum{min-height:calc(1.5em*3)}}
+.roi-sum b{font-weight:600;font-variant-numeric:tabular-nums}
+.roi-tablewrap{margin-top:var(--s-5)}
+.roi-table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:var(--fs-13);line-height:1.35;color:var(--ink)}
+.roi-table caption{caption-side:top;text-align:left;padding:0 0 var(--s-2);font-size:var(--fs-14);font-weight:600;color:var(--ink-strong)}
+.roi-table th,.roi-table td{height:var(--row-h);padding:var(--s-1) var(--s-3);border-top:var(--bw) solid var(--line-soft);vertical-align:middle;text-align:left;font-weight:400}
+.roi-table thead th{background:var(--bg-2);color:var(--ink-muted);font-weight:600;border-top:var(--hair);border-bottom:var(--hair)}
+.roi-table tbody th[scope=row]{color:var(--ink-strong);font-weight:500}
+.roi-table .calc{color:var(--ink-muted);display:none}
+.roi-table .calc-m{display:block;color:var(--ink-muted);font-weight:400}
+.roi-table .v,.roi-table thead th.v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--ink-strong)}
+.roi-table .v[data-empty]{color:var(--ink-muted)}
+.roi-table .col-step{width:52%}.roi-table .col-val{width:48%}.roi-table .col-calc{display:none}
+.roi-table th,.roi-table td{padding-left:var(--s-2);padding-right:var(--s-2)}
+.roi-table .tot th,.roi-table .tot td{font-weight:600;color:var(--ink-strong);border-top:var(--bw) solid var(--ink-muted);background:var(--row-hover)}
+.roi-table .tot+.tot th,.roi-table .tot+.tot td{border-top:var(--bw) solid var(--line-soft)}
+.roi-table .grp th{background:var(--bg-2);color:var(--ink-muted);font-weight:600;border-top:var(--hair);border-bottom:var(--hair)}
+@media (min-width:720px){
+  .roi-table th,.roi-table td{padding-left:var(--s-3);padding-right:var(--s-3)}
+  .roi-table .col-step{width:34%}.roi-table .col-calc{width:38%}.roi-table .col-val{width:28%}
+  .roi-table .col-calc{display:table-column}
+  .roi-table .calc{display:table-cell}.roi-table .calc-m{display:none}
+}
+.roi-disc{margin:var(--s-5) 0 0;padding-top:var(--s-4);border-top:var(--hair);font-size:var(--fs-14);color:var(--ink-muted);max-width:52em}
+.roi-disc strong{color:var(--ink-strong);font-weight:600}
+
+/* how it is built */
+.roi-how{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--s-8)}
+@media (min-width:900px){.roi-how{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
+.roi-how ol,.roi-how ul{margin:var(--s-3) 0 0;padding-left:var(--s-5);display:grid;gap:var(--s-2);color:var(--ink);font-size:var(--fs-16)}
+.roi-how li::marker{color:var(--ink-muted);font-variant-numeric:tabular-nums}
+.roi-how .roi-sub{font-size:var(--fs-16);max-width:40em}
+.roi-how .col+.col{border-top:var(--hair);padding-top:var(--s-6)}
+@media (min-width:900px){.roi-how .col+.col{border-top:0;padding-top:0}}
+.roi-how .col>h3+ul,.roi-how .col>h3+ol{margin-top:var(--s-3)}
+.roi-how .col>h3~h3{margin-top:var(--s-6)}
