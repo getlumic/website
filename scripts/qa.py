@@ -27,15 +27,18 @@ Usage: python scripts/qa.py [base_url]      default http://localhost:8766  (serv
 Needs: playwright (uses the installed Google Chrome). Exit code 1 on any failure.
 """
 import json
+from concurrent.futures import ThreadPoolExecutor
 import re
 import sys
 sys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parent))
+import child_guard
 import urllib.error
 import urllib.request
 from pathlib import Path
 
 BASE = (sys.argv[1] if len(sys.argv) > 1 else "http://localhost:8766").rstrip("/")
 WIDTHS = [1440, 1024, 768, 390, 360]
+MAX_SECONDS = 900
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"  # Cloudflare 403s the default urllib agent
 # Public wording rules (playbook 03-positioning.md -> Public wording). Client and system names live in the private
 # playbook (this repo is public): one regex per line in brand/site-banned-terms.txt.
@@ -190,9 +193,47 @@ def types_of(g):
     return t if isinstance(t, list) else [t]
 
 
+_got, _head = {}, {}  # answers of this run. A failure is never kept, so the next page that needs the URL asks again
+
+
 def fetch(url, method="GET"):
-    r = urllib.request.urlopen(urllib.request.Request(url, method=method, headers={"User-Agent": UA}), timeout=20)
-    return r.status, (r.read().decode("utf-8", "replace") if method == "GET" else "")
+    if (url, method) not in _got:
+        r = urllib.request.urlopen(urllib.request.Request(url, method=method, headers={"User-Agent": UA}), timeout=20)
+        _got[(url, method)] = r.status, (r.read().decode("utf-8", "replace") if method == "GET" else "")
+    return _got[(url, method)]
+
+
+def head_status(url):
+    """200, or the other status / error text."""
+    if url in _head:
+        return 200
+    try:
+        code = urllib.request.urlopen(urllib.request.Request(url, method="HEAD", headers={"User-Agent": UA}), timeout=20).status
+    except Exception as e:
+        return str(e)
+    if code == 200:
+        _head[url] = True
+    return code
+
+
+def head_all(urls):
+    """[(url, status)] in sorted order, 8 at a time. The pages share most links, so each URL is asked once per run."""
+    urls = sorted(set(urls))
+    with ThreadPoolExecutor(8) as ex:
+        return list(zip(urls, ex.map(head_status, urls)))
+
+
+def width_tabs(b):
+    """[(width, tab)]: one tab per width, reused for every page. A new tab per page and width was over 230 tabs per run."""
+    return [(w, b.new_page(viewport={"width": w, "height": 900})) for w in WIDTHS]
+
+
+def load_widths(tabs, url, settle):
+    """Load url in every tab, then return the tabs; each has had at least `settle` ms after its load event."""
+    for _, pg in tabs:
+        pg.goto(url, wait_until="load")
+    tabs[-1][1].wait_for_timeout(settle)
+    return tabs
 
 
 def ld_blocks(html):
@@ -586,6 +627,8 @@ def check_faq_rules(b):
 
 
 def check_pages(b):
+    _got.clear()
+    _head.clear()
     fails = check_phase5(b) + check_geo(b) + check_faq_rules(b)
     local = re.match(r"https?://(127\.0\.0\.1|localhost)", BASE) is not None
     # Home: JSON-LD, voice and size rules, consulting options and founders.
@@ -691,6 +734,7 @@ def check_pages(b):
         if not hrefs or any(h != CAL for h in hrefs):
             fails.append(f"{path}: {EVAL_BUTTON!r} button missing or not the booking link ({hrefs})")
         pg.close()
+    tabs = width_tabs(b)
     if "/consulting/" in [p["path"] for p in CFG["pages"]]:
         fails.append("/consulting/ is not a page (the hub is /ai-consulting/)")
     for p in CFG["pages"]:
@@ -716,10 +760,7 @@ def check_pages(b):
             for pat in ADDRESS:
                 for m in re.finditer(pat, html):
                     fails.append(f"{where}: street address detail {m.group(0)!r} (service-area business: no street address)")
-        for w in WIDTHS:
-            pg = b.new_page(viewport={"width": w, "height": 900})
-            pg.goto(url, wait_until="load")
-            pg.wait_for_timeout(1200)
+        for w, pg in load_widths(tabs, url, 1200):
             sw = pg.evaluate("[document.documentElement.scrollWidth, document.documentElement.clientWidth]")
             if sw[0] > sw[1]:
                 fails.append(f"{where} {w}px: horizontal scroll ({sw[0]} > {sw[1]})")
@@ -755,14 +796,11 @@ def check_pages(b):
                 # internal links answer 200 (fragments dropped), media answers 200
                 links = pg.evaluate("[...document.querySelectorAll('a[href^=\"/\"]')].map(a => a.href.split('#')[0])")
                 media = pg.evaluate("[...document.querySelectorAll('img[src]')].map(e => e.src)")
-                for s in sorted(set(links + media)):
-                    try:
-                        code = urllib.request.urlopen(urllib.request.Request(s, method="HEAD", headers={"User-Agent": UA}), timeout=20).status
-                    except Exception as e:
-                        code = str(e)
+                for s, code in head_all(links + media):
                     if code != 200:
                         fails.append(f"{where}: {s}: {code}")
-            pg.close()
+    for _, pg in tabs:
+        pg.close()
     # sitemap: every URL answers 200 here and its page names itself as canonical
     try:
         sm = fetch(BASE + "/sitemap.xml")[1]
@@ -802,13 +840,12 @@ def check_pages(b):
 
 def main():
     from playwright.sync_api import sync_playwright
+    _head.clear()
     fails = []
     with sync_playwright() as p:
         b = p.chromium.launch(channel="chrome")
-        for w in WIDTHS:
-            pg = b.new_page(viewport={"width": w, "height": 900})
-            pg.goto(BASE + "/", wait_until="load")
-            pg.wait_for_timeout(2000)
+        tabs = width_tabs(b)
+        for w, pg in load_widths(tabs, BASE + "/", 2000):
             sw = pg.evaluate("[document.documentElement.scrollWidth, document.documentElement.clientWidth]")
             if sw[0] > sw[1]:
                 fails.append(f"{w}px: horizontal scroll ({sw[0]} > {sw[1]})")
@@ -832,11 +869,7 @@ def main():
                             fails.append(f"product name {where} (allowed only in the systems list): {m.group(0)!r}")
                 # home images answer 200 (a browser User-Agent: the CDN 403s urllib's default)
                 srcs = pg.evaluate("[...document.querySelectorAll('img[src]')].map(e => e.src)")
-                for s in sorted(set(srcs)):
-                    try:
-                        code = urllib.request.urlopen(urllib.request.Request(s, method="HEAD", headers={"User-Agent": UA}), timeout=20).status
-                    except Exception as e:
-                        code = str(e)
+                for s, code in head_all(srcs):
                     if code != 200:
                         fails.append(f"media {s}: {code}")
             # Christian 2026-12-12 (delta 4): no films anywhere; the files stay in public/video/ but nothing links them
@@ -850,4 +883,6 @@ def main():
 
 
 if __name__ == "__main__":
+    child_guard.tie_children()  # before the browser starts: Chrome ends with this run, even when the run is killed
+    child_guard.deadline(MAX_SECONDS)
     main()
